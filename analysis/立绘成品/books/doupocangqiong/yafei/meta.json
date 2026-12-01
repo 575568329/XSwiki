@@ -1,7 +1,8 @@
 {
  "book": "doupocangqiong",
  "name": "雅妃",
- "ingested": false,
+ "ingested": true,
  "scene": "拍卖台掠鬓",
- "updated": "2026-12-01T11:34:52"
+ "updated": "2026-12-01T11:34:52",
+ "ingested_at": "2026-12-01"
 }

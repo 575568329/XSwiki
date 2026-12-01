@@ -1,7 +1,8 @@
 {
  "book": "yewujiang",
  "name": "司夜璃",
- "ingested": false,
+ "ingested": true,
  "scene": "永夜拢发",
- "updated": "2026-12-01T11:33:46"
+ "updated": "2026-12-01T11:33:46",
+ "ingested_at": "2026-12-01"
 }

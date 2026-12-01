@@ -1,7 +1,8 @@
 {
  "book": "zhetian",
  "name": "安妙依",
- "ingested": false,
+ "ingested": true,
  "scene": "玉榻托腮",
- "updated": "2026-12-01T11:37:42"
+ "updated": "2026-12-01T11:37:42",
+ "ingested_at": "2026-12-01"
 }
