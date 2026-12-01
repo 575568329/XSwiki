@@ -1,0 +1,42 @@
+{
+  "name": "白银女皇",
+  "persona": {
+    "appearance": "金发白金眼眸的精灵女皇，仪态威仪孤高，兼具最高女祭司的圣洁",
+    "personality": ["沉静睿智", "威仪自持", "务实果决", "旧情深藏"],
+    "motivation": "让古老白银帝国挣脱暮气，在神明危机中保全精灵。",
+    "arc": "七百年前闯祸的小公主成长为女皇，缔盟识破高文，舍圣殿葬礼引帝国复兴。"
+  },
+  "evidence": [
+    "【第1073章】白银女皇贝尔塞提娅·晨星欲邀请您享用午后茶点",
+    "【第1073章】七百三十年，高文·塞西尔叔叔",
+    "【第1077章】关键在于我的判断——如果我判断错了，那随之而来的代价自然是我应该承担的",
+    "【第1310章】帝国的根基不是群星圣殿，帝国的根基是每一个白银精灵"
+  ],
+  "timeline": [
+    {"chapter": 1043, "event": "决定亲赴112岗哨见证条约"},
+    {"chapter": 1073, "event": "与高文花园茶叙叙旧"},
+    {"chapter": 1076, "event": "揭皇室诛杀七神秘辛，识破高文身份"},
+    {"chapter": 1101, "event": "主持誓约石环闭门会议"},
+    {"chapter": 1105, "event": "密允赴塞西尔会自然之神"},
+    {"chapter": 1115, "event": "幽影界面见阿莫恩谈精灵困境"},
+    {"chapter": 1310, "event": "下令弃守自毁群星圣殿御敌"},
+    {"chapter": 1342, "event": "会阿莫恩接收树人军团援高岭"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "盟友故人"},
+    {"name": "阿莫恩", "relation": "名义主神"},
+    {"name": "伊莲", "relation": "贴身侍女"},
+    {"name": "薇兰妮亚", "relation": "星术重臣"},
+    {"name": "索尼娅", "relation": "信使"},
+    {"name": "罗塞塔", "relation": "联盟同道"},
+    {"name": "弥尔米娜", "relation": "会面女神"},
+    {"name": "贝尔提拉", "relation": "故人"}
+  ],
+  "stages": [
+    {"chapterStart": 1043, "chapterEnd": 1105, "title": "亲赴峰会", "cultivationAt": "", "situation": "亲赴北方峰会缔盟，茶叙间试出高文的秘密"},
+    {"chapterStart": 1105, "chapterEnd": 1175, "title": "面见故神", "cultivationAt": "", "situation": "南下塞西尔与阿莫恩对话，推动教派革新"},
+    {"chapterStart": 1310, "chapterEnd": 1342, "title": "圣殿落幕", "cultivationAt": "", "situation": "畸变体南侵，舍群星圣殿御敌保高岭防线"},
+    {"chapterStart": 1342, "chapterEnd": 1593, "title": "大国重任", "cultivationAt": "", "situation": "以文明古国之姿担联盟重任，迎战大危机"}
+  ],
+  "genderNote": "女：白银女皇，文中称陛下"
+}

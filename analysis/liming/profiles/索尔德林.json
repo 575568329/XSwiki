@@ -1,0 +1,40 @@
+{
+  "name": "索尔德林",
+  "persona": {
+    "appearance": "高挑纤瘦的白银精灵，淡金长发碧绿眼瞳，容貌俊美，因脱发常年佩戴金色假发。",
+    "personality": ["洒脱随性", "敏锐善察", "念旧重情", "外冷内热"],
+    "motivation": "为值得效力的开拓之地再度拔弓，追随旧主见证新黎明。",
+    "arc": "七百年前随高文建国的游侠，雾月内乱后远走提丰，被复活的旧主招揽，执掌钢铁游骑兵。"
+  },
+  "evidence": [
+    "【第244章】以自由战士身份接受提丰帝国雇佣的精灵族外籍士兵",
+    "【第259章】我是一百年前到提丰帝国的。",
+    "【第313章】高阶精灵游侠，索尔德林·霜叶。",
+    "【第361章】这支队伍的名字，就叫‘钢铁游骑兵’吧。"
+  ],
+  "timeline": [
+    {"chapter": 244, "event": "受安德莎之命率队渗透黑暗山脉"},
+    {"chapter": 256, "event": "渗透行动撞上高文，被俘"},
+    {"chapter": 259, "event": "见证塞西尔领后选择留下"},
+    {"chapter": 268, "event": "献宏伟之墙之识，联络白银故土"},
+    {"chapter": 295, "event": "潜入冬狼堡打探畸变体战果"},
+    {"chapter": 313, "event": "遭万物终亡会伏击负伤"},
+    {"chapter": 361, "event": "受命组建钢铁游骑兵"},
+    {"chapter": 506, "event": "率队护瑞贝卡清剿魔物"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "旧主"},
+    {"name": "安德莎", "relation": "前雇主"},
+    {"name": "皮特曼", "relation": "医患"},
+    {"name": "拜伦", "relation": "同僚"},
+    {"name": "瑞贝卡·塞西尔", "relation": "故友后裔"},
+    {"name": "罗伦", "relation": "提丰旧识"}
+  ],
+  "stages": [
+    {"chapterStart": 244, "chapterEnd": 260, "title": "提丰佣兵", "cultivationAt": "高阶游侠", "situation": "以自由战士身份受雇提丰，任渗透小队指挥核心。"},
+    {"chapterStart": 260, "chapterEnd": 360, "title": "领地作客", "cultivationAt": "高阶游侠", "situation": "以俘虏之身在塞西尔领观察，终被旧主与新风打动。"},
+    {"chapterStart": 361, "chapterEnd": 520, "title": "游骑兵统帅", "cultivationAt": "高阶游侠", "situation": "组建钢铁游骑兵，兼任山地战教官与装备测试者。"},
+    {"chapterStart": 520, "chapterEnd": 1374, "title": "军中元宿", "cultivationAt": "高阶游侠", "situation": "留任特种部队统领，见证帝国崛起，成为军中元老。"}
+  ],
+  "genderNote": "男：男性代词，俊美男精灵"
+}

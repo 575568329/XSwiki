@@ -1,0 +1,31 @@
+{
+  "name": "季星然",
+  "persona": {
+    "appearance": "身材颀长肤色白皙，长相出众略柔美，瑶光城季家贵公子",
+    "personality": ["长袖善舞", "机敏识势", "知恩图报"],
+    "motivation": "攀住周天等大圣贵客，坐稳季家继承人之位",
+    "arc": "瑶光城地主高规格接待周天一行，由小辈跻身大圣圈层外围，成地下皇城常客"
+  },
+  "evidence": [
+    "【第636章】季星然身材顾长，肤色白皙，长相十分出众，但不是英武型，略显柔美",
+    "【第636章】季星然摇头道：「周大哥，您可不要与我客气。就是因为您，我才能顺利成为季家继承人，不然会有很多变数。」",
+    "【第662章】这是周天的小老弟，初临瑶光城时就是他接待了秦铭，牛无为几人。"
+  ],
+  "timeline": [
+    {"chapter": 636, "event": "瑶光城高规格接待周天秦铭牛无为"},
+    {"chapter": 637, "event": "引三人夜游灰色地带神秘场所"},
+    {"chapter": 642, "event": "陪同赴会，引荐温灵溪"},
+    {"chapter": 662, "event": "地下皇城引路，尴尬遇祖父季云舟"}
+  ],
+  "relationships": [
+    {"name": "周天", "relation": "恩主大哥"},
+    {"name": "秦铭", "relation": "接待结交"},
+    {"name": "牛无为", "relation": "接待结交"},
+    {"name": "温灵溪", "relation": "同城推崇"}
+  ],
+  "stages": [
+    {"chapterStart": 636, "chapterEnd": 643, "title": "瑶光地主", "cultivationAt": "", "situation": "接待周天一行，周旋于大圣圈层"},
+    {"chapterStart": 662, "chapterEnd": 662, "title": "皇城常客", "cultivationAt": "", "situation": "随正光入地下皇城，祖孙相认"}
+  ],
+  "genderNote": "男：他/小老弟"
+}

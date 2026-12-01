@@ -1,0 +1,37 @@
+{
+  "name": "玛丽",
+  "persona": {
+    "appearance": "黑发瘦弱的山村女法师学徒，常年裹着略显陈旧的黑色法师袍，眉眼间带着怯懦不安。",
+    "personality": ["怯懦隐忍", "勤勉好学", "心细敏感", "本性良善"],
+    "motivation": "摆脱黑塔与疯导师的阴影，在新时代靠自己站稳脚跟。",
+    "arc": "从被村民恐惧包围的黑塔学徒，成长为参与提丰-塞西尔传送门工程的正式法师。"
+  },
+  "evidence": [
+    "【第300章】黑发瘦弱的玛丽提着采购来的食物，在山民们恐惧的视线中离开了村子",
+    "【第320章】年轻的低级女法师玛丽迈着沉重的脚步走在通往魔法实验室的阶梯上",
+    "【第514章】导师略显阴森和沙哑的声音突然从身后传来，玛丽被吓了一跳",
+    "【第1245章】导师的声音突然从身后传来，让玛丽激灵一下子清醒过来"
+  ],
+  "timeline": [
+    {"chapter": 300, "event": "独自下山为黑塔采购，被村民畏惧远离"},
+    {"chapter": 311, "event": "协助布置仪式，察觉导师连接后神经质恶化"},
+    {"chapter": 320, "event": "被失控边缘的丹尼尔单独召进新实验室"},
+    {"chapter": 470, "event": "镇上看到罗塞塔大帝招募法师的告示"},
+    {"chapter": 514, "event": "随丹尼尔离开黑塔，启程前往帝都奥尔德南"},
+    {"chapter": 515, "event": "初见皇家首席法师温莎，惊悉其师承丹尼尔"},
+    {"chapter": 754, "event": "获导师允准，与阔别多年的家人重逢"},
+    {"chapter": 1245, "event": "参与两国传送门工程，与两位大师共事"}
+  ],
+  "relationships": [
+    {"name": "丹尼尔", "relation": "导师"},
+    {"name": "温莎", "relation": "师姐"},
+    {"name": "卡迈尔", "relation": "合作大师"}
+  ],
+  "stages": [
+    {"chapterStart": 300, "chapterEnd": 320, "title": "黑塔学徒", "cultivationAt": "学徒", "situation": "在疯狂导师的黑塔中做杂役，颈间扣环身份卑微"},
+    {"chapterStart": 470, "chapterEnd": 586, "title": "随师入京", "cultivationAt": "低级法师", "situation": "随丹尼尔移居帝都，见识提丰工业都市的新气象"},
+    {"chapterStart": 730, "chapterEnd": 969, "title": "帝都岁月", "cultivationAt": "法师", "situation": "陪导师寓居帝都，与家人重逢，见证提丰变局"},
+    {"chapterStart": 1153, "chapterEnd": 1245, "title": "传送门工程", "cultivationAt": "法师", "situation": "钻研神秘信号与两国传送门工程，独当一面"}
+  ],
+  "genderNote": "女：黑发女法师，文称'她'"
+}

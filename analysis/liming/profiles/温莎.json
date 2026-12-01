@@ -1,0 +1,38 @@
+{
+  "name": "温莎",
+  "persona": {
+    "appearance": "淡紫长发挽脑后的中年女子，紫色法袍，气度平实，笑容得体。",
+    "personality": ["端庄干练", "务实开明", "尊师重道", "锐意革新"],
+    "motivation": "以凡人智慧与魔法助力帝国转型，不倚神恩。",
+    "arc": "寒门天才执掌提丰皇家协会，引领魔导转型，直面神国与魔潮。"
+  },
+  "evidence": [
+    "【第877章】皇家法师协会的会长，传奇法师温莎·玛佩尔",
+    "【第932章】魔法师是真理的探求者",
+    "【第1275章】罗塞塔说你是他最信赖的魔法顾问",
+    "【第1494章】按计划，包括皇族和军政高官在内的人，在避难所都市里也只有和普通人一样的物资及生存空间配额"
+  ],
+  "timeline": [
+    {"chapter": 515, "event": "迎归国导师丹尼尔重逢"},
+    {"chapter": 877, "event": "改良传讯法阵献于皇室"},
+    {"chapter": 932, "event": "主持魔法女神陨落公告"},
+    {"chapter": 988, "event": "迎导师画像入贤者长廊"},
+    {"chapter": 1257, "event": "与卡迈尔同探神国之门"},
+    {"chapter": 1275, "event": "初面高文坦陈敬意"},
+    {"chapter": 1494, "event": "提出避难所都市群方案"}
+  ],
+  "relationships": [
+    {"name": "丹尼尔", "relation": "师生"},
+    {"name": "罗塞塔", "relation": "君臣"},
+    {"name": "卡迈尔", "relation": "学术同侪"},
+    {"name": "哈迪伦", "relation": "学生"},
+    {"name": "高文·塞西尔", "relation": "敬慕对象"}
+  ],
+  "stages": [
+    {"chapterStart": 515, "chapterEnd": 900, "title": "执掌协会", "cultivationAt": "传奇法师", "situation": "位比公爵统领提丰法师界，平衡皇权与协会。"},
+    {"chapterStart": 930, "chapterEnd": 1000, "title": "转型旗手", "cultivationAt": "传奇法师", "situation": "推动传讯改造与神学切割，配合帝国转向。"},
+    {"chapterStart": 1250, "chapterEnd": 1400, "title": "探神先锋", "cultivationAt": "传奇法师", "situation": "与卡迈尔主持神国探索与哨兵巨舰研究。"},
+    {"chapterStart": 1490, "chapterEnd": 1594, "title": "魔潮筹划", "cultivationAt": "传奇法师", "situation": "主导避难所都市群方案，直面灭世危机。"}
+  ],
+  "genderNote": "女：会长女士，中年女子"
+}

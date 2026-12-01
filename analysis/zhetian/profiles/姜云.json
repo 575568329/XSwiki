@@ -1,0 +1,79 @@
+{
+  "name": "姜云",
+  "persona": {
+    "appearance": "神王后裔老者，持战戈，头顶古朴古塔",
+    "personality": [
+      "忠毅",
+      "果决",
+      "沉稳"
+    ],
+    "motivation": "救活神王宗祖姜太虚，守姜家基业",
+    "arc": "地宫独抗群雄护神王复活，神王复生后协理族务"
+  },
+  "evidence": [
+    "【第380章】“好，老夫姜云，为神王后代，小友你随我来！”",
+    "【第383章】“既然如此，你们先从我的尸体上踏过去吧！”姜云眸孔中射出两道神光",
+    "【第395章】“诸多大敌来犯，神王宗祖危在旦夕，叶凡以真龙神药救活了老祖，使他在化龙池中再生。”"
+  ],
+  "timeline": [
+    {
+      "chapter": 380,
+      "event": "引叶凡入地宫，受神泉救神王"
+    },
+    {
+      "chapter": 381,
+      "event": "主持防务，令恒宇神炉震慑来犯"
+    },
+    {
+      "chapter": 383,
+      "event": "独抗十三圣主与三老妖，重伤"
+    },
+    {
+      "chapter": 386,
+      "event": "护族人后退守化龙池"
+    },
+    {
+      "chapter": 392,
+      "event": "认出离火神炉为姜家失落至宝"
+    },
+    {
+      "chapter": 395,
+      "event": "扬叶凡救神王之功，协理事务"
+    }
+  ],
+  "relationships": [
+    {
+      "name": "姜太虚",
+      "relation": "守护宗祖"
+    },
+    {
+      "name": "叶凡",
+      "relation": "受恩同盟"
+    },
+    {
+      "name": "姜义",
+      "relation": "同族兄弟"
+    },
+    {
+      "name": "姜逸飞",
+      "relation": "族中后辈"
+    }
+  ],
+  "stages": [
+    {
+      "chapterStart": 380,
+      "chapterEnd": 386,
+      "title": "守护化龙池",
+      "cultivationAt": "大能",
+      "situation": "受叶凡神泉，独抗群雄救神王"
+    },
+    {
+      "chapterStart": 392,
+      "chapterEnd": 400,
+      "title": "神王复生后",
+      "cultivationAt": "大能",
+      "situation": "认出离火神炉，协理族务礼遇叶凡"
+    }
+  ],
+  "genderNote": "男：自称老夫的姜家大能"
+}

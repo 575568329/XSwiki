@@ -1,0 +1,33 @@
+{
+  "name": "玄土",
+  "persona": {
+    "appearance": "先天宗大圣，玄黄道场我辈第一人，出行引万众瞩目，气度威严",
+    "personality": ["持重端方", "隐忍好面", "拿得起放得下"],
+    "motivation": "维系玄黄道场秩序与先天宗威信，压制或拉拢外来大圣",
+    "arc": "玄黄扛鼎大圣探秦铭根脚屡遭震撼，晚宴如坠深渊后与正光把酒翻篇，终敬而远之"
+  },
+  "evidence": [
+    "【第681章】他名玄土，睥睨玄黄十二宗数十年，踏足先天大圣领域后，在这至高道场中拥有极高的威望。",
+    "【第681章】「那是我辈第一人—玄土大师兄！」",
+    "【第687章】“正光大圣，周大圣，牛大圣，早先我等失礼了。重新见过诸位大圣！”玄土苦涩地开口！"
+  ],
+  "timeline": [
+    {"chapter": 681, "event": "陪孔渊行访万法宗探秦上皇"},
+    {"chapter": 683, "event": "空中花园宴秦铭，暗中试深浅"},
+    {"chapter": 687, "event": "晚宴见司夜璃低姿态，如坠深渊"},
+    {"chapter": 688, "event": "与正光把酒言欢，彻底翻篇"},
+    {"chapter": 694, "event": "出面调停段因与周天争端"},
+    {"chapter": 781, "event": "盛会遇秦铭，敬而远之"}
+  ],
+  "relationships": [
+    {"name": "孔渊行", "relation": "挚友同道"},
+    {"name": "秦铭", "relation": "由忌转和"},
+    {"name": "司夜璃", "relation": "同道大圣"}
+  ],
+  "stages": [
+    {"chapterStart": 681, "chapterEnd": 688, "title": "玄黄扛鼎", "cultivationAt": "大圣", "situation": "先天宗大师兄探秦铭根脚，屡受震撼"},
+    {"chapterStart": 694, "chapterEnd": 703, "title": "调停周旋", "cultivationAt": "大圣", "situation": "调解诸大圣冲突，亲历大战负伤"},
+    {"chapterStart": 781, "chapterEnd": 781, "title": "盛会远观", "cultivationAt": "大圣", "situation": "遇秦铭主动致意后敬而远之"}
+  ],
+  "genderNote": "男：大师兄/他"
+}

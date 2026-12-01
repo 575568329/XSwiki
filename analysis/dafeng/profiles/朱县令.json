@@ -1,0 +1,33 @@
+{
+ "name": "朱县令",
+ "persona": {
+  "appearance": "长乐县县令，官场老油条，对权贵赔笑、对下属踢脚的两面人。",
+  "personality": ["官场老油条", "欺软怕硬", "谨慎惜帽", "识时务"],
+  "motivation": "京察之年不求有功但求无过，盼着熬资历往上爬。",
+  "arc": "倚许七安破案脱困，晓月馆设宴送其入打更人，多年后婚宴再逢，得一语成全。"
+ },
+ "evidence": [
+  "【第13章】往日里也就罢了，京察在即，回头被人以屈打成招为由弹劾，本官如何自处？",
+  "【第23章】朱县令飞起一脚踢在许七安身上，一转头，又是一脸舔狗笑容",
+  "【第717章】下官朱明，拜见许银锣。"
+ ],
+ "timeline": [
+  {"chapter": 13, "event": "京察在即拒发牌票避弹劾"},
+  {"chapter": 14, "event": "公堂杖责张献，纳许七安休堂策"},
+  {"chapter": 23, "event": "周公子闹衙，赔笑外暗备讼书"},
+  {"chapter": 32, "event": "闻许新年靠山，态度转敬"},
+  {"chapter": 72, "event": "晓月馆设宴送许七安"},
+  {"chapter": 717, "event": "赴婚宴得成全之言"}
+ ],
+ "relationships": [
+  {"name": "许七安", "relation": "旧日下属"},
+  {"name": "王捕头", "relation": "得力捕头"},
+  {"name": "许平志", "relation": "酒肉交情"}
+ ],
+ "stages": [
+  {"chapterStart": 11, "chapterEnd": 24, "title": "县衙断案", "cultivationAt": "凡吏 未入品", "situation": "京察压力下审案，倚重许七安推理脱困。"},
+  {"chapterStart": 32, "chapterEnd": 72, "title": "转变示好", "cultivationAt": "凡吏 未入品", "situation": "察觉许七安背景不凡，设宴结好送行。"},
+  {"chapterStart": 601, "chapterEnd": 717, "title": "婚宴重逢", "cultivationAt": "凡吏 未入品", "situation": "赴许府婚宴躬身贺喜，得许七安点拨。"}
+ ],
+ "genderNote": "男：长乐县令朱明"
+}

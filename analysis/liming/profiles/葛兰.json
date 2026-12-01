@@ -1,0 +1,37 @@
+{
+  "name": "葛兰",
+  "persona": {
+    "appearance": "黑裙黑帽、身形消瘦的贵妇，眼窝较深颧骨高，眉宇间带着病态冷意。",
+    "personality": ["冷傲隐忍", "坚毅决绝", "恨深藏锋", "柔于爱女"],
+    "motivation": "向毁掉她家庭的一切复仇，护住女儿与领地。",
+    "arc": "隐忍十年的寡妇借塞西尔之手完成复仇，终成葛兰执政官与实业家。"
+  },
+  "evidence": [
+    "【第327章】罗佩妮•葛兰女子爵，南境最富裕，但也可能是最不幸的寡妇。",
+    "【第337章】我的丈夫为了他们去对抗传统和规则，让那些本来一辈子都只能在泥地里打滚的人有了过上体面日子的机会",
+    "【第418章】她正走在自己的复仇之路上，而且一往无前，不惧任何痛苦磨难。",
+    "【第753章】这位女士是葛兰地区的执政官，是外人眼中雷厉风行又聪慧睿智的女子爵"
+  ],
+  "timeline": [
+    {"chapter": 327, "event": "冬宴独立寒夜，孤冷寡妇引人注目"},
+    {"chapter": 334, "event": "以男士觐见礼接见来访的高文"},
+    {"chapter": 337, "event": "披露丈夫旧事，恨意深重不赦暴民"},
+    {"chapter": 390, "event": "假意响应霍斯曼征召，暗为塞西尔布局"},
+    {"chapter": 403, "event": "收拢溃兵，带残部退往磐石要塞"},
+    {"chapter": 431, "event": "要塞内上演噩耗戏码，强忍悲痛"},
+    {"chapter": 442, "event": "城破之夜亲手处决仇人名单"},
+    {"chapter": 1167, "event": "执掌葛兰重工，接待赛琳娜视察"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "盟约靠山"},
+    {"name": "马里兰", "relation": "磐石共事"},
+    {"name": "赛琳娜", "relation": "接待来访"}
+  ],
+  "stages": [
+    {"chapterStart": 327, "chapterEnd": 347, "title": "隐忍寡妇", "cultivationAt": "凡人", "situation": "承亡夫爵位十年，与塞西尔密盟积蓄复仇之力"},
+    {"chapterStart": 390, "chapterEnd": 418, "title": "复仇内应", "cultivationAt": "凡人", "situation": "假附贵族联军，暗引塞西尔兵锋扫平仇雠"},
+    {"chapterStart": 430, "chapterEnd": 442, "title": "要塞终局", "cultivationAt": "凡人", "situation": "随溃部退守磐石要塞，城破之夜手刃仇人名单"},
+    {"chapterStart": 753, "chapterEnd": 1167, "title": "执政中兴", "cultivationAt": "凡人", "situation": "出任葛兰执政官兴办重工，抚育康复爱女"}
+  ],
+  "genderNote": "女：女子爵/寡妇/母亲"
+}

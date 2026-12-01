@@ -1,0 +1,38 @@
+{
+  "name": "莫迪尔",
+  "persona": {
+    "appearance": "须发皆白的干瘦老者，冒险者装束，精神矍铄眼神明亮，随身带着写满笔记的厚书。",
+    "personality": ["豁达随和", "痴迷记录", "冒险成瘾", "谦逊自嘲"],
+    "motivation": "走完未竟的旅途，找回被自己遗忘的过往。",
+    "arc": "六百年前的传奇法师失忆漂泊归来，于梦境中走完最后一程，由夜女士送别长眠。"
+  },
+  "evidence": [
+    "【第630章】本身又实力强大的传奇法师",
+    "【第1134章】它来自我内心的更深处，指向一些被我遗忘的东西",
+    "【第1146章】留意自己旅途中所见到的一切有趣细节，将其准确及时地记录下来，这可是冒险家的基本素养。",
+    "【第1195章】我确实不记得自己是从哪里开始冒险的了，也不记得自己的父母，亲人，朋友，家族，故乡……我什么都不记得。"
+  ],
+  "timeline": [
+    {"chapter": 630, "event": "寒灾护符牵出高文记忆空白"},
+    {"chapter": 898, "event": "破译修复莫迪尔游记"},
+    {"chapter": 939, "event": "游记交还维尔德家族"},
+    {"chapter": 1134, "event": "失忆老法师登记冒险者赴塔尔隆德"},
+    {"chapter": 1195, "event": "向赫拉戈尔坦言身世全忘"},
+    {"chapter": 1221, "event": "与维多利亚相认验血"},
+    {"chapter": 1475, "event": "识破迷雾梦境真相"},
+    {"chapter": 1562, "event": "梦境锚定旅程终结"}
+  ],
+  "relationships": [
+    {"name": "维多利亚", "relation": "后裔"},
+    {"name": "玛姬", "relation": "晚辈挚友"},
+    {"name": "高文·塞西尔", "relation": "忘年交"},
+    {"name": "赫拉戈尔", "relation": "东道主"},
+    {"name": "夜女士", "relation": "送别者"}
+  ],
+  "stages": [
+    {"chapterStart": 630, "chapterEnd": 939, "title": "游记传奇", "cultivationAt": "传奇", "situation": "六百年前的北境公爵，游历四方留下寒灾护符与游记。"},
+    {"chapterStart": 1134, "chapterEnd": 1223, "title": "失忆归来", "cultivationAt": "传奇", "situation": "以老冒险家身份远航塔尔隆德，寻回身世线索。"},
+    {"chapterStart": 1475, "chapterEnd": 1562, "title": "梦境终旅", "cultivationAt": "", "situation": "陷入迷雾梦境仍乐观前行，最终安然走完全程。"}
+  ],
+  "genderNote": "男：正文称老爷子、老法师"
+}

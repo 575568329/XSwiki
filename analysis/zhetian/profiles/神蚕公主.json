@@ -1,0 +1,38 @@
+{
+  "name": "神蚕公主",
+  "persona": {
+    "appearance": "紫发垂落遮半张仙颜，肌肤洁白莹润，清新美丽而冷傲霸气，身披九色战衣。",
+    "personality": ["冷傲强势", "果决狠辣", "重情重义", "洒脱不羁"],
+    "motivation": "重振神蚕岭威仪，护圣猿一脉，清算当年被钉杀之仇。",
+    "arc": "太古绝代神女被昆宙十万里外一矛钉杀，赌石重生后威压万族，终随斗战胜佛共化道殉情。"
+  },
+  "evidence": [
+    "【第808章】神蚕公主天纵之姿，昔年太古各族无数俊彦去提亲，全都被打了出来",
+    "【第809章】不要自恃出身高贵，仰仗父辈余荫算不得什么，惹恼了我，全都杀个干净！",
+    "【第1063章】当年，他祭炼完一块神铁，于十万里外掷出，将我钉在莽荒圣庙前",
+    "【第1776章】“我与你共上路！”神蚕公主擦净泪水，微笑道。"
+  ],
+  "timeline": [
+    {"chapter": 808, "event": "万族盛会现身，万族跪拜参斗战王妃"},
+    {"chapter": 809, "event": "一手毙太古女王，警告天皇子元古"},
+    {"chapter": 870, "event": "荒古深渊取神药，遭荒力重创咳血"},
+    {"chapter": 872, "event": "以九色战衣助斗战胜佛抗深渊之敌"},
+    {"chapter": 1063, "event": "道出被昆宙大圣十万里外钉杀旧案"},
+    {"chapter": 1488, "event": "率神蚕岭总攻须弥山，硬撼佛门"},
+    {"chapter": 1776, "event": "胜佛化道，她随之共化道殉情"}
+  ],
+  "relationships": [
+    {"name": "斗战胜佛", "relation": "道侣"},
+    {"name": "圣皇子", "relation": "准叔侄"},
+    {"name": "叶凡", "relation": "相援盟友"},
+    {"name": "天皇子", "relation": "敌对"},
+    {"name": "元古", "relation": "敌对"}
+  ],
+  "stages": [
+    {"chapterStart": 808, "chapterEnd": 809, "title": "重生立威", "cultivationAt": "", "situation": "赌石切出经神药复生，万族盛会上万族跪拜，抬手毙太古女王立威。"},
+    {"chapterStart": 870, "chapterEnd": 873, "title": "深渊血战", "cultivationAt": "", "situation": "赴荒古深渊取九株神药，遭禁地荒力重创，助斗战胜佛死战遁出。"},
+    {"chapterStart": 1063, "chapterEnd": 1489, "title": "清算旧怨", "cultivationAt": "大圣", "situation": "揭昆宙钉杀旧案，掌掴八部神将后裔，率神蚕岭总攻须弥山。"},
+    {"chapterStart": 1776, "chapterEnd": 1776, "title": "殉情化道", "cultivationAt": "大圣", "situation": "斗战胜佛坐化，她微笑随其共化道，同葬天庭神山。"}
+  ],
+  "genderNote": "女：神蚕公主，斗战王妃"
+}

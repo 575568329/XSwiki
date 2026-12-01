@@ -1,0 +1,38 @@
+{
+  "name": "钱诚",
+  "persona": {
+    "appearance": "早年木讷愚钝的孤儿少年；觉醒后一袭青衣，沉稳莫测，双目深邃。",
+    "personality": ["大智若愚", "深藏不露", "脸皮厚心机深", "念旧乡谊"],
+    "motivation": "承接法王宿慧后布局未来，欲组大圣之伍成就大事。",
+    "arc": "雷火洗礼觉醒宿慧，远行化名太一组四大圣，终与老乡秦铭结义相认。"
+  },
+  "evidence": [
+    "【第72章】他们说我傻，总是欺辱打骂我，逼我给他们做事。",
+    "【第603章】他命运的转变正是源自那场雷火，让他像是换了一个人。",
+    "【第644章】两人是真正的老乡，同在赤霞城居住过，一起走进雷火炼金殿。",
+    "【第731章】前尘往事，俱已消散。我更乐於你们喊我为钱诚，我仅承接了法王的部分宿慧。"
+  ],
+  "timeline": [
+    {"chapter": 72, "event": "木讷孤儿入雷火炼金殿搏命"},
+    {"chapter": 79, "event": "洗礼存活，次日莫名消失"},
+    {"chapter": 503, "event": "化名散修闯奇药遗迹"},
+    {"chapter": 604, "event": "化用太一之名，组四大圣"},
+    {"chapter": 644, "event": "与秦铭相认同乡，自承法王"},
+    {"chapter": 731, "event": "佯装路痴，自请仍称钱诚"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "结义老乡"},
+    {"name": "牛无为", "relation": "结义兄弟"},
+    {"name": "温崇光", "relation": "结义兄弟"},
+    {"name": "温灵溪", "relation": "义侄女"},
+    {"name": "梦知语", "relation": "组队大姐"},
+    {"name": "沐时年", "relation": "组队兄弟"},
+    {"name": "周天", "relation": "组队兄弟"}
+  ],
+  "stages": [
+    {"chapterStart": 72, "chapterEnd": 79, "title": "木讷少年", "cultivationAt": "新生", "situation": "受尽欺辱的孤儿入金殿碰运气，洗礼后蜕变失踪。"},
+    {"chapterStart": 363, "chapterEnd": 604, "title": "禁忌散修", "cultivationAt": "", "situation": "远走他乡涉足禁忌领域，组四大圣蓄势待发。"},
+    {"chapterStart": 638, "chapterEnd": 735, "title": "结义钱诚", "cultivationAt": "", "situation": "与秦铭等结拜，自承承接法王宿慧，仍以钱诚自居。"}
+  ],
+  "genderNote": "男：结义兄弟，称钱兄"
+}

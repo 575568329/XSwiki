@@ -1,0 +1,120 @@
+{
+ "name": "姜太虚",
+ "persona": {
+  "appearance": "白衣猎猎，英姿伟岸，眸子深邃如星空；为亡爱一夜白头，如雪长发终生未复",
+  "personality": [
+   "痴情",
+   "刚烈",
+   "傲骨",
+   "重义"
+  ],
+  "motivation": "为爱人舍生相续，为人族独撑一片天",
+  "arc": "神王困紫山四千年，出山夜杀圣主；斩本源救孤、抱亡妻入大荒，二世归来血战古族，殒而复生赴终局"
+ },
+ "evidence": [
+  "【第190章】姜太虚映在石壁上的影子，有一股舍我其谁，天上地下惟我独尊的气概",
+  "【第387章】“我生机已绝，没有办法活下去了。”彩云仙子头顶不断冲出神元，没入姜太虚的体内",
+  "【第660章】极于情，因心爱的女人而萌生死志，斩尽神王本源，最终却又再生",
+  "【第813章】可以说，而今的这一切是姜神王以命为他换取回来的，不然他恐怕泯然众人矣"
+ ],
+ "timeline": [
+  {
+   "chapter": 188,
+   "event": "被困紫山四千年的大成神王现身"
+  },
+  {
+   "chapter": 190,
+   "event": "石壁传法，授叶凡攻伐无上秘术"
+  },
+  {
+   "chapter": 394,
+   "event": "彩云仙子耗尽生机救他，一夜白头"
+  },
+  {
+   "chapter": 389,
+   "event": "神王夜杀圣主，独战十三圣主"
+  },
+  {
+   "chapter": 660,
+   "event": "殒王坟现影，斩本源救婷婷"
+  },
+  {
+   "chapter": 813,
+   "event": "二世归来，独撑人族战太古祖王"
+  },
+  {
+   "chapter": 1603,
+   "event": "随姬子血战至尊，血骨洒落星空"
+  },
+  {
+   "chapter": 1810,
+   "event": "藉不死药重生，与叶凡重逢"
+  }
+ ],
+ "relationships": [
+  {
+   "name": "叶凡",
+   "relation": "传法恩师"
+  },
+  {
+   "name": "姬子",
+   "relation": "战友"
+  },
+  {
+   "name": "盖九幽",
+   "relation": "战友"
+  },
+  {
+   "name": "姜云",
+   "relation": "族亲"
+  },
+  {
+   "name": "摇光圣子",
+   "relation": "宿敌"
+  }
+ ],
+ "stages": [
+  {
+   "chapterStart": 188,
+   "chapterEnd": 386,
+   "title": "紫山枯坐",
+   "cultivationAt": "圣人（大成神王）",
+   "situation": "误入紫山一窥究竟，困四千年，憾不能一观无始经"
+  },
+  {
+   "chapterStart": 387,
+   "chapterEnd": 394,
+   "title": "垂死夜战",
+   "cultivationAt": "圣人（垂死）",
+   "situation": "彩云仙子舍命相续，夜杀圣主，矛穿体仍诛暗夜君王"
+  },
+  {
+   "chapterStart": 395,
+   "chapterEnd": 812,
+   "title": "斩本源入荒",
+   "cultivationAt": "自斩归凡",
+   "situation": "以神灵血续圣体道，斩本源救婷婷，抱亡妻尸身入大荒"
+  },
+  {
+   "chapterStart": 813,
+   "chapterEnd": 1474,
+   "title": "二世镇族",
+   "cultivationAt": "大圣（第二世）",
+   "situation": "瑶池独战诸古王，封神榜显威，化身护叶凡"
+  },
+  {
+   "chapterStart": 1474,
+   "chapterEnd": 1603,
+   "title": "血战至尊",
+   "cultivationAt": "大圣（巅峰）",
+   "situation": "同姬子入宇宙迎击古代至尊，殒于大帝之战"
+  },
+  {
+   "chapterStart": 1810,
+   "chapterEnd": 1812,
+   "title": "不死归来",
+   "cultivationAt": "大圣",
+   "situation": "服过不死药再生，与叶凡重逢共赴终局"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "崔贺",
+  "persona": {
+    "appearance": "三十岁出头，发丝青绿流光，乙木精气浓郁",
+    "personality": ["势利翻脸", "记仇护族"],
+    "motivation": "把秦铭拉回崔家掌控，保家族颜面利益",
+    "arc": "笑面接侄未果屡丢颜面，翻脸动手反被秦铭抽耳光断骨"
+  },
+  "evidence": [
+    "【第128章】男子名为崔贺，三十岁出头的样子，面色平和，其发丝微微发出青绿光泽。",
+    "【第348章】崔贺也不例外，被秦铭薅起来后，脸上直接挨了四巴掌，牙齿混着血水飞落",
+    "【第418章】一头绿发的崔贺叹气：“其实，我们崔家很想接纳他，奈何我这大侄子打算一条道走到黑了。”"
+  ],
+  "timeline": [
+    {"chapter": 128, "event": "赤霞城探秦铭，欲接回崔家"},
+    {"chapter": 134, "event": "闻秦铭将投祖庭，忧被截胡"},
+    {"chapter": 137, "event": "逐光城观斗，被孟星海夺经"},
+    {"chapter": 348, "event": "翻脸动手，被抽耳掼地断骨"},
+    {"chapter": 418, "event": "随崔老五追查蛮子行踪"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "叔侄敌对"},
+    {"name": "孟星海", "relation": "夺经之辱"}
+  ],
+  "stages": [
+    {"chapterStart": 128, "chapterEnd": 137, "title": "笑面接侄", "cultivationAt": "", "situation": "情感拉拢失败，屡失颜面"},
+    {"chapterStart": 348, "chapterEnd": 419, "title": "绿发四叔", "cultivationAt": "心灯", "situation": "动用密教四境手段，反遭秦铭压制"}
+  ],
+  "genderNote": "男：四叔/他"
+}

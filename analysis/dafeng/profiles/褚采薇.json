@@ -1,0 +1,43 @@
+{
+  "name": "褚采薇",
+  "persona": {
+    "appearance": "淡黄长裙蓬松头发的大眼萌妹，腰系鹿皮小包悬风水盘，粉嫩甜美。",
+    "personality": ["贪吃憨萌", "天真烂漫", "勤勉向学", "没心没肺"],
+    "motivation": "吃遍中原美食，学好炼金术出师，不负师门与小师妹之名。",
+    "arc": "卡品七品的司天监小师妹，历经放逐游历与江湖磨砺，最终高票当选第三代监正，稚龄执掌师门。"
+  },
+  "evidence": [
+    "【第90章】淡黄长裙，蓬松头发。",
+    "【第161章】我卡在七品风水师一年多啦，早已可以晋升炼金术，但炼金术太难了",
+    "【第617章】而且她是被司天监放逐之人，四处游历",
+    "【第744章】大家选我做监正，我把司天监银库里的银子拿出来，每天请大家吃大餐，吃遍中原美食。"
+  ],
+  "timeline": [
+    {"chapter": 6, "event": "以炼金典籍结识许七安"},
+    {"chapter": 90, "event": "上门催讨元素周期表"},
+    {"chapter": 161, "event": "卡品风水师陪许七安购房"},
+    {"chapter": 164, "event": "井底收怨魂破阴脉案"},
+    {"chapter": 362, "event": "引路藏书阁查魂丹"},
+    {"chapter": 515, "event": "收美食做交易盯监正"},
+    {"chapter": 617, "event": "遭放逐随杨千幻游历"},
+    {"chapter": 744, "event": "高票当选第三代监正"}
+  ],
+  "relationships": [
+    {"name": "监正", "relation": "师尊"},
+    {"name": "许七安", "relation": "债主贵人"},
+    {"name": "宋卿", "relation": "师兄"},
+    {"name": "杨千幻", "relation": "师兄"},
+    {"name": "孙玄机", "relation": "师兄"},
+    {"name": "钟璃", "relation": "师姐"},
+    {"name": "李妙真", "relation": "萍水相识"},
+    {"name": "许铃音", "relation": "抢食玩伴"}
+  ],
+  "stages": [
+    {"chapterStart": 6, "chapterEnd": 160, "title": "司天监小妹", "cultivationAt": "术士 七品风水师", "situation": "监正幺徒，替许七安与术士们穿针引线。"},
+    {"chapterStart": 161, "chapterEnd": 361, "title": "炼金卡境", "cultivationAt": "术士 七品", "situation": "苦学炼金难晋升，随许七安查案历练。"},
+    {"chapterStart": 362, "chapterEnd": 514, "title": "卷入内斗", "cultivationAt": "术士 七品", "situation": "受杨千幻美食收买，暗中监视监正行踪。"},
+    {"chapterStart": 515, "chapterEnd": 743, "title": "放逐游历", "cultivationAt": "术士 七品", "situation": "随师兄放逐江湖，赈济流民见识民间疾苦。"},
+    {"chapterStart": 744, "chapterEnd": 815, "title": "第三代监正", "cultivationAt": "术士 七品", "situation": "众望所归高票当选，稚龄执掌司天监。"}
+  ],
+  "genderNote": "女：小师妹"
+}

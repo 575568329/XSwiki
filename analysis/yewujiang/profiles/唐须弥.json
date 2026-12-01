@@ -1,0 +1,37 @@
+{
+  "name": "唐须弥",
+  "persona": {
+    "appearance": "方外少年门徒，待人热络，招呼时冲人憨厚一笑",
+    "personality": ["热络世故", "坚韧拼搏", "守信重诺"],
+    "motivation": "无背景全凭己力，争渡跃迁为仙种，不甘落后于人",
+    "arc": "罗浮城结识秦铭，苦争成仙种，履诺赠经，终陨于十色神蘑血乱"
+  },
+  "evidence": [
+    "【第100章】他名唐须弥，不是世家子，但是天赋绝伦，在方外之地非常有名，崛起得极快",
+    "【第209章】我要么一路闯过去，跃迁而上，成为仙种，要么被烧死在路上。",
+    "【第292章】我是该喊你秦铭，还是该称呼你为黎夜？",
+    "【第376章】我成为了仙种，是我们那座小城中百年以来最厉害的少年，可还是无用啊"
+  ],
+  "timeline": [
+    {"chapter": 100, "event": "罗浮城书斋热情结交化名黎夜的秦铭"},
+    {"chapter": 105, "event": "灵洞跟踪反被鸟雀遛上百里"},
+    {"chapter": 108, "event": "随核心门徒围攻黎清月，暗留生路"},
+    {"chapter": 121, "event": "与卢真李清虚混战争夺八卦炉"},
+    {"chapter": 209, "event": "焚烧仙路新生路积淀搏命争渡"},
+    {"chapter": 292, "event": "已成仙种，认出秦铭即黎夜"},
+    {"chapter": 343, "event": "净土履诺，赠秦铭直立猿魔经"},
+    {"chapter": 376, "event": "十色神蘑血乱中幻境衰竭而死"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "赠经之友"},
+    {"name": "黎清月", "relation": "暗恋对象"},
+    {"name": "李清虚", "relation": "竞争对手"},
+    {"name": "裴书砚", "relation": "同列仙种"}
+  ],
+  "stages": [
+    {"chapterStart": 100, "chapterEnd": 125, "title": "罗浮争渡", "cultivationAt": "", "situation": "方外核心门徒角逐近仙之物，两度夺得又错失，欠秦铭功法"},
+    {"chapterStart": 202, "chapterEnd": 297, "title": "燃烧争渡", "cultivationAt": "", "situation": "焚烧双路积淀搏命冲击，终成仙种，认出秦铭即当年的黎夜"},
+    {"chapterStart": 340, "chapterEnd": 376, "title": "净土仙种", "cultivationAt": "", "situation": "净土履诺赠秦铭《直立猿魔经》，天变中十色神蘑血乱幻境衰竭而死"}
+  ],
+  "genderNote": "男：方外核心门徒，称师兄"
+}

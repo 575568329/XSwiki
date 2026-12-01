@@ -1,0 +1,40 @@
+{
+  "name": "褚相龙",
+  "persona": {
+    "appearance": "络腮胡国字脸的黝黑武将，目光如电，惯着甲胄佩刀",
+    "personality": ["骄横跋扈", "忠心耿耿", "统率出众", "蔑视寒门"],
+    "motivation": "为镇北王效死命，谋金刚神功以助其夺势",
+    "arc": "勒索神功走火入魔，押送王妃遇伏，弃团而逃遭射擒殒命"
+  },
+  "evidence": [
+    "【第290章】交出金刚神功的修行之法，本将军帮你把人从牢里捞出来。",
+    "【第294章】褚相龙喷出一口鲜血，体表一道道血管破裂，丹田也被狂暴的气机炸的崩裂，受了重伤。",
+    "【第316章】你在教我做事？你算什么东西。",
+    "【第323章】谁告诉你们王妃在这里？王妃根本没有离京，你们中计了。"
+  ],
+  "timeline": [
+    {"chapter": 290, "event": "回京索饷，胁迫许七安献金刚神功"},
+    {"chapter": 294, "event": "以青铜符参悟佛像，走火入魔重伤"},
+    {"chapter": 298, "event": "朝堂驳魏渊血屠三千里之指控"},
+    {"chapter": 303, "event": "渭水畔断言许七安毫无胜算"},
+    {"chapter": 311, "event": "密奏元景帝，允诺送王妃北上"},
+    {"chapter": 316, "event": "押王妃随使团北上，与许七安冲突"},
+    {"chapter": 321, "event": "使团遇袭，认出北方四品强敌"},
+    {"chapter": 323, "event": "携假王妃弃团而逃，被天狼射擒"}
+  ],
+  "relationships": [
+    {"name": "曹国公", "relation": "共谋"},
+    {"name": "元景帝", "relation": "密谋同盟"},
+    {"name": "许七安", "relation": "宿敌"},
+    {"name": "慕南栀", "relation": "护送王妃"},
+    {"name": "杨砚", "relation": "使团同僚"},
+    {"name": "魏渊", "relation": "政敌"}
+  ],
+  "stages": [
+    {"chapterStart": 290, "chapterEnd": 294, "title": "勒索神功", "cultivationAt": "五品化劲", "situation": "与曹国公合谋借科举案夺取金刚神功"},
+    {"chapterStart": 298, "chapterEnd": 303, "title": "朝堂周旋", "cultivationAt": "五品化劲", "situation": "为镇北王辩驳血屠三千里指控"},
+    {"chapterStart": 311, "chapterEnd": 319, "title": "密谋北上", "cultivationAt": "五品化劲", "situation": "受元景帝密令押送王妃，屡与许七安冲突"},
+    {"chapterStart": 320, "chapterEnd": 328, "title": "使团遇伏", "cultivationAt": "五品化劲", "situation": "蛮妖四品设伏，弃团独逃被天狼射杀"}
+  ],
+  "genderNote": "男：镇北王麾下副将"
+}

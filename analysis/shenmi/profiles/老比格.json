@@ -1,0 +1,37 @@
+{
+  "name": "老比格",
+  "persona": {
+    "appearance": "圆脸热心肠的老验尸官，戴老花镜，指间常转一枚铜便士，揣油纸包三明治。",
+    "personality": ["热心", "市侩可爱", "谨守规程", "深情"],
+    "motivation": "守着停尸房与登记簿，替无名死者留名，把每一桩案子拼完整。",
+    "arc": "从靶场教枪的引路人到应声会案中殉职，十五年名册认回八十七具遗骨，与旧爱莉齐合葬。"
+  },
+  "evidence": [
+    "【第83章】“威廉·比格罗，布里斯顿北区公共卫生验尸官，大家都叫我老比格。”",
+    "【第125章】“那个线性型学徒，是我师姐。”",
+    "【第219章】早些年还有过一个相好的，姑娘是帝都南区一家茶馆里头的小妹。",
+    "【第278章】「老比格死了，还在替我们办案。」"
+  ],
+  "timeline": [
+    {"chapter": 83, "event": "靶场教李察射击，自报家门"},
+    {"chapter": 114, "event": "授诅咒辨识，赞其灵感"},
+    {"chapter": 125, "event": "灵感测试，讲师姐线性成长"},
+    {"chapter": 139, "event": "以师门内部价供符弹"},
+    {"chapter": 219, "event": "自述无儿女与旧日恋人"},
+    {"chapter": 237, "event": "停尸房认出恋人莉齐遗骸"},
+    {"chapter": 276, "event": "死在办公桌后，殉职应声会案"},
+    {"chapter": 285, "event": "与莉齐合葬，墓碑只镌职务"}
+  ],
+  "relationships": [
+    {"name": "李察", "relation": "师友"},
+    {"name": "麦克尼尔夫人", "relation": "同门师姐"},
+    {"name": "赫顿先生", "relation": "同行"},
+    {"name": "温特沃斯", "relation": "同事"}
+  ],
+  "stages": [
+    {"chapterStart": 78, "chapterEnd": 139, "title": "验尸官师门", "cultivationAt": "", "situation": "玛丽夫人门下被北派布里斯顿，靶场教枪、卖符弹带李察入门。"},
+    {"chapterStart": 186, "chapterEnd": 237, "title": "应声会之案", "cultivationAt": "", "situation": "连日在停尸房拼证，认出旧爱遗骸，暗查邪教脉络。"},
+    {"chapterStart": 275, "chapterEnd": 285, "title": "殉职与身后", "cultivationAt": "", "situation": "死於办公桌后获追认殉职，名册助八十七具遗骨归名。"}
+  ],
+  "genderNote": "男：男人/圆脸，验尸官他称"
+}

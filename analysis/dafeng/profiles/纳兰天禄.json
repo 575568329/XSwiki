@@ -1,0 +1,40 @@
+{
+  "name": "纳兰天禄",
+  "persona": {
+    "appearance": "白发白须的巫师长袍老者，周身血战创痕，气息威严温和",
+    "personality": ["城府深沉", "师徒情重", "睚眦必报", "审时度势"],
+    "motivation": "复活重塑肉身，报魏渊破城杀子之仇",
+    "arc": "殁于山海关封塔二十年，借徒复活复仇，兵败蛰伏再起"
+  },
+  "evidence": [
+    "【第427章】魏渊，雨师元神不灭，能杀我的，只有道门一品，或者大巫师。",
+    "【第513章】魏渊攻陷靖山城，杀了我儿子。我便杀他倚重的晚辈，了却这段因果。",
+    "【第530章】你以为雨师，只能呼风唤雨？",
+    "【第532章】我已无力再战，两位大师，自便吧。"
+  ],
+  "timeline": [
+    {"chapter": 427, "event": "浮屠塔梦境重现其被魏渊斩杀"},
+    {"chapter": 429, "event": "婉蓉塔内寻得师尊意识重逢"},
+    {"chapter": 513, "event": "神智复苏，谋夺舍之身誓杀许七安"},
+    {"chapter": 530, "event": "犬戎山借徒身雷矛咒杀战许七安"},
+    {"chapter": 532, "event": "赌命落败重创，宣告无力再战"},
+    {"chapter": 696, "event": "重返靖山城，与萨伦阿古议事"},
+    {"chapter": 739, "event": "阿兰陀观战佛陀，录许七安底牌"},
+    {"chapter": 786, "event": "蛇山祭巫神，献烛九与北境气运"}
+  ],
+  "relationships": [
+    {"name": "东方婉蓉", "relation": "爱徒"},
+    {"name": "许七安", "relation": "誓杀之敌"},
+    {"name": "魏渊", "relation": "杀身仇敌"},
+    {"name": "萨伦阿古", "relation": "教中大巫师"},
+    {"name": "巫神", "relation": "所奉之神"},
+    {"name": "九尾天狐", "relation": "欲交易者"}
+  ],
+  "stages": [
+    {"chapterStart": 426, "chapterEnd": 431, "title": "塔中封印", "cultivationAt": "二品雨师", "situation": "元神被镇浮屠宝塔二层，困于梦境轮回"},
+    {"chapterStart": 429, "chapterEnd": 513, "title": "脱困复苏", "cultivationAt": "二品雨师", "situation": "借爱徒之身行动，收集龙气谋夺舍"},
+    {"chapterStart": 530, "chapterEnd": 532, "title": "犬戎山之战", "cultivationAt": "二品巅峰", "situation": "联手金刚围杀许七安，赌命落败重创"},
+    {"chapterStart": 696, "chapterEnd": 786, "title": "重掌靖山", "cultivationAt": "二品雨师", "situation": "归城侍奉巫神，参与对大奉的布局"}
+  ],
+  "genderNote": "男：巫神教二品雨师"
+}

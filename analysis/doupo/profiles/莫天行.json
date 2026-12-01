@@ -1,0 +1,39 @@
+{
+  "name": "莫天行",
+  "persona": {
+    "appearance": "黄袍绣金蟒的枯瘦老者，常挂笑面虎般笑容，目光深处森冷",
+    "personality": ["贪婪", "狡诈", "精明", "护子", "惜命"],
+    "motivation": "培养独子莫崖突破斗宗，保黑皇宗在黑角域的霸主基业",
+    "arc": "黑角域黑皇宗宗主，拍卖菩提化体涎反遭算计，数番摇摆站队，终以独子性命为重抽身退场"
+  },
+  "evidence": [
+    "【第816章】呵呵，老夫莫天行，想必不少朋友也是认识于我，今日我黑皇宗举办拍卖会。",
+    "【第823章】既然如此，那么便选它了！",
+    "【第835章】原来是岩枭先生，没想到连你也看穿了这鹰老怪的诡计啊。",
+    "【第888章】我不想拿我儿子来当赌注"
+  ],
+  "timeline": [
+    {"chapter": 813, "event": "现身黑皇阁拍卖会震慑全局"},
+    {"chapter": 816, "event": "亲自开拍，立威黑角域群雄"},
+    {"chapter": 821, "event": "以魔兽干尸换萧炎五枚丹药"},
+    {"chapter": 823, "event": "在破宗丹与返命丹间择定鹰山老人"},
+    {"chapter": 835, "event": "暗做手脚追踪鹰山老人事败暴露"},
+    {"chapter": 838, "event": "受韩枫蛊惑倒戈围攻萧炎"},
+    {"chapter": 845, "event": "慑于佛怒火莲退出，救回莫崖"},
+    {"chapter": 888, "event": "以莫崖解毒为条件退出联盟"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "忌惮对象"},
+    {"name": "莫崖", "relation": "独子"},
+    {"name": "韩枫", "relation": "互相利用"},
+    {"name": "鹰山老人", "relation": "竞买对手"},
+    {"name": "齐山", "relation": "麾下长老"}
+  ],
+  "stages": [
+    {"chapterStart": 736, "chapterEnd": 744, "title": "拍卖会庄家", "cultivationAt": "斗宗", "situation": "主持黑皇阁拍卖，以菩提化体涎引各方豪强争抢"},
+    {"chapterStart": 745, "chapterEnd": 746, "title": "择主售宝", "cultivationAt": "斗宗", "situation": "返命丹与破宗丹间痛苦抉择，判鹰山老人胜出"},
+    {"chapterStart": 758, "chapterEnd": 761, "title": "黑手暴露", "cultivationAt": "斗宗", "situation": "暗袭夺宝事败，被韩枫拉拢围攻萧炎一行"},
+    {"chapterStart": 768, "chapterEnd": 811, "title": "见风转舵", "cultivationAt": "斗宗", "situation": "慑于火莲退出战团，再以莫崖解毒为条件抽身"}
+  ],
+  "genderNote": "男：金袍老者，黑皇宗宗主"
+}

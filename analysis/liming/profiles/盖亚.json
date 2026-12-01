@@ -1,0 +1,31 @@
+{
+  "name": "盖亚",
+  "persona": {
+    "appearance": "金发如瀑、头戴麦穗花饰、下身形如麋鹿的大地母神真容",
+    "personality": ["温和坚毅", "护生念旧", "明睿审慎"],
+    "motivation": "护佑大地生灵，为诸神与凡间寻一条共存生路。",
+    "arc": "从神座囚徒到人性觉醒，领丰饶三神化解自我了断之劫。"
+  },
+  "evidence": [
+    "【第552章】长姐为大地母神盖亚，又被称作生命之神、地之母",
+    "【第1508章】边界的变化速度正在越来越快，千百年来，凡人们对世界的认知变化从未像今天这么剧烈过。",
+    "【第1536章】作为与神性半身对等的存在，我们可以在短时间内将来自尘世的思潮完全引导至自己身上"
+  ],
+  "timeline": [
+    {"chapter": 552, "event": "信仰中执掌大地与生长万物"},
+    {"chapter": 1508, "event": "神国密议人性神性分离之策"},
+    {"chapter": 1536, "event": "与高文定策自承压制神性"},
+    {"chapter": 1589, "event": "尊瑞贝卡为众神之师"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "谈判盟友"},
+    {"name": "夜女士", "relation": "指引之主"},
+    {"name": "瑞贝卡·塞西尔", "relation": "执礼之师"}
+  ],
+  "stages": [
+    {"chapterStart": 56, "chapterEnd": 552, "title": "神座囚徒", "cultivationAt": "神代存在", "situation": "陷于深海神国永恒盛宴，依神座规则运行"},
+    {"chapterStart": 1508, "chapterEnd": 1536, "title": "人性觉醒", "cultivationAt": "神代存在", "situation": "人性半身挣脱规则，谋分离神性以求存续"},
+    {"chapterStart": 1589, "chapterEnd": 1589, "title": "诸神新生", "cultivationAt": "神代存在", "situation": "神灾化解，与凡人互敬共启新纪元"}
+  ],
+  "genderNote": "女：女神身份，文中以她相称"
+}

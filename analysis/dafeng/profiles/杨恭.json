@@ -1,0 +1,36 @@
+{
+  "name": "杨恭",
+  "persona": {
+    "appearance": "不苟言笑的儒雅封疆大吏，气度端方",
+    "personality": ["不苟言笑", "持重", "守正", "忠勤"],
+    "motivation": "治一州安靖，以文治报效朝廷",
+    "arc": "状元清流出镇青州，战时守土迎蛊族援军，终成新朝倚重老臣"
+  },
+  "evidence": [
+    "【第19章】杨恭，字子谦，号紫阳居士，元景14年的状元。",
+    "【第189章】布政使杨恭，领着青州一众官员进入了青州府衙",
+    "【第596章】身为一州最高执政官的杨恭，保持着不苟言笑的威严",
+    "【第780章】杨恭苦笑一声，“臣就当陛下是真心夸赞了。"
+  ],
+  "timeline": [
+    {"chapter": 19, "event": "元景十四年状元，号紫阳居士"},
+    {"chapter": 29, "event": "赴任青州，书院以诗相送"},
+    {"chapter": 189, "event": "任青州布政使，接待途经的许七安"},
+    {"chapter": 596, "event": "战时以执政官身份迎蛊族援军"},
+    {"chapter": 697, "event": "入云鹿书院避战局，忧心前线"},
+    {"chapter": 780, "event": "入朝奏对，得君称许"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "以礼相待"},
+    {"name": "李慕白", "relation": "共事同僚"},
+    {"name": "张慎", "relation": "共处书院"},
+    {"name": "陈泰", "relation": "共处书院"}
+  ],
+  "stages": [
+    {"chapterStart": 19, "chapterEnd": 37, "title": "清流状元", "cultivationAt": "", "situation": "以紫阳居士之名执文坛声望"},
+    {"chapterStart": 188, "chapterEnd": 191, "title": "出镇青州", "cultivationAt": "", "situation": "任布政使，与云鹿书院书信相通"},
+    {"chapterStart": 596, "chapterEnd": 656, "title": "战时守土", "cultivationAt": "", "situation": "执掌青州军政，接待蛊族援军"},
+    {"chapterStart": 697, "chapterEnd": 780, "title": "书院观局", "cultivationAt": "", "situation": "战局中避入书院，后为朝中老臣"}
+  ],
+  "genderNote": "男：状元出身的文官大吏"
+}

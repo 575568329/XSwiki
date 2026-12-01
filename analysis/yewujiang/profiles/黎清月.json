@@ -1,0 +1,39 @@
+{
+  "name": "黎清月",
+  "persona": {
+    "appearance": "一袭银色羽衣，青丝如瀑，不施粉黛，面孔精致无瑕，清雅绝伦如皎月破云。",
+    "personality": ["恬静从容", "外柔内韧", "通透世故", "重情护短"],
+    "motivation": "在方外近仙之路上走得更远，守住自我与故人，不肯只做家族的风筝。",
+    "arc": "灵洞之争遭同门围创，得秦铭所救；二人终成道侣，获至高道场兜率宫看重。"
+  },
+  "evidence": [
+    "【第60章】女子一袭银色羽衣，不施粉黛，面孔精致的无可挑剔",
+    "【第101章】这次我保护你，只有在对抗天光侵袭时，需要你出手。",
+    "【第110章】五大核心门徒联手，在白竹林重创黎清月，令她元气大伤",
+    "【第295章】小秦，我没有想到，你竟然将罗浮教的根本经挖出来，送给清月。"
+  ],
+  "timeline": [
+    {"chapter": 60, "event": "青松镇外与秦铭重逢，相避不相认"},
+    {"chapter": 62, "event": "托孟星海赴黑白山求阴阳大药"},
+    {"chapter": 100, "event": "罗浮城携秦铭同游，笑侃价护友"},
+    {"chapter": 102, "event": "向李清虚下战书，约斗灵洞"},
+    {"chapter": 110, "event": "灵洞遭围创，突围后获秦铭相救"},
+    {"chapter": 295, "event": "获赠罗浮教完整根本经"},
+    {"chapter": 634, "event": "兜率宫许其顶级圣徒待遇"},
+    {"chapter": 853, "event": "因门之缘被倒悬兜率宫无比重视"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "道侣"},
+    {"name": "孟星海", "relation": "世叔"},
+    {"name": "黎青云", "relation": "家族尊长"},
+    {"name": "李清虚", "relation": "宿敌"},
+    {"name": "姜苒", "relation": "同伴"},
+    {"name": "云望舒", "relation": "同门圣徒"}
+  ],
+  "stages": [
+    {"chapterStart": 60, "chapterEnd": 99, "title": "旧友重逢", "cultivationAt": "方外门徒（罗浮教）", "situation": "托孟叔求阴阳大药，与秦铭陌路重逢，前尘旧谊渐显。"},
+    {"chapterStart": 100, "chapterEnd": 131, "title": "灵洞争锋", "cultivationAt": "罗浮教五大核心门徒", "situation": "竞逐近仙器物遭四人围创，元气大伤，为秦铭所救。"},
+    {"chapterStart": 295, "chapterEnd": 613, "title": "得经远行", "cultivationAt": "方外近仙之路", "situation": "获完整根本经暗练，随队远行拓荒，与众同伴共历生死。"},
+    {"chapterStart": 614, "chapterEnd": 858, "title": "兜率问道", "cultivationAt": "第四境界", "situation": "入兜率宫遭圣徒排挤，秦铭万里来护，终获顶级圣徒待遇。"}
+  ]
+}

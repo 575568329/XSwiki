@@ -1,0 +1,40 @@
+{
+  "name": "李玉春",
+  "persona": {
+    "appearance": "鼻梁高挺、褐色瞳孔的银锣，带一半南蛮血统，衣冠一丝不苟",
+    "personality": ["古板方正", "洁癖成痴", "护犊情深", "刚正不阿"],
+    "motivation": "秉公执法无愧于心，护佑麾下弟子周全",
+    "arc": "招揽许七安开门授艺，屡为其抗上请命，守望后辈登高"
+  },
+  "evidence": [
+    "【第2章】中年男人叫李玉春，出身被大奉官员忌惮万分的组织：打更人。",
+    "【第62章】在我麾下做事，要无愧于心，这点你切记。",
+    "【第104章】十六年来兢兢业业，不曾渎职违法；不曾收受贿赂；不曾欺压良善。",
+    "【第365章】说完，他低声道：“做的很好，我因你而骄傲。”"
+  ],
+  "timeline": [
+    {"chapter": 2, "event": "协理京兆府查税银案"},
+    {"chapter": 62, "event": "审讯许七安后邀其加入打更人"},
+    {"chapter": 65, "event": "为许七安药浴开天门"},
+    {"chapter": 87, "event": "拒绝姜律中提人，怒怼陶满"},
+    {"chapter": 104, "event": "浩气楼掷腰牌请辞抗议不公"},
+    {"chapter": 253, "event": "迎云州归队，喜见许七安未死"},
+    {"chapter": 365, "event": "许府问询日暗嘱宁宴离京"},
+    {"chapter": 719, "event": "许七安大婚日仍任银锣本职"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "恩师头儿"},
+    {"name": "宋廷风", "relation": "下属"},
+    {"name": "朱广孝", "relation": "下属"},
+    {"name": "姜律中", "relation": "同僚"},
+    {"name": "杨砚", "relation": "上官"},
+    {"name": "魏渊", "relation": "上司"},
+    {"name": "钟璃", "relation": "避之不及"}
+  ],
+  "stages": [
+    {"chapterStart": 2, "chapterEnd": 66, "title": "税银结缘", "cultivationAt": "炼神境", "situation": "协破税银案，招揽许七安并为其开天门"},
+    {"chapterStart": 87, "chapterEnd": 104, "title": "护犊抗上", "cultivationAt": "炼神境", "situation": "为许七安硬顶金锣，掷牌请辞明志"},
+    {"chapterStart": 253, "chapterEnd": 719, "title": "守望后辈", "cultivationAt": "炼神境", "situation": "目送许七安步步登高，坚守银锣本分"}
+  ],
+  "genderNote": "男：打更人银锣，许七安头儿"
+}

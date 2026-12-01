@@ -1,0 +1,42 @@
+{
+  "name": "涂飞",
+  "persona": {
+    "appearance": "北域流寇子弟，吊儿郎当，嬉皮笑脸，眼神活络，一副天不怕地不怕的混不吝做派。",
+    "personality": ["油嘴滑舌", "风骚自恋", "讲义气", "命硬豁达"],
+    "motivation": "承爷爷第七大寇涂天遗愿，立志偷个圣女为妻，随叶凡闯荡求快意。",
+    "arc": "北域损友随叶凡夺宝树敌，被黑皇阵纹误丢北原冰封四千年，习寂灭天功死而复生，终成准帝归来。"
+  },
+  "evidence": [
+    "【第178章】我爷爷是第七大寇涂天，纵横北域，什么都能偷到手",
+    "【第178章】我叫涂飞，为了了却我爷爷的一桩心愿，我立志要偷一个圣女为妻。",
+    "【第459章】你把庞博传到中州去了，把涂飞送到了北原",
+    "【第1785章】是寂灭天功使然，可惜婆婆没有成功，而我寂灭、死了一次，然后脱胎换骨而再生。"
+  ],
+  "timeline": [
+    {"chapter": 178, "event": "摇光战火中结识叶凡，自报偷圣女之志"},
+    {"chapter": 298, "event": "北域与夏九幽斗嘴结怨"},
+    {"chapter": 359, "event": "祭吞天魔罐仿品戏耍紫衣仙子"},
+    {"chapter": 459, "event": "黑皇阵纹失误，被丢在北原"},
+    {"chapter": 838, "event": "神算子断其无命，将沉寂数千年"},
+    {"chapter": 1502, "event": "北极冰窟封玄冰，神识独醒"},
+    {"chapter": 1784, "event": "消失近四千年后归来"},
+    {"chapter": 1785, "event": "寂灭重生已证准帝，入天庭重逢"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "损友"},
+    {"name": "李黑水", "relation": "挚友"},
+    {"name": "黑皇", "relation": "冤家"},
+    {"name": "庞博", "relation": "同伴"},
+    {"name": "姚曦", "relation": "冤家"},
+    {"name": "夏九幽", "relation": "冤家"},
+    {"name": "姜怀仁", "relation": "同伴"}
+  ],
+  "stages": [
+    {"chapterStart": 178, "chapterEnd": 214, "title": "初逢叶凡", "cultivationAt": "", "situation": "摇光大战中结识叶凡，以偷圣女为妻自许，同闯乱世。"},
+    {"chapterStart": 240, "chapterEnd": 459, "title": "北域损友", "cultivationAt": "四极", "situation": "随叶凡闯北域夺源炼圣果，斗夏九幽，戏耍瑶池仙子。"},
+    {"chapterStart": 459, "chapterEnd": 1502, "title": "冰封沉寂", "cultivationAt": "", "situation": "被黑皇阵纹误送北原，困于北极玄冰成活死人，神识独醒。"},
+    {"chapterStart": 1502, "chapterEnd": 1783, "title": "老妪授功", "cultivationAt": "", "situation": "北极老妪传寂灭天功，寂灭死一次后脱胎换骨再生。"},
+    {"chapterStart": 1784, "chapterEnd": 1812, "title": "准帝归来", "cultivationAt": "准帝", "situation": "重返天庭与故人重逢，见证叶凡天帝岁月。"}
+  ],
+  "genderNote": "男：第七大寇之孙，自志偷圣女为妻"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "斗战胜佛",
+  "persona": {
+    "appearance": "枯瘦老圣猿，浑身金毛晶莹，宝相庄严，曾披九色战衣，持仙珍乌铁棍。",
+    "personality": ["慈悲坚毅", "痴于大道", "重情内敛", "无憾豁达"],
+    "motivation": "参悟生死证道成仙，护圣猿一脉，兑现对道侣与侄儿的承诺。",
+    "arc": "斗战圣皇幼弟承佛位守须弥山百万年，出世血战后放下执念，与神蚕公主重聚，无憾坐化。"
+  },
+  "evidence": [
+    "【第808章】唯有斗战圣皇的亲弟弟，通过了她的考验",
+    "【第873章】从此佛教无如来，但是须弥山上却多了一尊斗战胜佛",
+    "【第1180章】我没事，你一日不成圣，我一日不会坐化，会等到你足够强。",
+    "【第1773章】斗战胜佛终于抛下了心中最后的一丝执念，重回红尘中，与神蚕公主走到了一起。"
+  ],
+  "timeline": [
+    {"chapter": 808, "event": "身世揭晓：斗战圣皇亲弟、王妃道侣"},
+    {"chapter": 871, "event": "荒古禁地出手，大战深渊存在"},
+    {"chapter": 873, "event": "约圣皇子成圣后传仙珍乌铁"},
+    {"chapter": 1067, "event": "天外战场独战昆宙等两大圣"},
+    {"chapter": 1180, "event": "闯太初古矿取命石，安然归来"},
+    {"chapter": 1716, "event": "与古天舒并坐，再现于世"},
+    {"chapter": 1773, "event": "放下执念，与神蚕公主重聚"},
+    {"chapter": 1776, "event": "于天庭坐化，公主殉道相随"}
+  ],
+  "relationships": [
+    {"name": "神蚕公主", "relation": "道侣"},
+    {"name": "圣皇子", "relation": "叔侄"},
+    {"name": "叶凡", "relation": "忘年之交"},
+    {"name": "段德", "relation": "太初同伴"}
+  ],
+  "stages": [
+    {"chapterStart": 608, "chapterEnd": 870, "title": "须弥古佛", "cultivationAt": "大圣", "situation": "承佛位守须弥山，闭关参悟生死之奥，避见神蚕公主与圣皇子，传疑似涅槃。"},
+    {"chapterStart": 871, "chapterEnd": 1070, "title": "出世而战", "cultivationAt": "大圣", "situation": "披九色战衣战荒古深渊存在，天外战场独战昆宙等两大圣，为道侣讨旧仇。"},
+    {"chapterStart": 1177, "chapterEnd": 1180, "title": "太初取命石", "cultivationAt": "大圣", "situation": "寿元将尽仍携段德闯太初古矿，取命石赠神蚕岭，誓待圣皇子成圣。"},
+    {"chapterStart": 1773, "chapterEnd": 1776, "title": "红尘落幕", "cultivationAt": "大圣", "situation": "放下最后执念与神蚕公主重聚相伴，于天庭坐化，无憾而终。"}
+  ],
+  "genderNote": "男：圣皇亲弟，猴子之叔"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "叶重",
+  "persona": {
+    "appearance": "青衣老者，老脸写满风霜，恳求时常搓手，背负没落家族的疲惫",
+    "personality": ["爱族", "隐忍", "谦卑", "圆滑", "识时务"],
+    "motivation": "挽救没落叶家，保住丹塔长老席与五大家族之位",
+    "arc": "叶家大长老，倾尽所有求萧炎代族应试，终借其力压四族夺魁雪耻，为叶家争得喘息之机"
+  },
+  "evidence": [
+    "【第1046章】老夫叶家大长老叶重，这位小友可是名叫萧炎？",
+    "【第1066章】萧炎先生，多谢出手相助了，当日叶家的不敬，还请不要放在心中。",
+    "【第1096章】在对丹塔举荐时，可能会将萧炎先生说成是我叶家的准女婿...",
+    "【第1119章】这个地方，可是令得他记忆深刻啊，每一次的考核，都将会令得他留下极深的耻辱。"
+  ],
+  "timeline": [
+    {"chapter": 1046, "event": "叶城初会萧炎，任其带走欣蓝"},
+    {"chapter": 1066, "event": "黑火宗欺门，萧炎出手相救"},
+    {"chapter": 1066, "event": "借阳火古坛助小医仙压制毒体"},
+    {"chapter": 1096, "event": "求萧炎假冒准女婿代族应试"},
+    {"chapter": 1105, "event": "率叶家众人抵达圣丹城"},
+    {"chapter": 1108, "event": "安排测验遭白家老妪讥讽"},
+    {"chapter": 1127, "event": "萧炎夺考核头名，叶家保住席位"},
+    {"chapter": 1134, "event": "为萧炎讲解丹会选拔规则"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "倚仗恩人"},
+    {"name": "欣蓝", "relation": "孙女"},
+    {"name": "小医仙", "relation": "受助友人"},
+    {"name": "天火尊者", "relation": "贵客"},
+    {"name": "盛长老", "relation": "丹塔旧识"}
+  ],
+  "stages": [
+    {"chapterStart": 968, "chapterEnd": 988, "title": "叶家危局", "cultivationAt": "六星斗宗", "situation": "黑火宗登门欺凌，萧炎携天火尊者解围，借出阳火古坛"},
+    {"chapterStart": 1018, "chapterEnd": 1027, "title": "孤注考核", "cultivationAt": "六星斗宗", "situation": "两次考核失败的叶家求萧炎代族应试，同赴圣丹城"},
+    {"chapterStart": 1041, "chapterEnd": 1049, "title": "考核雪耻", "cultivationAt": "六星斗宗", "situation": "萧炎力压丹曹白邱四族夺魁，叶家保住五大家族席位"},
+    {"chapterStart": 1052, "chapterEnd": 1079, "title": "圣丹辅佐", "cultivationAt": "六星斗宗", "situation": "连夜打探玄冥宗据点，丹会期间鞍前马后充当向导"}
+  ],
+  "genderNote": "男：自称老夫的青衣老者，欣蓝祖父"
+}

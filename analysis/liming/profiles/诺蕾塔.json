@@ -1,0 +1,40 @@
+{
+  "name": "诺蕾塔",
+  "persona": {
+    "appearance": "洁白优雅的巨龙，人形为白衣淡金长发、眼角带一颗泪痣的女子。",
+    "personality": ["细腻敏锐", "温和坚定", "务实勤恳", "不失风趣"],
+    "motivation": "护住幸存同胞与龙蛋，为龙族重启未来。",
+    "arc": "从秘银宝库代理人到劫后重建骨干，携龙蛋出使塞西尔扎根人间。"
+  },
+  "evidence": [
+    "【第688章】看着一个身穿白色衣裙、淡金长发、眼角带着一颗泪痣的女子狼狈地从她原先脚踩的地方爬了起来",
+    "【第879章】这洁白而优雅的巨龙鼓动双翼，以一个漂亮的滑行穿过了大门前的导航灯环",
+    "【第1046章】白龙诺蕾塔则维持着巨龙姿态，等到梅丽塔来到面前之后她才垂下头颅",
+    "【第1158章】白龙诺蕾塔有着敏锐的观察力和细腻的心思，她立刻从高文微妙的表情中察觉了什么"
+  ],
+  "timeline": [
+    {"chapter": 688, "event": "化人形出席神圣祭典，与梅丽塔斗嘴"},
+    {"chapter": 734, "event": "后方联络重伤的梅丽塔，言笑间关怀"},
+    {"chapter": 883, "event": "访塞西尔归还守护者之盾，并传神谕"},
+    {"chapter": 914, "event": "在医疗中心照护修复归来的好友"},
+    {"chapter": 1046, "event": "大劫后于废墟寻获生还的梅丽塔"},
+    {"chapter": 1052, "event": "率队从孵化工厂废墟挖出数百龙蛋"},
+    {"chapter": 1120, "event": "与梅丽塔一同领养蓝龙蛋"},
+    {"chapter": 1158, "event": "携龙蛋赴塞西尔，与梅丽塔同任大使"}
+  ],
+  "relationships": [
+    {"name": "梅丽塔", "relation": "挚友搭档"},
+    {"name": "高文·塞西尔", "relation": "任所元首"},
+    {"name": "龙神", "relation": "旧日神明"},
+    {"name": "卡拉多尔", "relation": "重建同僚"},
+    {"name": "安达尔", "relation": "议长上官"}
+  ],
+  "stages": [
+    {"chapterStart": 688, "chapterEnd": 734, "title": "宝库代理", "cultivationAt": "超凡者", "situation": "秘银宝库高级代理人，后方支援梅丽塔外勤"},
+    {"chapterStart": 875, "chapterEnd": 957, "title": "出使洛伦", "cultivationAt": "超凡者", "situation": "访塞西尔还盾传谕，引导高文参观塔尔隆德"},
+    {"chapterStart": 1046, "chapterEnd": 1061, "title": "劫后重建", "cultivationAt": "超凡者", "situation": "大劫余生寻亲挖蛋，海岸渔场自食其力"},
+    {"chapterStart": 1120, "chapterEnd": 1262, "title": "领蛋大使", "cultivationAt": "超凡者", "situation": "领养蓝龙蛋，与梅丽塔同任驻塞西尔大使"},
+    {"chapterStart": 1424, "chapterEnd": 1424, "title": "胜日闲趣", "cultivationAt": "超凡者", "situation": "胜利日庆典以龙息烤串，安然融入人间烟火"}
+  ],
+  "genderNote": "女：白龙，泪痣女子形态"
+}

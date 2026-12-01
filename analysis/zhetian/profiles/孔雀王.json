@@ -1,0 +1,40 @@
+{
+  "name": "孔雀王",
+  "persona": {
+    "appearance": "妖族大能，姿容秀气出尘，却自有飞扬临天下、睥睨圣地的气势。",
+    "personality": ["飞扬自负", "护短重义", "勇烈好战", "藐视世家"],
+    "motivation": "为妖族颜面与妖帝后裔出头，向圣地世家讨说法，求更高境界。",
+    "arc": "破八百年死关为颜如玉掀翻姬家，终生与圣地缠斗，斩道后护佑叶凡旧部，终坐化岁月。"
+  },
+  "evidence": [
+    "【第147章】孔雀王何许人也？乃是妖族的大能，八百年前纵横南域，所向披靡",
+    "【第147章】得到消息后，直接开启八百年死关，出来相见，明言要为她讨个说法",
+    "【第647章】他的姿容秀气而出尘，但却有飞扬临天下的气势",
+    "【第783章】不仅因为他站在绝巅，更是因为他惊才绝艳，屹立七禁领域内"
+  ],
+  "timeline": [
+    {"chapter": 147, "event": "破八百年死关，掀姬家大门"},
+    {"chapter": 148, "event": "击毙姬家太上长老，追杀神体"},
+    {"chapter": 156, "event": "驾临水云湖，与叶凡并立抗姬家"},
+    {"chapter": 286, "event": "光明神殿外独战不世强者"},
+    {"chapter": 647, "event": "执妖帝之兵与圣地极道对决"},
+    {"chapter": 783, "event": "初步斩道成功，闭关巩固"},
+    {"chapter": 1025, "event": "与东方野等共护叶瞳"},
+    {"chapter": 1785, "event": "寿尽逝去，葬于岁月"}
+  ],
+  "relationships": [
+    {"name": "颜如玉", "relation": "庇护她"},
+    {"name": "叶凡", "relation": "忘年盟友"},
+    {"name": "姬皓月", "relation": "追杀宿敌"},
+    {"name": "东方野", "relation": "盟友"},
+    {"name": "南宫正", "relation": "南域同道"}
+  ],
+  "stages": [
+    {"chapterStart": 146, "chapterEnd": 158, "title": "破关讨说法", "cultivationAt": "大能", "situation": "出关为妖帝后人颜如玉出头，掀姬家大门，杀太上长老，追杀神体。"},
+    {"chapterStart": 284, "chapterEnd": 292, "title": "威震神殿", "cultivationAt": "大能", "situation": "光明神殿遗迹出世，独战不世强者，神念护大弟子孔腾。"},
+    {"chapterStart": 634, "chapterEnd": 660, "title": "极道对决", "cultivationAt": "大能", "situation": "与赤龙道人共执妖帝之兵，力压圣地极道大军。"},
+    {"chapterStart": 783, "chapterEnd": 1184, "title": "斩道护故", "cultivationAt": "大能", "situation": "斩道成功闭关巩固，出关后与东方野等守护叶凡之子叶瞳。"},
+    {"chapterStart": 1785, "chapterEnd": 1792, "title": "坐化岁月", "cultivationAt": "大能", "situation": "赤龙道人等故交先后离世，孔雀王亦随之逝去。"}
+  ],
+  "genderNote": "男：原文皆以他相称"
+}

@@ -1,0 +1,42 @@
+{
+  "name": "姜怀仁",
+  "persona": {
+    "appearance": "出身荒古姜家的大寇后人青年，束木簪，一脸不是善茬的桀骜气质。",
+    "personality": ["好酒豪爽", "桀骜记仇", "护短重情", "嘴贫促狭"],
+    "motivation": "陪爷爷姜义认祖归宗，护住侄女婷婷，随叶凡在北域闯荡。",
+    "arc": "昆云结义后伴叶凡姜家夺鼎、血战杀手神朝、闯秦岭绝地，屡历生死而不改本色。"
+  },
+  "evidence": [
+    "【第209章】吴中天指向另一个青年，是第九大寇姜义的长孙",
+    "【第502章】姜怀仁平日间被叫做姜坏人，自然不是一个省油的灯",
+    "【第502章】我是你叔，要执行家法，狠狠的抽你嘴巴",
+    "【第504章】你呀，对付这种恶人，应该将他剁十段"
+  ],
+  "timeline": [
+    {"chapter": 209, "event": "昆云古城结识叶凡，结为酒友"},
+    {"chapter": 501, "event": "随姜义重返姜家，探望婷婷"},
+    {"chapter": 502, "event": "持神木令以族叔身份掌掴姜逸晨"},
+    {"chapter": 503, "event": "姜家围攻下护婷婷夺回母气鼎"},
+    {"chapter": 507, "event": "烟云古城血战远古杀手神朝负伤"},
+    {"chapter": 511, "event": "瑶池途中再擒姜逸晨逼其服软"},
+    {"chapter": 625, "event": "秦岭再聚，随叶凡寻化仙池"},
+    {"chapter": 643, "event": "大帝阵纹开路，众人合力脱险"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "挚友"},
+    {"name": "姜义", "relation": "祖孙"},
+    {"name": "李黑水", "relation": "结义"},
+    {"name": "吴中天", "relation": "结义"},
+    {"name": "柳寇", "relation": "结义"},
+    {"name": "涂飞", "relation": "结义"},
+    {"name": "黑皇", "relation": "同伙"},
+    {"name": "姜逸晨", "relation": "叔侄"}
+  ],
+  "stages": [
+    {"chapterStart": 209, "chapterEnd": 212, "title": "昆云结义", "cultivationAt": "", "situation": "大寇后人酒楼结识叶凡，五人小团体纵横北域圣城。"},
+    {"chapterStart": 501, "chapterEnd": 505, "title": "重返姜家", "cultivationAt": "", "situation": "随姜义认祖归宗，持神木令痛打姜逸晨夺回万物母气鼎。"},
+    {"chapterStart": 506, "chapterEnd": 519, "title": "伴行夺鼎", "cultivationAt": "", "situation": "随叶凡携鼎而行遭远古杀手神朝围杀，同赴瑶池圣地。"},
+    {"chapterStart": 625, "chapterEnd": 648, "title": "秦岭历险", "cultivationAt": "", "situation": "随叶凡闯登仙地化仙池，重伤假死，出关后复原蜕变。"}
+  ],
+  "genderNote": "男：大寇之孙，自称族叔"
+}

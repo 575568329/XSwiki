@@ -1,0 +1,33 @@
+{
+  "name": "芮玮",
+  "persona": {
+    "appearance": "清秀单薄的少年，资质平平，貌不惊人",
+    "personality": ["重情", "果决", "坚韧", "谨慎"],
+    "motivation": "为枯竭天域小世界的族人寻一片可居净土",
+    "arc": "单薄少年身躯被魔物元神侵占成古路魔人，叶凡抹其魔念令共生，怀寻地之梦独行"
+  },
+  "evidence": [
+    "【第1250章】“叶兄你能平安归来真是太好了！”来自枯竭天域小世界的芮玮上前，高兴的说道。",
+    "【第1268章】“住手！”芮玮虽然看起来清秀，但是却很果决，想只身独对这些人，阻挡他们继续行动",
+    "【第1459章】我是芮玮……为了族人，我可以去死，要寻找一个适合居住的生命星辰"
+  ],
+  "timeline": [
+    {"chapter": 1240, "event": "人族第一城与叶凡同席遭讥"},
+    {"chapter": 1241, "event": "通报道姑游说众人除叶凡之谋"},
+    {"chapter": 1250, "event": "叶凡殒圣岛归来，上前道贺"},
+    {"chapter": 1268, "event": "元磁仙洞外独挡众敌护叶凡"},
+    {"chapter": 1281, "event": "怒斥执法者包庇异族"},
+    {"chapter": 1459, "event": "八十一城重逢，魔身被叶凡净化"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "古路挚友"},
+    {"name": "羽仙", "relation": "同行伙伴"},
+    {"name": "燕赤峰", "relation": "敌对"}
+  ],
+  "stages": [
+    {"chapterStart": 1240, "chapterEnd": 1251, "title": "古路同伴", "cultivationAt": "仙台", "situation": "枯竭天域弱资少年，随叶凡同入人族第一关"},
+    {"chapterStart": 1267, "chapterEnd": 1281, "title": "护友对峙", "cultivationAt": "仙台", "situation": "太古道场独挡强敌，怒斥执法不公"},
+    {"chapterStart": 1459, "chapterEnd": 1459, "title": "半魔净化", "cultivationAt": "圣人", "situation": "魔身被叶凡点化共生，续寻族地之梦"}
+  ],
+  "genderNote": "男：文中称少年与他"
+}

@@ -1,0 +1,35 @@
+{
+  "name": "石皇",
+  "persona": {
+    "appearance": "圣灵出世，乱发飞舞，持乌黑天荒大戟，威如神魔",
+    "personality": ["强横自负", "冷酷嗜杀", "心志如铁"],
+    "motivation": "吞噬生灵延续命元，与虚空一脉清算旧怨",
+    "arc": "远古圣灵成皇，黑暗动乱屠世，终被叶凡斩杀除山"
+  },
+  "evidence": [
+    "【第1567章】曾经君临天下的圣灵——石皇，他还未死，是他入主不死山，将那里化成了生命禁区。",
+    "【第1578章】石皇铁石心肠，即便最悲惨的景象也难以动他根本心，成道后心志如铁",
+    "【第1752章】不死山与虚空一脉是死敌，与圣体也是不死不休，你是虚空大帝一脉的女婿，也是圣体，唯有死！",
+    "【第1753章】从此世间再无石皇，也再无不死山生命禁区"
+  ],
+  "timeline": [
+    {"chapter": 1567, "event": "黑暗动乱现世，劈裂函谷关"},
+    {"chapter": 1578, "event": "血洗勾陈星，屠戮亿万生灵"},
+    {"chapter": 1583, "event": "与诸至尊分食炼神壶神祇"},
+    {"chapter": 1585, "event": "大战持虚空镜的\u201c虚空\u201d"},
+    {"chapter": 1598, "event": "叶凡燃圣体血花重创石皇"},
+    {"chapter": 1752, "event": "应十招之约与叶凡决战"},
+    {"chapter": 1753, "event": "被叶凡击杀，不死山除名"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "终极宿敌"},
+    {"name": "姬子", "relation": "旧怨对头"},
+    {"name": "轮回之主", "relation": "动乱盟友"},
+    {"name": "弃天至尊", "relation": "动乱盟友"}
+  ],
+  "stages": [
+    {"chapterStart": 1567, "chapterEnd": 1600, "title": "黑暗动乱", "cultivationAt": "大帝", "situation": "出世屠世吞噬生灵，与诸至尊横行宇宙"},
+    {"chapterStart": 1601, "chapterEnd": 1751, "title": "蛰伏疗伤", "cultivationAt": "大帝", "situation": "受叶凡同归一击留伤，隐忍待成仙路"},
+    {"chapterStart": 1752, "chapterEnd": 1753, "title": "末路陨落", "cultivationAt": "大帝", "situation": "十招之约决战叶凡，被杀不死山除名"}
+  ],
+  "genderNote": "男：自称本皇，男性至尊"}

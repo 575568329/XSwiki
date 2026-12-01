@@ -1,0 +1,41 @@
+{
+  "name": "浑拓",
+  "persona": {
+    "appearance": "太古遗老，垂暮衰朽，老而不死，被叶凡戏称衰神。",
+    "personality": ["好当和事老", "圆滑惜命", "老奸脸厚", "见识深湛"],
+    "motivation": "末世中求续寿活命，调和万族争端，亲证成仙路之秘。",
+    "arc": "名震太古的大圣一生仅败于斗战圣皇，末世周旋诸圣当和事老，自封避世，终入天庭获叶凡延命。"
+  },
+  "evidence": [
+    "【第824章】浑拓大圣名震太古，一生只有一败，被对方一只手就给镇压了",
+    "【第824章】大圣以上的人物，日后还是不出世好，留给后人吧。",
+    "【第1068章】圣王不要误会，老朽并无此意，只是想当一个和事老而已。",
+    "【第1520章】我是与你切出的孩子认亲，那是我家在一百多万年前丢失的娃，今日特来相认。",
+    "【第1805章】多谢道友当年给予的龙鳅，才让我多活了八百年。"
+  ],
+  "timeline": [
+    {"chapter": 824, "event": "瑶池议和，倡大圣勿出世"},
+    {"chapter": 847, "event": "寿元将尽，寻九窍神液续命"},
+    {"chapter": 1068, "event": "劝解斗战胜佛，再当和事老"},
+    {"chapter": 1117, "event": "与黄金王拦阻盖九幽"},
+    {"chapter": 1218, "event": "长天穹劝架，叹以和为贵"},
+    {"chapter": 1504, "event": "与叶凡平辈论交探仙路"},
+    {"chapter": 1520, "event": "认亲仙源孩童成笑谈"},
+    {"chapter": 1805, "event": "解封访天庭，获延命两千年"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "忘年道友"},
+    {"name": "盖九幽", "relation": "对峙故识"},
+    {"name": "斗战胜佛", "relation": "劝解对象"},
+    {"name": "乾仑大圣", "relation": "同辈大圣"},
+    {"name": "黄金王", "relation": "太古同伙"}
+  ],
+  "stages": [
+    {"chapterStart": 824, "chapterEnd": 850, "title": "瑶池和事老", "cultivationAt": "大圣", "situation": "万族议和时倡大圣不出世，寿元将尽求九窍神液，与天争八百年。"},
+    {"chapterStart": 1068, "chapterEnd": 1117, "title": "斡旋诸圣", "cultivationAt": "大圣", "situation": "调解斗战胜佛之怒，青铜仙殿共议探仙，拦阻盖九幽屠古圣。"},
+    {"chapterStart": 1217, "chapterEnd": 1219, "title": "衰神劝架", "cultivationAt": "大圣", "situation": "长天穹上诵咒劝架，乾仑大圣覆灭时唯他出面调停。"},
+    {"chapterStart": 1503, "chapterEnd": 1521, "title": "共探仙路", "cultivationAt": "大圣", "situation": "与叶凡平辈论交验证魔光凶险，追着认领仙源孩童成笑谈。"},
+    {"chapterStart": 1805, "chapterEnd": 1805, "title": "天庭延命", "cultivationAt": "大圣", "situation": "自封避世活过万古，登天庭谢龙鳅之恩，获天帝延寿两千年。"}
+  ],
+  "genderNote": "男：太古老者，自称老朽"
+}

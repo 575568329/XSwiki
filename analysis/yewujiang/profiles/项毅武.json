@@ -1,0 +1,37 @@
+{
+  "name": "项毅武",
+  "persona": {
+    "appearance": "五大三粗异人少年，一人抵两人宽，铜铃大眼",
+    "personality": ["直爽重义", "恩怨分明", "憨中有精"],
+    "motivation": "以离火炼金蝉破壳新生，野生试路终成如来",
+    "arc": "野生弃徒与秦铭换经互助，历轮回黑莲三年磨砺后脱困重逢"
+  },
+  "evidence": [
+    "【第109章】项毅武从头到脚没有不粗大的地方，一个人抵得上两个人那么宽，并不是胖，而是过于壮实。",
+    "【第109章】熟人喊我为金蝉子。",
+    "【第110章】败了，我就是弃徒。成了，且胜过其他师兄弟，那我有一天便可以回去当如来。",
+    "【第612章】他陷落在轮回黑莲中三年左右，每日都遭受轮回力侵蚀，或者说洗礼，净化，可谓活着轮回"
+  ],
+  "timeline": [
+    {"chapter": 109, "event": "灵洞外援手秦铭，互换经文"},
+    {"chapter": 110, "event": "自述如来弃徒野生试路"},
+    {"chapter": 112, "event": "为秦铭挡李清虚守灵巢"},
+    {"chapter": 260, "event": "仙种集训与秦铭同场"},
+    {"chapter": 274, "event": "崇霄城与秦铭小乌相聚"},
+    {"chapter": 290, "event": "广寒宫随行，调侃惹精灵恼"},
+    {"chapter": 612, "event": "轮回黑莲三年磨砺后脱困"},
+    {"chapter": 847, "event": "仍为秦铭一方的壮汉标杆"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "挚友"},
+    {"name": "乌耀祖", "relation": "同伴"},
+    {"name": "李清虚", "relation": "宿敌"},
+    {"name": "黎清月", "relation": "同伴"}
+  ],
+  "stages": [
+    {"chapterStart": 109, "chapterEnd": 120, "title": "野生弃徒", "cultivationAt": "", "situation": "如来门放养试路，与秦铭换经结好"},
+    {"chapterStart": 260, "chapterEnd": 297, "title": "大虞随行", "cultivationAt": "", "situation": "随秦铭小乌游大虞，备战大拓荒"},
+    {"chapterStart": 612, "chapterEnd": 847, "title": "轮回脱困", "cultivationAt": "", "situation": "黑莲磨砺三年，力量大进出关重逢"}
+  ],
+  "genderNote": "男：少年/兄弟/他"
+}

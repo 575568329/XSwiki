@@ -1,0 +1,38 @@
+{
+  "name": "姚盛",
+  "persona": {
+    "appearance": "面孔生得几分女性化的男子，眉宇间带着阴柔，惯握一对双匕",
+    "personality": ["阴柔", "小肚鸡肠", "记仇", "慕强势利"],
+    "motivation": "攀附柳擎一派立足内院，为柳菲出头，在强榜争一席之地",
+    "arc": "强榜前二十的阴柔强者，因柳菲之辱寻衅萧炎，换号对决反遭完败，此后只能场边惊叹"
+  },
+  "evidence": [
+    "【第521章】这家伙名叫姚盛，是柳擎那一帮的",
+    "【第521章】生平最恨别人讥讽他“美人”的姚盛，脸色略微铁青的阴声道",
+    "【第522章】让他感受一下“强榜”前二十的强者的战力也好。",
+    "【第540章】就算没有了黑水界，你也迟早只有落败"
+  ],
+  "timeline": [
+    {"chapter": 521, "event": "炼气塔六层初遇，言语挑衅"},
+    {"chapter": 522, "event": "首次交手，双方小亏不分上下"},
+    {"chapter": 528, "event": "为柳菲挨掌之辱出言威胁"},
+    {"chapter": 537, "event": "私换赛号，指名对战萧炎"},
+    {"chapter": 538, "event": "黑水界覆盖赛场迎敌"},
+    {"chapter": 540, "event": "双匕黑水难敌紫云翼，落败"},
+    {"chapter": 546, "event": "场边咒骂，败辱尽归萧炎"},
+    {"chapter": 557, "event": "随柳擎赴磐门，见证认输结好"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "宿敌败将"},
+    {"name": "柳擎", "relation": "追随主上"},
+    {"name": "林焱", "relation": "结怨牵线"},
+    {"name": "林修崖", "relation": "同院强敌"}
+  ],
+  "stages": [
+    {"chapterStart": 521, "chapterEnd": 523, "title": "六层结怨", "cultivationAt": "斗灵", "situation": "天焚炼气塔六层与萧炎林焱冲突，首战不分上下"},
+    {"chapterStart": 537, "chapterEnd": 538, "title": "换号寻仇", "cultivationAt": "斗灵", "situation": "强榜大赛前私换比赛号，黑水界布场指名挑战萧炎"},
+    {"chapterStart": 539, "chapterEnd": 541, "title": "黑水完败", "cultivationAt": "斗灵", "situation": "双匕黑水难撼紫云翼与火焰盔甲，惨败当场失色"},
+    {"chapterStart": 546, "chapterEnd": 557, "title": "观战余波", "cultivationAt": "斗灵", "situation": "场边骇然于萧炎地阶底牌，随柳擎登门见证和解"}
+  ],
+  "genderNote": "男：阴柔男子，柳擎派"
+}

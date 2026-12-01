@@ -1,0 +1,82 @@
+{
+  "name": "柳寇",
+  "persona": {
+    "appearance": "野性青年，第六大寇柳枫嫡孙，北域大寇后人",
+    "personality": [
+      "桀骜",
+      "义气",
+      "爱起哄"
+    ],
+    "motivation": "随兄弟闯荡北域，替姜怀仁出头收拾姜逸晨",
+    "arc": "随叶凡征伐，掌掴镇封姜逸晨，识破叶遮天即叶凡"
+  },
+  "evidence": [
+    "【第209章】“这个家伙叫柳寇。”吴中天指了指一个看起来有些野性的青年，居然是第六大寇柳枫的嫡孙。",
+    "【第511章】李黑水、柳寇没有一个是心慈手软的人",
+    "【第570章】“燕云乱，你刚才不是很嚣张吗，怎么现在开始逃之夭夭了？”柳寇在后叫道"
+  ],
+  "timeline": [
+    {
+      "chapter": 209,
+      "event": "圣城结识叶凡，自报家门"
+    },
+    {
+      "chapter": 501,
+      "event": "随叶凡入姜家，围堵姜逸晨"
+    },
+    {
+      "chapter": 506,
+      "event": "随叶凡护鼎，诱杀来犯者"
+    },
+    {
+      "chapter": 511,
+      "event": "掌掴姜逸晨，镇封其于茅坑"
+    },
+    {
+      "chapter": 570,
+      "event": "揶揄燕云乱，识破叶遮天真身"
+    }
+  ],
+  "relationships": [
+    {
+      "name": "叶凡",
+      "relation": "挚友"
+    },
+    {
+      "name": "李黑水",
+      "relation": "死党"
+    },
+    {
+      "name": "姜怀仁",
+      "relation": "死党"
+    },
+    {
+      "name": "姜逸晨",
+      "relation": "敌对"
+    }
+  ],
+  "stages": [
+    {
+      "chapterStart": 209,
+      "chapterEnd": 211,
+      "title": "圣城结交",
+      "cultivationAt": "道宫",
+      "situation": "大寇后人结伙，与叶凡相识北域圣城"
+    },
+    {
+      "chapterStart": 501,
+      "chapterEnd": 511,
+      "title": "姜家助拳",
+      "cultivationAt": "四极",
+      "situation": "助叶凡讨鼎，镇封姜逸晨于茅坑"
+    },
+    {
+      "chapterStart": 569,
+      "chapterEnd": 570,
+      "title": "奇士府畔",
+      "cultivationAt": "四极",
+      "situation": "追看叶遮天大战，兄弟相认"
+    }
+  ],
+  "genderNote": "男：青年，大寇嫡孙称他"
+}

@@ -1,0 +1,84 @@
+{
+  "name": "齐山",
+  "persona": {
+    "appearance": "红脸大汉模样的黑皇宗首席炼药师，惯以老夫自称",
+    "personality": [
+      "仗势欺人",
+      "小气记仇",
+      "爱慕虚荣",
+      "精于算计"
+    ],
+    "motivation": "夺玉骨果炼丹晋阶，为黑皇宗谋菩提化体涎之利",
+    "arc": "黑皇宗首席炼药师，千药坊夺药败脸怀恨，截杀紫研遭重创败落"
+  },
+  "evidence": [
+    "【第802章】老夫齐山，如今正在炼制一枚丹药",
+    "【第802章】在这黑皇城中，谁不知道，这个老家伙最喜欢干的便是仗势欺人。",
+    "【第802章】为了一枚“玉骨果”得罪一名黑皇宗的首席六品炼药师，可是很不值啊。",
+    "【第812章】那齐山才晋入六品没多久，怎么可能有能力炼制这种在六品上品的丹药。"
+  ],
+  "timeline": [
+    {
+      "chapter": 802,
+      "event": "换丹集会强索玉骨果"
+    },
+    {
+      "chapter": 803,
+      "event": "斗灵丹比拼落败怀恨"
+    },
+    {
+      "chapter": 803,
+      "event": "偷袭受挫佯装赔礼退场"
+    },
+    {
+      "chapter": 813,
+      "event": "鉴破宗丹为宗主献策"
+    },
+    {
+      "chapter": 843,
+      "event": "联莫崖擒紫研遭反噬"
+    },
+    {
+      "chapter": 844,
+      "event": "被一掌重创砸落森林"
+    }
+  ],
+  "relationships": [
+    {
+      "name": "莫天行",
+      "relation": "宗主"
+    },
+    {
+      "name": "莫崖",
+      "relation": "同门少主"
+    },
+    {
+      "name": "萧炎",
+      "relation": "结怨"
+    }
+  ],
+  "stages": [
+    {
+      "chapterStart": 802,
+      "chapterEnd": 803,
+      "title": "千药坊夺药",
+      "cultivationAt": "斗皇",
+      "situation": "倚仗势强索药材，比丹落败偷袭受挫怀恨"
+    },
+    {
+      "chapterStart": 813,
+      "chapterEnd": 832,
+      "title": "黑皇宗谋局",
+      "cultivationAt": "斗皇",
+      "situation": "鉴破宗丹议菩提化体涎，为宗主参谋定计"
+    },
+    {
+      "chapterStart": 840,
+      "chapterEnd": 844,
+      "title": "城外截杀",
+      "cultivationAt": "斗皇",
+      "situation": "与莫崖联手擒紫研，遭暴走重创砸落不知死活"
+    }
+  ],
+  "genderNote": "男：红脸老者"
+}

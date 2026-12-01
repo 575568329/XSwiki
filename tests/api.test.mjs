@@ -7,18 +7,14 @@ import { fileURLToPath } from 'node:url';
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const data = f => JSON.parse(fs.readFileSync(`${ROOT}/plugin/data/${f}`, 'utf8'));
 
-// ---- mock fetch：按文件名回真实数据；images.json 返回 404（走无图分支）----
+// ---- mock fetch：按 v2 路径回真实数据（data/books.json 与 data/books/<书id>/{book, portraits}.json）----
 const realFetch = globalThis.fetch;
 globalThis.fetch = async url => {
   const u = String(url);
-  const hit = f => u.includes(f);
   const ok = json => ({ ok: true, json: async () => json });
-  if (hit('index.json')) return ok(data('index.json'));
-  if (hit('xuanjianxianzu')) return ok(data('xuanjianxianzu.json'));
-  if (hit('guimizhizhu')) return ok(data('guimizhizhu.json'));
-  if (hit('fanrenxiuxianzhuan')) return ok(data('fanrenxiuxianzhuan.json'));
-  const m = u.match(/data\/([a-z]+)\.json/);
-  if (m && fs.existsSync(`${ROOT}/plugin/data/${m[1]}.json`)) return ok(data(m[1] + '.json'));
+  if (u.includes('books.json')) return ok(data('books.json'));
+  const m = u.match(/data\/books\/([a-z]+)\/(book|portraits)\.json/);
+  if (m && fs.existsSync(`${ROOT}/plugin/data/books/${m[1]}/${m[2]}.json`)) return ok(data(`books/${m[1]}/${m[2]}.json`));
   return { ok: false };
 };
 
@@ -31,11 +27,13 @@ test.before(async () => { await svc.init(); });
 
 test('init 走浏览器降级分支，getBooks 返回全部书目', () => {
   const books = svc.get().getBooks();
-  const idx = JSON.parse(fs.readFileSync(`${ROOT}/plugin/data/index.json`, 'utf8'));
-  assert.equal(books.length, idx.length, '书目数应与 index.json 一致');
+  const cat = JSON.parse(fs.readFileSync(`${ROOT}/plugin/data/books.json`, 'utf8'));
+  assert.equal(cat.layout, 2, '数据层应为 layout v2');
+  assert.equal(books.length, cat.books.length, '书目数应与 books.json 一致');
+  assert.ok(books.every(b => Number.isInteger(b.portraits) && b.portraits >= 0), '每本书应带立绘数');
   const ids = books.map(b => b.id);
-  for (const want of ['xuanjianxianzu', 'guimizhizhu', 'fanrenxiuxianzhuan', 'doupocangqiong', 'dafengdagengren', 'wojiazaileshenmixuemianban']) assert.ok(ids.includes(want), '缺书目 ' + want);
-  const MIN_CHARS = { dafengdagengren: 120, doupocangqiong: 100, limingzhijian: 85, wojiazaileshenmixuemianban: 40 };
+  for (const want of ['xuanjianxianzu', 'guimizhizhu', 'fanrenxiuxianzhuan', 'doupocangqiong', 'dafengdagengren', 'wojiazaileshenmixuemianban', 'yewujiang', 'zhetian']) assert.ok(ids.includes(want), '缺书目 ' + want);
+  const MIN_CHARS = { dafengdagengren: 120, doupocangqiong: 100, limingzhijian: 85, wojiazaileshenmixuemianban: 40, yewujiang: 70, zhetian: 100 };
   for (const b of books) {
     assert.ok(b.title && b.author && b.stats.total >= (MIN_CHARS[b.id] || 100), b.id + ' 人物数异常: ' + b.stats.total);
     assert.ok(Array.isArray(b.generations) && Array.isArray(b.factions));
@@ -48,6 +46,14 @@ test('init 走浏览器降级分支，getBooks 返回全部书目', () => {
   const df = books.find(b => b.id === 'dafengdagengren');
   assert.equal(df.sigil, '奉', '大奉印章字');
   assert.equal(df.familyLabel, '品第', '大奉纵表 Tab 文案');
+  const yw = books.find(b => b.id === 'yewujiang');
+  assert.equal(yw.sigil, '夜', '夜无疆印章字');
+  assert.equal(yw.familyLabel, '境界', '夜无疆纵表 Tab 文案');
+  assert.ok(yw.theme === 'yewu', '夜无疆主题');
+  const zt = books.find(b => b.id === 'zhetian');
+  assert.equal(zt.sigil, '遮', '遮天印章字');
+  assert.equal(zt.familyLabel, '境界', '遮天纵表 Tab 文案');
+  assert.ok(zt.theme === 'zhetian', '遮天主题');
 });
 
 test('search：名/别名/拼音/速答句 分层计分 + mentions 加权排序', () => {
@@ -175,14 +181,16 @@ test('立绘提示词：白名单角色透出 promptText，无存档提示词为
   const s = svc.get();
   const c = s.getCharacter('xuanjianxianzu', 'lizhouwei');
   assert.ok(c && c.portrait, '李周巍应有立绘');
+  // 立绘归属的唯一键是 (书 id, 人物 id)：路径由这个二元组推导，落在该书自己的目录里
+  assert.equal(c.portrait, 'data/books/xuanjianxianzu/images/lizhouwei.webp');
   assert.ok(typeof c.promptText === 'string' && c.promptText.length > 100, '李周巍应带最终过审提示词');
   assert.ok(c.promptText.includes('水墨'), '提示词应为水墨古风风格块开头');
   const q = s.getCharacter('xuanjianxianzu', 'liqinghong');
   assert.ok(q && q.portrait, '李清虹应有立绘');
   assert.equal(q.promptText, null, '李清虹无存档提示词应为 null');
-  // 无提示词角色动态取证：任一不在 prompts.json 里的诡秘角色应为 null
-  const prompts = JSON.parse(fs.readFileSync(`${ROOT}/plugin/data/prompts.json`, 'utf8'));
-  const guimi = JSON.parse(fs.readFileSync(`${ROOT}/plugin/data/guimizhizhu.json`, 'utf8'));
+  // 无提示词角色动态取证：该书立绘索引里任一没有提示词的诡秘角色应为 null
+  const prompts = JSON.parse(fs.readFileSync(`${ROOT}/plugin/data/books/guimizhizhu/portraits.json`, 'utf8'));
+  const guimi = JSON.parse(fs.readFileSync(`${ROOT}/plugin/data/books/guimizhizhu/book.json`, 'utf8'));
   const noPrompt = guimi.characters.find(ch => !prompts[ch.id]);
   if (noPrompt) {
     const g = s.getCharacter('guimizhizhu', noPrompt.id);
@@ -216,6 +224,70 @@ test('我加载了神秘学面板：搜索/位阶阶梯/概念图鉴', () => {
   assert.ok(grouped >= 8, '位阶入组 ≥8 人，实得 ' + grouped);
   assert.equal(sp.codex.entries.length, 8, '神秘学图鉴 8 条');
   assert.ok(sp.codex.entries.some(e => e.name === '灵视'), '灵视在列');
+  // 2026-11-02 全员档案轮：44 人五区块全覆盖 + 性别纠错回归守护
+  const smAll = JSON.parse(fs.readFileSync(`${ROOT}/plugin/data/books/wojiazaileshenmixuemianban/book.json`, 'utf8'));
+  assert.equal(smAll.characters.filter(c => c.persona && c.evidence.length >= 2).length, smAll.characters.length, '全员五区块档案应全覆盖');
+  const ktl = smAll.characters.find(c => c.name === '凯萨琳');
+  assert.equal(ktl.gender, '女', '凯萨琳性别纠错');
+  assert.ok(s.search('wojiazaileshenmixuemianban', '凯瑟琳').some(c => c.name === '凯萨琳'), '异写凯瑟琳应命中凯萨琳');
+  assert.equal(smAll.characters.find(c => c.name === '夏洛特').gender, '女', '夏洛特性别纠错');
+  // 阶段一全员档案守护（六书全员：斗破/大奉/黎明/夜无疆/遮天 五区块全项 + 主路径性别覆盖层）
+  const FULL5 = c => c.persona && c.evidence.length >= 2 && c.timeline.length >= 3 && c.relationships.length >= 1 && (c.stages || []).length >= 2;
+  for (const bid of ['doupocangqiong', 'dafengdagengren', 'limingzhijian', 'yewujiang', 'zhetian']) {
+    const b = JSON.parse(fs.readFileSync(`${ROOT}/plugin/data/books/${bid}/book.json`, 'utf8'));
+    const bad = b.characters.filter(c => !FULL5(c)).map(c => c.name);
+    assert.deepEqual(bad, [], bid + ' 五区块未全: ' + bad.join(','));
+  }
+  const yf2 = JSON.parse(fs.readFileSync(`${ROOT}/plugin/data/books/doupocangqiong/book.json`, 'utf8')).characters.find(c => c.name === '雅妃');
+  assert.equal(yf2.gender, '女', '雅妃性别纠错（主路径覆盖层）');
+  const hq = JSON.parse(fs.readFileSync(`${ROOT}/plugin/data/books/dafengdagengren/book.json`, 'utf8')).characters.find(c => c.name === '怀庆');
+  assert.equal(hq.gender, '女', '怀庆性别补全');
+});
+
+test('夜无疆：搜索/九境阶梯/体系图鉴/五区块', () => {
+  const s = svc.get();
+  const r = s.search('yewujiang', '秦铭');
+  assert.ok(r.length >= 1 && r[0].name === '秦铭', '主角应置顶');
+  assert.ok(s.search('yewujiang', '语雀').some(c => c.name === '语雀'), '审计补录的语雀可检索');
+  assert.ok(s.search('yewujiang', '崔冲和').some(c => c.name === '秦铭'), '化名崔冲和应命中主角');
+  const c = s.getCharacter('yewujiang', 'qinming');
+  assert.ok(c && c.tier === 1 && c.generation === '混元境（六）', '秦铭：混元境 tier1');
+  assert.ok(c.persona && c.stages.length >= 5 && c.evidence.length >= 3, '秦铭五区块档案');
+  assert.ok(c.evidence.every(e => /^【第\d+章】/.test(e)), '摘录逐字章号格式');
+  assert.ok(c.relationships.some(x => x.name === '崔冲霄' && x.id), '审计补线：崔冲霄兄弟可回跳');
+  const sp = s.getMeta('yewujiang').systemPage;
+  assert.equal(sp.version, 2, 'systemPage v2');
+  assert.equal(sp.theme, 'yewu');
+  assert.equal(sp.ladder.realms.length, 10, '九境+大圣路 10 档');
+  assert.equal(sp.ladder.realms[5].name, '混元境（六）', '阶梯顺序：第六位为混元境');
+  const grouped = sp.ladder.realms.reduce((n, r2) => n + r2.count, 0);
+  assert.ok(grouped >= 30, '境界入组 ≥30 人，实得 ' + grouped);
+  assert.equal(sp.codex.entries.length, 9, '体系图鉴 9 条');
+  assert.ok(sp.codex.entries.some(e => e.name === '新生路'), '新生路在列');
+});
+
+test('遮天：搜索/秘境阶梯/荒古图鉴/五区块', () => {
+  const s = svc.get();
+  const r = s.search('zhetian', '叶凡');
+  assert.ok(r.length >= 1 && r[0].name === '叶凡', '主角应置顶');
+  assert.ok(s.search('zhetian', '大黑狗').some(c => c.name === '黑皇'), '诨号大黑狗应命中黑皇');
+  assert.ok(s.search('zhetian', '小囡囡').some(c => c.name === '狠人大帝'), '幼年称谓应命中狠人大帝');
+  const c = s.getCharacter('zhetian', 'yefan');
+  assert.ok(c && c.tier === 1 && c.generation === '红尘仙', '叶凡：红尘仙 tier1');
+  assert.ok(c.persona && c.stages.length >= 4 && c.evidence.length >= 3, '叶凡五区块档案');
+  assert.ok(c.evidence.every(e => /^【第\d+章】/.test(e)), '摘录逐字章号格式');
+  assert.ok(/^男$/.test(c.gender || ''), '叶凡性别');
+  const hn = s.getCharacter('zhetian', 'henrendadi');
+  assert.equal(hn && hn.gender, '女', '狠人大帝性别为女');
+  const sp = s.getMeta('zhetian').systemPage;
+  assert.equal(sp.version, 2, 'systemPage v2');
+  assert.equal(sp.theme, 'zhetian');
+  assert.equal(sp.ladder.realms.length, 13, '五大秘境+位阶+红尘仙 13 档（含凡人）');
+  assert.equal(sp.ladder.realms[12].name, '红尘仙', '阶梯末位红尘仙');
+  const grouped = sp.ladder.realms.reduce((n, r2) => n + r2.count, 0);
+  assert.ok(grouped >= 40, '境界入组 ≥40 人，实得 ' + grouped);
+  assert.equal(sp.codex.entries.length, 10, '荒古图鉴 10 条');
+  assert.ok(sp.codex.entries.some(e => e.name === '五大秘境'), '五大秘境在列');
 });
 
 test.after(() => { globalThis.fetch = realFetch; });

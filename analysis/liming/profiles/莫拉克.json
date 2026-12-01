@@ -1,0 +1,27 @@
+{
+  "name": "莫拉克",
+  "persona": {
+    "appearance": "高大强壮的虎人老将军，嗓音沙哑，常年披甲立于部族防线",
+    "personality": ["沉稳尽责", "直言敢谏", "老而弥坚"],
+    "motivation": "辅佐大酋长守住部族家园，为山林之民争一条生路。",
+    "arc": "畸变体入侵中节节抵抗，独木难支，终迎联盟援军会师。"
+  },
+  "evidence": [
+    "【第1318章】被称作莫拉克将军的高大虎人扬起手打断了守卫的礼数",
+    "【第1318章】苍白丘陵失守了，圣石镇和耀光城几乎没有幸存者跑出来",
+    "【第1324章】看样子我是真的老了……现代的战争已经是这副模样？"
+  ],
+  "timeline": [
+    {"chapter": 1318, "event": "狼脊山防线汇报军情劝灵巫"},
+    {"chapter": 1318, "event": "通报苍白丘陵失守噩耗"},
+    {"chapter": 1324, "event": "迎联盟援军与空中要塞参战"}
+  ],
+  "relationships": [
+    {"name": "卡米拉", "relation": "效忠大酋长"}
+  ],
+  "stages": [
+    {"chapterStart": 1318, "chapterEnd": 1323, "title": "孤军据守", "cultivationAt": "超凡者", "situation": "部族国遭畸变体入侵，节节退守狼脊山"},
+    {"chapterStart": 1324, "chapterEnd": 1324, "title": "援军会师", "cultivationAt": "超凡者", "situation": "联盟大军自天而降，西线战场转入反攻"}
+  ],
+  "genderNote": "男：文中以他与将军相称"
+}

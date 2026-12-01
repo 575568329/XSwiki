@@ -1,0 +1,35 @@
+{
+  "name": "贝尔克",
+  "persona": {
+    "appearance": "褐色短发的年轻骑士，身披甲胄英武不凡，狼皮大氅衬出侯爵气度。",
+    "personality": ["英勇忠诚", "血气方刚", "责任心重", "渐识民艰"],
+    "motivation": "愿安苏权力归于强王，以东境继承人之身重振王国。",
+    "arc": "天之骄子追随王储逐鹿，内战神灾中看清底层，示警途中晶簇化殒命。"
+  },
+  "evidence": [
+    "【第282章】贝尔克，你现在是在汇报军情！",
+    "【第528章】贝尔克是个不错的小伙子，礼貌，有天赋，很聪明",
+    "【第609章】这个可怕的命令让贝尔克大脑出现了短暂的空白",
+    "【第613章】一个勇敢的骑士，是不应该继续被暴露在荒野上的"
+  ],
+  "timeline": [
+    {"chapter": 282, "event": "长风要塞军前受父严训"},
+    {"chapter": 528, "event": "赴塞西尔城谈判购厂让地"},
+    {"chapter": 602, "event": "索林堡禀政，救洗衣女斥败类"},
+    {"chapter": 608, "event": "雾灾外巡，部下尽数晶簇化"},
+    {"chapter": 609, "event": "奉命刺王被格挡，奉命出逃"},
+    {"chapter": 612, "event": "携警南奔，途中开始晶簇化"},
+    {"chapter": 613, "event": "刻石示警后化作石像立旷野"}
+  ],
+  "relationships": [
+    {"name": "罗伦", "relation": "父亲"},
+    {"name": "埃德蒙", "relation": "效忠王储"},
+    {"name": "高文·塞西尔", "relation": "示警对象"}
+  ],
+  "stages": [
+    {"chapterStart": 282, "chapterEnd": 527, "title": "要塞少主", "cultivationAt": "", "situation": "东境公爵长子，军中历练初露锋芒"},
+    {"chapterStart": 528, "chapterEnd": 607, "title": "谈判治政", "cultivationAt": "超凡骑士（中阶）", "situation": "代王储商战议和，巡视地方察民苦"},
+    {"chapterStart": 608, "chapterEnd": 613, "title": "神灾殉道", "cultivationAt": "", "situation": "雾灾中幸存，舍身示警化石于要塞前"}
+  ],
+  "genderNote": "男：罗伦家长子侯爵"
+}

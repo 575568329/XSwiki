@@ -1,0 +1,37 @@
+{
+  "name": "孟星海",
+  "persona": {
+    "appearance": "一身青衣，三十七八岁模样，书生般文雅，实则言辞强势，素来爱洁净。",
+    "personality": ["强势果断", "眼光毒辣", "重情护短", "雅洁自持"],
+    "motivation": "坐镇赤霞城保一方安稳，护持自己看好的后辈，与其共证辉煌。",
+    "arc": "新任城主背锅不辩，多年暗中庇护秦铭、不惜开罪崔家，见证其登顶，被当众尊称孟叔。"
+  },
+  "evidence": [
+    "【第62章】孟星海一身青衣，三十七八岁的样子，虽然看着像是个书生，但话语很强势",
+    "【第67章】单以纯粹的刀技而论，这个少年的确称得上名家了，刀道造诣极深！",
+    "【第274章】孟星海在第四境，何等的实力",
+    "【第508章】秦铭还是个为生存而挣扎的少年，就被孟星海提前看重，多次庇护。"
+  ],
+  "timeline": [
+    {"chapter": 62, "event": "新任赤霞城主，无端替秦铭背黑锅"},
+    {"chapter": 67, "event": "荒山初见秦铭刀技，暗自称奇"},
+    {"chapter": 68, "event": "斡旋崔家，邀秦铭迁居赤霞城"},
+    {"chapter": 98, "event": "以秘法助其速成，安排赤霞城第一"},
+    {"chapter": 195, "event": "秦铭失联，发动人手务必寻到"},
+    {"chapter": 464, "event": "对寻上门的使者遮掩秦铭行藏"},
+    {"chapter": 505, "event": "遭暗算昏厥，秦铭携救命之物赶来"},
+    {"chapter": 732, "event": "秦铭当众唤孟叔，为其抬升身份"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "伯乐知己"},
+    {"name": "黎清月", "relation": "世叔"},
+    {"name": "黎青云", "relation": "世交友人"},
+    {"name": "余根生", "relation": "同道故交"}
+  ],
+  "stages": [
+    {"chapterStart": 60, "chapterEnd": 130, "title": "新官上任", "cultivationAt": "未明", "situation": "以新城主之身替秦铭背锅不辩，收留庇护，城主府成其根基。"},
+    {"chapterStart": 195, "chapterEnd": 379, "title": "寻友护道", "cultivationAt": "第四境", "situation": "秦铭失联即发动孟家寻找，坐镇赤霞城静观夜州风起云涌。"},
+    {"chapterStart": 380, "chapterEnd": 508, "title": "暗涌遇险", "cultivationAt": "第四境", "situation": "为秦铭寻替身安家，自己遭暗算昏厥，获其亲赴赤霞城相救。"},
+    {"chapterStart": 614, "chapterEnd": 738, "title": "同证辉煌", "cultivationAt": "第四境", "situation": "知晓太一底细，被秦铭当众尊称孟叔，村口送行远行。"}
+  ]
+}

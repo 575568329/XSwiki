@@ -1,0 +1,35 @@
+{
+  "name": "许岳平",
+  "persona": {
+    "appearance": "体格结实的中年村长，脸型方正，浓眉，双目炯炯有神，常穿兽皮袄。",
+    "personality": ["隐忍持重", "护短念旧", "务实本分", "外柔内刚"],
+    "motivation": "守住双树村与乡亲生计，盼秦铭这等好苗子走出大山。",
+    "arc": "受巡山组欺压而隐忍，待其覆灭后带队扫山；晚年迎来功成的秦铭荣归故里。"
+  },
+  "evidence": [
+    "【第9章】穿着兽皮袄，四十几岁的样子，脸型略显方正，浓眉，双目炯炯有神",
+    "【第11章】许岳平心中冒火，但却不得不憋着。",
+    "【第12章】去过那里，被震撼了，逐渐认清现实，摆正心态后承认自己平庸。",
+    "【第490章】小秦，你这是第一次领姑娘回村，等着，叔去帮你们张罗一桌好菜。"
+  ],
+  "timeline": [
+    {"chapter": 9, "event": "村长身份出场，出手试秦铭根底"},
+    {"chapter": 11, "event": "巡山组登门逼种黑月，隐忍受气"},
+    {"chapter": 12, "event": "带秦铭赴银藤镇，吐露年轻旧梦"},
+    {"chapter": 13, "event": "知种子有诈，密林怒锤大树"},
+    {"chapter": 24, "event": "巡山组疑遭山怪一窝端"},
+    {"chapter": 47, "event": "村口迎秦铭平安归来"},
+    {"chapter": 500, "event": "秦铭返乡，送牦牛肋排"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "乡邻叔侄"},
+    {"name": "冯易安", "relation": "积怨仇家"},
+    {"name": "陆泽", "relation": "同村乡邻"}
+  ],
+  "stages": [
+    {"chapterStart": 9, "chapterEnd": 13, "title": "双树村长", "cultivationAt": "新生", "situation": "村中最强新生者，受巡山组逼迫，隐忍周旋护村。"},
+    {"chapterStart": 24, "chapterEnd": 48, "title": "守村岁月", "cultivationAt": "新生", "situation": "巡山组覆灭后带队扫山，照拂秦铭等后辈成长。"},
+    {"chapterStart": 490, "chapterEnd": 501, "title": "荣归迎送", "cultivationAt": "新生", "situation": "秦铭功成携伴返乡，受其款待并到村口送行。"}
+  ],
+  "genderNote": "男：村长，秦铭唤其叔"
+}

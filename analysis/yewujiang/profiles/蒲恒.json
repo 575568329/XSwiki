@@ -1,0 +1,32 @@
+{
+  "name": "蒲恒",
+  "persona": {
+    "appearance": "纯阳赤霞绕体的仙路天骄，自负强势，眼神如地狱般冰寒",
+    "personality": ["骄横招恨", "阴沉记仇"],
+    "motivation": "压制新生路，为师门方外净土扬威",
+    "arc": "曹千秋大弟子屡挫新生路，被陆自在打碎炼化至不足一成，自云端跌落"
+  },
+  "evidence": [
+    "【第243章】蒲恒的身份太高了，有“小曹千秋”之称。",
+    "【第243章】“陆自在！”蒲恒的巨大面孔显化，赤光照亮漆黑的夜空，充满压迫感，很像是“旧世”的晚霞，染红半边天。",
+    "【第246章】其实，蒲恒非常强大，许多祖师的亲传弟子都非其对手，只因今日遇上了陆自在"
+  ],
+  "timeline": [
+    {"chapter": 189, "event": "挑衅新生路，被麻衣少年一拳打爆"},
+    {"chapter": 243, "event": "欲扼秦铭，被陆自在生擒暴打"},
+    {"chapter": 244, "event": "被金色锁链生擒锁回高原"},
+    {"chapter": 246, "event": "纯阳意识被炼至不足一成"},
+    {"chapter": 371, "event": "回方外净土急报密信"}
+  ],
+  "relationships": [
+    {"name": "曹千秋", "relation": "师尊"},
+    {"name": "陆自在", "relation": "碎道之仇"},
+    {"name": "秦铭", "relation": "欲扼之敌"}
+  ],
+  "stages": [
+    {"chapterStart": 188, "chapterEnd": 189, "title": "仙路骄阳", "cultivationAt": "", "situation": "方外净土大弟子，藐视新生路"},
+    {"chapterStart": 242, "chapterEnd": 246, "title": "跌落云端", "cultivationAt": "", "situation": "被陆自在打碎炼化，万念俱灰"},
+    {"chapterStart": 371, "chapterEnd": 371, "title": "净土传讯", "cultivationAt": "", "situation": "实力骤降后为师门奔走报信"}
+  ],
+  "genderNote": "男：他/大弟子"
+}

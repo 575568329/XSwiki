@@ -1,0 +1,76 @@
+{
+  "name": "韩冲",
+  "persona": {
+    "appearance": "憨直热心的中年执事，带一身酒气的车队管事",
+    "personality": [
+      "豪爽热心",
+      "知恩念义",
+      "憨直爱酒",
+      "护主尽责"
+    ],
+    "motivation": "护韩家车队周全，报答萧炎救命之恩",
+    "arc": "韩家执事，北荒漠救起重伤萧炎，护送归城受赠破境丹药"
+  },
+  "evidence": [
+    "【第918章】我叫韩冲，是夭北城韩家的一名执事",
+    "【第924章】洪家？妈的，又是这些王八蛋。",
+    "【第926章】他停留在斗灵巅峰已经多年，然而却迟迟未曾突破"
+  ],
+  "timeline": [
+    {
+      "chapter": 918,
+      "event": "北荒漠救起重伤萧炎"
+    },
+    {
+      "chapter": 920,
+      "event": "车队夜营与其畅饮闲谈"
+    },
+    {
+      "chapter": 922,
+      "event": "万蛇峡遇袭幸得暗助"
+    },
+    {
+      "chapter": 924,
+      "event": "闻洪家逼婚怒声咒骂"
+    },
+    {
+      "chapter": 926,
+      "event": "城外受赠助破斗王丹药"
+    },
+    {
+      "chapter": 957,
+      "event": "萧炎留书代为辞别"
+    }
+  ],
+  "relationships": [
+    {
+      "name": "萧炎",
+      "relation": "救命之恩"
+    },
+    {
+      "name": "韩雪",
+      "relation": "侍奉小姐"
+    },
+    {
+      "name": "韩池",
+      "relation": "效力家主"
+    }
+  ],
+  "stages": [
+    {
+      "chapterStart": 918,
+      "chapterEnd": 926,
+      "title": "沙漠救萍",
+      "cultivationAt": "斗灵巅峰",
+      "situation": "韩家执事，救起萧炎护送返城，受赠破境丹药"
+    },
+    {
+      "chapterStart": 957,
+      "chapterEnd": 957,
+      "title": "恩义两清",
+      "cultivationAt": "斗灵巅峰",
+      "situation": "萧炎解韩家之围后留辞致谢"
+    }
+  ],
+  "genderNote": "男：中年男子执事"
+}

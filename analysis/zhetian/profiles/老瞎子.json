@@ -1,0 +1,40 @@
+{
+  "name": "老瞎子",
+  "persona": {
+    "appearance": "衣衫破烂的盲眼老者，翻着白眼，内藏一只真实天目，一副江湖骗子相。",
+    "personality": ["神棍做派", "贪财惜命", "能掐会算", "狡黠仗义"],
+    "motivation": "坑蒙拐骗兼龟甲占卜求存，与段德合执吞天魔罐，乱世护持叶凡。",
+    "arc": "中州仙府卖仙葬图结缘叶凡，与段德合璧吞天魔罐跻身十三大寇，须弥山合祭帝兵后隐去。"
+  },
+  "evidence": [
+    "【第573章】龙髓石，绝世奇珍，走过路过不要错过。",
+    "【第576章】还能比你更混与不地道吗？仙葬图就是他卖出来的。",
+    "【第641章】两个残缺的帝兵合在了一起，组成了最为可怕的上古吞天魔罐",
+    "【第785章】当年跟赤龙一个级数的人，天地又变后当为王者了。",
+    "【第1490章】十三大寇中神秘的老不死、老瞎子、涂天、姜怀仁等现身，合祭这件极道帝兵"
+  ],
+  "timeline": [
+    {"chapter": 573, "event": "中州仙府摆摊，卖叶凡仙葬图"},
+    {"chapter": 576, "event": "随行仙葬，同渡弑神虫之危"},
+    {"chapter": 641, "event": "万龙巢与段德合祭吞天魔罐"},
+    {"chapter": 785, "event": "重逢叶凡，携魔罐赴太古助战"},
+    {"chapter": 837, "event": "龟甲占卜，识破神算子之局"},
+    {"chapter": 913, "event": "与段德圣皇子围杀华云飞"},
+    {"chapter": 916, "event": "以魂灯护佑众人性命"},
+    {"chapter": 1490, "event": "十三大寇现身须弥山合祭帝兵"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "忘年损友"},
+    {"name": "段德", "relation": "魔罐搭档"},
+    {"name": "燕一夕", "relation": "同伴"},
+    {"name": "姜怀仁", "relation": "十三大寇"},
+    {"name": "圣皇子", "relation": "战友"}
+  ],
+  "stages": [
+    {"chapterStart": 573, "chapterEnd": 591, "title": "仙府神棍", "cultivationAt": "", "situation": "中州仙府世界摆摊卖图，仙葬图中带叶凡历险，与段德一丘之貉。"},
+    {"chapterStart": 626, "chapterEnd": 660, "title": "合璧魔罐", "cultivationAt": "", "situation": "万龙巢前与段德残缺帝兵合一成吞天魔罐，跻身王者级强者。"},
+    {"chapterStart": 784, "chapterEnd": 921, "title": "占卜护友", "cultivationAt": "仙台", "situation": "太古乱世随叶凡征战，龟甲占卜识破神算子，围杀华云飞。"},
+    {"chapterStart": 1490, "chapterEnd": 1500, "title": "须弥祭兵", "cultivationAt": "仙台", "situation": "十三大寇现身须弥山，合祭极道帝兵退强敌，后携吞天罐离去。"}
+  ],
+  "genderNote": "男：老者老儿，江湖骗子做派"
+}

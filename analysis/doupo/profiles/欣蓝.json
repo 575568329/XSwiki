@@ -1,0 +1,39 @@
+{
+  "name": "欣蓝",
+  "persona": {
+    "appearance": "蓝衣瓜子脸女子，清澈美眸，气质冷傲，炼丹时光润玉手娴熟翻飞",
+    "personality": ["冷傲", "倔强", "重家族", "感恩", "细心"],
+    "motivation": "挽救濒临除名的叶家，助家族重返丹塔长老席",
+    "arc": "中州叶家之女寄学迦南学院，以三千焱炎火线索换萧炎援手，历尽波折终保家族复兴有望"
+  },
+  "evidence": [
+    "【第853章】帮助我的家族，重新进入丹塔的长老席！",
+    "【第854章】萧大哥请放心，欣蓝相信，丹塔的那种异火，一定会令得你心动。",
+    "【第911章】在中州，人类势力，大致分为，一殿一塔，二宗三谷，四方阁。",
+    "【第1065章】萧炎大哥...请你帮帮叶家，好么？只要家族安好，欣蓝做什么都愿意！"
+  ],
+  "timeline": [
+    {"chapter": 849, "event": "磐门炼制四品丹药技惊内院"},
+    {"chapter": 853, "event": "献异火线索换萧炎救族承诺"},
+    {"chapter": 854, "event": "详解三千焱炎火与丹会资格"},
+    {"chapter": 911, "event": "引路陪同萧炎远赴中州"},
+    {"chapter": 1045, "event": "引萧炎闯叶家解小医仙之围"},
+    {"chapter": 1065, "event": "黑火宗欺门，泣求萧炎相助"},
+    {"chapter": 1096, "event": "跪求萧炎代叶家参加考核"},
+    {"chapter": 1116, "event": "圣丹城替萧炎搜集珍稀药材"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "恩人知己"},
+    {"name": "叶重", "relation": "祖父"},
+    {"name": "小医仙", "relation": "姐姐"},
+    {"name": "紫妍", "relation": "同行伙伴"},
+    {"name": "苏千", "relation": "照拂长辈"}
+  ],
+  "stages": [
+    {"chapterStart": 772, "chapterEnd": 777, "title": "磐门炼药师", "cultivationAt": "", "situation": "内院磐门首席炼药师，以异火线索换萧炎承诺救族"},
+    {"chapterStart": 838, "chapterEnd": 967, "title": "引路中州", "cultivationAt": "", "situation": "陪萧炎赴中州，讲解一殿一塔二宗三谷四方阁格局"},
+    {"chapterStart": 967, "chapterEnd": 988, "title": "叶家求援", "cultivationAt": "", "situation": "引萧炎闯叶家寻小医仙，黑火宗欺门时哭求相助"},
+    {"chapterStart": 1018, "chapterEnd": 1038, "title": "圣丹城辅佐", "cultivationAt": "", "situation": "求萧炎代族应考保席位，丹会前奔走搜集药材"}
+  ],
+  "genderNote": "女：蓝衣女炼药师，自称欣蓝"
+}

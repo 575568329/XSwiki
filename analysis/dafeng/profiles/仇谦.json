@@ -1,0 +1,33 @@
+{
+ "name": "仇谦",
+ "persona": {
+  "appearance": "白袍玉带的年轻武人，佩月影剑，腰悬紫色护身玉佩。",
+  "personality": ["自负狠戾", "嚣张善谋", "苦修坚忍", "出身执念"],
+  "motivation": "擒许七安夺回寄存的气运，助家族夺回五百年前失去的正统。",
+  "arc": "设局猎捕许七安失败被枭首，亡魂被招问出皇族身世与气运、初代监正之秘。"
+ },
+ "evidence": [
+  "【第374章】白袍玉带的仇谦，负手站在窗边",
+  "【第376章】我自从练武以来，只练过一种刀法，名字叫《九环刀》",
+  "【第379章】我曾偶然间听到，他称当代监正为孽徒。"
+ ],
+ "timeline": [
+  {"chapter": 374, "event": "客栈设局，杀地宗弟子激许七安"},
+  {"chapter": 375, "event": "被杨千幻传送山坡，邀单挑"},
+  {"chapter": 376, "event": "九环刀对决许七安，玉佩保命"},
+  {"chapter": 377, "event": "单挑落败被枭首，扈从俱亡"},
+  {"chapter": 378, "event": "亡魂被招，自认姬姓皇族正统"},
+  {"chapter": 379, "event": "泄露初代监正与气运之秘"}
+ ],
+ "relationships": [
+  {"name": "许七安", "relation": "猎杀未遂"},
+  {"name": "杨千幻", "relation": "结怨交手"},
+  {"name": "监正", "relation": "家族仇敌"}
+ ],
+ "stages": [
+  {"chapterStart": 374, "chapterEnd": 375, "title": "布局诱猎", "cultivationAt": "五品化劲", "situation": "刺杀挑衅诱许七安离队，率扈从围杀。"},
+  {"chapterStart": 376, "chapterEnd": 377, "title": "山坡决死战", "cultivationAt": "五品化劲", "situation": "九环刀不敌金刚不败，护身玉佩终难救命。"},
+  {"chapterStart": 378, "chapterEnd": 379, "title": "亡魂吐密", "cultivationAt": "已死亡魂", "situation": "魂魄受招吐露身世，牵出气运与初代监正。"}
+ ],
+ "genderNote": "男：白袍少主姬谦"
+}

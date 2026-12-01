@@ -8,9 +8,10 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const load = f => JSON.parse(fs.readFileSync(`${ROOT}/plugin/data/${f}`, 'utf8'));
-const xj = load('xuanjianxianzu.json');
-const gm = load('guimizhizhu.json');
-const fr = load('fanrenxiuxianzhuan.json');
+const bookFile = id => `books/${id}/book.json`;        // 数据层 layout v2：一书一目录
+const xj = load(bookFile('xuanjianxianzu'));
+const gm = load(bookFile('guimizhizhu'));
+const fr = load(bookFile('fanrenxiuxianzhuan'));
 const SPOILER_RE = /(陨落|身死|战死|被杀|所杀|殒命|死亡|死了|坐化|兵解|败亡|同归于尽|自尽|身亡|刺杀|牺牲)/;
 
 function assertCommonSchema(d, label) {
@@ -166,16 +167,59 @@ test('[凡人] 回归守护：233 人 / 三界阶梯 / 韩立在库', () => {
 });
 
 // ---- 数据文件与索引/清单一致 ----
-test('index.json 与 plugin/data 目录一致', () => {
-  const idx = JSON.parse(fs.readFileSync(`${ROOT}/plugin/data/index.json`, 'utf8'));
-  const files = fs.readdirSync(`${ROOT}/plugin/data`).filter(f => f.endsWith('.json') && f !== 'index.json' && f !== 'images.json' && f !== 'prompts.json' && f !== 'archives.json').map(f => 'data/' + f);
-  assert.deepEqual(idx.sort(), files.sort());
+// ---- 数据层 layout v2（2026-12-01 数据结构重设计）：一书一目录 + 立绘索引 + 组合键 ----
+test('books.json 书目目录与 books/ 目录一致：每书头部、文件大小与哈希、立绘数都对得上', () => {
+  const DATA = `${ROOT}/plugin/data`;
+  const cat = JSON.parse(fs.readFileSync(`${DATA}/books.json`, 'utf8'));
+  assert.equal(cat.layout, 2, '数据层应为 layout v2');
+  for (const legacy of ['index.json', 'images.json', 'prompts.json', 'archives.json', 'images']) assert.ok(!fs.existsSync(`${DATA}/${legacy}`), '旧平铺布局遗留应清除：' + legacy);
+  const dirs = fs.readdirSync(`${DATA}/books`).sort();
+  assert.deepEqual(cat.books.map(b => b.id).sort(), dirs, '目录里的书与 books.json 一一对应');
+  for (const b of cat.books) {
+    const buf = fs.readFileSync(`${DATA}/${b.file}`);
+    assert.equal(b.file, `books/${b.id}/book.json`);
+    assert.equal(b.size, buf.length, '内置文件大小不符：' + b.id);
+    assert.equal(b.sha256, createHash('sha256').update(buf).digest('hex'), '内置文件哈希不符：' + b.id);
+    const j = JSON.parse(buf.toString('utf8'));
+    assert.equal(j.id, b.id); assert.equal(j.title, b.title);
+    assert.equal(b.stats.total, j.characters.length, '目录人物数应与人物库一致：' + b.id);
+  }
+});
+
+test('每书立绘索引 portraits.json：键都是本书人物、人物 id 跨书唯一、图片文件与索引一一对应', () => {
+  const DATA = `${ROOT}/plugin/data`;
+  const cat = JSON.parse(fs.readFileSync(`${DATA}/books.json`, 'utf8'));
+  const owner = new Map();
+  let total = 0;
+  for (const b of cat.books) {
+    const chars = new Set(JSON.parse(fs.readFileSync(`${DATA}/${b.file}`, 'utf8')).characters.map(c => c.id));
+    const portraits = JSON.parse(fs.readFileSync(`${DATA}/books/${b.id}/portraits.json`, 'utf8'));
+    const keys = Object.keys(portraits);
+    assert.equal(b.portraits, keys.length, '目录立绘数应与 portraits.json 键数一致：' + b.id);
+    const files = fs.readdirSync(`${DATA}/books/${b.id}/images`).sort();
+    assert.deepEqual(files, keys.map(k => portraits[k].file).sort(), '图片文件应与索引一一对应（不多不少）：' + b.id);
+    for (const [cid, p] of Object.entries(portraits)) {
+      assert.ok(chars.has(cid), `立绘索引里的人物必须属于本书：${b.id}/${cid}`);
+      assert.ok(!owner.has(cid), `人物 id 跨书撞车：${cid}（${owner.get(cid)} / ${b.id}）`);
+      owner.set(cid, b.id);
+      assert.match(p.file, /^[a-z0-9-]+\.webp$/, '立绘应为 WebP：' + cid);
+      assert.ok(fs.statSync(`${DATA}/books/${b.id}/images/${p.file}`).size > 1000, '立绘文件异常：' + cid);
+      assert.ok(p.added && /^\d{4}-\d{2}-\d{2}$/.test(p.added), '缺入库日期：' + cid);
+      for (const k of ['prompt', 'archive']) if (p[k] !== undefined) assert.ok(typeof p[k] === 'string' && p[k].length > 20, `${cid}.${k} 应为非空文本`);
+    }
+    total += keys.length;
+  }
+  assert.ok(total >= 470, '立绘总数不应少于迁移时的 470，实得 ' + total);
 });
 
 test('server/data manifest 的 sha256/size 与实际文件一致（热更新包完整性）', () => {
   const m = JSON.parse(fs.readFileSync(`${ROOT}/server/data/manifest.json`, 'utf8'));
-  const bookFiles = fs.readdirSync(`${ROOT}/plugin/data`).filter(f => f.endsWith('.json') && !['index.json', 'images.json', 'prompts.json', 'archives.json', 'manifest.json'].includes(f));
-  assert.ok(m.version > 0 && Array.isArray(m.books) && m.books.length === bookFiles.length, 'manifest 书目数应与 data 目录一致');
+  const cat = JSON.parse(fs.readFileSync(`${ROOT}/plugin/data/books.json`, 'utf8'));
+  assert.equal(m.layout, 2, '清单应为 layout v2');
+  assert.ok(m.version > 0 && Array.isArray(m.books) && m.books.length === cat.books.length, 'manifest 书目数应与 books.json 一致');
+  assert.ok(fs.existsSync(`${ROOT}/server/data/books.json`), '服务端包应带书目目录');
+  for (const f of fs.readdirSync(`${ROOT}/server/data`).filter(f => f.endsWith('.json') && f !== 'books.json' && f !== 'manifest.json')) assert.fail('服务端包不应有旧版平铺书目文件：' + f);
+  for (const b of m.books) assert.match(b.file, /^books\/[a-z]+\/book\.json$/);
   for (const b of m.books) {
     const buf = fs.readFileSync(`${ROOT}/server/data/${b.file}`);
     assert.equal(b.size, buf.length, 'size 不符: ' + b.file);

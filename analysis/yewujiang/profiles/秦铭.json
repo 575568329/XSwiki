@@ -1,0 +1,43 @@
+{
+  "name": "秦铭",
+  "persona": {
+    "appearance": "黑发垂肩的清秀少年，面孔略显苍白，一双清澈眼睛极亮，气质坚毅；成年后颀长挺拔，另以稻草人分身行走诸界。",
+    "personality": ["坚毅隐忍", "重情重诺", "促狭腹黑", "胆大果决", "谨慎多疑"],
+    "motivation": "掌控自身命运，查清被拼凑的替身人生，护住双树村与众亲友，向更高境界走去。",
+    "arc": "替身弃子自永夜荒村崛起，太一、境界派、一剑三马甲名动诸界，成最年轻祖师兼上皇，终叩第七境道尊之路。"
+  },
+  "evidence": [
+    "【第1章】清秀的面孔略显苍白，可一双清澈的眼睛很亮，非常有神，他虽然带着病色，但有种坚毅的气质。",
+    "【第441章】秦铭在崔家十载有余，直到他被崔家放弃，要涉身死局中，他才知晓自己竟是一个替身。",
+    "【第392章】毕竟，早先有人捧杀秦铭为上皇。",
+    "【第744章】这场蜕变十分漫长，长夜过去，次日到来，外魔之躯被雷火打得破破烂烂，但他总算凿穿了第六境的壁垒。"
+  ],
+  "timeline": [
+    {"chapter": 1, "event": "怪病初愈，独居双树村静候新生"},
+    {"chapter": 60, "event": "三次新生后单枪匹马踏平金鸡岭"},
+    {"chapter": 110, "event": "白竹林外救出重创的黎清月"},
+    {"chapter": 325, "event": "冲破天关，正式踏足第三境灵场"},
+    {"chapter": 434, "event": "以稻草人身份化名太一，登上新榜"},
+    {"chapter": 580, "event": "诸法融汇，破关第五境真形"},
+    {"chapter": 744, "event": "凿穿第六境壁垒，成最年轻祖师"},
+    {"chapter": 858, "event": "试炼第七境道尊之路，身殒被传送而归"}
+  ],
+  "relationships": [
+    {"name": "黎清月", "relation": "道侣"},
+    {"name": "孟星海", "relation": "伯乐挚友"},
+    {"name": "乌耀祖", "relation": "结伴挚友"},
+    {"name": "会长", "relation": "亦师亦友"},
+    {"name": "周天", "relation": "结拜四哥"},
+    {"name": "梦知语", "relation": "结拜大姐"},
+    {"name": "凌御", "relation": "同辈劲敌"},
+    {"name": "陆泽", "relation": "恩人近邻"}
+  ],
+  "stages": [
+    {"chapterStart": 1, "chapterEnd": 73, "title": "荒村新生", "cultivationAt": "第一境·新生（一至四次）", "situation": "怪病初愈，猎食淬体连番新生，灭金鸡岭后离村远行。"},
+    {"chapterStart": 79, "chapterEnd": 229, "title": "赤霞求学", "cultivationAt": "第一境·新生（五次至圆满）", "situation": "得孟星海庇护修秘法入门，山河学府求学，跨境战少祖凌御成名。"},
+    {"chapterStart": 230, "chapterEnd": 324, "title": "外显拓荒", "cultivationAt": "第二境·外显", "situation": "高原拓荒、祖师山争锋，以异煞淬体，名动夜雾世界。"},
+    {"chapterStart": 325, "chapterEnd": 461, "title": "灵场扬名", "cultivationAt": "第三境·灵场", "situation": "灵场八重天，被捧杀称上皇，太一、境界派、一剑三马甲渐成。"},
+    {"chapterStart": 462, "chapterEnd": 742, "title": "心灯真形", "cultivationAt": "第四境·心灯→第五境·真形", "situation": "凝心灯、渡真形劫，对决正主崔冲和，入六大圣之列，刀斩大圣。"},
+    {"chapterStart": 743, "chapterEnd": 858, "title": "祖师登顶", "cultivationAt": "第六境·混元（祖师）", "situation": "成最年轻祖师，登基大秦为上皇，远行试炼第七境道尊之路。"}
+  ]
+}

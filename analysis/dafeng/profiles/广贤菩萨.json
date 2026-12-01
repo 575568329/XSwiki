@@ -1,0 +1,43 @@
+{
+  "name": "广贤菩萨",
+  "persona": {
+    "appearance": "袈裟少年僧人形相的一品菩萨，面容平和双目慈悲，脑后悬轮回轮盘。",
+    "personality": ["慈悲坦荡", "有问必答", "守秘如渊", "谋定后动", "悲悯众生"],
+    "motivation": "看守沉睡佛陀五百年的秘密，为佛门谋东进与存续。",
+    "arc": "助阿苏罗转世，谈判稳妖族，阿兰陀力战殉教，元神被围杀魂飞魄散。"
+  },
+  "evidence": [
+    "【第423章】掌控“大轮回法相、大慈大悲法相”的广贤菩萨",
+    "【第605章】阿苏罗当年被我娘杀死，便是广贤助他转世重修，保下一命。",
+    "【第605章】本座可以做主，归还十万大山半数地盘，以万妖山为界，妖族居东，佛门主西。",
+    "【第813章】少年僧人形象的广贤肉身四分五裂，刚凝聚的大轮回法相旋即消散。"
+  ],
+  "timeline": [
+    {"chapter": 423, "event": "位列四大菩萨掌轮回法相"},
+    {"chapter": 551, "event": "坐镇阿兰陀，南疆空虚"},
+    {"chapter": 605, "event": "分身降临万妖山谈判"},
+    {"chapter": 606, "event": "大慈大悲法相止杀全城"},
+    {"chapter": 611, "event": "阻度厄面佛，独守禅林"},
+    {"chapter": 625, "event": "金钵黑蛇祭出烈日祥瑞"},
+    {"chapter": 733, "event": "阿兰陀之战力抗群超凡"},
+    {"chapter": 813, "event": "被九尾天狐狐尾绞杀殒落"}
+  ],
+  "relationships": [
+    {"name": "伽罗树", "relation": "同殿菩萨"},
+    {"name": "琉璃菩萨", "relation": "同殿菩萨"},
+    {"name": "度厄", "relation": "辖下罗汉"},
+    {"name": "阿苏罗", "relation": "再造之恩"},
+    {"name": "九尾天狐", "relation": "谈判对手"},
+    {"name": "许七安", "relation": "欲度佛子"},
+    {"name": "神殊", "relation": "旧秘相关"},
+    {"name": "净心", "relation": "下辈禅师"}
+  ],
+  "stages": [
+    {"chapterStart": 423, "chapterEnd": 550, "title": "阿兰陀坐镇", "cultivationAt": "佛门 一品菩萨", "situation": "五百年不离阿兰陀，看守佛陀之秘。"},
+    {"chapterStart": 551, "chapterEnd": 614, "title": "万妖山博弈", "cultivationAt": "佛门 一品菩萨", "situation": "分身谈判让地稳妖，力战神殊而不支。"},
+    {"chapterStart": 625, "chapterEnd": 694, "title": "守秘备战", "cultivationAt": "佛门 一品菩萨", "situation": "施法造祥瑞，备大劫，助琉璃疗伤。"},
+    {"chapterStart": 722, "chapterEnd": 743, "title": "阿兰陀守卫", "cultivationAt": "佛门 一品菩萨", "situation": "两尊法相并举，压制一品之下战力。"},
+    {"chapterStart": 783, "chapterEnd": 813, "title": "围杀殉教", "cultivationAt": "佛门 一品菩萨", "situation": "雷州败局中遭群超凡围攻，元神俱灭。"}
+  ],
+  "genderNote": "男：少年僧人形象的男性菩萨"
+}

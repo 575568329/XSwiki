@@ -26,5 +26,27 @@
     {"name": "李察", "relation": "兄弟"},
     {"name": "格蕾", "relation": "挚友"}
   ],
-  "stages": []
+  "stages": [
+    {
+      "chapterStart": 1,
+      "chapterEnd": 122,
+      "title": "持家小妹",
+      "cultivationAt": "凡人",
+      "situation": "替病弱哥哥接手家务，操持家中琐事。"
+    },
+    {
+      "chapterStart": 123,
+      "chapterEnd": 492,
+      "title": "升学之路",
+      "cultivationAt": "凡人",
+      "situation": "挑明升学主张，备考求学间常伴兄长。"
+    },
+    {
+      "chapterStart": 493,
+      "chapterEnd": 555,
+      "title": "考学送别",
+      "cultivationAt": "凡人",
+      "situation": "考前离家赴考，异睡榻前落泪守候兄长。"
+    }
+  ]
 }

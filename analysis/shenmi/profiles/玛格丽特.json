@@ -1,0 +1,36 @@
+{
+  "name": "玛格丽特",
+  "persona": {
+    "appearance": "衣饰精致但旧的持家妇人，年轻时是阿什福德家外勤出身，发挽于脑后。",
+    "personality": ["沉静克制", "护犊心切", "深藏不露", "临危有断"],
+    "motivation": "守着儿女过普通日子，旧日帷幕之手只在危急时出手。",
+    "arc": "隐居布里斯顿的阿什福德长女，空袭夜露旧法本色，回路残废被儿子探明，守护病儿后返乡。"
+  },
+  "evidence": [
+    "【第281章】她还在阿什福德家，跟着同期出外勤的时候。",
+    "【第281章】倒扣的鞋，魂认不出家门的朝向。",
+    "【第491章】和三位大精通给的结论一模一样：补不了。",
+    "【第542章】玛格丽特那几根废了十几年残余回路，在指尖下慢慢转了圈。"
+  ],
+  "timeline": [
+    {"chapter": 37, "event": "布里斯顿家中为女儿绑辫，送子赴帝都"},
+    {"chapter": 281, "event": "空袭夜以倒扣鞋与盐圈护住全家"},
+    {"chapter": 491, "event": "回路拓片示主回路空白，确诊难补"},
+    {"chapter": 542, "event": "残余回路复转，翻出二十六岁晋升旧事"},
+    {"chapter": 543, "event": "守昏迷的李察，启箱底夹层"},
+    {"chapter": 545, "event": "见儿病稳，收拾行装备返布里斯顿"}
+  ],
+  "relationships": [
+    {"name": "李察", "relation": "母子"},
+    {"name": "伊芙琳", "relation": "母女"},
+    {"name": "罗杰斯", "relation": "夫妻"},
+    {"name": "伊莎贝拉", "relation": "姐妹"},
+    {"name": "杰拉德", "relation": "父女"}
+  ],
+  "stages": [
+    {"chapterStart": 1, "chapterEnd": 280, "title": "隐居主妇", "cultivationAt": "无", "situation": "以普通主妇身份持家布里斯顿，帷幕旧事绝口不提。"},
+    {"chapterStart": 281, "chapterEnd": 490, "title": "旧法露锋", "cultivationAt": "无", "situation": "空袭夜以凯尔特老规矩挡叫魂，护住丈夫儿女。"},
+    {"chapterStart": 491, "chapterEnd": 558, "title": "残路回澜", "cultivationAt": "无", "situation": "回路残废确诊，看护病儿时残余回路在指尖下复转。"}
+  ],
+  "genderNote": "女：李察之母，原文以她称"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "徐源",
+  "persona": {
+    "appearance": "一袭青衣，容貌谈不上出众，气度沉凝宛若深藏大渊",
+    "personality": ["沉静内敛", "护短重义", "执拗记仇"],
+    "motivation": "为兄弟段因讨回颜面，撑起元墟道场声威",
+    "arc": "玄黄大圣与秦铭两番对决皆惨败，成祖师后再寻场子仍折戟，终认清差距"
+  },
+  "evidence": [
+    "【第701章】一袭青衣的徐源，容貌谈不上出众，但气度沉凝，宛若深藏大渊中，开口道：「正光，这就是你的态度吗。」",
+    "【第701章】第五境九重天的徐源，已经是大宗师，而且本身还是一位大圣，的确有俯瞰青壮两代人的资本。",
+    "【第753章】徐源勃然大怒，当年在宗师境败给此人也就罢了，如今自己成为祖师，这个正光还敢对他大不敬？简直活腻了！"
+  ],
+  "timeline": [
+    {"chapter": 693, "event": "玄黄道场现身的元墟大圣"},
+    {"chapter": 697, "event": "劝段因静心，已臻宗师八重天"},
+    {"chapter": 701, "event": "与正光对决，眉心被刺透重创"},
+    {"chapter": 753, "event": "已成祖师，酒馆讨说法再败"},
+    {"chapter": 781, "event": "盛会遇秦铭，忆被腰斩心悸"},
+    {"chapter": 838, "event": "观战论大境界壁垒"}
+  ],
+  "relationships": [
+    {"name": "段因", "relation": "结拜兄弟"},
+    {"name": "秦铭", "relation": "屡败宿敌"},
+    {"name": "沐时年", "relation": "相互锁定"}
+  ],
+  "stages": [
+    {"chapterStart": 693, "chapterEnd": 701, "title": "玄黄对峙", "cultivationAt": "真形九重", "situation": "大宗师大圣，为段因出头惨败"},
+    {"chapterStart": 742, "chapterEnd": 781, "title": "祖师再战", "cultivationAt": "祖师", "situation": "成祖师后再讨说法仍折戟"},
+    {"chapterStart": 834, "chapterEnd": 838, "title": "认命论道", "cultivationAt": "祖师", "situation": "随段因往来秦铭处，观战论道"}
+  ],
+  "genderNote": "男：二哥/他"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "天蛇",
+  "persona": {
+    "appearance": "枯瘦干瘪的老者，细密双眼，拄一柄蛇杖，浑身弥漫冰寒气息，冰河谷三强者之一",
+    "personality": ["老奸巨猾", "狠辣", "欺软怕硬", "临危自保"],
+    "motivation": "奉谷主之命擒拿厄难毒女小医仙，维护冰河谷威名与自身地位",
+    "arc": "冰河谷大长老，两度率众追杀小医仙，先败于天火尊者，再被萧炎五轮离火法重创昏死"
+  },
+  "evidence": [
+    "【第1062章】那拄着蛇杖的老者，自然便是进入落神涧寻找萧炎一行人的那位冰河谷天蛇长老",
+    "【第1062章】传闻这老家伙不仅实力强悍，而且也是将冰河谷那冰尊劲修炼到登峰造极的地步",
+    "【第1068章】此行五十四人，回来者，唯你一人，天蛇，这便是你带回来的交代？",
+    "【第1186章】在四星斗宗时，便是能够击败天蛇那等位于斗宗巅峰的强者"
+  ],
+  "timeline": [
+    {"chapter": 1055, "event": "恶名先至：冰河谷前三强者出手"},
+    {"chapter": 1062, "event": "率众入落神涧围捕小医仙"},
+    {"chapter": 1063, "event": "出手擒人，忌惮天火尊者气息"},
+    {"chapter": 1064, "event": "遭天火尊者击退，决断撤走"},
+    {"chapter": 1068, "event": "五十四人唯己独还，回殿复命"},
+    {"chapter": 1071, "event": "随冰河谷大军再临叶城"},
+    {"chapter": 1077, "event": "结冰河阵硬撼五色火海"},
+    {"chapter": 1078, "event": "被萧炎重创，昏死叶城巨坑"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "死敌"},
+    {"name": "小医仙", "relation": "追捕目标"},
+    {"name": "天火尊者", "relation": "交手落败"},
+    {"name": "鹜护法", "relation": "叶城同盟"}
+  ],
+  "stages": [
+    {"chapterStart": 1055, "chapterEnd": 1062, "title": "恶名围猎", "cultivationAt": "斗宗巅峰", "situation": "率冰河谷精锐入落神涧，扬言将萧炎一行尽数擒回"},
+    {"chapterStart": 1063, "chapterEnd": 1068, "title": "铩羽复命", "cultivationAt": "斗宗巅峰", "situation": "擒小医仙时遭天火尊者震退，五十四人仅己独逃回谷"},
+    {"chapterStart": 1071, "chapterEnd": 1075, "title": "随军再犯", "cultivationAt": "斗宗巅峰", "situation": "与鹜护法等同至叶城，围杀萧炎并与天火尊者对峙"},
+    {"chapterStart": 1077, "chapterEnd": 1080, "title": "火焚冰封", "cultivationAt": "斗宗巅峰", "situation": "结冰河阵硬撼五轮离火法，力竭重创，昏死叶城巨坑"}
+  ],
+  "genderNote": "男：拄蛇杖老者，自称老夫"
+}

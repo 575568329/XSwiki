@@ -1,0 +1,33 @@
+{
+  "name": "贝娜黛朵",
+  "persona": {
+    "appearance": "气质恬静的美丽女士，常自镜面或火光中凝聚身影的魔灵",
+    "personality": ["恬静优雅", "促狭幽默", "明睿清醒"],
+    "motivation": "以主控灵体守护紫罗兰遗迹，陪伴最后的紫罗兰人。",
+    "arc": "从镜中智灵到独存废墟的魔法智能，引访客叩开千塔之城。"
+  },
+  "evidence": [
+    "【第1504章】大图书馆的馆长，档案馆的书记员，昏暗宫廷的主控灵体，纳什·纳尔特亲王的助手",
+    "【第1215章】我觉得这已经有点脱离时代了。",
+    "【第1505章】失控是魔法惊喜的一环"
+  ],
+  "timeline": [
+    {"chapter": 1100, "event": "镜中与纳什闲谈王国使命"},
+    {"chapter": 1215, "event": "剖析洛伦已不需体系帮扶"},
+    {"chapter": 1504, "event": "现身迎玛姬一行邀客入城"},
+    {"chapter": 1505, "event": "控铠甲戏亲王传主宰意志"},
+    {"chapter": 1540, "event": "陪同会见千塔之城来客"}
+  ],
+  "relationships": [
+    {"name": "纳什·纳尔特", "relation": "伴侣兼主君"},
+    {"name": "夜女士", "relation": "事奉主宰"},
+    {"name": "莫迪尔", "relation": "到访贵客"},
+    {"name": "玛姬", "relation": "到访贵客"}
+  ],
+  "stages": [
+    {"chapterStart": 1100, "chapterEnd": 1216, "title": "镜中智灵", "cultivationAt": "魔法智能", "situation": "以镜面为窗与亲王共议使命与时局"},
+    {"chapterStart": 1504, "chapterEnd": 1506, "title": "废墟魔灵", "cultivationAt": "魔法智能", "situation": "王国离散后于遗迹持续运行，迎外部访客"},
+    {"chapterStart": 1540, "chapterEnd": 1541, "title": "塔城向导", "cultivationAt": "魔法智能", "situation": "陪同游览千塔之城，笑阻拆研之念"}
+  ],
+  "genderNote": "女：文中以女士与她相称"
+}

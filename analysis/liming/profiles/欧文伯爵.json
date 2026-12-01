@@ -1,0 +1,26 @@
+{
+  "name": "欧文伯爵",
+  "persona": {
+    "appearance": "守望莫比乌斯港的戴森家伯爵，沉稳务实，随身佩戴蓝光坠饰",
+    "personality": ["沉稳缜密", "守土重诺", "务实果决"],
+    "motivation": "守望东境海疆，了却家族七百年未竟之责。",
+    "arc": "查深海变异之谜，重访先祖撤离之地，归还佩剑践诺。"
+  },
+  "evidence": [
+    "【第747章】戴森家族统治这片土地已经长达数百年，欧文伯爵的先祖们带领着最初的领民在这里披荆斩棘",
+    "【第876章】是风暴之子留下的……被扔在这个地方应该已经有十几年了"
+  ],
+  "timeline": [
+    {"chapter": 747, "event": "密室查问变异风暴之子"},
+    {"chapter": 748, "event": "察觉灵魂被收走，封锁消息"},
+    {"chapter": 876, "event": "率勇气号探塔索斯岛归剑"}
+  ],
+  "relationships": [
+    {"name": "罗塞塔", "relation": "效忠君主"}
+  ],
+  "stages": [
+    {"chapterStart": 747, "chapterEnd": 748, "title": "守望海疆", "cultivationAt": "凡人", "situation": "统辖复兴的莫比乌斯港，查究深海异变"},
+    {"chapterStart": 876, "chapterEnd": 876, "title": "重履祖责", "cultivationAt": "凡人", "situation": "重访塔索斯故地，归还先祖佩剑践诺"}
+  ],
+  "genderNote": "男：文中以他与大人相称"
+}

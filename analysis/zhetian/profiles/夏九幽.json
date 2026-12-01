@@ -1,0 +1,38 @@
+{
+  "name": "夏九幽",
+  "persona": {
+    "appearance": "唇红齿白，绝色如瓷娃娃，惯着男装白衣",
+    "personality": ["傲气凌人", "倔强任性", "重情孝师"],
+    "motivation": "收圣体为奴炼圣血，为师尊延命",
+    "arc": "男装战仙体败于叶凡，磨去棱角，成准帝寻师"
+  },
+  "evidence": [
+    "【第297章】夏九幽不过十三岁四岁，唇红齿白，眸子如黑宝石一般闪亮",
+    "【第413章】万万没有想到夏九幽是一个年龄很小的少女，怪不得他唇红齿白，如此绝美",
+    "【第824章】当年夏九幽叫嚣要炼叶凡的圣血，化成宝丹，想来是为其师尊延命用，却也是孝心使然",
+    "【第1787章】她早已达到准帝境数千年，实力极其惊人"
+  ],
+  "timeline": [
+    {"chapter": 296, "event": "白衣少年出场，扬言收叶凡为奴"},
+    {"chapter": 302, "event": "入迷失海，大战姬皓月"},
+    {"chapter": 398, "event": "于四极秘境候战叶凡"},
+    {"chapter": 410, "event": "与叶凡四极巅峰对决"},
+    {"chapter": 413, "event": "战败受辱，女儿身显露"},
+    {"chapter": 823, "event": "再逢叶凡，骄气尽褪"},
+    {"chapter": 1787, "event": "已至准帝，寻师仅得一滴血"},
+    {"chapter": 1788, "event": "任大祭祀传道念师之善"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "宿敌转友"},
+    {"name": "盖九幽", "relation": "师尊"},
+    {"name": "姬皓月", "relation": "交手对手"},
+    {"name": "涂飞", "relation": "结怨"},
+    {"name": "黑皇", "relation": "冲突"}
+  ],
+  "stages": [
+    {"chapterStart": 296, "chapterEnd": 302, "title": "白衣少年", "cultivationAt": "四极", "situation": "十三四岁力压四极强者，扬言收圣体为奴"},
+    {"chapterStart": 410, "chapterEnd": 413, "title": "四极对决", "cultivationAt": "四极", "situation": "与破诅咒的叶凡大战，败北露女儿身"},
+    {"chapterStart": 823, "chapterEnd": 824, "title": "褪尽骄气", "cultivationAt": "", "situation": "男装如故重逢叶凡，炼血原为师尊延命"},
+    {"chapterStart": 1787, "chapterEnd": 1788, "title": "准帝寻师", "cultivationAt": "准帝", "situation": "寻盖九幽遗骸仅得一滴血，任大祭祀"}
+  ],
+  "genderNote": "女：男装少女，413章揭示"}

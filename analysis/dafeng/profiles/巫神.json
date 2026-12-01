@@ -1,0 +1,39 @@
+{
+  "name": "巫神",
+  "persona": {
+    "appearance": "黑气凝成的遮天巨面，可吞山川日月；巫神教靖山城万丈石像为其魂栖之所。",
+    "personality": ["亘古苍茫", "觊觎中原", "善卜善谋", "冷眼众生"],
+    "motivation": "挣脱儒圣封印重返人间，吞并中原气数，令巫道独尊九州。",
+    "arc": "巫师体系开创者、五位超品之一；蛰伏东北借尸还魂步步冲印，末劫出世，终被复生儒圣刻刀诛灭。"
+  },
+  "evidence": [
+    "【第65章】除了圣人，还有四位在品级之外，分别是蛊神、巫神、道尊、佛陀。",
+    "【第503章】因为儒圣的力量在流逝，巫神即将挣脱封印",
+    "【第695章】是巫神拘走了我的天地两魂",
+    "【第811章】九道模糊的虚影，九位一品武夫，每一位都是武道巅峰的人物"
+  ],
+  "timeline": [
+    {"chapter": 65, "event": "超品之名初入许七安之耳"},
+    {"chapter": 151, "event": "梦境杀人灭口，插手硝石矿案"},
+    {"chapter": 168, "event": "暗推云州匪患，勾结工部内应"},
+    {"chapter": 424, "event": "趁大奉开战，与佛门结盟取丹"},
+    {"chapter": 695, "event": "拘魏渊魂魄，借之冲凿封印"},
+    {"chapter": 786, "event": "应靖山祭召，吞赤蛇炼北境气运"},
+    {"chapter": 809, "event": "趁中原空虚，挣脱儒圣封印"},
+    {"chapter": 811, "event": "召九大武夫英魂，败于复生儒圣"}
+  ],
+  "relationships": [
+    {"name": "魏渊", "relation": "拘魂之敌"},
+    {"name": "萨伦阿古", "relation": "麾下大巫师"},
+    {"name": "纳兰天禄", "relation": "麾下雨师"},
+    {"name": "许七安", "relation": "宿命大敌"}
+  ],
+  "stages": [
+    {"chapterStart": 65, "chapterEnd": 420, "title": "封印蛰伏", "cultivationAt": "超品", "situation": "巫师体系开创者被儒圣封印，借巫神教遥窥中原"},
+    {"chapterStart": 422, "chapterEnd": 520, "title": "暗中落子", "cultivationAt": "超品", "situation": "策动云州匪患与北境战事，结佛门汲取血丹"},
+    {"chapterStart": 690, "chapterEnd": 788, "title": "封印渐松", "cultivationAt": "超品", "situation": "拘魏渊魂魄为凿，借复活之机屡冲封印"},
+    {"chapterStart": 786, "chapterEnd": 808, "title": "弃车保帅", "cultivationAt": "超品", "situation": "收巫师入体内避锋，坐视佛陀与中原相争"},
+    {"chapterStart": 809, "chapterEnd": 815, "title": "出世覆灭", "cultivationAt": "超品", "situation": "末劫降临横扫北境，终遭复生儒圣诛灭"}
+  ],
+  "genderNote": "不明：神祇，仅以祂称"
+}

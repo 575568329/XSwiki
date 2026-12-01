@@ -23,7 +23,7 @@
 
 **当前方案**：程序生成古风印章 SVG（姓氏+势力配色+字辈小注），793 人共 ~130KB，零生图零版权风格统一，列表与详情页默认展示。
 
-**AI 生图（已实测留档，质量不稳定慎用）**：GLM 文本模型不能生图；cogview-3-flash 免费（容量上限约4要素、冷门概念如白毫无法渲染）；cogview-4 付费 0.2元/张遵循较强；Pollinations 免费无需 key 但 prompt 遵循随机且有水印；豆包网页 Seedream 质量最好（中文理解强、1664x2496）但需登录、年龄倾向偏大（需提示词强制年轻化）。管线脚本保留：gen-portrait-prompts / gen-images / qa-vision（glm-4.5v base64 直传质检，key 用 ZHIPUAI_API_KEY）。图片命名 data/images/{id}.png，有图人物自动用图、无图自动用印章。
+**AI 生图（已实测留档，质量不稳定慎用）**：GLM 文本模型不能生图；cogview-3-flash 免费（容量上限约4要素、冷门概念如白毫无法渲染）；cogview-4 付费 0.2元/张遵循较强；Pollinations 免费无需 key 但 prompt 遵循随机且有水印；豆包网页 Seedream 质量最好（中文理解强、1664x2496）但需登录、年龄倾向偏大（需提示词强制年轻化）。管线脚本保留：gen-portrait-prompts / gen-images / qa-vision（glm-4.5v base64 直传质检，key 用 ZHIPUAI_API_KEY）。立绘按书分目录 `data/books/<书id>/images/<人物id>.webp`（2026-12-01 数据结构重设计，键 = 书 id + 人物 id），有图人物自动用图、无图自动用印章。
 
 
 ## 项目内 Skill

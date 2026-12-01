@@ -1,0 +1,40 @@
+{
+  "name": "龙神",
+  "persona": {
+    "appearance": "金发曳地的雍容女神，长裙华美，面容完美无瑕而温和。",
+    "personality": ["温和沉静", "深邃悠远", "从容大度", "略带倦意"],
+    "motivation": "为困于永恒摇篮的龙族寻一线改变的可能。",
+    "arc": "最古老神明倾尽秘辛点拨高文后随故国陨落，人性化生重游人间。"
+  },
+  "evidence": [
+    "【第745章】这位降临于俗世间的神明只是慢慢从椅子上站了起来，长裙曳地",
+    "【第893章】金发曳地的华美女性坐在装饰华丽的神座上，俯视着台阶尽头的两个身影",
+    "【第959章】恩雅，塔尔隆德的保护者，龙族众神。",
+    "【第1159章】他几乎是一脸惊悚地看着昔日的龙神以及对面一脸错愕的两位塔尔隆德使者"
+  ],
+  "timeline": [
+    {"chapter": 688, "event": "神圣祭典之日，众龙整备觐见龙神"},
+    {"chapter": 745, "event": "圣殿中问询大祭司赫拉戈尔的忠诚"},
+    {"chapter": 893, "event": "召见梅丽塔诺蕾塔，细问高文为人"},
+    {"chapter": 951, "event": "高文赴塔尔隆德，与之初次对坐品茶"},
+    {"chapter": 959, "event": "摒退左右，以本名恩雅正式自我介绍"},
+    {"chapter": 962, "event": "坦言巨龙困于永恒摇篮的真相"},
+    {"chapter": 972, "event": "突然逐客，催促高文一行返回洛伦"},
+    {"chapter": 1137, "event": "最古老神祇随塔尔隆德之劫陨落"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "问对之客"},
+    {"name": "赫拉戈尔", "relation": "大祭司"},
+    {"name": "梅丽塔", "relation": "信使龙"},
+    {"name": "诺蕾塔", "relation": "信使龙"},
+    {"name": "安达尔", "relation": "麾下议长"}
+  ],
+  "stages": [
+    {"chapterStart": 688, "chapterEnd": 893, "title": "庇护之神", "cultivationAt": "神代存在", "situation": "坐镇塔尔隆德圣殿，垂询出使归来的年轻龙"},
+    {"chapterStart": 933, "chapterEnd": 951, "title": "二邀高文", "cultivationAt": "神代存在", "situation": "接连相邀人类帝王赴塔尔隆德问对"},
+    {"chapterStart": 959, "chapterEnd": 973, "title": "圆桌问对", "cultivationAt": "神代存在", "situation": "自陈本名恩雅，倾授世界秘辛并逐客避险"},
+    {"chapterStart": 1069, "chapterEnd": 1137, "title": "神陨火熄", "cultivationAt": "神代存在", "situation": "随塔尔隆德大劫陨落，深海中最古火焰熄灭"},
+    {"chapterStart": 1159, "chapterEnd": 1594, "title": "转生凡间", "cultivationAt": "凡人", "situation": "神之人性化生退休龙神，客居塞西尔调特饮"}
+  ],
+  "genderNote": "女：女神形象，文称'她'"
+}

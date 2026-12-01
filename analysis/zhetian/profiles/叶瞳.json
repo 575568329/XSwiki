@@ -1,0 +1,40 @@
+{
+  "name": "叶瞳",
+  "persona": {
+    "appearance": "金色太阳神华绕身的青年，长发披散，眸如烈阳，幼时黑宝石般大眼，瘦弱可怜。",
+    "personality": ["坚韧重情", "隐忍苦行", "谦和腼腆", "复仇决绝"],
+    "motivation": "承太阳圣皇血脉与师恩，为灭族血仇讨还公道，证道不负师父栽培。",
+    "arc": "金乌灭门的北海孤雏被叶凡救起收徒，长成代师战群敌，终诛金乌王血祭亲族，冲帝境助天帝决战。"
+  },
+  "evidence": [
+    "【第719章】这个孩子体质特别，像是一轮金色的太阳转世，每一寸血肉都散发神光",
+    "【第1023章】我师傅虽然不在了，但他的传承还在，对他不满、有大仇怨者可冲着我来！",
+    "【第1530章】金乌王被叶瞳亲手斩下了头颅，放在太阳神庭遗址前，血祭怨魂",
+    "【第1781章】太阳仙光炸开，那是叶瞳在渡劫，炽盛热力笼罩大宇宙"
+  ],
+  "timeline": [
+    {"chapter": 719, "event": "紫微北海，金乌族灭其满门追杀"},
+    {"chapter": 720, "event": "老仆姜伯护他而死，叶凡救下孤雏"},
+    {"chapter": 723, "event": "化名小曈曈随叶凡身边生活"},
+    {"chapter": 774, "event": "随叶凡一行返回北斗"},
+    {"chapter": 1023, "event": "长成叶瞳，代师迎战昔日仇家"},
+    {"chapter": 1185, "event": "苦行问心，游历冲击斩道"},
+    {"chapter": 1530, "event": "亲手斩金乌王，血祭太阳神庭"},
+    {"chapter": 1809, "event": "解除封印出世，随师决战诸敌"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "师父"},
+    {"name": "厉天", "relation": "授业师长"},
+    {"name": "燕一夕", "relation": "长辈"},
+    {"name": "小松", "relation": "同门"},
+    {"name": "杨熙", "relation": "同门"},
+    {"name": "花花", "relation": "同门"}
+  ],
+  "stages": [
+    {"chapterStart": 719, "chapterEnd": 748, "title": "北海孤雏", "cultivationAt": "", "situation": "太阳圣皇末裔遭金乌族灭门追杀，老仆尽忠而亡，被叶凡救下。"},
+    {"chapterStart": 749, "chapterEnd": 1528, "title": "圣体传人", "cultivationAt": "", "situation": "随叶凡成长，代师迎战群敌，苦行问心冲击斩道之境。"},
+    {"chapterStart": 1529, "chapterEnd": 1761, "title": "复仇雪恨", "cultivationAt": "", "situation": "重返紫微祭亲筑坟，追猎当年凶手，斩金乌王血祭至亲。"},
+    {"chapterStart": 1762, "chapterEnd": 1812, "title": "冲帝之战", "cultivationAt": "准帝", "situation": "渡劫触帝境遭至尊暗算，封印三十余万年后出世助师决战。"}
+  ],
+  "genderNote": "男：叶凡之徒，追忆亡姐"
+}

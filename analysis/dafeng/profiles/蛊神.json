@@ -1,0 +1,38 @@
+{
+  "name": "蛊神",
+  "persona": {
+    "appearance": "血肉堆成的遮天肉山，脊背气孔喷涌墨绿烟雾，一双慧眼仿佛能看穿亘古岁月。",
+    "personality": ["亘古凶蛮", "智慧超群", "繁衍吞噬", "诡诈多变", "漠视众生"],
+    "motivation": "挣脱儒圣封印，把九州化作只有蛊的世界，吞尽灵蕴气运。",
+    "arc": "远古唯一幸存神魔、蛊师体系之源；极渊封印下渐醒，借梦传讯布局，末劫围杀半步武神未果遁走。"
+  },
+  "evidence": [
+    "【第114章】蛊神是混乱的根源",
+    "【第308章】蛊神是远古时代唯一幸存下来的神魔",
+    "【第799章】祂就像一座血肉组成的山，庞大而恐怖",
+    "【第815章】武神从未出现过。"
+  ],
+  "timeline": [
+    {"chapter": 114, "event": "极渊溢息，蛊族预警复苏"},
+    {"chapter": 308, "event": "身世被推演，断为独存神魔"},
+    {"chapter": 584, "event": "遭许平峰催化，蛊兽频出锁蛊族"},
+    {"chapter": 703, "event": "托梦铃音传讯，泄露大劫之期"},
+    {"chapter": 799, "event": "破渊出世，肉山真容慑南疆"},
+    {"chapter": 807, "event": "海外合围许七安，道破监正身份"},
+    {"chapter": 813, "event": "血祭肉身，绝境反扑半步武神"},
+    {"chapter": 815, "event": "武神天劫压顶，裹荒遁走"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "末劫大敌"},
+    {"name": "许铃音", "relation": "梦中传艺"},
+    {"name": "丽娜", "relation": "蛊族宿命"},
+    {"name": "监正", "relation": "宿敌"}
+  ],
+  "stages": [
+    {"chapterStart": 114, "chapterEnd": 570, "title": "极渊沉眠", "cultivationAt": "超品", "situation": "被儒圣雕塑镇压极渊，气息外溢引蛊族警惕"},
+    {"chapterStart": 574, "chapterEnd": 700, "title": "催化复苏", "cultivationAt": "超品", "situation": "遭许平峰手段催醒，蛊神之力渐浓蛊兽频出"},
+    {"chapterStart": 703, "chapterEnd": 798, "title": "托梦布线", "cultivationAt": "超品", "situation": "借铃音之梦传讯布策，静候中原势疲"},
+    {"chapterStart": 799, "chapterEnd": 815, "title": "出世末劫", "cultivationAt": "超品", "situation": "肉山破渊出世转战海外，围杀半步武神未果"}
+  ],
+  "genderNote": "不明：神魔，仅以祂称"
+}

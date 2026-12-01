@@ -1,0 +1,43 @@
+{
+  "name": "赵守",
+  "persona": {
+    "appearance": "儒衫浆洗发白，花白头发随意垂落，浑身上下透着落魄书生的犬儒气。",
+    "personality": ["犬儒风骨", "重诺念旧", "执念深重", "淡泊权位", "护犊情深"],
+    "motivation": "让云鹿书院读书人重返庙堂，为往圣继绝学，护天下苍生。",
+    "arc": "两百年雪藏中守院苦参，与许七安结为忘年知己，出仕大学士终晋二品大儒，以身殉国退巫神。"
+  },
+  "evidence": [
+    "【第40章】可惜竹林悟道十余载，呕心沥血，亦跨不过程氏亚圣划下的天堑。",
+    "【第363章】洗的发白的陈旧儒衫，略显凌乱的花白头发，浑身透着犬儒的气息。",
+    "【第797章】今日，弟子赵守,迎亚圣重返庙堂。",
+    "【第810章】今日，我赵守效仿前辈，希望也能让大奉再多六百年盛世。"
+  ],
+  "timeline": [
+    {"chapter": 40, "event": "长公主劝仕婉拒荐贤"},
+    {"chapter": 252, "event": "读赠诗失态刻于亚圣殿"},
+    {"chapter": 363, "event": "借大周拾遗揭王妃身世"},
+    {"chapter": 503, "event": "泄儒圣封印佛陀之秘"},
+    {"chapter": 600, "event": "闯宫送蛊族援兵奏折"},
+    {"chapter": 767, "event": "出仕谋大乘迁民收网"},
+    {"chapter": 797, "event": "亚圣殿立命晋二品大儒"},
+    {"chapter": 810, "event": "殉国退巫神于剑州边界"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "忘年知己"},
+    {"name": "怀庆", "relation": "君上故交"},
+    {"name": "魏渊", "relation": "谋国同僚"},
+    {"name": "张慎", "relation": "书院同僚"},
+    {"name": "许新年", "relation": "书院学子"},
+    {"name": "楚元缜", "relation": "受托护送"},
+    {"name": "元景帝", "relation": "逼其罪己"},
+    {"name": "杨恭", "relation": "书院同僚"}
+  ],
+  "stages": [
+    {"chapterStart": 40, "chapterEnd": 251, "title": "竹林守院", "cultivationAt": "儒家 三品", "situation": "执掌云鹿书院，苦参二品天堑，拒仕守山。"},
+    {"chapterStart": 252, "chapterEnd": 502, "title": "诗魁知己", "cultivationAt": "儒家 三品", "situation": "纳许七安诗于亚圣殿，庇护许府，参悟封印秘辛。"},
+    {"chapterStart": 503, "chapterEnd": 796, "title": "出仕入朝", "cultivationAt": "儒家 三品巅峰", "situation": "入朝为大学士，谋划迁民收网，战时坐镇中枢。"},
+    {"chapterStart": 797, "chapterEnd": 809, "title": "立命大儒", "cultivationAt": "儒家 二品", "situation": "亚圣殿宏愿立命晋升二品，解儒圣刻刀之封。"},
+    {"chapterStart": 810, "chapterEnd": 815, "title": "殉国退神", "cultivationAt": "儒家 二品", "situation": "携国运儒圣英魂退巫神，以身殉国。"}
+  ],
+  "genderNote": "男：老儒生身份"
+}

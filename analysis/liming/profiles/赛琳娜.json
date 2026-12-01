@@ -1,0 +1,39 @@
+{
+  "name": "赛琳娜",
+  "persona": {
+    "appearance": "月白神官袍的提灯圣女，灵魂体无常形，常借少女之姿示人。",
+    "personality": ["沉静深邃", "缜密果决", "外淡内柔", "善于谋断"],
+    "motivation": "赎清教团七百年歧途，护同胞与故人之女周全。",
+    "arc": "七百年前殉教的梦境女神官，以灵魂体执掌网络，引教团弃暗投明。"
+  },
+  "evidence": [
+    "【第783章】赛琳娜·格尔分，大主教（死亡），女性，灵魂体。",
+    "【第764章】上层叙事者……指的就是我们。",
+    "【第800章】域外游荡者，您知道走投无路的感觉么？",
+    "【第819章】带上所有人。"
+  ],
+  "timeline": [
+    {"chapter": 189, "event": "提灯遗录重现先祖之峰仪式"},
+    {"chapter": 737, "event": "主持心灵网络污染区重置"},
+    {"chapter": 764, "event": "审讯揭破上层叙事者真相"},
+    {"chapter": 783, "event": "现身钟声小镇庇护受困同胞"},
+    {"chapter": 800, "event": "私晤高文坦陈七百年秘辛"},
+    {"chapter": 819, "event": "定策全族北迁，收魂马格南"},
+    {"chapter": 1163, "event": "告知帕蒂真相，验证反神屏障"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "合作者"},
+    {"name": "尤里", "relation": "同僚"},
+    {"name": "马格南", "relation": "同僚"},
+    {"name": "丹尼尔", "relation": "提携后进"},
+    {"name": "罗佩妮", "relation": "故人之母"},
+    {"name": "塞姆勒", "relation": "同僚"}
+  ],
+  "stages": [
+    {"chapterStart": 189, "chapterEnd": 189, "title": "遗灯录旧", "cultivationAt": "梦境女神官", "situation": "七百年前以梦境女神官之身记录先祖之峰仪式。"},
+    {"chapterStart": 737, "chapterEnd": 780, "title": "网络危局", "cultivationAt": "大主教", "situation": "灵魂体大主教主持心灵网络，困于一号沙箱溢出。"},
+    {"chapterStart": 783, "chapterEnd": 843, "title": "渡劫北迁", "cultivationAt": "大主教", "situation": "借域外游荡者渡过神降之劫，率教团归附塞西尔。"},
+    {"chapterStart": 1163, "chapterEnd": 1431, "title": "新生守望", "cultivationAt": "大主教", "situation": "守护帕蒂验证反神屏障，退居幕后参与神明研究。"}
+  ],
+  "genderNote": "女：档案载明女性灵魂体"
+}

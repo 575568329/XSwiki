@@ -1,0 +1,40 @@
+{
+  "name": "姜逸晨",
+  "persona": {
+    "appearance": "神态倨傲的姜家少爷，面容白皙俊秀，眼神阴鸷带冷笑。",
+    "personality": ["倨傲阴毒", "贪宝狠辣", "色厉内荏", "记仇隐忍"],
+    "motivation": "觊觎叶凡身上重宝欲杀之夺宝，仗姜家权势凌人，强占圣物。",
+    "arc": "遣骑士追杀叶凡未遂反被截杀镇压，强占母气鼎遭祖孙毒打，终被埋粪坑二百年。"
+  },
+  "evidence": [
+    "【第83章】那个神态倨傲的少年名为姜逸晨",
+    "【第85章】你当姜家是什么地方，是客栈吗",
+    "【第85章】那个小子身上有重宝，而且不是一般的重宝",
+    "【第351章】你竟敢来到我姜家的地域截杀我",
+    "【第1559章】被人镇压二百年于茅坑中，实在是一种奇耻大辱"
+  ],
+  "timeline": [
+    {"chapter": 83, "event": "随姜逸飞迎姜老伯祖孙回姜家"},
+    {"chapter": 85, "event": "窥得叶凡身怀重宝萌生杀机"},
+    {"chapter": 87, "event": "遣骑士追杀叶凡至荒古禁地外"},
+    {"chapter": 351, "event": "冰原遭叶凡截杀，随从尽丧"},
+    {"chapter": 352, "event": "被叶凡以紫金葫芦镇封"},
+    {"chapter": 501, "event": "强占婷婷借去的万物母气鼎"},
+    {"chapter": 503, "event": "遭姜义姜怀仁祖孙当众毒打"},
+    {"chapter": 511, "event": "瑶池途中被擒，低头叫小叔叔"},
+    {"chapter": 1559, "event": "被镇粪坑二百年，出土发狠"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "死敌"},
+    {"name": "姜逸飞", "relation": "族兄弟"},
+    {"name": "姜怀仁", "relation": "叔侄"},
+    {"name": "姜义", "relation": "叔祖"}
+  ],
+  "stages": [
+    {"chapterStart": 83, "chapterEnd": 91, "title": "姜家少爷", "cultivationAt": "", "situation": "随姜逸飞迎回姜老伯祖孙，觊觎叶凡重宝遣骑士千里追杀。"},
+    {"chapterStart": 351, "chapterEnd": 364, "title": "截杀被镇", "cultivationAt": "", "situation": "冰原被叶凡截杀，紫金葫芦易主，本人被镇封于葫芦之中。"},
+    {"chapterStart": 501, "chapterEnd": 511, "title": "恶行反噬", "cultivationAt": "", "situation": "强占万物母气鼎，遭姜义姜怀仁祖孙毒打，瑶池途中再被擒受辱。"},
+    {"chapterStart": 512, "chapterEnd": 1559, "title": "茅坑之辱", "cultivationAt": "", "situation": "被叶凡黑皇寻机镇压埋入粪坑二百年，出土后发誓寻仇。"}
+  ],
+  "genderNote": "男：姜家少爷，称少年他"
+}

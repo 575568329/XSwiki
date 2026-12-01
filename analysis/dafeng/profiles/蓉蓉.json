@@ -1,0 +1,38 @@
+{
+  "name": "蓉蓉",
+  "persona": {
+    "appearance": "妖娆妩媚的万花楼女武者，烈焰红唇，烟视媚行",
+    "personality": ["烟视媚行", "八面玲珑", "敢爱敢争", "重师门义"],
+    "motivation": "在江湖扬名立身，倾心许银锣愿追随身侧",
+    "arc": "京城结缘蒙冤获释，历剑州武林盟之变，痴恋不改"
+  },
+  "evidence": [
+    "【第244章】奴家还有一个称号，叫销魂手。",
+    "【第246章】销魂手蓉蓉，出身豫州青海郡的万花楼，那是一个女子帮派，以烟视媚行，祸害男人闻名。",
+    "【第368章】蓉蓉，先点点头，而后有些不服气的说：“师父，我已经六品了。”",
+    "【第545章】我就是喜欢他嘛，喜欢就要去争取，能天天见到他，做妾我也愿意的。"
+  ],
+  "timeline": [
+    {"chapter": 244, "event": "京城酒楼结识许七安自报销魂手"},
+    {"chapter": 246, "event": "被误当偷地书碎片的女贼拘入衙门"},
+    {"chapter": 248, "event": "误会澄清获释，随师父离京"},
+    {"chapter": 368, "event": "随师赴犬戎山参与九色莲花之谋"},
+    {"chapter": 377, "event": "随楼主驰援被围杀的许七安"},
+    {"chapter": 527, "event": "武林盟惊变，南峰观战忧心许银锣"},
+    {"chapter": 543, "event": "与师父携药材探望许七安"},
+    {"chapter": 545, "event": "向师父倾诉愿为妾追随许银锣"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "倾慕"},
+    {"name": "萧月奴", "relation": "楼主"},
+    {"name": "柳公子", "relation": "江湖旧识"},
+    {"name": "李灵素", "relation": "旧识"},
+    {"name": "曹青阳", "relation": "武林盟主"}
+  ],
+  "stages": [
+    {"chapterStart": 244, "chapterEnd": 248, "title": "京城蒙冤", "cultivationAt": "", "situation": "被认作千面女贼同貌之人，扣押后澄清获释"},
+    {"chapterStart": 368, "chapterEnd": 377, "title": "剑州谋莲", "cultivationAt": "六品铜皮铁骨", "situation": "随武林盟围剿地宗叛道，阵前驰援许七安"},
+    {"chapterStart": 527, "chapterEnd": 545, "title": "武林盟之变", "cultivationAt": "六品铜皮铁骨", "situation": "犬戎山观超凡大战，战后探望倾慕之人"}
+  ],
+  "genderNote": "女：万花楼女弟子，销魂手"
+}

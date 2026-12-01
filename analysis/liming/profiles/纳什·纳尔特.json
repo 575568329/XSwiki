@@ -1,0 +1,33 @@
+{
+  "name": "纳什·纳尔特",
+  "persona": {
+    "appearance": "秘法亲王，栖身昏暗宫廷的紫罗兰末代统治者，持灯独守高塔",
+    "personality": ["博学守礼", "虔诚存疑", "孤独温厚"],
+    "motivation": "恪守夜女士旨意看守千塔之城，为子民留下最后居所。",
+    "arc": "由祝祷犹疑的亲王到王国离散后留守现世的最后一位紫罗兰人。"
+  },
+  "evidence": [
+    "【第1215章】主祂……似乎并不清楚现世的变化啊……",
+    "【第1505章】紫罗兰王国的最后一位统治者——纳什·纳尔特亲王脸上露出一丝笑容",
+    "【第1541章】那个纳什亲王在这方面是忠实地执行着夜女士的命令"
+  ],
+  "timeline": [
+    {"chapter": 1099, "event": "祝祷之夜率守卫戒备镜面异动"},
+    {"chapter": 1215, "event": "密谈贝娜黛朵，暗疑主之旨意"},
+    {"chapter": 1505, "event": "独守空城，与贝娜黛朵相伴相谐"},
+    {"chapter": 1540, "event": "以君主身份会见到访探险队"},
+    {"chapter": 1541, "event": "引导览城，禁足暗影危险之区"}
+  ],
+  "relationships": [
+    {"name": "贝娜黛朵", "relation": "纸片人伴侣"},
+    {"name": "夜女士", "relation": "事奉之主"},
+    {"name": "莫迪尔", "relation": "到访贵客"},
+    {"name": "玛姬", "relation": "到访贵客"}
+  ],
+  "stages": [
+    {"chapterStart": 1098, "chapterEnd": 1216, "title": "祝祷犹疑", "cultivationAt": "大法师", "situation": "主持祝祷与授课使命，暗疑主的旨意脱节"},
+    {"chapterStart": 1504, "chapterEnd": 1506, "title": "独守空城", "cultivationAt": "大法师", "situation": "王国脱离现实后留守昏暗宫廷，与魔灵相伴"},
+    {"chapterStart": 1540, "chapterEnd": 1541, "title": "引渡之门", "cultivationAt": "大法师", "situation": "会见诸族访客，执行夜女士开启神国之门安排"}
+  ],
+  "genderNote": "男：文中以他与亲王相称"
+}

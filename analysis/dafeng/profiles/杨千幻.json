@@ -1,0 +1,42 @@
+{
+  "name": "杨千幻",
+  "persona": {
+    "appearance": "兜帽帷帽覆面的白衣术士，永远背对众生，只留一个神秘后脑勺。",
+    "personality": ["人前显圣", "率性温和", "争强好胜", "自恋入骨", "重诺"],
+    "motivation": "风头压过许七安，名垂青史，做那背对众生的高人。",
+    "arc": "监正三弟子，因捐财闹剧遭放逐，聚民占山终入天地会，护法渡劫竞选监正又败，装逼不休。"
+  },
+  "evidence": [
+    "【第141章】杨千幻，你眼睛长背上的？",
+    "【第203章】他其实是个率性且温和的人，没有那些高品强者的傲气和架子，就是喜欢装逼了点。",
+    "【第652章】监正老贼，被封印了还要误我！！",
+    "【第744章】要学会背对众生！"
+  ],
+  "timeline": [
+    {"chapter": 141, "event": "背身论断魔手惊四金锣"},
+    {"chapter": 203, "event": "云州护许七安赠脱胎丸"},
+    {"chapter": 310, "event": "地底镇压错过天人之争"},
+    {"chapter": 515, "event": "收买师妹谋祭天捐财"},
+    {"chapter": 617, "event": "放逐路上聚拢流民"},
+    {"chapter": 652, "event": "闭关冲三品惊闻帝立"},
+    {"chapter": 726, "event": "护法渡劫衣柜躲猫"},
+    {"chapter": 744, "event": "竞选监正四十票败北"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "毕生宿敌"},
+    {"name": "监正", "relation": "师尊"},
+    {"name": "宋卿", "relation": "举报师弟"},
+    {"name": "褚采薇", "relation": "同逐师妹"},
+    {"name": "孙玄机", "relation": "师兄"},
+    {"name": "李灵素", "relation": "盟友"},
+    {"name": "钟璃", "relation": "师妹"},
+    {"name": "姜律中", "relation": "共事"}
+  ],
+  "stages": [
+    {"chapterStart": 141, "chapterEnd": 309, "title": "背身显圣", "cultivationAt": "术士 四品", "situation": "行走江湖人前显圣，背对众生自成高人做派。"},
+    {"chapterStart": 310, "chapterEnd": 514, "title": "镇压折腾", "cultivationAt": "术士 四品", "situation": "遭监正镇压地底，开善行铺子反被百姓白嫖。"},
+    {"chapterStart": 515, "chapterEnd": 725, "title": "放逐聚义", "cultivationAt": "术士 四品", "situation": "携采薇流亡，聚流民占山，暗中筹划兵势。"},
+    {"chapterStart": 726, "chapterEnd": 815, "title": "天地会护法", "cultivationAt": "术士 四品", "situation": "冲击三品未果，护法渡劫，竞选监正再败。"}
+  ],
+  "genderNote": "男：以杨某自称"
+}

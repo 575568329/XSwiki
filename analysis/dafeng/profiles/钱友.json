@@ -1,0 +1,32 @@
+{
+ "name": "钱友",
+ "persona": {
+  "appearance": "青衫汉子，后土帮舵主，江湖底层的摸金校尉。",
+  "personality": ["谨慎怕死", "机变油滑", "知恩念旧", "贪记秘术"],
+  "motivation": "为帮派寻活路下墓求援，顺带偷学秘术占便宜。",
+  "arc": "请许七安下墓救帮众，墓中脱队遇险，脱困后率帮众立碑拜谢恩公。"
+ },
+ "evidence": [
+  "【第275章】在下叫钱友，是后土帮的舵主。",
+  "【第277章】钱友脊背发凉，汗毛一根根竖起，紧闭嘴巴，再也不敢说话。",
+  "【第283章】脚底抹油的钱友，看见许七安安然无恙的出来。"
+ ],
+ "timeline": [
+  {"chapter": 275, "event": "路边摆摊，请许七安下墓救人"},
+  {"chapter": 277, "event": "脱队记壁画，迷路惊遇尸"},
+  {"chapter": 278, "event": "归队报信，引救兵入墓"},
+  {"chapter": 283, "event": "见恩公生还狂奔回拜"}
+ ],
+ "relationships": [
+  {"name": "许七安", "relation": "救命恩人"},
+  {"name": "病夫帮主", "relation": "帮主"},
+  {"name": "公羊宿", "relation": "副帮主"},
+  {"name": "丽娜", "relation": "募来帮手"}
+ ],
+ "stages": [
+  {"chapterStart": 275, "chapterEnd": 276, "title": "摆摊求援", "cultivationAt": "凡人 未入品", "situation": "走投无路请动许七安，领路下墓。"},
+  {"chapterStart": 277, "chapterEnd": 280, "title": "墓中历险", "cultivationAt": "凡人 未入品", "situation": "贪记壁画走失，惊魂后归队报信。"},
+  {"chapterStart": 283, "chapterEnd": 283, "title": "脱险谢恩", "cultivationAt": "凡人 未入品", "situation": "哭求恩公名讳，随帮众立碑致谢。"}
+ ],
+ "genderNote": "男：后土帮舵主"
+}

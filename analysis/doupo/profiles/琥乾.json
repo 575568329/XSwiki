@@ -1,0 +1,88 @@
+{
+  "name": "琥乾",
+  "persona": {
+    "appearance": "发须皆白的迦南学院外院副院长，笑眯眯中透着老辣",
+    "personality": [
+      "惜才豁达",
+      "老辣精明",
+      "风趣护短",
+      "自得幽默"
+    ],
+    "motivation": "执掌外院育才，调教新秀勿结私仇",
+    "arc": "外院副院长，主持选拔识萧炎之才，护塔战韩枫，多年后迎其名震归来"
+  },
+  "evidence": [
+    "【第318章】是副院长琥乾。外院中除了院长外。便是他权利最大",
+    "【第319章】即使是一些斗宗强者在琥嘉爷爷琥乾面前",
+    "【第565章】但好歹也是位于斗皇巅峰的强者",
+    "【第848章】当年你第一次进入这和平小镇时，不过是一名大斗师而已"
+  ],
+  "timeline": [
+    {
+      "chapter": 318,
+      "event": "叫停萧炎吴昊擂台之斗"
+    },
+    {
+      "chapter": 328,
+      "event": "训诫琥嘉白山勿结私仇"
+    },
+    {
+      "chapter": 329,
+      "event": "引选拔前五名入藏书阁"
+    },
+    {
+      "chapter": 565,
+      "event": "率外院强者续力封印火蟒"
+    },
+    {
+      "chapter": 570,
+      "event": "对轰韩枫守天焚炼气塔"
+    },
+    {
+      "chapter": 848,
+      "event": "和平镇迎萧炎归来盛赞"
+    }
+  ],
+  "relationships": [
+    {
+      "name": "琥嘉",
+      "relation": "祖孙"
+    },
+    {
+      "name": "萧炎",
+      "relation": "惜才前辈"
+    },
+    {
+      "name": "苏千",
+      "relation": "内院同僚"
+    },
+    {
+      "name": "韩枫",
+      "relation": "对手"
+    }
+  ],
+  "stages": [
+    {
+      "chapterStart": 318,
+      "chapterEnd": 329,
+      "title": "外院主考",
+      "cultivationAt": "斗皇",
+      "situation": "主持选拔赛，调教新秀，引萧炎等五人入藏书阁"
+    },
+    {
+      "chapterStart": 565,
+      "chapterEnd": 570,
+      "title": "护塔之战",
+      "cultivationAt": "斗皇巅峰",
+      "situation": "陨落心炎暴动，率外院强者协防，独战韩枫"
+    },
+    {
+      "chapterStart": 848,
+      "chapterEnd": 848,
+      "title": "迎故人归",
+      "cultivationAt": "斗皇巅峰",
+      "situation": "和平镇迎接两年后已是斗皇的萧炎"
+    }
+  ],
+  "genderNote": "男：白须老者，琥嘉之祖"
+}

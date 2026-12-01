@@ -1,0 +1,43 @@
+{
+  "name": "瑶池圣女",
+  "persona": {
+    "appearance": "月白长裙窈窕挺秀，不施脂粉国色天香，清丽出尘如真仙临尘。",
+    "personality": ["温婉郑重", "聪慧机敏", "沉稳有度", "重责护道"],
+    "motivation": "执掌瑶池传承，护九窍神胎，于大世争锋中为圣地存续谋划。",
+    "arc": "北域巡源时与叶凡相识，太古议和主持大局，继任瑶池之主，揭无始身世，终凋零于岁月。"
+  },
+  "evidence": [
+    "【第199章】瑶池圣女被霞雾缭绕，看不清真容，但越是这样越发让人希冀",
+    "【第212章】这是叶凡第一次与瑶池圣女近距离相对，口鼻间传来阵阵幽香",
+    "【第805章】十几年后再遇瑶池圣女，尽管不是第一次相见，叶凡依然觉得惊艳",
+    "【第1032章】瑶池圣女绝代芳华，肌肤流动霞光，神色郑重的看着他。",
+    "【第1521章】而今她已成为这个传承的主人，风采依旧，艳冠东荒",
+    "【第1794章】丰姿绝世如瑶池圣女、传奇如先天道胎紫霞等，一个又一个都凋零了"
+  ],
+  "timeline": [
+    {"chapter": 199, "event": "巡游北域，将赴太初古矿"},
+    {"chapter": 212, "event": "平岩城验石，叶凡易容初见"},
+    {"chapter": 223, "event": "深入太初禁区，与叶凡同行"},
+    {"chapter": 624, "event": "化仙池畔与故人重聚"},
+    {"chapter": 807, "event": "太古议和，主持瑶池大会"},
+    {"chapter": 1032, "event": "向叶凡借圣血养九窍仙石"},
+    {"chapter": 1521, "event": "已为瑶池之主，揭无始身世"},
+    {"chapter": 1794, "event": "岁月终老，凋离世间的绝世丽人"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "同代知己"},
+    {"name": "安妙依", "relation": "并称双姝"},
+    {"name": "摇光圣子", "relation": "同辈故人"},
+    {"name": "姚曦", "relation": "同辈故人"},
+    {"name": "姜逸飞", "relation": "同辈故人"},
+    {"name": "姬紫月", "relation": "故人"}
+  ],
+  "stages": [
+    {"chapterStart": 186, "chapterEnd": 232, "title": "北域巡源", "cultivationAt": "", "situation": "天赋超绝的此代圣女巡游北域赴太初古矿，叶凡易容随行结识。"},
+    {"chapterStart": 624, "chapterEnd": 660, "title": "故人重聚", "cultivationAt": "", "situation": "化仙池畔与叶凡等故人重聚，同观大世风云变幻。"},
+    {"chapterStart": 805, "chapterEnd": 862, "title": "主持议和", "cultivationAt": "", "situation": "太古出世，于瑶池净土主持万族大会，维系人妖共存之局。"},
+    {"chapterStart": 1031, "chapterEnd": 1212, "title": "守护神胎", "cultivationAt": "", "situation": "借叶凡圣血滋养九窍仙石，静待神胎出世，为瑶池布局。"},
+    {"chapterStart": 1502, "chapterEnd": 1794, "title": "瑶池之主", "cultivationAt": "", "situation": "继任传承之主，揭秘无始大帝乃西皇之子，与叶凡守同代之谊至凋零。"}
+  ],
+  "genderNote": "女：原文以她相称"
+}

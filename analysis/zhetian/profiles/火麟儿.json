@@ -1,0 +1,41 @@
+{
+  "name": "火麟儿",
+  "persona": {
+    "appearance": "水蓝色长发的绝美皇女，明眸皓齿，玉簪垂紫色小麒麟。",
+    "personality": ["妩媚慧黠", "重情恋亲", "骄傲务实", "外柔内强"],
+    "motivation": "讨回父亲遗留的麒麟神药，护持兄长，承续麒麟皇血脉荣光。",
+    "arc": "复生皇女与叶凡亦敌亦友，痛送化道而逝的父亲，帝路上成长为准帝。"
+  },
+  "evidence": [
+    "【第833章】这就是太古皇的亲生女儿，与火麒子一样被封",
+    "【第833章】人族圣体好强，让我的手有些疼，真是出乎预料",
+    "【第835章】我父晚年时才有了我与最小的哥哥",
+    "【第1573章】我希望有来世，永远做你的女儿"
+  ],
+  "timeline": [
+    {"chapter": 833, "event": "神城现世，向叶凡讨麒麟神药种子"},
+    {"chapter": 835, "event": "品悟道茶，追忆父皇往事"},
+    {"chapter": 848, "event": "天坊争不老仙葩，结识姬紫月"},
+    {"chapter": 1052, "event": "受天皇子所邀，与兄围攻叶凡"},
+    {"chapter": 1517, "event": "天宫盛会，与叶凡品茶论道"},
+    {"chapter": 1554, "event": "赴叶凡姬紫月大婚道贺"},
+    {"chapter": 1566, "event": "与复生的麒麟古皇短暂重逢"},
+    {"chapter": 1573, "event": "痛送化道而逝的父亲"},
+    {"chapter": 1692, "event": "帝路请叶凡手下留情护兄长"}
+  ],
+  "relationships": [
+    {"name": "火麒子", "relation": "兄妹"},
+    {"name": "叶凡", "relation": "敌友"},
+    {"name": "姬紫月", "relation": "闺友"},
+    {"name": "天皇子", "relation": "受雇"},
+    {"name": "元古", "relation": "求婚"}
+  ],
+  "stages": [
+    {"chapterStart": 833, "chapterEnd": 897, "title": "皇女现世", "cultivationAt": "", "situation": "当世复生的太古皇亲女，神城索麒麟神药，与叶凡硬拼不落下风。"},
+    {"chapterStart": 1046, "chapterEnd": 1081, "title": "帝路争锋", "cultivationAt": "", "situation": "受天皇子重金所聘，与兄长联手围攻叶凡，被姬子放逐虚空。"},
+    {"chapterStart": 1517, "chapterEnd": 1566, "title": "故人相交", "cultivationAt": "", "situation": "天宫盛会论道、贺叶凡大婚，与叶凡一方化敌为友。"},
+    {"chapterStart": 1566, "chapterEnd": 1573, "title": "永别慈父", "cultivationAt": "", "situation": "麒麟古皇归来又赴成仙路血战，重创归来化道，火麟儿痛失父亲。"},
+    {"chapterStart": 1668, "chapterEnd": 1692, "title": "准皇争雄", "cultivationAt": "准帝", "situation": "帝路争雄战徒手拍碎准帝器，后随兄做客天庭。"}
+  ],
+  "genderNote": "女：太古皇亲女"
+}

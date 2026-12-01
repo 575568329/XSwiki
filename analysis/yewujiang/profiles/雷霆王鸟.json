@@ -1,0 +1,39 @@
+{
+  "name": "雷霆王鸟",
+  "persona": {
+    "appearance": "紫羽缭绕金电光的巨禽，后成三头六翅，可化人形，速度如雷。",
+    "personality": ["话痨怂勇", "忠心尽力", "好战要面", "痴恋皇鸟"],
+    "motivation": "驮主杀敌尽坐骑之忠，变强求偶不丢面，守好黑白山老家。",
+    "arc": "公主所赠坐骑随秦铭历血战成名，服宝笋三头六翅化人形，荣归族群又守山村。"
+  },
+  "evidence": [
+    "【第310章】“秦铭，我送你一只雷霆王鸟。”大虞四公主姚若仙站在一只缭绕着金色电光的异禽背上。",
+    "【第418章】经历神殇平原大战后，就踏足第四境的雷霆王鸟，一年多过去，道行更深了。",
+    "【第425章】“我只是想和她切磋，一不小心将她打骨折了！”雷霆王鸟辩解。",
+    "【第584章】雷霆王鸟昂首，道：“我已经不是当年的穷小子，我是……今年的穷小子。”"
+  ],
+  "timeline": [
+    {"chapter": 310, "event": "姚若仙所赠，初载秦铭冲阵"},
+    {"chapter": 313, "event": "神殇平原血战负伤驮主突围"},
+    {"chapter": 353, "event": "见旧主姚若仙行礼问安"},
+    {"chapter": 373, "event": "被留黑白山守家"},
+    {"chapter": 421, "event": "服红金笋改易根骨"},
+    {"chapter": 425, "event": "三头六翅，捶皇鸟后能化人形"},
+    {"chapter": 459, "event": "竭力飞渡两万里送主救急"},
+    {"chapter": 568, "event": "自告奋勇替秦铭散药"},
+    {"chapter": 584, "event": "返族群荣归故里"},
+    {"chapter": 713, "event": "黑白山修行，忧心山主病体"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "忠心坐骑"},
+    {"name": "姚若仙", "relation": "旧日主人"},
+    {"name": "孟星海", "relation": "同护主人"}
+  ],
+  "stages": [
+    {"chapterStart": 310, "chapterEnd": 373, "title": "御主坐骑", "cultivationAt": "灵场境", "situation": "姚若仙所赠第三境坐骑，随秦铭血战神殇平原，被留黑白山。"},
+    {"chapterStart": 418, "chapterEnd": 432, "title": "三头六翅", "cultivationAt": "心灯境", "situation": "踏足第四境，服宝笋蜕变，捶皇鸟一战成名，能化人形。"},
+    {"chapterStart": 459, "chapterEnd": 599, "title": "护村战力", "cultivationAt": "心灯境", "situation": "远渡送主救急，替主散药施计，与语雀红松鼠共守双树村。"},
+    {"chapterStart": 709, "chapterEnd": 716, "title": "山中修行", "cultivationAt": "心灯境", "situation": "体格过大留黑白山修行，闻山主归来松了口气。"}
+  ],
+  "genderNote": "男：化人称他，自称穷小子"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "王首辅",
+  "persona": {
+    "appearance": "执掌内阁的首辅重臣，气度威严持重",
+    "personality": ["老成谋国", "深谙平衡", "持正", "器量深沉"],
+    "motivation": "维系朝堂平衡与王朝安稳",
+    "arc": "历楚州震荡与国库之危，带头捐产纾难，晚年与许家结翁"
+  },
+  "evidence": [
+    "【第351章】王首辅只觉得脑门挨了一道道惊雷，思维渐渐呈现出空白，什么念头都没了，甚至失去表情管理能力。",
+    "【第492章】王首辅道：“当由诸公带头捐款，臣愿捐出半数家财，赈济灾民。",
+    "【第547章】不过王首辅是未来岳父，许二郎的态度要随意很多。",
+    "【第394章】王首辅，乍一看是不顾平衡，实际上恰恰是平衡之道。"
+  ],
+  "timeline": [
+    {"chapter": 139, "event": "已执掌内阁，王党遍朝堂"},
+    {"chapter": 351, "event": "楚州噩耗传来，当朝震骇失措"},
+    {"chapter": 394, "event": "以平衡之道周旋帝与魏渊之间"},
+    {"chapter": 492, "event": "带头捐半数家财赈济灾民"},
+    {"chapter": 547, "event": "许新年登门，翁婿名分渐定"},
+    {"chapter": 642, "event": "病中仍是稳朝局的关键棋子"},
+    {"chapter": 692, "event": "抱病见客，党争格局犹系其身"}
+  ],
+  "relationships": [
+    {"name": "王思慕", "relation": "父女"},
+    {"name": "许新年", "relation": "未来翁婿"},
+    {"name": "元景帝", "relation": "君臣"},
+    {"name": "魏渊", "relation": "党争对手"},
+    {"name": "太子", "relation": "暗中倚仗"},
+    {"name": "孙尚书", "relation": "朝堂同僚"}
+  ],
+  "stages": [
+    {"chapterStart": 139, "chapterEnd": 297, "title": "首辅当国", "cultivationAt": "", "situation": "执掌内阁，王党遍布朝堂"},
+    {"chapterStart": 351, "chapterEnd": 359, "title": "楚州震荡", "cultivationAt": "", "situation": "屠城噩耗之下朝堂格局受冲击"},
+    {"chapterStart": 394, "chapterEnd": 416, "title": "平衡周旋", "cultivationAt": "", "situation": "于帝党魏党太子党间持平衡之道"},
+    {"chapterStart": 460, "chapterEnd": 501, "title": "捐产纾难", "cultivationAt": "", "situation": "带头捐出半数家财填补国库"},
+    {"chapterStart": 547, "chapterEnd": 692, "title": "病中定局", "cultivationAt": "", "situation": "抱病仍是王党旗帜，与许家结亲"}
+  ],
+  "genderNote": "男：当朝首辅老臣"
+}

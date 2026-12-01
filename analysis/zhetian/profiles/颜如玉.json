@@ -1,0 +1,39 @@
+{
+  "name": "颜如玉",
+  "persona": {
+    "appearance": "秋水为神玉为骨，完美无瑕，白裙飘逸若仙子",
+    "personality": ["空灵明慧", "端庄重情", "从容果决"],
+    "motivation": "守护妖帝遗物与族众，延续妖族气运",
+    "arc": "以婚约圣心结缘叶凡，历动乱后守青莲修行，助天庭"
+  },
+  "evidence": [
+    "【第118章】她的真实姓名竟为颜如玉，这是极致美丽的代称",
+    "【第122章】颜如玉，仿若立在云端的仙子，金莲铸成的天阙将她围拢",
+    "【第251章】颜如玉的身份非同一般，乃是妖族大帝的后人，且本身修为无比惊人",
+    "【第1675章】颜如玉就盘坐在对面的一片碧叶上，像是守护着这株混沌青莲"
+  ],
+  "timeline": [
+    {"chapter": 118, "event": "桃花谷定婚约，许嫁叶凡"},
+    {"chapter": 119, "event": "将妖帝圣心沉入叶凡命泉"},
+    {"chapter": 122, "event": "携圣心突围，大战姬皓月"},
+    {"chapter": 251, "event": "妖城调解，护叶凡周全"},
+    {"chapter": 284, "event": "荒塔被困，持帝兵破塔而出"},
+    {"chapter": 634, "event": "携帝兵助护庞博等撤离"},
+    {"chapter": 1675, "event": "古星守护混沌青莲深悟道"},
+    {"chapter": 1698, "event": "借帝器助叶凡天庭大战"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "婚约旧缘"},
+    {"name": "姬皓月", "relation": "曾大战"},
+    {"name": "涂飞", "relation": "故交"},
+    {"name": "庞博", "relation": "护佑对象"},
+    {"name": "孔雀王", "relation": "族中长辈"},
+    {"name": "秦瑶", "relation": "随侍"}
+  ],
+  "stages": [
+    {"chapterStart": 118, "chapterEnd": 123, "title": "圣心结缘", "cultivationAt": "", "situation": "以婚约为名将妖帝圣心植于叶凡命泉"},
+    {"chapterStart": 249, "chapterEnd": 284, "title": "妖城对峙", "cultivationAt": "", "situation": "持妖帝圣兵周旋诸雄，破荒塔而出"},
+    {"chapterStart": 634, "chapterEnd": 634, "title": "护佑后辈", "cultivationAt": "", "situation": "携极道帝兵护庞博等妖族后辈撤离"},
+    {"chapterStart": 1675, "chapterEnd": 1793, "title": "守莲悟道", "cultivationAt": "", "situation": "守混沌青莲深悟，借帝器助天庭大战"}
+  ],
+  "genderNote": "女：绝色女子，称仙子"}

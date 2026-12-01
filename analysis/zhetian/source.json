@@ -1,0 +1,10 @@
+[
+ {
+  "source": "http://www.yunxs.la/",
+  "name": "遮天",
+  "bookUrl": "http://www.yunxs.la/zhetian/",
+  "chapters": 1819,
+  "menu": ".list_box ul li a",
+  "content": ".box_box"
+ }
+]

@@ -1,0 +1,36 @@
+{
+  "name": "柴杏儿",
+  "persona": {
+    "appearance": "素白脸庞，一身缟素的柴府未亡人",
+    "personality": ["隐忍", "工于心计", "倔强", "外柔内狠"],
+    "motivation": "向害死前夫的柴建元复仇",
+    "arc": "利用离魂症借刀杀翁，败露后供出天机宫暗子身份，随李灵素离开湘州"
+  },
+  "evidence": [
+    "【第440章】柴杏儿素白的脸庞，露出冷笑：“此事我亲眼所见，柴府上下亲眼所见，岂会有假。",
+    "【第458章】柴杏儿的前夫因柴建元而死，你心生怨恨，于是你借父子俩因为柴岚婚事闹矛盾这个契机",
+    "【第459章】柴杏儿没做隐瞒，在戒律的力量下，如实的说出情报。",
+    "【第543章】好不容易安抚好柴杏儿和东方婉清的情绪，如释重负"
+  ],
+  "timeline": [
+    {"chapter": 439, "event": "以目击者身份指证柴贤弑父"},
+    {"chapter": 440, "event": "坚称亲眼所见，促成对峙局面"},
+    {"chapter": 447, "event": "嫌疑渐起，被许七安暗中盯梢"},
+    {"chapter": 458, "event": "借离魂症杀翁的阴谋被揭穿"},
+    {"chapter": 459, "event": "戒律下供出天机宫五品密探身份"},
+    {"chapter": 543, "event": "与东方婉清争锋，被收入浮屠宝塔"}
+  ],
+  "relationships": [
+    {"name": "柴贤", "relation": "姑姑"},
+    {"name": "李灵素", "relation": "相恋相随"},
+    {"name": "东方婉清", "relation": "情敌"},
+    {"name": "许七安", "relation": "被审获释"},
+    {"name": "净心", "relation": "戒律审她"}
+  ],
+  "stages": [
+    {"chapterStart": 439, "chapterEnd": 447, "title": "缟素控诉", "cultivationAt": "", "situation": "以受害亲属身份主导对柴贤的指证"},
+    {"chapterStart": 448, "chapterEnd": 459, "title": "阴谋败露", "cultivationAt": "", "situation": "戒律审讯下供出复仇计划与暗子身份"},
+    {"chapterStart": 543, "chapterEnd": 754, "title": "随行天宗", "cultivationAt": "", "situation": "随李灵素同行，卷入其后诸般风波"}
+  ],
+  "genderNote": "女：缟素妇人，文中皆以她称"
+}

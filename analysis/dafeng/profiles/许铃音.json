@@ -1,0 +1,42 @@
+{
+  "name": "许铃音",
+  "persona": {
+    "appearance": "圆脸如包子的小豆丁，扎童髻，圆手圆脚圆肚子，眼睛明亮，永远一副没吃饱的样子。",
+    "personality": ["贪吃如命", "天真憨直", "蛮力过人", "胆大心善", "好骗好哄"],
+    "motivation": "吃遍天下好吃的，长成能保护家人的大力士。",
+    "arc": "许家幼女吃货憨娃；被丽娜看出力蛊天赋收为徒，南疆淬体归来膂力惊人，梦中还蒙蛊神传艺。"
+  },
+  "evidence": [
+    "【第34章】我在练武呀。",
+    "【第137章】姐姐你是消遣我吗？",
+    "【第293章】虫子能吃嘛。",
+    "【第746章】就是蛊神啊......."
+  ],
+  "timeline": [
+    {"chapter": 23, "event": "遭周立纵马践踏，大哥护下"},
+    {"chapter": 34, "event": "扎马步练武，为鸡腿弃尊严"},
+    {"chapter": 137, "event": "早饭消失之谜，吃货天赋初显"},
+    {"chapter": 212, "event": "私塾背书卡壳，护食斗胖童"},
+    {"chapter": 293, "event": "拜丽娜为师，修习力蛊"},
+    {"chapter": 513, "event": "入宫上书房伴读"},
+    {"chapter": 704, "event": "南疆搬石筑坝，师徒苦修"},
+    {"chapter": 746, "event": "梦遇蛊神传话，举家惊疑"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "堂哥"},
+    {"name": "许新年", "relation": "胞兄"},
+    {"name": "许玲月", "relation": "胞姐"},
+    {"name": "许平志", "relation": "父亲"},
+    {"name": "丽娜", "relation": "师父"},
+    {"name": "白姬", "relation": "玩伴"},
+    {"name": "蛊神", "relation": "梦中传艺"}
+  ],
+  "stages": [
+    {"chapterStart": 7, "chapterEnd": 210, "title": "许府幼女", "cultivationAt": "", "situation": "长乐里憨吃憨长的小幼女，闯祸与卖萌齐飞"},
+    {"chapterStart": 211, "chapterEnd": 295, "title": "私塾拜师", "cultivationAt": "", "situation": "私塾闯祸后拜丽娜为师，吞力蛊初修"},
+    {"chapterStart": 500, "chapterEnd": 550, "title": "宫中伴读", "cultivationAt": "九品炼精境", "situation": "入上书房读书，气力已至九品炼精境"},
+    {"chapterStart": 552, "chapterEnd": 700, "title": "南疆淬体", "cultivationAt": "", "situation": "随师归族筑坝负重，力蛊臻于第二阶段"},
+    {"chapterStart": 704, "chapterEnd": 815, "title": "力可搏虎", "cultivationAt": "膂力堪比八品", "situation": "膂力堪比八品武夫，梦中受蛊神传艺"}
+  ],
+  "genderNote": "女：许平志幼女"
+}

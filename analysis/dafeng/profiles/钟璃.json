@@ -1,0 +1,40 @@
+{
+  "name": "钟璃",
+  "persona": {
+    "appearance": "披散浓发遮面的麻袍女子，绣鞋沾尘，明眸在乱发间怯怯偷望。",
+    "personality": ["胆怯自卑", "温顺乖巧", "诚实", "坚韧"],
+    "motivation": "扛过三千六百劫厄运晋升，借许七安气运渡厄自保。",
+    "arc": "五品预言师厄运缠身，寄住许府借运避劫，随行历练见证京变，助许七安开窍众生之力。"
+  },
+  "evidence": [
+    "【第231章】钟璃是我五弟子，五品预言师，她会随你历练一段时间。",
+    "【第231章】预言师能窥探天机，遭天道反噬，厄运缠身，只有扛过三千六百劫，才能晋升。",
+    "【第650章】因为你还没有开窍，你需要乱命锤助你开窍。",
+    "【第719章】你是浮香？不对，你被谁控制了？"
+  ],
+  "timeline": [
+    {"chapter": 231, "event": "受师命随许七安借运"},
+    {"chapter": 242, "event": "寄住许府霉运祸全家"},
+    {"chapter": 274, "event": "随队救五号坑底自守"},
+    {"chapter": 402, "event": "楼底修养通报京变"},
+    {"chapter": 650, "event": "乱命锤助开窍众生之力"},
+    {"chapter": 719, "event": "婚宴识破夜姬浮香"},
+    {"chapter": 744, "event": "竞选监正主动弃权"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "借运恩人"},
+    {"name": "监正", "relation": "师尊"},
+    {"name": "褚采薇", "relation": "师妹"},
+    {"name": "杨千幻", "relation": "师兄"},
+    {"name": "宋卿", "relation": "师兄"},
+    {"name": "孙玄机", "relation": "师兄"},
+    {"name": "张慎", "relation": "殃及池鱼"}
+  ],
+  "stages": [
+    {"chapterStart": 231, "chapterEnd": 273, "title": "随行借运", "cultivationAt": "术士 五品", "situation": "奉师命追随许七安，借气运压制厄运。"},
+    {"chapterStart": 274, "chapterEnd": 401, "title": "历练渡厄", "cultivationAt": "术士 五品", "situation": "随天地会救五号下墓，楼底封印地修养。"},
+    {"chapterStart": 402, "chapterEnd": 718, "title": "京城岁月", "cultivationAt": "术士 五品", "situation": "见证弑帝政变，以乱命锤助许七安开窍。"},
+    {"chapterStart": 719, "chapterEnd": 815, "title": "婚宴让贤", "cultivationAt": "术士 五品", "situation": "婚宴识破浮香身份，竞选监正主动弃权。"}
+  ],
+  "genderNote": "女：钟师姐"
+}

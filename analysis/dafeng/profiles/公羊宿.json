@@ -1,0 +1,31 @@
+{
+ "name": "公羊宿",
+ "persona": {
+  "appearance": "头发花白、白袍肮脏的五旬老者，野生散修术士。",
+  "personality": ["老辣多疑", "守秘如命", "经验老到", "惜身怯死"],
+  "motivation": "以望气堪舆之术谋生，守住师门源流的隐秘。",
+  "arc": "下墓遇险得救，被许七安套出术士六脉源流，泄露初代监正旧秘。"
+ },
+ "evidence": [
+  "【第279章】这座墓的主人不简单，呵呵，看到一些不该看的东西就不好了。这是老头子多年来掘墓的心得",
+  "【第283章】不敢当“前辈”二字，老朽复姓公羊，单名宿。",
+  "【第283章】当年从司天监分裂出去的术士共有六支，分别是初代监正的六位弟子。"
+ ],
+ "timeline": [
+  {"chapter": 278, "event": "统摄帮众，盘问救兵来历"},
+  {"chapter": 279, "event": "掘墓老手辨五行阵疑往生"},
+  {"chapter": 280, "event": "惊见干尸拜主，庆幸未开望气"},
+  {"chapter": 283, "event": "被套出师承，吐露六脉源流"}
+ ],
+ "relationships": [
+  {"name": "病夫帮主", "relation": "帮主"},
+  {"name": "许七安", "relation": "问密之人"},
+  {"name": "钱友", "relation": "同帮舵主"}
+ ],
+ "stages": [
+  {"chapterStart": 275, "chapterEnd": 278, "title": "墓困待援", "cultivationAt": "七品风水师", "situation": "望气察觉邪物，坐镇帮众待救。"},
+  {"chapterStart": 279, "chapterEnd": 280, "title": "探墓辨阵", "cultivationAt": "七品风水师", "situation": "老经验辨阵指路，惊见干尸拜主。"},
+  {"chapterStart": 283, "chapterEnd": 283, "title": "吐露源流", "cultivationAt": "七品风水师", "situation": "被许七安套话，泄术士分裂旧秘。"}
+ ],
+ "genderNote": "男：野生术士副帮主"
+}

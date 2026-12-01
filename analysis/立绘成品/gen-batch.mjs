@@ -1,119 +1,112 @@
 #!/usr/bin/env node
-// 批量生成驱动：读 prompts/<id>.prompt.txt → gen-portrait.mjs i2i（垫 FE-013 风格参考图）→ 自动去水印
-// 用法：node gen-batch.mjs <id1> <id2> ...（out 名 = <id>-<slug>，见 SLUGS）
+// 批量生成驱动（layout v2，2026-12-01 数据结构重设计）：
+//   读 books/<书id>/<人物id>/prompt.txt → gen-portrait.mjs i2i（按书垫图）→ 自动去水印
+// 用法：node gen-batch.mjs [--scene <场景slug>] [--ref <画风编号>] <人物id | 书id/人物id> ...
+//   产物：analysis/立绘成品/books/<书id>/<人物id>/candidate.jpg；上一版自动归档到同目录 candidates/<时间戳>-<场景>.jpg
+//   --scene：写进该人物 meta.json 的场景名，对其后的所有人物生效，直到下一个 --scene；不给则沿用 meta.json 里原有的
+//   --ref  ：临时换垫图（测某本书的候选画风用；正式映射在 style-ref.json，一书一张）
+// 对照模式（环境变量）：CMP_REF=<参考图绝对路径> [CMP_TAG=FE-048] [CMP_PROMPT=<换壳后的提示词文件>]
+//   → 输出 <人物目录>/compare/<CMP_TAG>.jpg（对照图只落这里，不会顶替 candidate.jpg，更不会进插件数据）
+//   局部改绘也走这里：CMP_REF=<某张合格成图的副本> + CMP_PROMPT=<编辑指令文件>（POSES §九.9）。底稿先复制到 _tmp/work/<任务>/，
+//   不要直接指 compare/ 里的文件；参考图缓存统一落 _tmp/work/_refcache/。多图输入（图一人物穿图二服装）用 gen-portrait.mjs i2i --ref … --ref …
+// 人物 id 全库唯一（analysis/verify-ids.mjs 保证）；参数带书 id 前缀时会核对归属，给错了直接报错不出图。
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { parseTarget, charDir, styleRefOf, readText, readJSON } from './lib/layout.mjs';
 
-const HERE = path.dirname(fileURLToPath(import.meta.url));
-const ROOT = path.resolve(HERE, '../..');
+const ROOT = path.resolve(import.meta.dirname, '..', '..');
 const GEN = path.join(ROOT, 'skills', 'dbst', 'scripts', 'gen-portrait.mjs');
-const REF = path.join(ROOT, 'tools', 'handraw-style', 'images', 'individual', 'FE', 'FE-013.webp');
-// 按书垫图：东方书默认 FE-013；西幻书（黎明之剑/诡秘）用 FH-040 中世纪暗黑水墨
-const FH = path.join(ROOT, 'tools', 'handraw-style', 'images', 'individual', 'FH', 'FH-040.webp');
-const REF_BY_ID = { gaowensaixier: FH, hupo: FH, ruibeikasaixier: FH, hedisaixier: FH };
+const STYLE_DIR = path.join(ROOT, 'tools', 'handraw-style', 'images', 'individual');
+const BRIDGE = process.env.DOUBAO2API_BASE || 'http://127.0.0.1:9090';
 
-const SLUGS = {
-  liximing: '谒天门',
-  lizhouwei: '负伤驰援立天门',
-  litongya: '寒云峰断道',
-  lijiangqian: '金簪化枪',
-  lixuanxuan: '请符大典',
-  liyuanjiao: '独斗司徒末',
-  lixizhi: '礁海按剑',
-  lixijun: '筑基踏雪',
-  lujiangxian: '玄池认亲',
-  liquewan: '雷湖慑立',
-  lixuanfeng: '城头迎客',
-  chibuzi: '东海擒灵雀',
-  liuchangdie: '雷鼓破阵',
-  lisuining: '雪岸独立',
-  lixiangping: '青石试弓',
-  xiaochuting: '风雨蓑笠行',
-  tinglan: '紫玉台茶会',
-  liyuanping: '雪野望台阅兵',
-  kongheng: '月夜辞湖',
-  yangruiyi: '雷暗青铜台阶',
-  ningwan: '寒夜抱剑',
-  lichijing: '倚山城头',
-  chendonghe: '阵前老卒',
-  cuijueyin: '大漠悬殿',
-  liyuanxiu: '冬雪祭坛',
-  limutian: '守镜打盹',
-  xiaoguiluan: '雪后静室',
-  beihailongwang: '长流山主位',
-  anzheyu: '白绸殿宴',
-  xiaoyan: '三年之约',
-  yaochen: '炼药授课',
-  xiaoxuner: '雪夜重逢',
-  xiaoyixian: '山顶驭鹰',
-  cailin: '蛇人女王',
-  ziyan: '古龙化形',
-  yunyun: '山野重逢',
-  huntiandi: '吞丹',
-  xuqian: '犬戎山崖',
-  weiyuan: '午门青衣',
-  limiaozhen: '白马银枪',
-  yuanjingdi: '八卦台',
-  jianzheng: '雪夜盘坐',
-  shenshu: '镇魔涧',
-  wushen: '终末祭台',
-  gaowensaixier: '伪神颅骨大典',
-  hupo: '墓室初擒',
-  ruibeikasaixier: '开国典礼',
-  hedisaixier: '魔能列车',
-  kelaienmoleidi: '码头月夜',
-  ameng: '废树拭镜',
-  luosaiergusitafu: '黑皇帝神座',
-  dengenshimisi: '走廊致意',
-  foersiwoer: '甜点桌',
-  xiudiercha: '花园信使犬',
-  aimulinhuaite: '猩红酒杯',
-  aosaikusi: '白袍天使',
-  aerjieweierxun: '暴雨掌心雪',
-  jiadeliya: '星光长桥',
-  yadang: '尸骨教堂',
-  dailikeboge: '推门见光',
-  helabogen: '烛下圣像',
-  azikeaigesi: '夜墓白花',
-  badehaier: '悬崖晨曦',
-  lieaodeluo: '遗迹造像',
-  meigaoousi: '门口来访者',
-  andesenhude: '街口口琴',
-  zhenshizaowuzhu: '倒吊神像',
-  oumibeila: '祈祷室圣像',
-  yinsizangeweier: '遗迹之门',
-  paliesisuoluoyaside: '梦境肖像',
-  bansenmoleidi: '教堂婚礼',
-  meilishamoleidi: '阳光仪式',
-  amannixisi: '星空高背椅',
-  xuanyewang: '石棺静立',
+const usage = () => console.error('用法: node gen-batch.mjs [--scene <场景slug>] [--ref <画风编号>] <人物id | 书id/人物id> ...');
+const argv = process.argv.slice(2);
+let scene = null, refOverride = null;
+const targets = [];
+for (let i = 0; i < argv.length; i++) {
+  const a = argv[i];
+  if (a === '--scene') { const v = argv[++i]; if (!v || v.startsWith('--')) { console.error('✗ --scene 后面要跟场景名'); process.exit(1); } scene = v; }
+  else if (a === '--ref') { const v = argv[++i]; if (!v || !/^(FE|FH|FD)-\d{3}$/.test(v)) { console.error('✗ --ref 后面要跟画风编号，如 FE-014'); process.exit(1); } refOverride = v; }
+  else if (a === '-h' || a === '--help') { usage(); process.exit(0); }
+  else targets.push({ arg: a, scene });
+}
+if (!targets.length) { usage(); process.exit(1); }
+
+const resolveRef = code => {
+  const file = path.join(STYLE_DIR, code.slice(0, 2), `${code}.webp`);
+  if (!fs.existsSync(file)) { console.error(`✗ 风格库里没有 ${code}：${file}`); process.exit(1); }
+  return { code, file };
 };
 
-const ids = process.argv.slice(2);
-if (!ids.length) { console.error('用法: node gen-batch.mjs <id...>'); process.exit(1); }
-
-for (const id of ids) {
-  const promptFile = path.join(HERE, 'prompts', `${id}.prompt.txt`);
-  const prompt = fs.readFileSync(promptFile, 'utf8').trim();
-  const out = path.join(HERE, `${id}-${SLUGS[id] || id}`);
-  console.log(`\n===== [${id}] ${SLUGS[id]} =====`);
-  const t0 = Date.now();
-  try {
-    execFileSync('node', [GEN, 'i2i', '--ref', REF_BY_ID[id] || REF, '--prompt', prompt, '--out', out], { stdio: 'inherit', timeout: 200000 });
-  } catch (e) {
-    console.error(`[${id}] 第一次失败（${Math.round((Date.now()-t0)/1000)}s）：${e.status || ''}，重试一次`);
-    try {
-      execFileSync('node', [GEN, 'i2i', '--ref', REF_BY_ID[id] || REF, '--prompt', prompt, '--out', out], { stdio: 'inherit', timeout: 200000 });
-    } catch (e2) {
-      console.error(`[${id}] 重试仍失败，跳过：${e2.message.slice(0, 200)}`);
-      continue;
-    }
-  }
-  console.log(`[${id}] 完成，用时 ${Math.round((Date.now()-t0)/1000)}s -> ${out}_nowm.jpg`);
-  for (const raw of [out + '.raw.png', out + '.raw_nowm.jpg']) {
-    if (fs.existsSync(raw)) fs.rmSync(raw); // 成品目录只保留无水印 _nowm.jpg
-  }
+// 批量前当场探桥：桥没起来时别让每个 id 白白失败两次（2026-12-01 教训：端口无监听、日志无报错 = 进程被结束，不是限流）
+try {
+  const r = await fetch(BRIDGE + '/auth/status', { signal: AbortSignal.timeout(5000) });
+  const j = await r.json();
+  if (!j.logged_in || !j.is_ready_flag) { console.error('✗ 豆包桥未就绪（未登录）：浏览器打开 http://127.0.0.1:9090/admin 扫码登录'); process.exit(2); }
+  console.log(`豆包桥就绪（${BRIDGE}）｜Node ${process.version}`);
+} catch (e) {
+  console.error(`✗ 豆包桥无响应（${BRIDGE}）。启动：cd tools/doubao2api && .venv/Scripts/python.exe -m doubao2api`); process.exit(2);
 }
-console.log('\n全部完成');
+
+// 对照模式
+const CMP = process.env.CMP_REF ? {
+  ref: path.resolve(process.env.CMP_REF),
+  tag: process.env.CMP_TAG || path.basename(process.env.CMP_REF, '.webp'),
+  prompt: process.env.CMP_PROMPT ? path.resolve(process.env.CMP_PROMPT) : null,
+} : null;
+if (CMP && !fs.existsSync(CMP.ref)) { console.error(`✗ CMP_REF 不存在：${CMP.ref}`); process.exit(1); }
+
+const stamp = d => new Date(d).toISOString().replace(/[-:T]/g, '').slice(0, 14);
+let ok = 0;
+for (const t of targets) {
+  const parsed = parseTarget(t.arg);
+  if (parsed.error) { console.error(`✗ ${parsed.error}`); continue; }
+  const { cid, bid } = parsed;
+  const dir = charDir(bid, cid);
+  const metaFile = path.join(dir, 'meta.json');
+  const meta = readJSON(metaFile) || { book: bid, name: cid };
+  if (t.scene) meta.scene = t.scene;
+
+  const promptFile = (CMP && CMP.prompt) || path.join(dir, 'prompt.txt');
+  const prompt = readText(promptFile);
+  if (!prompt) { console.error(`✗ 缺提示词：${path.relative(ROOT, path.join(dir, 'prompt.txt'))}`); continue; }
+
+  // 输出位置：普通模式 → 人物目录 / candidate.jpg；对照模式 → 人物目录 / compare / <tag>.jpg
+  const outDir = CMP ? path.join(dir, 'compare') : dir;
+  fs.mkdirSync(outDir, { recursive: true });
+  const outBase = path.join(outDir, CMP ? CMP.tag : 'candidate');
+  const out = outBase + '_nowm.jpg';                // gen-portrait 的落盘名，生成后改成下面这个稳定文件名
+  const final = path.join(outDir, CMP ? `${CMP.tag}.jpg` : 'candidate.jpg');
+  if (fs.existsSync(out)) fs.rmSync(out);           // 上次中途失败留下的半成品
+  if (fs.existsSync(final)) {                       // 旧图归档（候选归档首先是用户挑图的工作台，定稿入库时才清）
+    const archDir = CMP ? path.join(outDir, '_old') : path.join(dir, 'candidates');
+    fs.mkdirSync(archDir, { recursive: true });
+    const name = `${stamp(fs.statSync(final).mtimeMs)}-${CMP ? CMP.tag : (meta.scene || 'candidate')}.jpg`;
+    fs.renameSync(final, path.join(archDir, name));
+    console.log(`[${cid}] 旧图已归档 → ${path.relative(ROOT, path.join(archDir, name))}`);
+  }
+
+  const ref = CMP ? { code: CMP.tag, file: CMP.ref } : refOverride ? resolveRef(refOverride) : styleRefOf(bid);
+  if (!ref.file || !fs.existsSync(ref.file)) { console.error(`✗ [${cid}] 垫图文件不存在：${ref.file || ref.code}`); continue; }
+  const label = `${cid}｜${meta.name || ''}｜${meta.scene || ''}｜垫图 ${ref.code}${CMP ? '｜对照' : ''}`;
+  console.log(`\n===== ${label} =====`);
+  const t0 = Date.now();
+  const run = () => execFileSync('node', [GEN, 'i2i', '--ref', ref.file, '--prompt', prompt, '--out', outBase], { stdio: 'inherit', timeout: 200000 });
+  try {
+    run();
+  } catch (e) {
+    console.error(`[${cid}] 第一次失败（${Math.round((Date.now() - t0) / 1000)}s）：${e.status || ''}，重试一次`);
+    try { run(); } catch (e2) { console.error(`[${cid}] 重试仍失败，跳过：${String(e2.message).slice(0, 200)}`); continue; }
+  }
+  for (const raw of [outBase + '.raw.png', outBase + '.raw_nowm.jpg']) if (fs.existsSync(raw)) fs.rmSync(raw);
+  fs.renameSync(out, final);
+  if (!CMP) {
+    meta.updated = new Date().toISOString().slice(0, 19);
+    fs.writeFileSync(metaFile, JSON.stringify(meta, null, 1) + '\n');
+  }
+  ok++;
+  console.log(`[${cid}] 完成，用时 ${Math.round((Date.now() - t0) / 1000)}s → ${path.relative(ROOT, final)}（${(fs.statSync(final).size / 1024).toFixed(0)}KB）`);
+}
+console.log(`\n完成 ${ok}/${targets.length}`);
+process.exitCode = ok === targets.length ? 0 : 1;

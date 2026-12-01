@@ -26,5 +26,34 @@
     {"name": "李察", "relation": "盟友"},
     {"name": "马修", "relation": "盟友"}
   ],
-  "stages": []
+  "stages": [
+    {
+      "chapterStart": 51,
+      "chapterEnd": 192,
+      "title": "台阶金瞳",
+      "cultivationAt": "",
+      "situation": "花月街台阶金瞳初遇，数度远远现身相随。"
+    },
+    {
+      "chapterStart": 193,
+      "chapterEnd": 282,
+      "title": "开口显异",
+      "cultivationAt": "",
+      "situation": "窗台开口点评其火，银戒留吻引动变化。"
+    },
+    {
+      "chapterStart": 283,
+      "chapterEnd": 440,
+      "title": "墓碑警世",
+      "cultivationAt": "",
+      "situation": "立墓碑警示遗忘之危，行踪愈显超然。"
+    },
+    {
+      "chapterStart": 441,
+      "chapterEnd": 543,
+      "title": "集会作别",
+      "cultivationAt": "",
+      "situation": "雨夜到访集会代叼，重回花月街后按爪作别。"
+    }
+  ]
 }

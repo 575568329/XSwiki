@@ -1,0 +1,30 @@
+{
+  "name": "齐耀光",
+  "persona": {
+    "appearance": "青衣古圣，气度洒脱，须发不改爱打趣",
+    "personality": ["豪爽诙谐", "护短", "重族谊"],
+    "motivation": "护仙羽齐族利益，防天堂坐大侵凌",
+    "arc": "拦天堂古圣救叶凡，携其归仙羽星，听其劝退避北斗之争"
+  },
+  "evidence": [
+    "【第1158章】“齐耀光，你可真是好本事，跟一个斩道者大战这么久都不分胜负。”天堂的老鬼揶揄",
+    "【第1158章】齐耀光说道，青衣猎猎，圣人波动惊人，星域在其神识力下都在摇动。",
+    "【第1165章】“小子你可真不地道，这不是坑人吗？”齐耀光道。"
+  ],
+  "timeline": [
+    {"chapter": 1158, "event": "星空缠斗叶凡，久战不下"},
+    {"chapter": 1161, "event": "拦天堂古圣，护叶凡脱险"},
+    {"chapter": 1162, "event": "携叶凡返回仙羽星"},
+    {"chapter": 1163, "event": "角斗场叮嘱叶凡莫惹事"},
+    {"chapter": 1165, "event": "听叶凡劝放弃劫掠，递南妖消息"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "忘年护持"},
+    {"name": "南妖", "relation": "营救之援"}
+  ],
+  "stages": [
+    {"chapterStart": 1158, "chapterEnd": 1162, "title": "拦圣护客", "cultivationAt": "圣人", "situation": "大战天堂古圣，携叶凡归仙羽星"},
+    {"chapterStart": 1163, "chapterEnd": 1165, "title": "谋后观变", "cultivationAt": "圣人", "situation": "听叶凡言劝族避战，递妖神情报"}
+  ],
+  "genderNote": "男：古圣老者，称他"
+}

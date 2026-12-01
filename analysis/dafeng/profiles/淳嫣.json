@@ -1,0 +1,39 @@
+{
+  "name": "淳嫣",
+  "persona": {
+    "appearance": "杏眼明媚的瓜子脸美人，耳垂悬着两条赤色小蛇，端庄知性",
+    "personality": ["冷静理智", "端庄知性", "深谋远虑", "恩怨分明"],
+    "motivation": "以共情御兽之道守护心蛊部，为族人谋前程",
+    "arc": "围杀失败后转结盟借兵援奉，弥留之际共情助斩琉璃菩萨"
+  },
+  "evidence": [
+    "【第573章】杏眼圆而媚的心蛊部首领，摸了摸耳垂的小蛇",
+    "【第590章】穿着蓝色长裙，耳垂坠着两条赤色小蛇，眉眼艳丽的淳嫣站在阁楼外，面带浅笑。",
+    "【第595章】是心蛊部的飞兽军统领，奉淳嫣首领之命，前来支援青州",
+    "【第805章】处在弥留之际的淳嫣，汇聚最后一抹心神，对琉璃菩萨施展了共情。"
+  ],
+  "timeline": [
+    {"chapter": 574, "event": "随众首领南下围猎许七安"},
+    {"chapter": 579, "event": "心蛊控制失手，遭情蛊反制"},
+    {"chapter": 580, "event": "接受调停，与银锣互不相犯"},
+    {"chapter": 590, "event": "以布帛盐铁换飞兽军援奉"},
+    {"chapter": 595, "event": "飞兽军抵青州驰援守城"},
+    {"chapter": 631, "event": "闻监正殒落，忧心盟约"},
+    {"chapter": 799, "event": "蛊神出世化蛊，被银锣所救"},
+    {"chapter": 805, "event": "弥留共情配合斩琉璃菩萨"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "对手盟友"},
+    {"name": "天蛊婆婆", "relation": "蛊族尊长"},
+    {"name": "龙图", "relation": "同侪首领"},
+    {"name": "鸾钰", "relation": "同侪首领"},
+    {"name": "尤尸", "relation": "同侪首领"}
+  ],
+  "stages": [
+    {"chapterStart": 574, "chapterEnd": 582, "title": "围杀受挫", "cultivationAt": "超凡境", "situation": "心蛊控制失效，认清实力差距"},
+    {"chapterStart": 590, "chapterEnd": 595, "title": "结盟借兵", "cultivationAt": "超凡境", "situation": "以货物换五百飞兽军援青州"},
+    {"chapterStart": 703, "chapterEnd": 712, "title": "大劫将至", "cultivationAt": "超凡境", "situation": "极渊蛊兽频出，冷静谋划自保"},
+    {"chapterStart": 799, "chapterEnd": 805, "title": "化蛊血战", "cultivationAt": "超凡境", "situation": "化蛊获救，弥留共情建奇功"}
+  ],
+  "genderNote": "女：心蛊部女首领，通篇她称"
+}

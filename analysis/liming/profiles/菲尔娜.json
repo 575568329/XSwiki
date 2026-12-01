@@ -1,0 +1,38 @@
+{
+  "name": "菲尔娜",
+  "persona": {
+    "appearance": "与蕾尔娜容貌一模一样的白银精灵，惯以双生少女形象示人，可化作小巧的夜莺。",
+    "personality": ["阴阳怪气", "智计深冷", "姐妹唱和", "傲视凡人"],
+    "motivation": "推进千年前接手的忤逆计划，借深蓝网道驯化整颗星球。",
+    "arc": "千岁学者双子（实为一体），借邪教行忤逆伟业，败后灵魂沉睡待造新躯。"
+  },
+  "evidence": [
+    "【第284章】蕾尔娜，菲尔娜，大教长命令你们启动在提丰的备选方案。",
+    "【第987章】菲尔娜和蕾尔娜的身影出现在博尔肯面前，她们手上还缠绕着未散去的魔力余晖",
+    "【第1252章】不愧是活过漫长岁月又见证了忤逆计划的精灵",
+    "【第684章】原来只是一个人么……倒是有些意思"
+  ],
+  "timeline": [
+    {"chapter": 284, "event": "受命启动教团在提丰的备选方案"},
+    {"chapter": 684, "event": "夜访罗塞塔兜售忤逆计划被拒"},
+    {"chapter": 987, "event": "炸断网道管道救博尔肯一命"},
+    {"chapter": 1252, "event": "炸开临时网道门，哄骗大教长"},
+    {"chapter": 1304, "event": "关闭深蓝裂隙，切断佩提亚降临"},
+    {"chapter": 1391, "event": "织网缠脑，引博尔肯沉入美梦"},
+    {"chapter": 1395, "event": "驱构造体汲取深蓝能量破屏障"},
+    {"chapter": 1443, "event": "灵魂沉睡阿莫恩园中待造新躯"}
+  ],
+  "relationships": [
+    {"name": "蕾尔娜", "relation": "一体双身"},
+    {"name": "博尔肯", "relation": "利用对象"},
+    {"name": "贝尔提拉", "relation": "昔日同胞"},
+    {"name": "罗塞塔", "relation": "游说失败"}
+  ],
+  "stages": [
+    {"chapterStart": 284, "chapterEnd": 1185, "title": "代行圣裁", "cultivationAt": "", "situation": "以大教长意志代言者身份执行备选方案"},
+    {"chapterStart": 1186, "chapterEnd": 1303, "title": "蛊惑教团", "cultivationAt": "", "situation": "哄诱博尔肯献祭教团，图谋深蓝之井"},
+    {"chapterStart": 1304, "chapterEnd": 1395, "title": "夺舍成事", "cultivationAt": "", "situation": "蛛网缠脑，驱动血肉构造体冲击屏障"},
+    {"chapterStart": 1395, "chapterEnd": 1443, "title": "败亡沉眠", "cultivationAt": "", "situation": "图谋败露，灵魂被收容于幽影花园"}
+  ],
+  "genderNote": "女：以精灵姐妹形象示人"
+}

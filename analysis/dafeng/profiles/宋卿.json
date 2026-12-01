@@ -1,0 +1,42 @@
+{
+  "name": "宋卿",
+  "persona": {
+    "appearance": "头发凌乱黑眼圈深重的白衣术士，常年泡在炼丹室，痴气十足。",
+    "personality": ["炼金痴狂", "不通人情", "执拗较真", "治学严谨"],
+    "motivation": "在生命炼金领域击败监正，证明生物炼金并非邪路。",
+    "arc": "司天监炼金第一人，借许七安之学炼成假银，痴研生命炼金拒绝晋升，助怀庆招魂复生魏渊。"
+  },
+  "evidence": [
+    "【第24章】宋卿是六品炼金术师中的魁首，监正的第四位弟子",
+    "【第24章】作为一名炼金术的狂热者，他接受一切炼金领域的挑战。",
+    "【第402章】宋卿露出疑惑表情，反问道：“为什么要晋升？”",
+    "【第728章】老东西非说我向往的生物炼金术是邪路，我偏不服气，就是要在炼金术领域里击败他。"
+  ],
+  "timeline": [
+    {"chapter": 24, "event": "接手税银案假银攻坚"},
+    {"chapter": 30, "event": "借气运一举炼成假银"},
+    {"chapter": 312, "event": "展示生命炼金防盗密室"},
+    {"chapter": 402, "event": "拒晋升令师尊无语"},
+    {"chapter": 679, "event": "协怀庆招魂魏渊"},
+    {"chapter": 728, "event": "藏书阁钻研高手精华"},
+    {"chapter": 744, "event": "竞选监正五十五票居次"},
+    {"chapter": 804, "event": "解女帝灵龙凝运之问"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "炼金知己"},
+    {"name": "监正", "relation": "师尊"},
+    {"name": "杨千幻", "relation": "死对头"},
+    {"name": "褚采薇", "relation": "师妹"},
+    {"name": "孙玄机", "relation": "师兄"},
+    {"name": "钟璃", "relation": "师妹"},
+    {"name": "怀庆", "relation": "君臣问答"},
+    {"name": "魏渊", "relation": "招魂复生"}
+  ],
+  "stages": [
+    {"chapterStart": 24, "chapterEnd": 90, "title": "假银攻坚", "cultivationAt": "术士 六品", "situation": "连爆肝十二时辰，借许七安气运炼成假银。"},
+    {"chapterStart": 91, "chapterEnd": 311, "title": "蓝皮书时代", "cultivationAt": "术士 六品", "situation": "奉请许七安开讲，得等价交换总纲。"},
+    {"chapterStart": 312, "chapterEnd": 678, "title": "生命炼金", "cultivationAt": "术士 六品", "situation": "痴迷嫁接生物造人，与杨千幻不睦。"},
+    {"chapterStart": 679, "chapterEnd": 815, "title": "招魂帝问", "cultivationAt": "术士 六品", "situation": "助招魏渊之魂，为女帝解灵龙气运之问。"}
+  ],
+  "genderNote": "男：宋师兄"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "梵天",
+  "persona": {
+    "appearance": "赤发如火，气质妖邪的青年，嘴角常挂邪笑",
+    "personality": ["妖邪狠辣", "心黑手辣", "善于算计"],
+    "motivation": "为梵族育最强战体，图谋永恒主星之尊",
+    "arc": "强求联姻围仙羽一脉，随梵宙夺命石，献计入赘拉拢叶凡终未成"
+  },
+  "evidence": [
+    "【第1127章】梵天气质妖邪，道：“我知道你们仙羽家族庞大，底蕴深厚，有古圣坐镇",
+    "【第1131章】“墨风你敢打我堂妹的主意，这次要你好看，纳命来！”梵天出手，这绝对是一个心黑手辣的主",
+    "【第1136章】“嘿，堂妹的眼光果然不错，我看可以让他入赘，比那曹清也许都会强上一些！”梵天邪气凛然。"
+  ],
+  "timeline": [
+    {"chapter": 1127, "event": "围仙羽一脉，强求与齐萌联姻"},
+    {"chapter": 1130, "event": "随梵宙伏击始魔星海舰队"},
+    {"chapter": 1132, "event": "夺太初命石，随队返回天堂"},
+    {"chapter": 1134, "event": "获进化液资格，欲以叶凡育种"},
+    {"chapter": 1136, "event": "献计让叶凡入赘梵族"},
+    {"chapter": 1148, "event": "震惊于叶凡战体之威"}
+  ],
+  "relationships": [
+    {"name": "梵仙", "relation": "堂兄妹"},
+    {"name": "梵宙", "relation": "叔伯长辈"},
+    {"name": "叶凡", "relation": "欲笼络"},
+    {"name": "齐耀光", "relation": "世仇族敌"}
+  ],
+  "stages": [
+    {"chapterStart": 1127, "chapterEnd": 1132, "title": "天堂猎手", "cultivationAt": "大能", "situation": "围仙羽夺太初命石，为梵族掠资源"},
+    {"chapterStart": 1134, "chapterEnd": 1148, "title": "梵族少杰", "cultivationAt": "大能", "situation": "获宝液资格，算计叶凡育种未遂"}
+  ],
+  "genderNote": "男：赤发青年，称兄长"
+}
+

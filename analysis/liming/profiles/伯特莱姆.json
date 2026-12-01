@@ -1,0 +1,34 @@
+{
+  "name": "伯特莱姆",
+  "persona": {
+    "appearance": "半人半树的黑暗德鲁伊，枝干嶙峋面容丑陋，木质化躯体覆满苔纹。",
+    "personality": ["惜命狡狯", "偏执阴鸷", "良知残存", "刚愎冒进"],
+    "motivation": "捕获活体森林思维器官向大教长请功，暗地无时不谋自保。",
+    "arc": "北线教长折戟地底，换魂逃亡即被擒，吐尽符文石机密后消散。"
+  },
+  "evidence": [
+    "【第1307章】形态如狰狞树木和丑陋人类合体般的黑暗德鲁伊高声喊道",
+    "【第1307章】一个惊喜，我的昔日同胞，伯特莱姆教长。",
+    "【第1345章】与自己的一名部下交换了灵魂",
+    "【第1347章】我们的模样，就是万物的未来。"
+  ],
+  "timeline": [
+    {"chapter": 1307, "event": "指挥攻倒九十八号哨兵之塔"},
+    {"chapter": 1344, "event": "地底围猎思维器官反中埋伏"},
+    {"chapter": 1345, "event": "战败换魂，附部下之躯出逃"},
+    {"chapter": 1346, "event": "出洞直面贝尔提拉神姿被擒"},
+    {"chapter": 1347, "event": "吐露驯化星球计划后归于花海"}
+  ],
+  "relationships": [
+    {"name": "博尔肯", "relation": "教团大教长"},
+    {"name": "贝尔提拉", "relation": "宿敌审判者"},
+    {"name": "菲尔娜", "relation": "异端盟友"},
+    {"name": "蕾尔娜", "relation": "异端盟友"}
+  ],
+  "stages": [
+    {"chapterStart": 1307, "chapterEnd": 1343, "title": "北线统帅", "cultivationAt": "", "situation": "驱畸变军团攻坚，久恨塞西尔火力"},
+    {"chapterStart": 1344, "chapterEnd": 1345, "title": "地底折戟", "cultivationAt": "", "situation": "猎脑惨败，弃躯换魂狼狈逃生"},
+    {"chapterStart": 1345, "chapterEnd": 1347, "title": "被审消亡", "cultivationAt": "", "situation": "良知被强行唤回，吐密后归于花海"}
+  ],
+  "genderNote": "男：男性黑暗教长"
+}

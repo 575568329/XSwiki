@@ -1,0 +1,38 @@
+{
+  "name": "天火尊者",
+  "persona": {
+    "appearance": "白袍老者模样的一缕残魂，笑容里透着骨子里的自傲，重塑肉身后形貌依旧苍老",
+    "personality": ["自傲", "老辣", "重诺", "洒脱", "惜才"],
+    "motivation": "修复灵魂重塑肉身，重返斗尊之境再看斗气大陆",
+    "arc": "陨落岩浆世界的斗尊残魂，与萧炎约成传承，重塑肉身后随行护道直至重返陨落之地"
+  },
+  "evidence": [
+    "【第878章】老夫曜天火，别人有时也称我为天火尊者。",
+    "【第879章】我在斗气大陆上忽悠人的时候，你爷爷都不知道有没出生呢。",
+    "【第880章】斗尊强者，可不是寻常人能够请动的。",
+    "【第1034章】如果寻找不到合适身体的话，我恐怕是永远也恢复不到斗尊的实力。"
+  ],
+  "timeline": [
+    {"chapter": 878, "event": "岩浆世界初遇其灵魂残躯"},
+    {"chapter": 879, "event": "传五轮离火法结护道之约"},
+    {"chapter": 881, "event": "助萧炎探陀舍古帝玉动静"},
+    {"chapter": 904, "event": "协萧炎炼制天妖傀增战力"},
+    {"chapter": 1034, "event": "血潭温养灵魂后现身"},
+    {"chapter": 1059, "event": "得天毒蝎龙兽精血塑身"},
+    {"chapter": 1063, "event": "新身现世威压震冰河谷"},
+    {"chapter": 1597, "event": "重返岩浆世界旧陨落地"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "师徒"},
+    {"name": "小医仙", "relation": "同伴"},
+    {"name": "彩鳞", "relation": "同伴"},
+    {"name": "紫妍", "relation": "同伴"}
+  ],
+  "stages": [
+    {"chapterStart": 878, "chapterEnd": 904, "title": "塔底残魂", "cultivationAt": "斗尊", "situation": "陨落岩浆世界仅存灵魂，托萧炎修复灵魂并允护道"},
+    {"chapterStart": 1034, "chapterEnd": 1063, "title": "重塑肉身", "cultivationAt": "斗尊", "situation": "灵魂温养血潭，得精血重铸躯体，复现斗尊威压"},
+    {"chapterStart": 1064, "chapterEnd": 1596, "title": "随行护道", "cultivationAt": "斗尊", "situation": "以斗尊之姿随萧炎闯中州，屡屡威压震慑强敌"},
+    {"chapterStart": 1597, "chapterEnd": 1603, "title": "重返旧地", "cultivationAt": "斗尊", "situation": "再入岩浆世界，直面当年令其陨落的蜥蜴人强者"}
+  ],
+  "genderNote": "男：白袍老者残魂，尊号主人"
+}

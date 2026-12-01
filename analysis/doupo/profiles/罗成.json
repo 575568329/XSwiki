@@ -1,0 +1,63 @@
+{
+ "name": "罗成",
+ "persona": {
+  "appearance": "天涯城罗家老祖，谈吐客气周到，健谈中暗藏探底的老练",
+  "personality": [
+   "圆融",
+   "务实",
+   "惜名"
+  ],
+  "motivation": "修复天涯城空间虫洞保罗家根基，以魔核重礼结好强者",
+  "arc": "代刁蛮孙女赔罪，重金请小医仙修复虫洞，赠魔核空间船结善缘"
+ },
+ "evidence": [
+  "【第914章】几位，今日之事，的确是小天之错，我罗成，在此代她向几位道歉了",
+  "【第915章】总算是修复完毕了，哈哈，多谢三位了，这份人情，我罗成记住了",
+  "【第915章】这是在空间虫洞之中使用的空间船，造价极为不菲"
+ ],
+ "timeline": [
+  {
+   "chapter": 914,
+   "event": "代孙女小夭赔罪"
+  },
+  {
+   "chapter": 914,
+   "event": "许七阶魔核求援修洞"
+  },
+  {
+   "chapter": 915,
+   "event": "主持协力修复虫洞"
+  },
+  {
+   "chapter": 915,
+   "event": "赠魔核空间船酬谢"
+  }
+ ],
+ "relationships": [
+  {
+   "name": "萧炎",
+   "relation": "结好"
+  },
+  {
+   "name": "小医仙",
+   "relation": "酬谢相助"
+  }
+ ],
+ "stages": [
+  {
+   "chapterStart": 914,
+   "chapterEnd": 914,
+   "title": "赔罪求援",
+   "cultivationAt": "斗宗",
+   "situation": "罗家老祖代孙女赔罪，许诺魔核请小医仙出手"
+  },
+  {
+   "chapterStart": 915,
+   "chapterEnd": 915,
+   "title": "修洞酬谢",
+   "cultivationAt": "斗宗",
+   "situation": "主持修复空间虫洞功成，赠六阶魔核与空间船谢客"
+  }
+ ],
+ "genderNote": "男：罗家老祖自称老夫"
+}

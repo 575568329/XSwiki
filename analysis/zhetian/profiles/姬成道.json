@@ -1,0 +1,86 @@
+{
+  "name": "姬成道",
+  "persona": {
+    "appearance": "剑眉虎目，龙行虎步，酷肖其父姬皓月",
+    "personality": [
+      "坚韧",
+      "傲骨",
+      "重情"
+    ],
+    "motivation": "打倒神尊，救回被镇压的母亲，为父雪耻",
+    "arc": "大圣绝巅踢馆神尊，随叶凡救母，终成准帝"
+  },
+  "evidence": [
+    "【第1544章】“我要替父亲征战帝路！”姬成道握紧小拳头说道",
+    "【第1634章】姬成道青出于蓝而胜于蓝，远比他父亲当年强大，他走到了大圣绝巅境",
+    "【第1639章】“按理来说，我该叫你一声舅舅，可是你太可恶了，这一拳是替我父亲揍你的！”"
+  ],
+  "timeline": [
+    {
+      "chapter": 1544,
+      "event": "幼年随父归来，受姬子玉符"
+    },
+    {
+      "chapter": 1554,
+      "event": "居天庭，受黑皇段德等磨砺"
+    },
+    {
+      "chapter": 1633,
+      "event": "长成大圣绝巅，踢馆挑战神尊"
+    },
+    {
+      "chapter": 1639,
+      "event": "随叶凡压神族，痛揍神尊"
+    },
+    {
+      "chapter": 1642,
+      "event": "神族祖地救回母亲莘月"
+    },
+    {
+      "chapter": 1788,
+      "event": "入准帝域，迎姬子残躯归姬家"
+    }
+  ],
+  "relationships": [
+    {
+      "name": "姬皓月",
+      "relation": "父亲"
+    },
+    {
+      "name": "叶凡",
+      "relation": "姑父"
+    },
+    {
+      "name": "黑皇",
+      "relation": "幼时师长"
+    },
+    {
+      "name": "姬子",
+      "relation": "赠符小祖"
+    }
+  ],
+  "stages": [
+    {
+      "chapterStart": 1544,
+      "chapterEnd": 1554,
+      "title": "天庭孩童",
+      "cultivationAt": "道宫",
+      "situation": "受姬子玉符，受黑皇段德等磨砺"
+    },
+    {
+      "chapterStart": 1633,
+      "chapterEnd": 1642,
+      "title": "挑战神尊",
+      "cultivationAt": "大圣",
+      "situation": "大圣绝巅踢馆，随叶凡救回母亲"
+    },
+    {
+      "chapterStart": 1643,
+      "chapterEnd": 1788,
+      "title": "成道准帝",
+      "cultivationAt": "准帝",
+      "situation": "龙血淬体入准帝域，为姬家柱石"
+    }
+  ],
+  "genderNote": "男：姬皓月之子，称他"
+}

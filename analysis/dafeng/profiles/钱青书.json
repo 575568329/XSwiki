@@ -1,0 +1,36 @@
+{
+  "name": "钱青书",
+  "persona": {
+    "appearance": "高瘦老者，蓄花白山羊须，气质温和随意如邻家长者。",
+    "personality": ["温和圆融", "忠于王党", "谨慎自保", "知恩念旧"],
+    "motivation": "辅佐王贞文维系王党，后以首辅之身保朝堂运转。",
+    "arc": "春闱主考遭舞弊案波及而不倒，继任首辅后历政变与大劫，见证女帝之能而尽臣节。"
+  },
+  "evidence": [
+    "【第287章】三位可能泄题的主考官中，钱青书先排除在外。",
+    "【第290章】钱青书是个高瘦的老者，与威严沉稳的王贞文不同，他气质更温和随意，让人感觉是个极好相处的长者。",
+    "【第647章】许七安没有篡位，就他那性子，给他龙椅他都不会坐。",
+    "【第663章】不，陛下的能力，远超元景帝。",
+    "【第809章】尽人事，听天命！"
+  ],
+  "timeline": [
+    {"chapter": 241, "event": "春闱主考官之一，锁院阅卷"},
+    {"chapter": 287, "event": "舞弊案中因王党身份被排除"},
+    {"chapter": 290, "event": "王思慕套话，叹息吃人嘴软"},
+    {"chapter": 395, "event": "收许新年密信，接许七安橄榄枝"},
+    {"chapter": 600, "event": "廷推继任首辅，奏请派兵剿匪"},
+    {"chapter": 647, "event": "政变夜被裹挟，拥立女帝怀庆"}
+  ],
+  "relationships": [
+    {"name": "王贞文", "relation": "同窗密友"},
+    {"name": "王思慕", "relation": "世侄女"},
+    {"name": "许七安", "relation": "畏而结好"},
+    {"name": "怀庆", "relation": "君臣"}
+  ],
+  "stages": [
+    {"chapterStart": 241, "chapterEnd": 290, "title": "春闱风波", "cultivationAt": "不涉品第", "situation": "武英殿大学士主考，涉舞弊案自证清白。"},
+    {"chapterStart": 358, "chapterEnd": 395, "title": "王党骨干", "cultivationAt": "不涉品第", "situation": "为郑兴怀鸣不平，危局中收许家之情。"},
+    {"chapterStart": 600, "chapterEnd": 809, "title": "新任首辅", "cultivationAt": "不涉品第", "situation": "辅永兴与女帝两朝，大劫中留守中枢。"}
+  ],
+  "genderNote": "男：男性文官大学士"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "尤里",
+  "persona": {
+    "appearance": "单片眼镜的儒雅中年学者，网络中现作白衣黑发的斯文青年。",
+    "personality": ["谨慎缜密", "儒雅守礼", "恪尽职守", "外和内决"],
+    "motivation": "守护心智网络安全，将所学献给凡人新纪元。",
+    "arc": "从永眠者大主教到帝国节点学士，由暗中守望者转为光明研究者。"
+  },
+  "evidence": [
+    "【第737章】仅仅重置这些街区只能暂时缓解问题",
+    "【第765章】总觉得身边站着个看不见的人。",
+    "【第843章】目前为止成功越过边境的永眠者都已经在这里了",
+    "【第1093章】我们有必要建立一个长期的观察组"
+  ],
+  "timeline": [
+    {"chapter": 737, "event": "与赛琳娜重置污染街区"},
+    {"chapter": 765, "event": "梦境小镇识破伪物入侵"},
+    {"chapter": 797, "event": "助赛琳娜推进内部净化"},
+    {"chapter": 814, "event": "脱出沙箱示警现实渗透"},
+    {"chapter": 843, "event": "率同胞归附塞西尔帝国"},
+    {"chapter": 1004, "event": "协同甄查神明化身碎片"},
+    {"chapter": 1093, "event": "任节点学士主持神性研究"}
+  ],
+  "relationships": [
+    {"name": "赛琳娜", "relation": "同僚上峰"},
+    {"name": "马格南", "relation": "老搭档"},
+    {"name": "丹尼尔", "relation": "同僚"},
+    {"name": "塞姆勒", "relation": "同僚"},
+    {"name": "高文·塞西尔", "relation": "新主"},
+    {"name": "罗塞塔", "relation": "旧国君主"},
+    {"name": "娜瑞提尔", "relation": "共事神明"}
+  ],
+  "stages": [
+    {"chapterStart": 737, "chapterEnd": 800, "title": "教团大主教", "cultivationAt": "大主教", "situation": "执掌网络净化与沙箱危机应对。"},
+    {"chapterStart": 800, "chapterEnd": 840, "title": "抗神降骨干", "cultivationAt": "大主教", "situation": "周旋上层叙事者，率众示警突围。"},
+    {"chapterStart": 843, "chapterEnd": 1000, "title": "北迁归附", "cultivationAt": "大主教", "situation": "安置同胞，对接塞西尔计算中心。"},
+    {"chapterStart": 1000, "chapterEnd": 1140, "title": "节点学士", "cultivationAt": "", "situation": "主持神性过滤研究，监察退休神明上网。"}
+  ],
+  "genderNote": "男：中年男士，儒雅学者"
+}

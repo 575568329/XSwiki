@@ -1,0 +1,36 @@
+{
+  "name": "陈捕头",
+  "persona": {
+    "appearance": "刑部总捕头陈亮，经验丰富的干练老吏，目光锐利。",
+    "personality": ["老成持重", "嫉贤妒能", "嫉恶如仇", "重义守节"],
+    "motivation": "办好皇差查清北境真相，守刑部捕快的本分与良心。",
+    "arc": "北上使团中由嫉妒许七安转为心服，亲历流石滩伏击与楚州屠城，回京后仍守清节拒贿。"
+  },
+  "evidence": [
+    "【第320章】刑部的陈捕头，看向许七安的眼神里多了敬佩，对这位顶头上司的敌人，心服口服。",
+    "【第322章】陈捕头捕头是七品武者，知道渭水之战是怎么回事",
+    "【第327章】刑部总捕头，陈亮。”陈捕头如实回答。",
+    "【第342章】陈捕头双目赤红，握着刀的手不停颤抖。",
+    "【第365章】陈捕头道：“我也一样。”"
+  ],
+  "timeline": [
+    {"chapter": 319, "event": "使团议改道，驳许七安陆路之议"},
+    {"chapter": 320, "event": "流石滩伏击应验，转而心服"},
+    {"chapter": 322, "event": "妖蛮袭团，许七安独战双四品"},
+    {"chapter": 327, "event": "驿站受镇北王密探盘问"},
+    {"chapter": 342, "event": "目睹楚州屠城惨状悲愤填膺"},
+    {"chapter": 351, "event": "回京向王首辅汇报全程始末"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "由嫉转敬"},
+    {"name": "杨砚", "relation": "同行金锣"},
+    {"name": "褚相龙", "relation": "质询对峙"},
+    {"name": "王首辅", "relation": "回京禀报"}
+  ],
+  "stages": [
+    {"chapterStart": 319, "chapterEnd": 335, "title": "北上办案", "cultivationAt": "武者 七品", "situation": "随使团北上，历经伏击与北上诸险。"},
+    {"chapterStart": 342, "chapterEnd": 351, "title": "楚州惊变", "cultivationAt": "武者 七品", "situation": "目睹屠城惨状，回京向朝堂陈述。"},
+    {"chapterStart": 365, "chapterEnd": 367, "title": "旧案协查", "cultivationAt": "武者 七品", "situation": "为许七安调阅苏航旧案卷宗。"}
+  ],
+  "genderNote": "男：刑部男性总捕头"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "弥尔米娜",
+  "persona": {
+    "appearance": "钟楼般高大的奥术之躯，星点光芒与魔法符号缀满雾气裙摆；化人形时眸藏薄雾。",
+    "personality": ["求知若渴", "谨小慎微", "毒舌幽默", "沉迷网娱"],
+    "motivation": "探索魔法与魔力的终极奥秘，弄清神明存亡背后的原理。",
+    "arc": "自卸魔法神位蛰伏幽影界，重返凡间后以学者姿态破解起航者技术，论文不断。"
+  },
+  "evidence": [
+    "【第65章】魔法女神弥尔米娜，也被称作万法之神、奥秘女士",
+    "【第1040章】这是一位足有钟楼高的女士，她的全身都由最纯粹的奥术力量和难以理解的烟尘组成",
+    "【第1295章】好吧，打仗的事情我不太懂，懂打仗的那个已经活活把自己笨死了",
+    "【第1295章】这些天我一直在研究它们，论文也写了一半。"
+  ],
+  "timeline": [
+    {"chapter": 65, "event": "设定交代：万法之神与象征神"},
+    {"chapter": 768, "event": "赫蒂祈祷无谕示"},
+    {"chapter": 923, "event": "遭娜瑞提尔追捕剥落残烬"},
+    {"chapter": 1040, "event": "幽影界现身与阿莫恩密谈"},
+    {"chapter": 1113, "event": "忤逆庭院退休日常斗嘴"},
+    {"chapter": 1160, "event": "网络冲浪被阿莫恩吐槽"},
+    {"chapter": 1181, "event": "与恩雅共议神明回归"},
+    {"chapter": 1295, "event": "研究哨兵立方体助破废土技术"}
+  ],
+  "relationships": [
+    {"name": "阿莫恩", "relation": "挚友"},
+    {"name": "高文·塞西尔", "relation": "盟友"},
+    {"name": "恩雅", "relation": "旧神同侪"},
+    {"name": "赫蒂·塞西尔", "relation": "信众"}
+  ],
+  "stages": [
+    {"chapterStart": 65, "chapterEnd": 922, "title": "魔法女神", "cultivationAt": "神代存在", "situation": "统御魔法的象征神，无教会无谕示，静观世界。"},
+    {"chapterStart": 923, "chapterEnd": 1039, "title": "离位蛰伏", "cultivationAt": "", "situation": "脱离神位遭追猎剥落残烬，藏身幽影界休养。"},
+    {"chapterStart": 1040, "chapterEnd": 1552, "title": "学者新生", "cultivationAt": "", "situation": "重返凡间阵营，以研究者身份破解起航者遗产。"}
+  ],
+  "genderNote": "女：尊称奥秘女士，正文以女性代词相称"
+}

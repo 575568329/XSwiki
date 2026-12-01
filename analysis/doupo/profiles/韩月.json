@@ -1,0 +1,42 @@
+{
+  "name": "韩月",
+  "persona": {
+    "appearance": "一袭银色裙袍的冷艳女子，一头璀璨银色长发，气质如冰山雪莲",
+    "personality": ["冷艳", "有洁癖", "眼力毒辣", "护短念旧"],
+    "motivation": "执掌内院女子势力“灵”，冲击强榜前列，守护韩家妹妹",
+    "arc": "迦南学院强榜学姐，赏识萧炎并屡屡援手；中州重逢共历韩家之乱，代妹守望那份无果情愫"
+  },
+  "evidence": [
+    "【第437章】她实力可不一般。而且在内院中还组了一支名为“灵”的势力。",
+    "【第932章】大斗师实力便是敢与斗皇强者相战，进入内院不到一年时间，便是直接成为强榜前三的存在",
+    "【第938章】斗皇与斗宗之间的差距，身为前者的韩月，心中自然是再清楚不过。",
+    "【第957章】萧炎，谢谢你了，你的这份恩情，韩家会铭记在心！"
+  ],
+  "timeline": [
+    {"chapter": 436, "event": "炼气塔畔初见萧炎，暗自打量"},
+    {"chapter": 438, "event": "破例与萧炎握手结善缘"},
+    {"chapter": 445, "event": "率“灵”众女声援磐门"},
+    {"chapter": 484, "event": "寻地心淬体乳遇雪魔天猿"},
+    {"chapter": 485, "event": "得萧炎出手相救，心下感激"},
+    {"chapter": 932, "event": "韩家重逢，向家人引荐萧炎"},
+    {"chapter": 949, "event": "沈云之乱中安抚妹妹韩雪"},
+    {"chapter": 1420, "event": "受星陨阁赠丹，代妹守情"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "学姐知己"},
+    {"name": "韩雪", "relation": "姐妹"},
+    {"name": "韩池", "relation": "父女"},
+    {"name": "林修崖", "relation": "强榜同侪"},
+    {"name": "严浩", "relation": "同盟同伴"},
+    {"name": "白程", "relation": "敌对"},
+    {"name": "柳擎", "relation": "强榜同侪"}
+  ],
+  "stages": [
+    {"chapterStart": 436, "chapterEnd": 446, "title": "内院学姐", "cultivationAt": "斗灵", "situation": "入内院三年，组女子势力“灵”，可入炼气塔第六层修行"},
+    {"chapterStart": 482, "chapterEnd": 489, "title": "淬体乳之约", "cultivationAt": "斗灵", "situation": "引强榜众人寻宝遇险，萧炎出手相救，自此交谊渐深"},
+    {"chapterStart": 527, "chapterEnd": 550, "title": "强榜观澜", "cultivationAt": "斗灵", "situation": "与林修崖严浩同席观强榜大赛，屡屡点评萧炎战局"},
+    {"chapterStart": 932, "chapterEnd": 957, "title": "韩家聚散", "cultivationAt": "斗皇", "situation": "中州重逢萧炎，共历洪家之乱，代表韩家郑重送别"},
+    {"chapterStart": 1420, "chapterEnd": 1420, "title": "迟来庇护", "cultivationAt": "斗皇", "situation": "星陨阁护韩家，代妹妹收下萧炎所赠丹药与情义"}
+  ],
+  "genderNote": "女：银裙学姐，韩雪之姐"
+}

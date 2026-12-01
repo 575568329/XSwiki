@@ -1,0 +1,41 @@
+{
+  "name": "杨熙",
+  "persona": {
+    "appearance": "幼时清秀稚嫩、受欺的破衣孩童；长成后金色血气滔天，雄健如人形真龙，被视为叶凡第二。",
+    "personality": ["坚毅苦修", "重师恩", "好战", "豪爽正直"],
+    "motivation": "承圣体道统不坠师门威名，为师复仇、护天庭而战。",
+    "arc": "圣体遗族受欺孩童得叶凡收徒真传，苦修三百年威震帝路，终圣体大成，助师证道。"
+  },
+  "evidence": [
+    "【第1321章】叶凡在这里住了下来，一连几天都在教导杨熙，这个孩子非常有天分",
+    "【第1614章】这三百年来杨熙比谁都用功，苦修不辍，才有了而今这一身惊世的修为",
+    "【第1676章】要知道，他可是将威震星空的霸王都给立劈了，准帝下无敌。",
+    "【第1769章】杨熙大叫，而今他圣体大成，金身不朽，涌动出的血气极其磅礴"
+  ],
+  "timeline": [
+    {"chapter": 1321, "event": "叶凡收其为徒，导其开辟苦海"},
+    {"chapter": 1323, "event": "得叶凡所留圣血，返祖有望"},
+    {"chapter": 1614, "event": "师陨噩耗后苦修三百年，威震帝路"},
+    {"chapter": 1615, "event": "硬撼霸王不落下风，立誓再战"},
+    {"chapter": 1676, "event": "已立劈霸王，准帝下无敌"},
+    {"chapter": 1693, "event": "出关历练，突破准帝境"},
+    {"chapter": 1769, "event": "圣体大成，与老疯子共战灵皇"},
+    {"chapter": 1811, "event": "随天庭众人齐现最终决战"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "师父"},
+    {"name": "杨云腾", "relation": "祖父"},
+    {"name": "叶瞳", "relation": "同门师姐"},
+    {"name": "花花", "relation": "同门至交"},
+    {"name": "张清扬", "relation": "同门师兄"},
+    {"name": "小松", "relation": "护法之谊"},
+    {"name": "圣皇子", "relation": "天庭同袍"}
+  ],
+  "stages": [
+    {"chapterStart": 1321, "chapterEnd": 1326, "title": "拜师开海", "cultivationAt": "轮海", "situation": "圣体遗族孩童受苍族欺凌，得叶凡收徒授古法，随师拜谒圣体祖坟。"},
+    {"chapterStart": 1614, "chapterEnd": 1616, "title": "帝路撼霸王", "cultivationAt": "", "situation": "闻师陨讯苦修三百年名动帝路，与苍天霸血尊主大战不落下风。"},
+    {"chapterStart": 1676, "chapterEnd": 1722, "title": "立劈霸王", "cultivationAt": "大圣", "situation": "立劈霸王准帝下无敌，后突破准帝，遭霸体坐骑追杀重创而反打残之。"},
+    {"chapterStart": 1769, "chapterEnd": 1812, "title": "圣体大成", "cultivationAt": "准帝", "situation": "圣体大成金身不朽，共战灵皇，随师渡劫，齐临最终决战。"}
+  ],
+  "genderNote": "男：文中称他，叶凡之徒"
+}

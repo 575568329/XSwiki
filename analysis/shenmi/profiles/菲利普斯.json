@@ -1,0 +1,38 @@
+{
+  "name": "菲利普斯",
+  "persona": {
+    "appearance": "哈罗公学深蓝校服金纽扣，姿态闲适近乎慵懒，永远端着一杯茶；后期登台演戏消瘦一圈。",
+    "personality": ["慵懒", "散淡", "博学", "重情"],
+    "motivation": "守着一架旧书与喝不完的茶，舒舒服服读一辈子书，不争不爬。",
+    "arc": "总督察之子从躺平到落榜觉醒茶壶奇物，父亲殉职后把悲恸写成默剧，最终与初拒的联姻对象成婚。"
+  },
+  "evidence": [
+    "【第55章】菲利普斯从车门里出来的时候手上还端着杯茶，很不紧不慢地喝完最后一口才把杯子递给随行仆人。",
+    "【第65章】“我一直觉得，这才是整部史诗最核心的一句话。”",
+    "【第268章】菲利普斯睁开眼睛，他成了从业者。",
+    "【第531章】「你愿不愿意在婚礼那天来当我的伴郎？」"
+  ],
+  "timeline": [
+    {"chapter": 55, "event": "西塞罗杯端茶赴赛，从容慵懒"},
+    {"chapter": 57, "event": "演讲中规中矩，名列第四"},
+    {"chapter": 65, "event": "图书馆与李察论《埃涅阿斯纪》"},
+    {"chapter": 268, "event": "研修落榜，旧茶壶认主成从业者"},
+    {"chapter": 402, "event": "父亲老菲利普斯殉职出殡"},
+    {"chapter": 444, "event": "自演默剧悼父，渐纳康斯坦丝"},
+    {"chapter": 531, "event": "守丧中宣布婚期，邀李察伴郎"},
+    {"chapter": 535, "event": "圣乔治教堂完婚"}
+  ],
+  "relationships": [
+    {"name": "李察", "relation": "挚友"},
+    {"name": "凯萨琳", "relation": "同窗"},
+    {"name": "蒙塔古", "relation": "同窗"},
+    {"name": "杰拉德", "relation": "世交长辈"}
+  ],
+  "stages": [
+    {"chapterStart": 55, "chapterEnd": 65, "title": "西塞罗杯", "cultivationAt": "", "situation": "哈罗公学参赛者，以茶与古典学结识李察，藏锋于懒散。"},
+    {"chapterStart": 243, "chapterEnd": 268, "title": "研修落榜", "cultivationAt": "从业者", "situation": "拒母逼婚受责，旧茶壶奇物认主，安然入职级。"},
+    {"chapterStart": 383, "chapterEnd": 444, "title": "丧父从戏", "cultivationAt": "从业者", "situation": "父死于惠特比，写默剧自渡，与康斯坦丝相识。"},
+    {"chapterStart": 496, "chapterEnd": 535, "title": "成家立业", "cultivationAt": "从业者", "situation": "学者方向，剧场获誉后完婚，李察任伴郎。"}
+  ],
+  "genderNote": "男：哈罗生，称少爷，通篇以他称"
+}

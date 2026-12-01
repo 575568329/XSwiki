@@ -1,0 +1,38 @@
+{
+  "name": "猎主",
+  "persona": {
+    "appearance": "鹿角覆霜的隐秘存在，面目不可辨，永居马上统率望不到头的狂猎队伍与犬群。",
+    "personality": ["精明", "守契", "多疑", "念旧藏"],
+    "motivation": "维系狂猎与猎册之秤的古老规矩，收齐对价，扩张收藏与麾下亡魂。",
+    "arc": "自民俗传闻中现身，以秤收帐抹名、豢养神名桌，授李察传令官，圣哥达血战重创黑土河，欠下李察一宗帐。"
+  },
+  "evidence": [
+    "【第384章】农家在这一夜要在屋外留一捆乾草，给猎主的马吃。",
+    "【第395章】「在此呈上献礼一件，换阿什福德家的杰拉德，名字自猎册除。」",
+    "【第416章】「活信仰下自然有活着的守护。」猎主继续说着。",
+    "【第542章】「黑土河的老祭司，还有那张没有舌头的嘴，从今夜起都是逐猎之兽。」"
+  ],
+  "timeline": [
+    {"chapter": 384, "event": "民俗现名：冬夜留草喂其马"},
+    {"chapter": 395, "event": "受镜与犬头，猎册抹杰拉德名"},
+    {"chapter": 416, "event": "犬群碎拼洛基，训以活信仰"},
+    {"chapter": 436, "event": "授李察“猎主的传令官”名号"},
+    {"chapter": 516, "event": "李察随狂猎，寻见科尔曼"},
+    {"chapter": 538, "event": "问星图达人冬至山口吉凶"},
+    {"chapter": 542, "event": "圣哥达血战，撬得黑土河金牙"},
+    {"chapter": 546, "event": "名录记“猎主欠一宗”"}
+  ],
+  "relationships": [
+    {"name": "李察", "relation": "主从"},
+    {"name": "洛基", "relation": "部属"},
+    {"name": "科尔曼", "relation": "部属"},
+    {"name": "杰拉德", "relation": "销账旧债"}
+  ],
+  "stages": [
+    {"chapterStart": 384, "chapterEnd": 395, "title": "现身交易", "cultivationAt": "达人", "situation": "应尊名而至，以秤收乌铜镜与犬头，抹名并授鹿角信物。"},
+    {"chapterStart": 416, "chapterEnd": 436, "title": "豢养神桌", "cultivationAt": "达人", "situation": "养北欧神名桌，借洛基吞桌收利，授李察传令官名号。"},
+    {"chapterStart": 516, "chapterEnd": 518, "title": "狂猎过境", "cultivationAt": "达人", "situation": "队中亡魂渐忘自我，李察代为查欠饭之约。"},
+    {"chapterStart": 538, "chapterEnd": 546, "title": "圣哥达之战", "cultivationAt": "达人", "situation": "入无底口袋血战黑土河，得真名音节，欠李察一宗帐。"}
+  ],
+  "genderNote": "不明：非人存在，原文以它称"
+}

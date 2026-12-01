@@ -1,0 +1,41 @@
+{
+  "name": "柳红棉",
+  "persona": {
+    "appearance": "妖娆妩媚的红裙美妇，眼波勾人腰肢柔软，万花楼出身的艳冶高手。",
+    "personality": ["妩媚放浪", "见风使舵", "慕强慕俏", "精明务实", "色胆包天"],
+    "motivation": "借势强者重返剑州，夺回万花楼楼主之位。",
+    "arc": "争位失败叛出师门，随潜龙城夺龙气，兵败被俘献情报换命。"
+  },
+  "evidence": [
+    "【第437章】出身剑州万花楼，与师妹萧月奴争夺楼主之位失败，愤而离开剑州，被潜龙城吸纳，成为城主府客卿。",
+    "【第483章】要是能在这里打败许银锣，这次江湖之行，我一定要回一趟剑州万花楼，向那群小贱人们好好炫耀。",
+    "【第524章】但后来，柳红棉因为放荡的原因，被排除在了竞争者行列里。",
+    "【第543章】奴家一定知无不言言无不尽，只求许银锣能饶小女子一命。"
+  ],
+  "timeline": [
+    {"chapter": 437, "event": "以客卿身列潜龙城密议"},
+    {"chapter": 469, "event": "随队雍州搜寻龙气宿主"},
+    {"chapter": 483, "event": "惊见徐谦即许七安"},
+    {"chapter": 485, "event": "围攻失利斗志受挫"},
+    {"chapter": 520, "event": "讲解武林盟九派底细"},
+    {"chapter": 524, "event": "与师姐萧月奴对峙结怨"},
+    {"chapter": 539, "event": "独自跑路被擒摄魂"},
+    {"chapter": 543, "event": "献城防情报换得活命"}
+  ],
+  "relationships": [
+    {"name": "萧月奴", "relation": "夺位宿敌"},
+    {"name": "姬玄", "relation": "效力少主"},
+    {"name": "白虎", "relation": "同队四品"},
+    {"name": "许七安", "relation": "败军之俘"},
+    {"name": "李灵素", "relation": "纠葛之人"},
+    {"name": "曹青阳", "relation": "剑州旧识"},
+    {"name": "蓉蓉", "relation": "同门后辈"}
+  ],
+  "stages": [
+    {"chapterStart": 437, "chapterEnd": 468, "title": "潜龙客卿", "cultivationAt": "武夫 四品", "situation": "叛出万花楼后投潜龙城，位列姬玄班底。"},
+    {"chapterStart": 469, "chapterEnd": 486, "title": "江湖夺龙", "cultivationAt": "武夫 四品", "situation": "随队搜捕龙气宿主，围攻许七安失利。"},
+    {"chapterStart": 514, "chapterEnd": 524, "title": "故地剑州", "cultivationAt": "武夫 四品", "situation": "重回剑州讲解武林盟，与萧月奴对峙。"},
+    {"chapterStart": 539, "chapterEnd": 545, "title": "兵败被俘", "cultivationAt": "武夫 四品", "situation": "跑路被楚元缜恒远擒获，献情报保命。"}
+  ],
+  "genderNote": "女：万花楼叛出的妩媚女修"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "程晟",
+  "persona": {
+    "appearance": "密教门面人物，昔年气宇轩昂，失意时醉态颓唐",
+    "personality": ["重情重义", "萧索念旧", "心直口快"],
+    "motivation": "走出倾城战死之痛，跟上秦铭等人的脚步",
+    "arc": "痛失心上人后随队闯蛮仙界，获救归来重聚，见证秦铭一路逆天"
+  },
+  "evidence": [
+    "【第565章】正是密教的门面人物一程晟，他喝得醉醺醺，一副颓废的样子，没有了往昔气宇轩昂的神采。",
+    "【第565章】程晟放下酒杯，满身郁气，道：「倾城————战死了，我恨啊，当时没在场，未能够救下她！」",
+    "【第586章】程晟震惊，道：“兄弟，你这速度不对劲，怎么快到这么离谱？”"
+  ],
+  "timeline": [
+    {"chapter": 565, "event": "仙城买醉，痛悼心上人倾城"},
+    {"chapter": 566, "event": "随秦铭等游仙城吃瓜"},
+    {"chapter": 575, "event": "与裴姚析暗中虚空打靶之敌"},
+    {"chapter": 586, "event": "蛮仙界获救，惊秦铭进四境"},
+    {"chapter": 589, "event": "受金丝知隐情，劝秦铭同行"},
+    {"chapter": 732, "event": "重聚，惊悉秦铭第五重身份"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "挚友"},
+    {"name": "裴书砚", "relation": "挚友同伴"},
+    {"name": "白蒙", "relation": "同伴"},
+    {"name": "姚若仙", "relation": "同伴"}
+  ],
+  "stages": [
+    {"chapterStart": 565, "chapterEnd": 575, "title": "失意醉客", "cultivationAt": "", "situation": "密教门面因倾城之死颓唐买醉"},
+    {"chapterStart": 569, "chapterEnd": 589, "title": "蛮仙界困旅", "cultivationAt": "", "situation": "异界被困获救，叹远落后秦铭"},
+    {"chapterStart": 723, "chapterEnd": 732, "title": "重聚故友", "cultivationAt": "", "situation": "归来相聚，惊悉秦铭底细"}
+  ],
+  "genderNote": "男：兄弟/他"
+}

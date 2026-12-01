@@ -1,0 +1,39 @@
+{
+  "name": "尤尸",
+  "persona": {
+    "appearance": "常以白瞳行尸现世，脸色发青尖牙突出，嗓音嘶哑低沉",
+    "personality": ["执念深重", "阴冷孤僻", "痴于尸蛊", "睚眦必报"],
+    "motivation": "报魏渊杀父之仇，炼成超凡行尸",
+    "arc": "围杀许七安结仇，因古尸残骸转投盟约，大战中被琉璃重创获救"
+  },
+  "evidence": [
+    "【第573章】说些实际的，少在这里给我们画饼。",
+    "【第581章】与蛊族离心离德的是你们，鸾钰，你忘记被大奉军队俘虏，充入教坊司的族人了？",
+    "【第590章】他没有直接前来，而是操纵着行尸与许七安见面。",
+    "【第709章】最兴奋最激动的是尸蛊部的首领尤尸，散场时，许七安履行承诺，把地宫古尸的残骸取出来赠予了他。"
+  ],
+  "timeline": [
+    {"chapter": 573, "event": "蛊族大会上力主围杀银锣"},
+    {"chapter": 579, "event": "傀儡受创，本体远遁指挥"},
+    {"chapter": 581, "event": "拒和谈，坚持与云州结盟"},
+    {"chapter": 582, "event": "为求古尸残骸立字据受抚"},
+    {"chapter": 590, "event": "以半卷古图换古尸留部"},
+    {"chapter": 709, "event": "如约得古尸残骸欣喜若狂"},
+    {"chapter": 799, "event": "蛊神出世化蛊，获银锣解救"},
+    {"chapter": 805, "event": "围攻琉璃，被一分为二"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "仇深义重"},
+    {"name": "魏渊", "relation": "杀父之仇"},
+    {"name": "天蛊婆婆", "relation": "蛊族尊长"},
+    {"name": "龙图", "relation": "同侪首领"},
+    {"name": "鸾钰", "relation": "同侪首领"},
+    {"name": "淳嫣", "relation": "同侪首领"}
+  ],
+  "stages": [
+    {"chapterStart": 573, "chapterEnd": 582, "title": "围杀与恩仇", "cultivationAt": "超凡境", "situation": "报仇心切围杀银锣，反结血债"},
+    {"chapterStart": 582, "chapterEnd": 590, "title": "古尸之约", "cultivationAt": "超凡境", "situation": "立字据换残骸，献古图入盟"},
+    {"chapterStart": 709, "chapterEnd": 805, "title": "盟友岁月", "cultivationAt": "超凡境", "situation": "得偿所愿，随蛊族参战历劫"}
+  ],
+  "genderNote": "男：尸蛊部男首领，他称"
+}

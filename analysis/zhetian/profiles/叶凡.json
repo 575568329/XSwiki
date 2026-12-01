@@ -1,0 +1,42 @@
+{
+  "name": "叶凡",
+  "persona": {
+    "appearance": "身材高大，常着黑衣，黑发飞舞，笑容阳光；成圣体后血气如龙，神威迫人，返璞归真时宛如人畜无害的少年。",
+    "personality": ["沉稳坚韧", "重情重义", "果决狠辣", "平常心", "敢逆天"],
+    "motivation": "护佑亲友周全，以荒古圣体逆天修行，踏遍星空求一条不惧黑暗的活路。",
+    "arc": "自泰山铜棺流落北斗的凡人，被讥废体却一路杀至成帝，红尘炼心终成红尘仙天帝。"
+  },
+  "evidence": [
+    "【第47章】荒古圣体，如果简简单单就能修成，也就失去了它的意义。",
+    "【第662章】而今他迈入仙台秘境，最缺少的就是相应的功法。",
+    "【第1772章】叶凡不曾成帝，却力压大帝，开创古来从未有之奇迹。",
+    "【第1812章】他已经是红尘仙，功盖古今"
+  ],
+  "timeline": [
+    {"chapter": 8, "event": "九龙拉棺离地，同窗坠入北斗"},
+    {"chapter": 47, "event": "金色苦海显，荒古圣体始修行"},
+    {"chapter": 59, "event": "妖帝坟中庞博被夺舍"},
+    {"chapter": 662, "event": "迈入仙台秘境"},
+    {"chapter": 1541, "event": "证大圣，血肉之强宇宙罕见"},
+    {"chapter": 1654, "event": "沐浴准帝劫，九死一生渡过"},
+    {"chapter": 1781, "event": "率众共渡大帝劫，力开万道"},
+    {"chapter": 1812, "event": "证红尘仙，会同女帝战仙域"}
+  ],
+  "relationships": [
+    {"name": "庞博", "relation": "挚友"},
+    {"name": "姬紫月", "relation": "道侣"},
+    {"name": "黑皇", "relation": "同伴"},
+    {"name": "段德", "relation": "同伴"},
+    {"name": "圣皇子", "relation": "挚友"},
+    {"name": "叶瞳", "relation": "师徒"},
+    {"name": "狠人大帝", "relation": "忘年知己"},
+    {"name": "李小曼", "relation": "宿敌"}
+  ],
+  "stages": [
+    {"chapterStart": 1, "chapterEnd": 47, "title": "荒古启程", "cultivationAt": "凡人入轮海", "situation": "泰山登棺离地，流落北斗，金色苦海独属圣体。"},
+    {"chapterStart": 48, "chapterEnd": 662, "title": "圣地争锋", "cultivationAt": "轮海至仙台", "situation": "夺源修行，遭圣地与太古部族围杀，境界一路突进。"},
+    {"chapterStart": 663, "chapterEnd": 1541, "title": "天庭崛起", "cultivationAt": "仙台至大圣", "situation": "建天庭聚旧部，闯星空神话古路，历黑暗动乱血战。"},
+    {"chapterStart": 1542, "chapterEnd": 1780, "title": "力压大帝", "cultivationAt": "大圣至准帝", "situation": "半步大圣而证准帝，未成帝却力压当世大帝。"},
+    {"chapterStart": 1781, "chapterEnd": 1812, "title": "证道成帝", "cultivationAt": "大帝至红尘仙", "situation": "率众渡帝劫独成天帝，红尘炼心终证红尘仙。"}
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "鸾钰",
+  "persona": {
+    "appearance": "轻纱薄裙裹身的高挑尤物，小麦色肌肤，媚眼生辉",
+    "personality": ["妖娆媚惑", "率性贪欢", "识时务", "忌惮强者"],
+    "motivation": "以情蛊媚术纵情享乐，为情蛊部谋取生机",
+    "arc": "围杀许七安反被重创，转而结盟修好，大劫中随蛊族血战琉璃"
+  },
+  "evidence": [
+    "【第573章】披着轻薄纱衣，身段高挑诱人的鸾钰，伸出粉嫩小舌，舔了舔红唇。",
+    "【第579章】鸾钰恰好御风而来，薄纱长裙飞舞，她把自己送入许七安怀里。",
+    "【第587章】国师，她是蛊族情蛊部的首领，也是大奉的盟友，手下留情。",
+    "【第815章】鸾钰声音带着颤抖的说："
+  ],
+  "timeline": [
+    {"chapter": 573, "event": "蛊族大会初闻许七安之名"},
+    {"chapter": 574, "event": "随众首领南下猎杀许七安"},
+    {"chapter": 579, "event": "魅惑失效，中尸毒重伤倒地"},
+    {"chapter": 580, "event": "提三年肉偿之约换中立"},
+    {"chapter": 587, "event": "被国师剑气锁定险死"},
+    {"chapter": 707, "event": "极渊蛊兽之变中自保乏力"},
+    {"chapter": 709, "event": "庆功宴色诱银锣无果"},
+    {"chapter": 805, "event": "随首领围攻琉璃濒死获救"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "冤家相好"},
+    {"name": "天蛊婆婆", "relation": "蛊族尊长"},
+    {"name": "龙图", "relation": "力蛊首领"},
+    {"name": "淳嫣", "relation": "同侪首领"},
+    {"name": "尤尸", "relation": "同侪首领"},
+    {"name": "洛玉衡", "relation": "欲杀之"}
+  ],
+  "stages": [
+    {"chapterStart": 573, "chapterEnd": 574, "title": "围杀结仇", "cultivationAt": "超凡境", "situation": "受云州煽动，率情蛊部参与猎杀"},
+    {"chapterStart": 579, "chapterEnd": 590, "title": "战败转圜", "cultivationAt": "超凡境", "situation": "重伤求和，立三年之约换中立"},
+    {"chapterStart": 703, "chapterEnd": 712, "title": "极渊惊变", "cultivationAt": "超凡境", "situation": "蛊神之力躁动，随众警戒大劫"},
+    {"chapterStart": 799, "chapterEnd": 815, "title": "大劫血战", "cultivationAt": "超凡境", "situation": "化蛊获救，围攻琉璃濒死得救"}
+  ],
+  "genderNote": "女：情蛊部女首领，通篇她称"
+}

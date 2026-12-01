@@ -1,0 +1,39 @@
+{
+  "name": "白蒙",
+  "persona": {
+    "appearance": "白衣少年，高挺大鼻梁，丰硕大耳，体格健壮",
+    "personality": ["嘴欠健谈", "爱吹牛皮", "仗义识趣"],
+    "motivation": "随姊扬名，抱紧秦铭这棵大树看遍大世",
+    "arc": "泰墟天才随行秦铭闯异界野化，终居双树村见证离别"
+  },
+  "evidence": [
+    "【第390章】当初，他在大雷音寺中被那小鼻子小耳朵的黑衣少年抢了七宝池不说，还被骂成猪",
+    "【第491章】白蒙来自泰墟，他是从海量少年中崛起的天才，淘汰数不清的对手，才能走到圣族最高山前，获得神秘传承。",
+    "【第566章】白蒙一脉自其祖上开始，就有个臭毛病—嘴欠，不然也不会惹怒大能，被拔牙、断鼻，遭了诅咒。",
+    "【第738章】唉，我在村中的地位显着下降了，已经排在了鸟和鼠辈的後面。"
+  ],
+  "timeline": [
+    {"chapter": 389, "event": "随唐羽裳同赴昆崚城"},
+    {"chapter": 390, "event": "错认高禅为仇家引冲突"},
+    {"chapter": 393, "event": "被秦铭伏心经迷惑套近乎"},
+    {"chapter": 491, "event": "造访双树村，感叹秦铭出身"},
+    {"chapter": 566, "event": "泰墟府邸闻老祖招婿之议"},
+    {"chapter": 569, "event": "随队赴异界历练"},
+    {"chapter": 585, "event": "困蛮仙界，疑已野化"},
+    {"chapter": 738, "event": "双树村送别远行的秦铭"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "挚友"},
+    {"name": "唐羽裳", "relation": "亲缘"},
+    {"name": "裴书砚", "relation": "同伴"},
+    {"name": "程晟", "relation": "同伴"},
+    {"name": "乌耀祖", "relation": "同伴"}
+  ],
+  "stages": [
+    {"chapterStart": 389, "chapterEnd": 393, "title": "昆崚结识", "cultivationAt": "", "situation": "随姊入城，与秦铭一行结识"},
+    {"chapterStart": 491, "chapterEnd": 566, "title": "随行吃瓜", "cultivationAt": "", "situation": "混迹秦铭唐羽裳身边，闻招婿之议"},
+    {"chapterStart": 569, "chapterEnd": 587, "title": "异界野化", "cultivationAt": "", "situation": "随队闯异界，蛮仙界失控前被打晕"},
+    {"chapterStart": 737, "chapterEnd": 738, "title": "双树安居", "cultivationAt": "", "situation": "安居双树村，深夜偷看话别挨踢"}
+  ],
+  "genderNote": "男：白衣少年/他"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "郑兴怀",
+  "persona": {
+    "appearance": "清癯山羊须的老儒官，脊背渐佝偻，不苟言笑",
+    "personality": ["刚直刻板", "爱民如子", "宁折不弯", "克尽厥职"],
+    "motivation": "为楚州三十八万冤魂讨回公道",
+    "arc": "揭发镇北王屠城，反遭构陷绞杀狱中，身后昭雪奉为城隍"
+  },
+  "evidence": [
+    "【第340章】郑兴怀起身，整了整衣冠，作揖道：“请许银锣为楚州百姓做主。”",
+    "【第348章】功名利禄一纸书，不过扬灰于尘土",
+    "【第356章】读书人但求无愧于心，要对的起自己，更要对的起辛苦抚养你长大的父母。",
+    "【第356章】娘，我回家了........"
+  ],
+  "timeline": [
+    {"chapter": 331, "event": "楚州会晤使团，隐忍不吐实情"},
+    {"chapter": 337, "event": "幸存真相经赵晋告知李妙真"},
+    {"chapter": 340, "event": "山谷现身，恳请许银锣主持公道"},
+    {"chapter": 341, "event": "共情重现屠城惨案与灭门之痛"},
+    {"chapter": 348, "event": "重返楚州废墟，祭洒追忆前半生"},
+    {"chapter": 353, "event": "国子监讲道，号召学子讨公道"},
+    {"chapter": 356, "event": "拒曹国公威逼，游说百官碰壁"},
+    {"chapter": 358, "event": "狱中被阙永修勒死，伪装自缢"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "托付公道"},
+    {"name": "曹国公", "relation": "构陷仇敌"},
+    {"name": "魏渊", "relation": "同情劝勉"},
+    {"name": "王贞文", "relation": "求告被拒"},
+    {"name": "赵晋", "relation": "随从"},
+    {"name": "李妙真", "relation": "共情见证"}
+  ],
+  "stages": [
+    {"chapterStart": 331, "chapterEnd": 337, "title": "隐忍蛰伏", "cultivationAt": "", "situation": "屠城后携客卿逃亡深山，遣赵晋暗联使团"},
+    {"chapterStart": 340, "chapterEnd": 341, "title": "现身陈情", "cultivationAt": "", "situation": "山谷求告，共情揭楚州屠城灭门真相"},
+    {"chapterStart": 348, "chapterEnd": 356, "title": "入京鸣冤", "cultivationAt": "", "situation": "重返废墟祭洒，讲道游说为百姓讨公道"},
+    {"chapterStart": 356, "chapterEnd": 358, "title": "枉死狱中", "cultivationAt": "", "situation": "遭反诬入狱，被勒死伪装畏罪自缢"},
+    {"chapterStart": 436, "chapterEnd": 549, "title": "身后昭雪", "cultivationAt": "", "situation": "案定风光大葬，被奉为城隍受读书人敬仰"}
+  ],
+  "genderNote": "男：楚州布政使，寒门老儒官"
+}

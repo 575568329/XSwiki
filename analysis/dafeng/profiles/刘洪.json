@@ -1,0 +1,35 @@
+{
+  "name": "刘洪",
+  "persona": {
+    "appearance": "宦海沉浮的老牌都御史，官袍加身，目光老辣沉静。",
+    "personality": ["老辣冷眼", "浑水摸鱼", "忠于魏党", "护犊念旧"],
+    "motivation": "接掌魏渊班底稳住御史台与打更人，护朝局渡大乱。",
+    "arc": "春闱主考避过舞弊案，永兴朝掌打更人衙门，历捐款风波与政变，终老泪纵横迎大奉中兴。"
+  },
+  "evidence": [
+    "【第241章】本次春闱的主考官分别是东阁大学士赵庭芳、右都御史刘洪，以及武英殿大学士钱青书。",
+    "【第492章】有强国实干之心，奈何水平差了些。”刘洪毫不掩饰自己的不屑。",
+    "【第502章】想代魏公执掌打更人，还朝廷一个朗朗乾坤。",
+    "【第790章】魏渊骨干刘洪看了一眼前方巍然不动的大青衣，犹豫了一下，出列道："
+  ],
+  "timeline": [
+    {"chapter": 241, "event": "春闱主考官之一，执掌文衡"},
+    {"chapter": 290, "event": "舞弊案中袁雄避其锋芒不攻"},
+    {"chapter": 501, "event": "捐款朝议中出列浑水摸鱼"},
+    {"chapter": 502, "event": "金銮殿宣告许七安回京掌衙"},
+    {"chapter": 550, "event": "闻剑州大捷，谏言缓行南征"},
+    {"chapter": 692, "event": "叛乱平定，激动得老泪纵横"}
+  ],
+  "relationships": [
+    {"name": "王首辅", "relation": "朝堂同侪"},
+    {"name": "魏渊", "relation": "魏党骨干"},
+    {"name": "许七安", "relation": "扶持倚仗"},
+    {"name": "怀庆", "relation": "递策旧谊"}
+  ],
+  "stages": [
+    {"chapterStart": 241, "chapterEnd": 290, "title": "春闱文衡", "cultivationAt": "不涉品第", "situation": "右都御史主考，置身党争漩涡而不倒。"},
+    {"chapterStart": 492, "chapterEnd": 502, "title": "掌打更人", "cultivationAt": "不涉品第", "situation": "以左都御史执掌打更人衙门，迎旧主回京。"},
+    {"chapterStart": 550, "chapterEnd": 692, "title": "历乱尽节", "cultivationAt": "不涉品第", "situation": "历南征之议与京城保卫战，终见中兴。"}
+  ],
+  "genderNote": "男：男性御史台长官"
+}

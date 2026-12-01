@@ -1,0 +1,87 @@
+{
+  "name": "通玄长老",
+  "persona": {
+    "appearance": "一身白袍须眉皆雪的佝偻老者，深陷双瞳如黑洞般神秘",
+    "personality": [
+      "德高望重",
+      "公允持正",
+      "护犊周全",
+      "深不可测"
+    ],
+    "motivation": "守护古界与薰儿，防魂族谋古帝之秘",
+    "arc": "古族长老院重臣，主持神品血脉大典，数度回护萧炎，联手药老逼退骨幽"
+  },
+  "evidence": [
+    "【第1313章】这位老者一现身，那半空中的古谦等几位古族长老，顿时急忙弯身行礼",
+    "【第1313章】没想到，萧族还能出这等人物，萧玄若是能够得知的话，怕也是会极为的欣慰。",
+    "【第1409章】被通玄长老与药老两位半圣阶别的强者盯住"
+  ],
+  "timeline": [
+    {
+      "chapter": 1313,
+      "event": "止萧炎古妖死斗争判胜"
+    },
+    {
+      "chapter": 1314,
+      "event": "主持薰儿血脉星盘之仪"
+    },
+    {
+      "chapter": 1315,
+      "event": "执七彩天帝笔绘族纹"
+    },
+    {
+      "chapter": 1316,
+      "event": "力排众议予萧炎名额"
+    },
+    {
+      "chapter": 1347,
+      "event": "天墓迎归报灵界之变"
+    },
+    {
+      "chapter": 1409,
+      "event": "古界驰援联手逼退骨幽"
+    }
+  ],
+  "relationships": [
+    {
+      "name": "萧炎",
+      "relation": "回护长者"
+    },
+    {
+      "name": "萧薰儿",
+      "relation": "护持晚辈"
+    },
+    {
+      "name": "药尘",
+      "relation": "并肩退敌"
+    },
+    {
+      "name": "骨幽",
+      "relation": "逼退对手"
+    }
+  ],
+  "stages": [
+    {
+      "chapterStart": 1313,
+      "chapterEnd": 1319,
+      "title": "古界主持",
+      "cultivationAt": "半圣",
+      "situation": "主持比试与神品血脉大典，定萧炎天墓名额"
+    },
+    {
+      "chapterStart": 1346,
+      "chapterEnd": 1347,
+      "title": "天墓迎归",
+      "cultivationAt": "半圣",
+      "situation": "迎萧炎出墓，压魂族寻衅，披露灵界关闭之变"
+    },
+    {
+      "chapterStart": 1409,
+      "chapterEnd": 1409,
+      "title": "驰援逼敌",
+      "cultivationAt": "半圣",
+      "situation": "空间卷轴驰援，与药老联手逼退骨幽保星陨"
+    }
+  ],
+  "genderNote": "男：白袍老者"
+}

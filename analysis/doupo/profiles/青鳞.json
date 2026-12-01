@@ -1,0 +1,99 @@
+{
+ "persona": {
+  "appearance": "碧绿眼瞳的人蛇混血少女，腕生青色蛇鳞，怯生生如瓷娃娃",
+  "personality": [
+   "自卑怯懦",
+   "重情念恩",
+   "坚韧隐忍",
+   "温和纯善"
+  ],
+  "motivation": "报萧炎知遇之恩，以三花瞳之力守护同伴与盟友",
+  "arc": "受尽白眼的人蛇弃儿，因萧炎一言而立；入天蛇府养瞳，终成斗尊巅峰的天府联盟主力"
+ },
+ "evidence": [
+  "【第183章】在那雪白手腕处，竟然是生长着许些青色的…蛇鳞？",
+  "【第700章】那一次若非是因为那个叫做青鳞的小女孩，天蛇府的人也不会来这里。",
+  "【第1388章】青鳞的碧蛇三花瞳，对于这些蛇系魔兽拥有着极强的控制力",
+  "【第1414章】这三女虽然实力都只是斗尊巅峰"
+ ],
+ "timeline": [
+  {
+   "chapter": 183,
+   "event": "漠铁佣兵团侍女，蛇鳞暴露"
+  },
+  {
+   "chapter": 186,
+   "event": "血脉感应助寻美杜莎踪迹"
+  },
+  {
+   "chapter": 190,
+   "event": "引萧炎深入地下寻异火"
+  },
+  {
+   "chapter": 700,
+   "event": "天蛇府曾为其远赴加玛"
+  },
+  {
+   "chapter": 1350,
+   "event": "随小医仙回援炎盟"
+  },
+  {
+   "chapter": 1356,
+   "event": "守城战驱使控制强者御敌"
+  },
+  {
+   "chapter": 1388,
+   "event": "莽荒收服远古天魔蟒"
+  },
+  {
+   "chapter": 1414,
+   "event": "星界大战迎战半圣三天尊"
+  }
+ ],
+ "relationships": [
+  {
+   "name": "萧炎",
+   "relation": "恩人少爷"
+  },
+  {
+   "name": "小医仙",
+   "relation": "并肩姐妹"
+  },
+  {
+   "name": "彩鳞",
+   "relation": "并肩姐妹"
+  }
+ ],
+ "stages": [
+  {
+   "chapterStart": 183,
+   "chapterEnd": 190,
+   "title": "沙漠侍女",
+   "cultivationAt": "",
+   "situation": "漠铁佣兵团侍女，引萧炎深入地下寻异火"
+  },
+  {
+   "chapterStart": 700,
+   "chapterEnd": 1043,
+   "title": "天蛇府养成",
+   "cultivationAt": "",
+   "situation": "被天蛇府带走培养，碧蛇三花瞳渐成"
+  },
+  {
+   "chapterStart": 1350,
+   "chapterEnd": 1414,
+   "title": "中州并肩",
+   "cultivationAt": "斗尊巅峰",
+   "situation": "助炎盟抗魂殿，随队征莽荒收服天魔蟒"
+  },
+  {
+   "chapterStart": 1465,
+   "chapterEnd": 1536,
+   "title": "天府主力",
+   "cultivationAt": "斗尊巅峰",
+   "situation": "攻魂殿、赴兽域，与小医仙同列联盟高层战力"
+  }
+ ],
+ "genderNote": "女：文中称女孩、侍女",
+ "name": "青鳞"
+}

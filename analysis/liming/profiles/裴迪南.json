@@ -1,0 +1,39 @@
+{
+  "name": "裴迪南",
+  "persona": {
+    "appearance": "身材高大、步履如风的银发老公爵，面容威严，人称钢铁大公。",
+    "personality": ["威严沉稳", "忠贞持重", "审慎冷峻", "暮年温情"],
+    "motivation": "辅佐罗塞塔守护帝国，为温德尔家延续血脉与荣光。",
+    "arc": "帝国首席大臣历经神祸操控而不倒，战后迎归孙女，于迟暮中见证新时代。"
+  },
+  "evidence": [
+    "【第114章】提丰帝国最强大的骑士领主——裴迪南·温德尔大公却正陷入深深的忧虑之中",
+    "【第696章】侍从们敬畏地退在两旁，鞠躬致意目送这位帝国首席大臣走向皇帝的书房",
+    "【第983章】裴迪南感觉自己似乎陷入了一个漫长、古怪、阴沉而又压抑的噩梦",
+    "【第1594章】年事已高的裴迪南大公在这个有些寒冷的早晨感觉到关节有些僵硬"
+  ],
+  "timeline": [
+    {"chapter": 114, "event": "忧虑罗塞塔对安苏开战的决断"},
+    {"chapter": 230, "event": "密访盟友冬堡伯爵，关切老友安危"},
+    {"chapter": 307, "event": "接安德莎边警，疑虑古怪怪物重现"},
+    {"chapter": 696, "event": "以首席大臣身份急赴黑曜石宫议事"},
+    {"chapter": 702, "event": "以先祖战史训导归来的孙女安德莎"},
+    {"chapter": 970, "event": "车中遭战神化身马尔姆隐形造访"},
+    {"chapter": 983, "event": "自被操控的噩梦中苏醒，方知遭亵"},
+    {"chapter": 1122, "event": "庄园迎接脱险归来的安德莎"}
+  ],
+  "relationships": [
+    {"name": "罗塞塔", "relation": "君臣"},
+    {"name": "安德莎", "relation": "祖孙"},
+    {"name": "冬堡伯爵", "relation": "挚友盟友"},
+    {"name": "巴德", "relation": "父子"}
+  ],
+  "stages": [
+    {"chapterStart": 114, "chapterEnd": 308, "title": "帝国柱石", "cultivationAt": "超凡骑士", "situation": "提丰最强骑士领主，忧虑帝王的开战决断"},
+    {"chapterStart": 553, "chapterEnd": 702, "title": "首席大臣", "cultivationAt": "超凡骑士", "situation": "以首席大臣之身周旋于塞西尔崛起的变局"},
+    {"chapterStart": 931, "chapterEnd": 984, "title": "神祸余生", "cultivationAt": "超凡骑士", "situation": "遭战神势力操控为傀儡，获救后辅佐帝王豪赌"},
+    {"chapterStart": 1016, "chapterEnd": 1123, "title": "随驾远征", "cultivationAt": "超凡骑士", "situation": "随罗塞塔离京赴冬堡，战后迎归孙女"},
+    {"chapterStart": 1594, "chapterEnd": 1594, "title": "迟暮公爵", "cultivationAt": "超凡骑士", "situation": "年迈仍赴黑曜石宫，操心孙女终身大事"}
+  ],
+  "genderNote": "男：大公/祖父，人称'他'"
+}

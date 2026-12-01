@@ -1,0 +1,96 @@
+{
+ "persona": {
+  "appearance": "青衣男子，容貌不恶而带张扬之气，眉宇间跋扈毕露",
+  "personality": [
+   "张狂跋扈",
+   "恃强自负",
+   "痴念偏执",
+   "有恃无恐"
+  ],
+  "motivation": "借风雷北阁之势吞并韩家，抱得美人，独霸天北城",
+  "arc": "风雷北阁内阁弟子，恃势逼婚韩家；天石台当众败于萧炎，家族复仇亦被挫，光环尽失"
+ },
+ "evidence": [
+  "【第927章】小侄前些日，正式成为了风雷北阁的内阁弟子。",
+  "【第932章】那洪辰，少说应该也是七星斗皇层次",
+  "【第936章】此人素来张狂，但从小便是展露出了惊人的天赋",
+  "【第998章】从初到天北城，击败洪家天才洪辰"
+ ],
+ "timeline": [
+  {
+   "chapter": 924,
+   "event": "洪家提亲事，欲并韩家"
+  },
+  {
+   "chapter": 927,
+   "event": "闯韩家逼婚，约战天石台"
+  },
+  {
+   "chapter": 932,
+   "event": "韩家请萧炎出战"
+  },
+  {
+   "chapter": 936,
+   "event": "天石台当众败于萧炎"
+  },
+  {
+   "chapter": 937,
+   "event": "负伤，其父借沈云势寻仇"
+  },
+  {
+   "chapter": 941,
+   "event": "洪天啸出手亦被击退"
+  },
+  {
+   "chapter": 998,
+   "event": "败绩传扬北域，沦为谈资"
+  }
+ ],
+ "relationships": [
+  {
+   "name": "萧炎",
+   "relation": "手下败将"
+  },
+  {
+   "name": "沈云",
+   "relation": "倚仗长老"
+  },
+  {
+   "name": "费天",
+   "relation": "阁主"
+  },
+  {
+   "name": "韩月",
+   "relation": "逼婚对象"
+  },
+  {
+   "name": "韩雪",
+   "relation": "逼婚对象"
+  }
+ ],
+ "stages": [
+  {
+   "chapterStart": 924,
+   "chapterEnd": 935,
+   "title": "逼婚韩家",
+   "cultivationAt": "七星斗皇",
+   "situation": "借风雷北阁之势压韩家，索婚逼战"
+  },
+  {
+   "chapterStart": 936,
+   "chapterEnd": 941,
+   "title": "天石台之败",
+   "cultivationAt": "七星斗皇",
+   "situation": "当众败于萧炎，父祖寻仇亦被挫"
+  },
+  {
+   "chapterStart": 998,
+   "chapterEnd": 998,
+   "title": "败名远播",
+   "cultivationAt": "七星斗皇",
+   "situation": "败绩传遍北域，天才光环尽失"
+  }
+ ],
+ "genderNote": "男：青衣男子，洪家子弟",
+ "name": "洪辰"
+}

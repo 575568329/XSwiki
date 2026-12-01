@@ -1,0 +1,33 @@
+{
+  "name": "赵梓渊",
+  "persona": {
+    "appearance": "年岁很大的老者，头发稀疏，平日笑眯眯，郑重时自有威严",
+    "personality": ["持重清醒", "护短敢杀", "反对圈养"],
+    "motivation": "延续新生路香火，护住秦铭这线希望",
+    "arc": "山河学府高层与余根生共护秦铭，怒歼崔家来犯，后先赴神殇平原一线"
+  },
+  "evidence": [
+    "【第201章】余根生、赵梓渊两人年岁都很大了，头发稀疏，平日笑眯眯，可一旦郑重起来，颇有一股威严。",
+    "【第240章】“让我来！”赵梓渊如同鬼魅，在草原上瞬移，轰的一声，他大袖一展，将崔诚抽了个爆碎。",
+    "【第242章】“蒲恒，你别太过分！”赵梓渊喝道，瞬间，他挡在秦铭身前。"
+  ],
+  "timeline": [
+    {"chapter": 200, "event": "演武场观秦铭切磋，重燃希望"},
+    {"chapter": 201, "event": "反对秘密圈养秦铭，主张放养"},
+    {"chapter": 240, "event": "怒歼崔家来犯者，表明立场"},
+    {"chapter": 242, "event": "挡在秦铭身前，硬怼蒲恒"},
+    {"chapter": 254, "event": "守护秦铭渡引雷之地"},
+    {"chapter": 264, "event": "催秦铭小乌离昆崚，学府善后"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "护道长者"},
+    {"name": "余根生", "relation": "老搭档"},
+    {"name": "蒲恒", "relation": "敌对"},
+    {"name": "凌御", "relation": "门下后辈"}
+  ],
+  "stages": [
+    {"chapterStart": 200, "chapterEnd": 264, "title": "学府高层", "cultivationAt": "", "situation": "与余根生共护新生路希望秦铭"},
+    {"chapterStart": 315, "chapterEnd": 464, "title": "神殇一线", "cultivationAt": "", "situation": "先行赶赴神殇平原，余根生随后来会"}
+  ],
+  "genderNote": "男：老者/他"
+}

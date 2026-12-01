@@ -1,0 +1,38 @@
+{
+  "name": "安德莎",
+  "persona": {
+    "appearance": "灰发披肩的年轻女骑士，浅灰色眸子，惯于把情绪藏进眼底，一身利落军装。",
+    "personality": ["冷静克制", "坚韧自律", "重情藏锋", "多思敏锐"],
+    "motivation": "重振温德尔家族与提丰荣光，走出父辈阴影。",
+    "arc": "无信仰的超凡骑士、提丰最年轻的狼将军，从塞西尔之敌到终末战线盟军统帅。"
+  },
+  "evidence": [
+    "【第142章】她的剑术和她的父亲一样出色",
+    "【第142章】据说裴迪南公爵禁止安德莎皈依任何宗教，所以那位年轻的女指挥官到现在还是个无信仰者。",
+    "【第833章】灰发披肩的安德莎·温德尔带领着她的骑士们站在初春的料峭寒风中",
+    "【第1123章】如果不是亲耳听到安德莎讲述，他怎么也不敢相信这些事情"
+  ],
+  "timeline": [
+    {"chapter": 142, "event": "提丰骑士领主身份经梅丽塔介绍"},
+    {"chapter": 244, "event": "雪线边关思念失踪的父亲"},
+    {"chapter": 694, "event": "战场识破塞西尔假阵地诡计"},
+    {"chapter": 833, "event": "冬狼堡迎还使团初识马里兰"},
+    {"chapter": 954, "event": "收到奥尔德南密信心起疑云"},
+    {"chapter": 985, "event": "与菲利普坦诚交底换信任"},
+    {"chapter": 1123, "event": "向祖父裴迪南讲述父亲真相"},
+    {"chapter": 1389, "event": "率骑士团魔网矩阵战废土"}
+  ],
+  "relationships": [
+    {"name": "裴迪南", "relation": "祖父"},
+    {"name": "菲利普", "relation": "亦敌亦友"},
+    {"name": "马里兰", "relation": "边关同僚"},
+    {"name": "玛蒂尔达", "relation": "同僚"},
+    {"name": "冬堡伯爵", "relation": "同僚"}
+  ],
+  "stages": [
+    {"chapterStart": 142, "chapterEnd": 693, "title": "提丰新星", "cultivationAt": "超凡骑士", "situation": "无信仰超凡骑士，帝国骑士团分团指挥官。"},
+    {"chapterStart": 694, "chapterEnd": 1122, "title": "边境狼将军", "cultivationAt": "超凡骑士", "situation": "镇守冬狼堡对峙塞西尔，战后主持边境交割。"},
+    {"chapterStart": 1123, "chapterEnd": 1389, "title": "废土统帅", "cultivationAt": "超凡骑士", "situation": "得知父亲沦为黑暗教派真相，转战废土前线。"}
+  ],
+  "genderNote": "女：年轻女指挥官、女骑士"
+}

@@ -27,5 +27,27 @@
     {"name": "伊莎贝拉", "relation": "同僚"},
     {"name": "赫卡忒", "relation": "同僚"}
   ],
-  "stages": []
+  "stages": [
+    {
+      "chapterStart": 179,
+      "chapterEnd": 252,
+      "title": "教材名家",
+      "cultivationAt": "大精通",
+      "situation": "二十年指定教材作者，帝都名教授声望在外。"
+    },
+    {
+      "chapterStart": 253,
+      "chapterEnd": 489,
+      "title": "客座师友",
+      "cultivationAt": "大精通",
+      "situation": "客座开讲认下高地学生，猎主局倾力捞杰拉德。"
+    },
+    {
+      "chapterStart": 490,
+      "chapterEnd": 546,
+      "title": "正式导师",
+      "cultivationAt": "大精通",
+      "situation": "刘易斯岛传术收徒，学籍列名导师后议事终卷。"
+    }
+  ]
 }

@@ -1,0 +1,32 @@
+{
+ "name": "怒浪岛主",
+ "persona": {
+  "appearance": "鬃毛夹银丝的青鳞龙人，魁梧高大，外表狰狞竖瞳。",
+  "personality": ["谨慎怕事", "重诺尽责", "怀族群恨", "豪爽直陈"],
+  "motivation": "探索神魔岛解开神魔陨落之谜，重振海外龙人一族。",
+  "arc": "探岛亲卫疯化独退，领九尾狐与许七安再赴神魔岛，岛外苦候接应。"
+ },
+ "evidence": [
+  "【第757章】我幸而即使避退，没有和他们一样。现在回想起来，他们之所以疯狂，是因为沾染了那座岛的气息。",
+  "【第757章】那是远古神魔曾经生活过，战斗过的地方。我的本能告诉我，不会错！也许，那里埋藏着神魔陨落的秘密。",
+  "【第770章】所以你是觉得,他们知道那怪物的可怕，然后进岛去送死？"
+ ],
+ "timeline": [
+  {"chapter": 757, "event": "探岛遇险归来，述岛中诡异"},
+  {"chapter": 758, "event": "判神魔被困岛内，灵蕴扭曲"},
+  {"chapter": 759, "event": "领队南下，认出童年阴影荒"},
+  {"chapter": 760, "event": "率船队抵神魔岛，怯欲独退"},
+  {"chapter": 770, "event": "岛外苦候两月，迎二人出岛"}
+ ],
+ "relationships": [
+  {"name": "许七安", "relation": "协作强者"},
+  {"name": "九尾天狐", "relation": "随行国主"},
+  {"name": "银发妖姬", "relation": "同船妖姬"}
+ ],
+ "stages": [
+  {"chapterStart": 757, "chapterEnd": 758, "title": "首探归墟", "cultivationAt": "超凡境", "situation": "与墨玉探浮岛，亲卫疯化侥幸独退。"},
+  {"chapterStart": 759, "chapterEnd": 760, "title": "引路神魔岛", "cultivationAt": "超凡境", "situation": "慑于荒的旧威仍领航，送援手入岛。"},
+  {"chapterStart": 770, "chapterEnd": 771, "title": "岛外候援", "cultivationAt": "超凡境", "situation": "苦候两月接应，见证岛内剧变。"}
+ ],
+ "genderNote": "男：阿尔苏群岛龙人岛主"
+}

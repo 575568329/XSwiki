@@ -1,0 +1,76 @@
+{
+  "name": "罗布",
+  "persona": {
+    "appearance": "灰白衣衫的英俊青年，笑容灿烂却透着虚假",
+    "personality": [
+      "虚伪做作",
+      "小肚鸡肠",
+      "欺软怕硬",
+      "觊觎美色"
+    ],
+    "motivation": "追求萧玉，在招生队中摆学长威风",
+    "arc": "迦南学院招生队学员，刁难萧炎反被慑服，因传闲话遭薰儿警告"
+  },
+  "evidence": [
+    "【第96章】这次招生队伍中，罗布那家伙也在其中",
+    "【第97章】一位身着灰白衣衫的青年，正满脸笑容的站在身后",
+    "【第98章】你这脾气，到了迦南学院，保准会吃亏！"
+  ],
+  "timeline": [
+    {
+      "chapter": 96,
+      "event": "随招生队抵乌坦城"
+    },
+    {
+      "chapter": 97,
+      "event": "执测验水晶刁难新生"
+    },
+    {
+      "chapter": 98,
+      "event": "安排切磋反被慑服"
+    },
+    {
+      "chapter": 100,
+      "event": "觊觎薰儿套近乎遭冷遇"
+    },
+    {
+      "chapter": 104,
+      "event": "与林喃闲话递萧炎坏话"
+    },
+    {
+      "chapter": 104,
+      "event": "被薰儿当面警告心寒"
+    }
+  ],
+  "relationships": [
+    {
+      "name": "萧玉",
+      "relation": "爱慕对象"
+    },
+    {
+      "name": "萧炎",
+      "relation": "刁难结怨"
+    },
+    {
+      "name": "若琳导师",
+      "relation": "带队导师"
+    }
+  ],
+  "stages": [
+    {
+      "chapterStart": 96,
+      "chapterEnd": 98,
+      "title": "公报私仇",
+      "cultivationAt": "四星斗者",
+      "situation": "招生队学员，借规矩刁难萧炎，反被其深藏实力慑服"
+    },
+    {
+      "chapterStart": 99,
+      "chapterEnd": 104,
+      "title": "敛声畏威",
+      "cultivationAt": "四星斗者",
+      "situation": "见薰儿天赋后噤声，因传闲话遭其警告"
+    }
+  ],
+  "genderNote": "男：青年学员"
+}

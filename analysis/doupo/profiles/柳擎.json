@@ -1,0 +1,43 @@
+{
+  "name": "柳擎",
+  "persona": {
+    "appearance": "身姿挺直如枪，背负裂山枪，双掌异常宽大，眉宇间锋锐霸气，一身硬汉气概",
+    "personality": ["霸气", "直率", "重义", "坚韧", "自律"],
+    "motivation": "以枪道争锋内院强榜之巅，日后光耀中州柳家",
+    "arc": "强榜第三霸枪，与萧炎激战两败成名；归中州掌柳家，借挚友之势立威宗族"
+  },
+  "evidence": [
+    "【第464章】霸枪柳擎，这名字在内院可不是泛泛无名之辈",
+    "【第536章】遇上几乎半只脚踏进斗王阶别的柳擎，那胜算，几乎可以忽略不计",
+    "【第552章】虽然在真正的榜单上，萧炎与柳擎同列第十",
+    "【第1020章】你现在，怕是已经突破到斗宗了吧？"
+  ],
+  "timeline": [
+    {"chapter": 464, "event": "霸枪之名与裂山枪威震内院"},
+    {"chapter": 501, "event": "因表妹柳菲之事与萧炎对峙"},
+    {"chapter": 536, "event": "强榜大赛首战技惊全场"},
+    {"chapter": 548, "event": "与萧炎巅峰对决两败俱伤"},
+    {"chapter": 552, "event": "强榜落定与萧炎并列第十"},
+    {"chapter": 569, "event": "心炎暴动力战范痨护内院"},
+    {"chapter": 1020, "event": "中州天黄城与萧炎故友重逢"},
+    {"chapter": 1622, "event": "双帝之战时重见昔日学弟巅峰"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "挚友"},
+    {"name": "林修崖", "relation": "挚友"},
+    {"name": "林焱", "relation": "同伴"},
+    {"name": "姚盛", "relation": "同伴"},
+    {"name": "紫妍", "relation": "同伴"},
+    {"name": "苏千", "relation": "相识"},
+    {"name": "范痨", "relation": "宿敌"},
+    {"name": "萧薰儿", "relation": "相识"}
+  ],
+  "stages": [
+    {"chapterStart": 459, "chapterEnd": 501, "title": "强榜第三", "cultivationAt": "斗灵", "situation": "霸枪之名震内院，因表妹柳菲与新生萧炎阵营结怨"},
+    {"chapterStart": 536, "chapterEnd": 552, "title": "强榜对决", "cultivationAt": "斗灵巅峰", "situation": "大赛连战连捷，与萧炎拼至两败俱伤，榜上并列第十"},
+    {"chapterStart": 557, "chapterEnd": 594, "title": "塔底并肩", "cultivationAt": "斗灵巅峰", "situation": "随萧炎入天焚炼气塔底，心炎暴动时力战范痨护院"},
+    {"chapterStart": 1019, "chapterEnd": 1044, "title": "柳家族长", "cultivationAt": "七星斗皇", "situation": "归中州执掌柳家，天黄城重逢萧炎并得其援手立威"},
+    {"chapterStart": 1622, "chapterEnd": 1623, "title": "观帝战", "cultivationAt": "", "situation": "与柳菲重见学弟，惊叹其已临大陆之巅"}
+  ],
+  "genderNote": "男：内院强榜男学员，柳菲表哥"
+}

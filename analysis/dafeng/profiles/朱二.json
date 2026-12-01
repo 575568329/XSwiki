@@ -1,0 +1,29 @@
+{
+ "name": "朱二",
+ "persona": {
+  "appearance": "满脸横肉、衣着光鲜的膘肥中年恶霸。",
+  "personality": ["欺男霸女", "贪婪无厌", "奸猾善套", "仗势横行"],
+  "motivation": "勾结官府赌坊敛财，霸占美妇，攀附县令往上爬。",
+  "arc": "典妻盘剥张跛子，诬告许七安碰瓷夺马，被当众戳穿现了原形。"
+ },
+ "evidence": [
+  "【第411章】其中最大的债主是一个叫朱二的大混混。",
+  "【第412章】我叫朱二，便是我向衙门告你。",
+  "【第412章】朱二又惊又喜，这匹马比他想象的更有灵性，心中贪念大炽，高声道"
+ ],
+ "timeline": [
+  {"chapter": 411, "event": "串通赌坊放贷，典占张跛子妻"},
+  {"chapter": 412, "event": "诬告许七安奸污落水女子"},
+  {"chapter": 412, "event": "见骏马贪念大炽，欲夺马献县令"},
+  {"chapter": 412, "event": "碰瓷败露，被许七安当众揭底"}
+ ],
+ "relationships": [
+  {"name": "许七安", "relation": "诬陷对象"},
+  {"name": "慕南栀", "relation": "同行揭穿者"}
+ ],
+ "stages": [
+  {"chapterStart": 411, "chapterEnd": 411, "title": "盘剥典妻", "cultivationAt": "凡人 未入品", "situation": "串通赌坊套牢跛子，强占其妻逼其逃家。"},
+  {"chapterStart": 412, "chapterEnd": 412, "title": "诬告夺马", "cultivationAt": "凡人 未入品", "situation": "碰瓷银锣反被戳穿，欲夺宝马献县令。"}
+ ],
+ "genderNote": "男：富阳县大混混"
+}

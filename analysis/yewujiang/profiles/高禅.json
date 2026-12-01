@@ -1,0 +1,33 @@
+{
+  "name": "高禅",
+  "persona": {
+    "appearance": "一身黑衣大袖飘飘，双目深邃沉静，如神蝉在天",
+    "personality": ["沉稳心高", "来头神秘", "暗藏试探"],
+    "motivation": "为蝉庭选才引路，弄清秦铭的真实根底",
+    "arc": "蝉庭公子仙会扬名，切磋败于唐羽裳，暗探秦铭境界终惊其深不可测"
+  },
+  "evidence": [
+    "【第380章】比如，曾经为年轻一代发送蟠桃仙会请柬的高禅，已然出现，他身份非凡",
+    "【第390章】不得不说，高禅很强，踏足在第四境领域中，转瞬间和红裙女子激斗数十招。",
+    "【第492章】片刻后，高禅心中有底，对方真的是在灵场境后期，还未臻至第四境——心灯。"
+  ],
+  "timeline": [
+    {"chapter": 380, "event": "蟠桃仙会请柬之主现身六楼"},
+    {"chapter": 385, "event": "御景楼点评小如来败局"},
+    {"chapter": 390, "event": "赴昆崚途中被唐羽裳击败"},
+    {"chapter": 394, "event": "为蝉庭选人，忌秦铭近未婚妻"},
+    {"chapter": 492, "event": "异宝探秦铭，判其灵场境"},
+    {"chapter": 731, "event": "惊悉秦铭深藏逆天"}
+  ],
+  "relationships": [
+    {"name": "苏墨婳", "relation": "未婚妻"},
+    {"name": "秦铭", "relation": "暗中较劲"},
+    {"name": "唐羽裳", "relation": "切磋之败"}
+  ],
+  "stages": [
+    {"chapterStart": 380, "chapterEnd": 390, "title": "蝉庭公子", "cultivationAt": "心灯", "situation": "仙会扬名，切磋落败于唐羽裳"},
+    {"chapterStart": 394, "chapterEnd": 492, "title": "选才试探", "cultivationAt": "心灯", "situation": "为蝉庭选人，暗探秦铭根底"},
+    {"chapterStart": 731, "chapterEnd": 731, "title": "惊叹深藏", "cultivationAt": "心灯", "situation": "方知秦铭逆天深藏"}
+  ],
+  "genderNote": "男：公子/他"
+}

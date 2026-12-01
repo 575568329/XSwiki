@@ -12,6 +12,12 @@ const TODAY = '2026-10-28';
 const MC = '李察';
 const RANK_ORDER = ['凡人', '新入者', '从业者', '小精通', '大精通', '达人', '大师', '隐席'];
 
+// 性别定向覆盖（2026-11-02 全员档案轮，4 个提取代理逐人原文验证）：
+// 男频代词统计曾把女性全标男——凯萨琳(红发高地姑娘)/麦克尼尔夫人(夫人)/格蕾(女校少女)/莉莉安(少女)/
+// 玛姬(雀斑女孩)/玛格丽特(李察之母)/夏洛特(道恩小姐) 7 人纠为女；涅墨西斯=代号持有者女性；
+// 猎主=非人隐秘存在（原文以"它"称）清空性别；罗杰斯/奥德中校/穆勒空缺补男。
+const GENDER_FIX = { 凯萨琳: '女', 麦克尼尔夫人: '女', 格蕾: '女', 莉莉安: '女', 玛姬: '女', 玛格丽特: '女', 夏洛特: '女', 涅墨西斯: '女', 罗杰斯: '男', 奥德中校: '男', 穆勒: '男', 猎主: '' };
+
 const cutBySentence = (s, max) => {
   s = (s || '').replace(/\r?\n+/g, ' ').trim();
   if (s.length <= max) return s;
@@ -52,7 +58,7 @@ const chars = [];
         : `${KIND_TXT[e.kind] || '原著角色'}：原文提及 ${e.mentions} 次${e.rank ? '，位阶' + e.rank : ''}`,
       persona: null, relationships: [], timeline: [], evidence: [],
       mentions: e.mentions, chapterCount: e.chapterCount || 0, firstChapter: e.firstChapter, lastChapter: e.lastChapter,
-      gender: e.gender || '', oneLinerSafe: '', seal: '',
+      gender: e.name in GENDER_FIX ? GENDER_FIX[e.name] : (e.gender || ''), oneLinerSafe: '', seal: '',
     });
   }
 }

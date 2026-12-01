@@ -1,0 +1,39 @@
+{
+  "name": "芬迪尔",
+  "persona": {
+    "appearance": "高大健朗的银发青年，笑容爽朗，惯穿士官生制服的冰雪法师",
+    "personality": ["开朗乐天", "谦逊识趣", "重情仗义", "惧姑妈"],
+    "motivation": "学好本领继承北境，做配得上时代的继承人。",
+    "arc": "北境继承人隐姓游历求学，从偏科学生成长为前线通讯军官。"
+  },
+  "evidence": [
+    "【第724章】一位身穿金蓝相间丝绸外套、银色短发、笑容爽朗阳光的年轻人站在门外",
+    "【第738章】别这样，我可是好不容易才离开姑妈的视线",
+    "【第896章】我知道自己在哪方面开窍，在哪方面无可救药",
+    "【第1036章】如果我敢顶替功绩或吹嘘战场经历，她就把我冻起来挂在凛冬堡最高的塔楼上"
+  ],
+  "timeline": [
+    {"chapter": 724, "event": "乘高地人号南下求学结伴菲尔姆"},
+    {"chapter": 738, "event": "旅途中身份曝光北境继承人"},
+    {"chapter": 740, "event": "入帝国学院结识瑞贝卡"},
+    {"chapter": 773, "event": "助制首部魔影剧遭姑妈突袭"},
+    {"chapter": 896, "event": "自知偏科选读士官系"},
+    {"chapter": 1036, "event": "以实习士官赴前线运补给"},
+    {"chapter": 1307, "event": "宏伟之墙崩溃战中抢修通讯"},
+    {"chapter": 1396, "event": "塔拉什决战中架设地面通讯站"}
+  ],
+  "relationships": [
+    {"name": "维多利亚", "relation": "养育姑母"},
+    {"name": "伊莱文", "relation": "挚友"},
+    {"name": "高文·塞西尔", "relation": "君主"},
+    {"name": "瑞贝卡·塞西尔", "relation": "学院同门"},
+    {"name": "弥尔米娜", "relation": "合作演员"}
+  ],
+  "stages": [
+    {"chapterStart": 724, "chapterEnd": 740, "title": "南下求学", "cultivationAt": "", "situation": "隐瞒身份游历求学，结识平民与贵族挚友"},
+    {"chapterStart": 769, "chapterEnd": 896, "title": "学院岁月", "cultivationAt": "", "situation": "就读帝国学院，偏科选读士官系"},
+    {"chapterStart": 1036, "chapterEnd": 1396, "title": "初历战火", "cultivationAt": "", "situation": "实习士官转战通讯补给线，历经守墙大战"},
+    {"chapterStart": 1396, "chapterEnd": 1442, "title": "文武兼行", "cultivationAt": "", "situation": "战地架设通讯之余，助友拍摄魔影剧"}
+  ],
+  "genderNote": "男：北境侯爵，文中以他相称"
+}

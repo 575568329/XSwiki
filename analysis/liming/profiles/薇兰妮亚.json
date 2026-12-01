@@ -1,0 +1,33 @@
+{
+  "name": "薇兰妮亚",
+  "persona": {
+    "appearance": "金发高挽、着淡紫裙式法袍的白银精灵大星术师，华贵从容",
+    "personality": ["治学痴韧", "从容威仪", "情思迟钝"],
+    "motivation": "以魔力波动说揭示世界本源，助白银帝国重焕生机。",
+    "arc": "半世纪孤证不立仍不弃，借塞西尔技术续业并共赴诸族终局。"
+  },
+  "evidence": [
+    "【第573章】大星术师薇兰妮亚提出了魔力是一种波动的假设",
+    "【第1106章】我在将近半个世纪前便从理论上提出了魔力波动本质的猜想……如今却仍然找不到任何证据来证明它",
+    "【第1302章】一直蔓延到了她作为传奇强者的感知极限"
+  ],
+  "timeline": [
+    {"chapter": 573, "event": "魔力波动说与双缝实验入塞西尔视野"},
+    {"chapter": 1043, "event": "以魔网装置改造群星圣殿核心动力"},
+    {"chapter": 1106, "event": "半世纪求证波动说未果仍坚持"},
+    {"chapter": 1302, "event": "超远感知确认魔力异变蔓延全球"},
+    {"chapter": 1432, "event": "与戈登共监深蓝之井能源站工程"},
+    {"chapter": 1494, "event": "随女皇赴圆桌会共商终局大计"}
+  ],
+  "relationships": [
+    {"name": "贝尔塞提娅", "relation": "效忠女皇"},
+    {"name": "卡迈尔", "relation": "学术知音"},
+    {"name": "戈登", "relation": "工程搭档"}
+  ],
+  "stages": [
+    {"chapterStart": 573, "chapterEnd": 1106, "title": "波动说宗师", "cultivationAt": "传奇", "situation": "执掌白银帝国星术研究，苦证魔力波动本质"},
+    {"chapterStart": 1043, "chapterEnd": 1432, "title": "圣殿改造者", "cultivationAt": "传奇", "situation": "引入塞西尔魔网技术，修复群星圣殿引擎"},
+    {"chapterStart": 1494, "chapterEnd": 1593, "title": "诸族圆桌", "cultivationAt": "传奇", "situation": "随白银女皇参盟会，襄助世界终局布局"}
+  ],
+  "genderNote": "女：文中以她与女士相称"
+}

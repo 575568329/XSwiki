@@ -1,0 +1,33 @@
+{
+  "name": "叶慧灵",
+  "persona": {
+    "appearance": "蓝裙曳地，青丝飘舞，手持玉笛，圣洁出尘",
+    "personality": ["温婉坚韧", "明慧", "心存善念"],
+    "motivation": "携覆天宝衣探生命禁区，谋采不死神药",
+    "arc": "与王冲霄两败俱伤后助叶凡，携囡囡赴中州，暮年与天帝重逢"
+  },
+  "evidence": [
+    "【第420章】叶慧灵脱俗而空明，青丝飘舞，肤若凝脂，眼若黑宝石",
+    "【第448章】“以后跟姐姐在一起，去中州做一个真正无忧无虑的小公主。”",
+    "【第1793章】当年去荒古禁地采摘不死药时曾得此女相助。"
+  ],
+  "timeline": [
+    {"chapter": 419, "event": "中州女王者携覆天宝衣入东荒"},
+    {"chapter": 421, "event": "与王冲霄对决，因叶凡介入暂歇"},
+    {"chapter": 425, "event": "借覆天宝衣予叶凡赴禁地"},
+    {"chapter": 445, "event": "重伤后重现，与叶凡论囡囡"},
+    {"chapter": 449, "event": "判阴阳教来袭，随队突围"},
+    {"chapter": 1793, "event": "暮年重逢叶凡，获赠囡囡泪晶"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "赠衣之谊"},
+    {"name": "王冲霄", "relation": "生死宿敌"},
+    {"name": "李黑水", "relation": "同行突围"}
+  ],
+  "stages": [
+    {"chapterStart": 419, "chapterEnd": 437, "title": "中州女王者", "cultivationAt": "四极", "situation": "持覆天宝衣争不死药，遭袭重伤隐匿"},
+    {"chapterStart": 445, "chapterEnd": 449, "title": "重续旧谊", "cultivationAt": "四极", "situation": "重现燕都照料囡囡，随叶凡突围阴阳教"},
+    {"chapterStart": 1793, "chapterEnd": 1793, "title": "暮年故人", "cultivationAt": "大能", "situation": "服不死药果血气充足，获囡囡泪晶"}
+  ],
+  "genderNote": "女：称女子姐姐，用她"
+}

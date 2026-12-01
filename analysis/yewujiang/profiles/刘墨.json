@@ -1,0 +1,38 @@
+{
+  "name": "刘墨",
+  "persona": {
+    "appearance": "村口糟老头，老眼浑浊爱撸狗；真身羽衣飘飘、鹤发童颜，天神之躯呈巨兽形态。",
+    "personality": ["大智若愚", "诙谐洒脱", "藏锋守拙", "重情护短", "道心坚韧"],
+    "motivation": "摆脱玉京旧身彻底新生做回自己，护住双树村家人与秦铭的前路。",
+    "arc": "自双树村失忆老人暗中护秦铭，五百年新生终渡劫功成，与玉京和解听调不听宣，虚世界一行后归程成谜。"
+  },
+  "evidence": [
+    "【第268章】半生流离荒唐梦，不见神霄不见仙。求真何需玉京行，且于烟火觅真诠。",
+    "【第272章】我是谁？刘墨，谁敢在黑白山地界乱来，死。",
+    "【第452章】刘墨身为高等神祇，到了最后想要摆脱过去，都被折腾的死去活来，五百年了，还没有彻底新生。",
+    "【第721章】刘墨自此以後，听调不听宣。"
+  ],
+  "timeline": [
+    {"chapter": 4, "event": "双树村村口老人，与少年秦铭为邻"},
+    {"chapter": 268, "event": "黑白山夜谈，旧风筝写有刘墨之名"},
+    {"chapter": 369, "event": "深夜化神祇退敌，白日复为老头"},
+    {"chapter": 396, "event": "为救秦铭持锈矛冲霄，寻天空之城"},
+    {"chapter": 432, "event": "传秦铭等《黑白经》天神级典籍"},
+    {"chapter": 459, "event": "远行离村，托异类守护幼子神子"},
+    {"chapter": 717, "event": "天神之躯现身夺青铜门，救秦铭废体"},
+    {"chapter": 721, "event": "渡劫涅槃功成，与玉京和解听调不听宣"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "护道长辈"},
+    {"name": "孟星海", "relation": "受教"},
+    {"name": "雷霆王鸟", "relation": "守村同伴"},
+    {"name": "黎清月", "relation": "求助者"}
+  ],
+  "stages": [
+    {"chapterStart": 4, "chapterEnd": 267, "title": "村口老人", "cultivationAt": "高等神祇·自斩沉沦", "situation": "失忆糟老头隐居双树村，娶妻得子，暗守黑白山。"},
+    {"chapterStart": 268, "chapterEnd": 416, "title": "身手渐显", "cultivationAt": "高等神祇·垂朽", "situation": "风筝留名，深夜化神祇退敌，持锈矛救秦铭于天空之城。"},
+    {"chapterStart": 417, "chapterEnd": 599, "title": "传经远行", "cultivationAt": "高等神祇·涅槃未成", "situation": "授《黑白经》，安顿家人后远行，去向成谜。"},
+    {"chapterStart": 709, "chapterEnd": 728, "title": "归来渡劫", "cultivationAt": "天神·渡八十一难劫", "situation": "天神之躯救秦铭，历经围攻大劫，涅槃功成与玉京和解。"},
+    {"chapterStart": 729, "chapterEnd": 764, "title": "鼎盛同行", "cultivationAt": "涅槃天神·春秋鼎盛", "situation": "护秦铭拓路并力挺其自由行走，同行虚世界，归程成谜。"}
+  ]
+}

@@ -7,15 +7,60 @@ import { buildLocalGraph } from '../lib/familyGraph';
 
 import StageBand from './StageBand.vue';
 import Icon from './Icon.vue';
+import PortraitSwitcher from './PortraitSwitcher.vue';
+import ArtworkGrid from './ArtworkGrid.vue';
 
 const c = ref(null);
-const openSect = ref({ stg: true, rel: true, persona: false, tl: false, ev: false });
+const openSect = ref({ stg: true, rel: true, aw: false, persona: false, tl: false, ev: false });
+// 本地立绘库（多立绘）：列表 + 选中记忆（方案 §3.2 展示优先级 官方>generated>community>印章）
+const localList = ref([]);
+const selFile = ref(null);
+const canGen = ref(false); // 浏览器降级环境（无 preload fs）隐藏本地库/生成交互
 watch(() => store.detailId, async id => {
   c.value = id ? svc.get().getCharacter(store.bookId, id) : null;
-  if (c.value) openSect.value = { stg: true, rel: true, persona: false, tl: false, ev: false };
+  if (c.value) openSect.value = { stg: true, rel: true, aw: false, persona: false, tl: false, ev: false };
   document.body.classList.toggle('overlay-open', !!id); // 滚动锁：overlay 打开时背景不滚
+  refreshPortraits();
 }, { immediate: true });
 onUnmounted(() => document.body.classList.remove('overlay-open'));
+// 生成弹窗关闭（保存/取消）后刷新本地立绘库
+watch(() => store.genTarget, v => { if (!v && c.value) refreshPortraits(); });
+// 查看器下载保存后（portraitsDirty 信号）刷新本地立绘库
+watch(() => store.portraitsDirty, () => { if (c.value) refreshPortraits(); });
+
+function refreshPortraits() {
+  const impl = svc.get();
+  if (!c.value || !impl) { localList.value = []; selFile.value = null; return; }
+  canGen.value = typeof impl.saveLocalPortrait === 'function';
+  if (!canGen.value) { localList.value = []; selFile.value = null; return; } // web 降级
+  localList.value = impl.listLocalPortraits(store.bookId, c.value.id);
+  selFile.value = impl.getPortraitSelection(store.bookId, c.value.id);
+}
+// 当前展示：选中记忆 > 默认优先级链（官方 > 最新 generated > 最新 community）
+const curPortrait = computed(() => {
+  if (!c.value) return null;
+  if (selFile.value === 'official' && c.value.portrait) return { type: 'official', src: c.value.portrait };
+  const sel = selFile.value && localList.value.find(x => x.f === selFile.value);
+  if (sel) return { type: 'local', item: sel, src: sel.dataUrl };
+  if (selFile.value === 'official') { /* 官方被热更移除，落到本地 */ }
+  else if (selFile.value) { /* 选中文件已删，落到默认链 */ }
+  if (c.value.portrait) return { type: 'official', src: c.value.portrait };
+  const gen = localList.value.find(x => x.src === 'generated');
+  if (gen) return { type: 'local', item: gen, src: gen.dataUrl };
+  const cm = localList.value.find(x => x.src === 'community');
+  if (cm) return { type: 'local', item: cm, src: cm.dataUrl };
+  return null;
+});
+function pickPortrait(v) {
+  selFile.value = v;
+  if (c.value) svc.get().setPortraitSelection?.(store.bookId, c.value.id, v);
+}
+function removePortrait(f) {
+  if (!c.value) return;
+  svc.get().deleteLocalPortrait(store.bookId, c.value.id, f);
+  if (selFile.value === f) selFile.value = null;
+  refreshPortraits();
+}
 
 const ea = computed(() => c.value ? elemAccent(c.value) : { c: '', g: '' });
 const fc = computed(() => c.value ? facHue(c.value) : '');
@@ -47,10 +92,19 @@ function openRel(id) { if (id) store.detailId = id; }
       <div class="detail-top">
         <div v-if="store.showPortrait" class="portrait-frame">
           <span class="pc pc1"></span><span class="pc pc2"></span>
-          <img v-if="c.portrait" class="portrait" :src="c.portrait" @click="store.lightboxSrc = c.portrait">
-          <span v-if="c.portrait && (c.promptText || c.archiveText)" class="pprompt" title="查看立绘生成提示词与着装档案" @click="store.promptView = { name: c.name, prompt: c.promptText, archive: c.archiveText }">立绘档案</span>
+          <template v-if="curPortrait">
+            <img class="portrait" :src="curPortrait.src" @click="curPortrait.type === 'official'
+              ? (store.viewerArt = { kind: 'official', bookId: store.bookId, cid: c.id, name: c.name, src: curPortrait.src })
+              : (store.lightboxSrc = curPortrait.src)">
+          </template>
+          <div v-else-if="canGen && (c.visualLine || (c.persona && c.persona.appearance))" class="portrait-empty gen" title="用 AI 生成一张立绘" @click="store.genTarget = { bookId: store.bookId, cid: c.id, name: c.name }">✦ 生成立绘</div>
           <div v-else class="portrait-empty">{{ c.visualLine ? '立绘 · 基调待定' : '无外貌依据' }}</div>
-          <div v-if="ea.g" class="portrait-cap">气韵 · {{ ea.g }}</div>
+          <PortraitSwitcher :has-official="!!c.portrait" :local-list="localList" :cur="curPortrait ? (curPortrait.type === 'official' ? 'official' : curPortrait.item.f) : null"
+            :can-gen="canGen" @select="pickPortrait" @remove="removePortrait"
+            @generate="store.genTarget = { bookId: store.bookId, cid: c.id, name: c.name }">
+            <button v-if="curPortrait && curPortrait.type === 'official' && (c.promptText || c.archiveText)" class="psarc" title="立绘档案 · 生成提示词与着装档案" @click="store.promptView = { name: c.name, prompt: c.promptText, archive: c.archiveText }">档</button>
+            <button v-else-if="curPortrait && curPortrait.item && curPortrait.item.prompt" class="psarc" :title="curPortrait.item.prompt" @click="store.promptView = { name: c.name, prompt: curPortrait.item.prompt, archive: null }">参</button>
+          </PortraitSwitcher>
         </div>
         <div style="flex:1;min-width:0">
           <h1 class="dname">
@@ -125,6 +179,8 @@ function openRel(id) { if (id) store.detailId = id; }
           </div>
         </div>
       </div>
+
+      <ArtworkGrid :book-id="store.bookId" :cid="c.id" :name="c.name" />
 
       <div class="sect" :class="{ open: openSect.persona }">
         <div class="hd" @click="toggle('persona')"><span class="arr"><Icon name="chevron-right" :size="11"/></span>人物侧写</div>

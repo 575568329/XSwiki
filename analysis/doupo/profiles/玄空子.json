@@ -1,0 +1,40 @@
+{
+  "name": "玄空子",
+  "persona": {
+    "appearance": "白发白衣老者，满脸皱纹，深目叠纹中含温和笑意，气质从容",
+    "personality": ["温和", "睿智", "护短", "隐忍", "重旧情"],
+    "motivation": "守护丹塔声誉与三千焱炎火，扶持故友药尘之徒萧炎",
+    "arc": "丹塔三大巨头之一，主持丹会失冠于魂殿，扶持萧炎降服异火、救出药尘，后力推天府联盟"
+  },
+  "evidence": [
+    "【第1131章】我当年与你老师药尘交情颇深",
+    "【第1163章】唉，不愧是药尘，即便是现在，我也依旧胜不了他。",
+    "【第1164章】此事过后，我亲自出手，将这老杂毛碎尸万段！",
+    "【第1192章】希望他们此行能够顺利吧，从魂殿手中抢人，这种事，可是好多年未曾出现过了"
+  ],
+  "timeline": [
+    {"chapter": 1131, "event": "以玄老相称，赠萧炎魂手印"},
+    {"chapter": 1134, "event": "三大巨头亮相主持丹会开幕"},
+    {"chapter": 1164, "event": "慕骨老人四色丹雷夺魁，怒极隐忍"},
+    {"chapter": 1170, "event": "开启星域，托四人阻魂殿夺火"},
+    {"chapter": 1181, "event": "关闭星域封印，忍痛舍萧炎于火海"},
+    {"chapter": 1186, "event": "迎回降服三千焱炎火的萧炎"},
+    {"chapter": 1192, "event": "献亡魂山脉分殿情报与地图"},
+    {"chapter": 1422, "event": "重逢获救药老，共商结盟大计"}
+  ],
+  "relationships": [
+    {"name": "药尘", "relation": "至交赌友"},
+    {"name": "萧炎", "relation": "关照晚辈"},
+    {"name": "盛长老", "relation": "同塔长老"},
+    {"name": "风尊者", "relation": "盟友"},
+    {"name": "魂殿殿主", "relation": "忌惮强敌"}
+  ],
+  "stages": [
+    {"chapterStart": 1053, "chapterEnd": 1056, "title": "丹会开幕", "cultivationAt": "斗尊", "situation": "三大巨头主持丹会，托萧炎等人拦阻魂殿夺火"},
+    {"chapterStart": 1086, "chapterEnd": 1092, "title": "忍痛失冠", "cultivationAt": "斗尊", "situation": "慕骨老人四色丹雷夺魁，忌惮魂殿不敢开战"},
+    {"chapterStart": 1103, "chapterEnd": 1108, "title": "星域惊变", "cultivationAt": "斗尊", "situation": "封星域退火海，八月后迎回降服异火的萧炎"},
+    {"chapterStart": 1114, "chapterEnd": 1114, "title": "献策救师", "cultivationAt": "斗尊", "situation": "供亡魂山脉情报地图，助萧炎布局救药尘"},
+    {"chapterStart": 1243, "chapterEnd": 1250, "title": "共结联盟", "cultivationAt": "半圣", "situation": "重逢药老，力推天府联盟并争取长老院票数"}
+  ],
+  "genderNote": "男：白发老者，丹塔三大巨头之一"
+}

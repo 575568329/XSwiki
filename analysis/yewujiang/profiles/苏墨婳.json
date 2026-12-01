@@ -1,0 +1,36 @@
+{
+  "name": "苏墨婳",
+  "persona": {
+    "appearance": "十五岁左右少女，眉目如画，冰肌玉骨，青丝垂落腰际，光可鉴人",
+    "personality": ["执拗坚毅", "小有叛逆", "伶俐护师"],
+    "motivation": "凭本能拜师求道，以战绩回击同侪讥讽证明选择",
+    "arc": "执拗拜秦铭为记名师，排位登顶证道，获植混元种渐入通明"
+  },
+  "evidence": [
+    "【第398章】苏墨婳，在天上都被称作天才少女，有光环加身",
+    "【第398章】兼且她眉目如画，冰肌玉骨，姿容甚为出挑，因此名气极大。",
+    "【第401章】在接下来的比斗中，苏墨婳一路连胜，大胜，毫无悬念。",
+    "【第567章】当天，秦铭也点化出去一枚混元种，植入自己的记名弟子苏墨婳体内。"
+  ],
+  "timeline": [
+    {"chapter": 398, "event": "天空之城少女执拗拜秦铭为师"},
+    {"chapter": 399, "event": "夜袭者阻击其师，她始知师之强大"},
+    {"chapter": 400, "event": "师承炼意识灵光，熬成金丹"},
+    {"chapter": 401, "event": "演武场排位连胜登顶，以战绩服众"},
+    {"chapter": 491, "event": "与堂姐苏墨染再逢秦铭"},
+    {"chapter": 534, "event": "苏家设宴敬师，族人对师态度改观"},
+    {"chapter": 564, "event": "向秦铭透露相亲大会内情"},
+    {"chapter": 567, "event": "获秦铭点化混元种植入体内"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "记名师父"},
+    {"name": "高禅", "relation": "同批同伴"}
+  ],
+  "stages": [
+    {"chapterStart": 398, "chapterEnd": 400, "title": "土城拜师", "cultivationAt": "", "situation": "天空之城天才少女执拗拜秦铭为记名师，遭天上同侪讥讽疏远"},
+    {"chapterStart": 401, "chapterEnd": 425, "title": "排位登顶", "cultivationAt": "", "situation": "炼意识灵光为金丹后演武场连胜登顶，以战绩回应非议"},
+    {"chapterStart": 491, "chapterEnd": 545, "title": "随师远征", "cultivationAt": "", "situation": "以记名弟子自居随侍通报消息，沟通苏家与秦铭"},
+    {"chapterStart": 564, "chapterEnd": 593, "title": "混元种弟子", "cultivationAt": "", "situation": "获秦铭点化混元种植入体内，不时出现心灵通明时刻"}
+  ],
+  "genderNote": "女：天才少女，眉目如画"
+}

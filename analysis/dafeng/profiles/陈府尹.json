@@ -1,0 +1,34 @@
+{
+ "name": "陈府尹",
+ "persona": {
+  "appearance": "穿绯袍绣云雁的正四品京兆府尹，脸色凝重的官场老油条。",
+  "personality": ["官场老油条", "脾气暴躁", "兢兢业业", "精于自保"],
+  "motivation": "办好案子保住乌纱，伺机更进一步入内阁。",
+  "arc": "主审税银案与桑泊案，被许七安拿住把柄后转而协作，运河案中又倒向孙尚书构陷许新年。"
+ },
+ "evidence": [
+  "【第2章】京兆府尹陈汉光，手里捧着白瓷青花茶盏，茶盖轻轻磕着杯沿，脸色凝重。",
+  "【第4章】官场老油条，哪怕心里急的要死，开口绝不问线索，而是心理施压。",
+  "【第290章】许新年无辜与否，不重要，他只是个小角色。那些人想要的是“罪证”不是真相。"
+ ],
+ "timeline": [
+  {"chapter": 2, "event": "会同打更人司天监议税银案"},
+  {"chapter": 4, "event": "听许七安推理，施压转重视"},
+  {"chapter": 5, "event": "围观电解验钠，确信人为调包"},
+  {"chapter": 110, "event": "议事厅与刑部尚书面和心不合"},
+  {"chapter": 119, "event": "赵县令狱中死，被迫听命许七安"},
+  {"chapter": 290, "event": "配合孙尚书罗织许新年罪名"}
+ ],
+ "relationships": [
+  {"name": "许七安", "relation": "被拿把柄"},
+  {"name": "李玉春", "relation": "同僚主办"},
+  {"name": "褚采薇", "relation": "协办弟子"},
+  {"name": "吕青", "relation": "下属总捕头"}
+ ],
+ "stages": [
+  {"chapterStart": 2, "chapterEnd": 6, "title": "主审税银案", "cultivationAt": "凡吏 未入品", "situation": "限期追银，三主办听许七安破局。"},
+  {"chapterStart": 110, "chapterEnd": 119, "title": "桑泊案背锅", "cultivationAt": "凡吏 未入品", "situation": "死囚赵县令牢中被灭口，向许七安服软。"},
+  {"chapterStart": 287, "chapterEnd": 290, "title": "运河案倒戈", "cultivationAt": "凡吏 未入品", "situation": "受孙尚书拉拢构陷许新年，暗泄消息两头下注。"}
+ ],
+ "genderNote": "男：京兆府尹陈汉光"
+}

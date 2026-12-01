@@ -1,0 +1,38 @@
+{
+  "name": "姬皓月",
+  "persona": {
+    "appearance": "紫衣飘逸，头顶明月悬空，英武沉稳，神王威压慑人，如天神降世。",
+    "personality": ["淡然恬静", "威严不苟", "坚韧好战", "外冷内慈"],
+    "motivation": "以姬家神体争锋诸天，败而不馁，为兄妹亲情与帝路征战斗到底。",
+    "arc": "姬家神体初成震东荒，星空屡败屡进，困阵千年悟渡劫天尊法，终经天劫成帝征战仙路。"
+  },
+  "evidence": [
+    "【第121章】姬家七公子姬皓月，神体初成，第一次出手，就给人造成了极大的震撼。",
+    "【第562章】姬皓月浑身都是血迹，连发丝都血水浸成一绺一绺的",
+    "【第1773章】误坠一座天尊法阵内，一困就是一千多年",
+    "【第1812章】如姬皓月、李若愚等几人也在上一次天劫中成帝"
+  ],
+  "timeline": [
+    {"chapter": 121, "event": "神体初成首战妖族，救下叶凡"},
+    {"chapter": 562, "event": "仙府世界血战重伤，获叶凡相救"},
+    {"chapter": 1440, "event": "借神魔液蜕变，脱胎换骨"},
+    {"chapter": 1544, "event": "携子姬成道归来，自述星空惨败"},
+    {"chapter": 1773, "event": "困天尊法阵千余年，叶凡破阵救出"},
+    {"chapter": 1812, "event": "经天劫成帝，随天庭征战仙路"}
+  ],
+  "relationships": [
+    {"name": "姬紫月", "relation": "兄妹"},
+    {"name": "姬成道", "relation": "父子"},
+    {"name": "叶凡", "relation": "挚友"},
+    {"name": "李黑水", "relation": "挚友"},
+    {"name": "龙马", "relation": "同伴"},
+    {"name": "华云飞", "relation": "旧敌"}
+  ],
+  "stages": [
+    {"chapterStart": 121, "chapterEnd": 123, "title": "神体初成", "cultivationAt": "", "situation": "姬家七公子首战妖族夺妖帝圣兵，顺手救下叶凡。"},
+    {"chapterStart": 560, "chapterEnd": 1446, "title": "神王威名", "cultivationAt": "", "situation": "仙府血战获叶凡救命，后借神魔液蜕变，威震诸域。"},
+    {"chapterStart": 1544, "chapterEnd": 1772, "title": "星空受挫", "cultivationAt": "", "situation": "惨败于神族至强者，携幼子归返，又困天尊法阵千余年。"},
+    {"chapterStart": 1773, "chapterEnd": 1812, "title": "悟法成帝", "cultivationAt": "大帝", "situation": "悟渡劫天尊法玄功大成，经天劫证帝，随天庭征战仙路。"}
+  ],
+  "genderNote": "男：姬家七公子，紫月长兄"
+}

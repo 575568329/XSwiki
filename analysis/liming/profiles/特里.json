@@ -1,0 +1,30 @@
+{
+  "name": "特里",
+  "persona": {
+    "appearance": "又高又瘦的中年神官，常穿白色长袍，位居高官之位仍不戴冠冕",
+    "personality": ["良知方正", "坦然务实", "讥诮冷峻"],
+    "motivation": "在旧教会倾颓之际守住良知，让圣光回归民众。",
+    "arc": "从受惩戒神官到塞西尔新教大司教，见证教会去神圣化。"
+  },
+  "evidence": [
+    "【第489章】假如卢安城中还有最后几个人抱持着良知，那么赛文•特里必然是其中之一",
+    "【第489章】我们要放逐的，只是教会而已——放逐了教会，人民才能得到圣光。",
+    "【第880章】身披简朴的白色长袍、未戴任何冠冕的大司教赛文·特里正缓步走在一座座高耸古朴的书架之间"
+  ],
+  "timeline": [
+    {"chapter": 489, "event": "受莱特举荐与琥珀密会接洽"},
+    {"chapter": 498, "event": "面见高文接管卢安教会事务"},
+    {"chapter": 651, "event": "助莱特推行新教义并参训"},
+    {"chapter": 880, "event": "任大司教主持教会典籍整理"}
+  ],
+  "relationships": [
+    {"name": "琥珀", "relation": "接引人"},
+    {"name": "莱特", "relation": "赏识者"},
+    {"name": "高文·塞西尔", "relation": "效忠对象"}
+  ],
+  "stages": [
+    {"chapterStart": 489, "chapterEnd": 498, "title": "弃暗投明", "cultivationAt": "神官", "situation": "受良知感召倒向塞西尔，接掌卢安教会"},
+    {"chapterStart": 651, "chapterEnd": 880, "title": "新教重臣", "cultivationAt": "圣序", "situation": "辅莱特革新圣光秩序，白袍司典主教卢安"}
+  ],
+  "genderNote": "男：文中以他与神官相称"
+}

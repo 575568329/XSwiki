@@ -1,0 +1,76 @@
+{
+  "name": "谷尼",
+  "persona": {
+    "appearance": "头发微白的青衣老者，红光满面，胸前药鼎徽章双银纹",
+    "personality": [
+      "高傲识人",
+      "谨慎周全",
+      "老于世故",
+      "和气生财"
+    ],
+    "motivation": "借炼药师人脉抬升拍卖场与家族地位",
+    "arc": "乌坦城品阶最高炼药师，鉴定灵液识贵客，与雅妃共结萧家靠山"
+  },
+  "evidence": [
+    "【第21章】大人，这位是我们拍卖场的谷尼大师，他是一位三星大斗师！同时，他也是一名二品炼药师！",
+    "【第61章】作为乌坦城品阶最高的炼药师",
+    "【第71章】据说连丹王古河大师炼制聚气散的成功率也不过在七成左右"
+  ],
+  "timeline": [
+    {
+      "chapter": 21,
+      "event": "鉴筑基灵液戒勿得罪"
+    },
+    {
+      "chapter": 24,
+      "event": "警雅妃莫打药方主意"
+    },
+    {
+      "chapter": 54,
+      "event": "验七瓶灵液识聚气散"
+    },
+    {
+      "chapter": 61,
+      "event": "恭送黑袍贵客破身份"
+    },
+    {
+      "chapter": 71,
+      "event": "论聚气散炼制之艰"
+    },
+    {
+      "chapter": 77,
+      "event": "受赠聚气散同结萧家"
+    }
+  ],
+  "relationships": [
+    {
+      "name": "雅妃",
+      "relation": "同僚主事"
+    },
+    {
+      "name": "萧炎",
+      "relation": "结好贵客"
+    },
+    {
+      "name": "萧战",
+      "relation": "示好族长"
+    }
+  ],
+  "stages": [
+    {
+      "chapterStart": 21,
+      "chapterEnd": 54,
+      "title": "拍卖场鉴宝",
+      "cultivationAt": "三星大斗师",
+      "situation": "二品炼药师主持鉴定，判灵液聚气散之珍"
+    },
+    {
+      "chapterStart": 61,
+      "chapterEnd": 77,
+      "title": "结好神秘客",
+      "cultivationAt": "三星大斗师",
+      "situation": "恭送黑袍炼药师，促拍卖场暗中偏向萧家"
+    }
+  ],
+  "genderNote": "男：青衣老者"
+}

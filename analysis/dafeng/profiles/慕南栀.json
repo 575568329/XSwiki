@@ -1,0 +1,39 @@
+{
+  "name": "慕南栀",
+  "persona": {
+    "appearance": "易容下姿色平平，真容是大奉第一美人；身段丰腴有致，体香清幽，惯抱一只小白狐。",
+    "personality": ["傲娇口是心非", "冰雪聪明", "贪恋美食", "外冷内热", "缺乏安全感"],
+    "motivation": "摆脱鼎炉宿命守住花神灵蕴，寻一个真心相待的归宿。",
+    "arc": "王妃假死脱身随许七安游历江湖，花神身世揭开后定情圆房，终成许府内宅女主人。"
+  },
+  "evidence": [
+    "【第335章】只有杀了慕南栀，才能阻止镇北王晋升二品。",
+    "【第406章】作为魅力无限的花神转世，藏住脸蛋还不够",
+    "【第636章】说我是花神转世，身负灵蕴，是淮王的鼎炉",
+    "【第790章】其中蕴含着轻微的不死树灵蕴，能让生活在她身边的生灵清除疲惫和伤痛"
+  ],
+  "timeline": [
+    {"chapter": 335, "event": "楚州血案牵出，王妃成必杀目标"},
+    {"chapter": 404, "event": "扮徐夫人随行，雍州同宿一房"},
+    {"chapter": 417, "event": "夜遇白衣孙玄机，虚惊一场"},
+    {"chapter": 466, "event": "撞破双修传闻，醋意大发"},
+    {"chapter": 503, "event": "同游云鹿书院，默契渐深"},
+    {"chapter": 545, "event": "武林盟自称宁宴之娘宣主权"},
+    {"chapter": 636, "event": "自述身世，桃花酥动情"},
+    {"chapter": 700, "event": "拔钉之夜定情，入住许府"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "夫君"},
+    {"name": "白姬", "relation": "豢养灵狐"},
+    {"name": "洛玉衡", "relation": "相恶旧识"},
+    {"name": "丽娜", "relation": "府中同伴"}
+  ],
+  "stages": [
+    {"chapterStart": 335, "chapterEnd": 336, "title": "楚州风暴", "cultivationAt": "", "situation": "淮王屠城炼血谋晋二品，她成必须铲除的活口"},
+    {"chapterStart": 392, "chapterEnd": 545, "title": "假凤游江湖", "cultivationAt": "", "situation": "以平庸容貌扮徐夫人，随许七安行走州郡"},
+    {"chapterStart": 566, "chapterEnd": 650, "title": "花神身世明", "cultivationAt": "", "situation": "南疆之行照拂众人，回京自述花神转世与鼎炉之惧"},
+    {"chapterStart": 639, "chapterEnd": 700, "title": "定情许府", "cultivationAt": "", "situation": "圆房定情入住许府，以灵蕴福泽身边人"},
+    {"chapterStart": 704, "chapterEnd": 815, "title": "内宅岁月", "cultivationAt": "", "situation": "抱狐逗娃治家，体香蕴不死树灵蕴延年益寿"}
+  ],
+  "genderNote": "女：大奉第一美人，王妃"
+}

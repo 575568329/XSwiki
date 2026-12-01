@@ -1,0 +1,33 @@
+{
+  "name": "塞姆勒",
+  "persona": {
+    "appearance": "气质严肃阴沉、头发稀疏的永眠者中年大主教，常着白制服立于控制台旁",
+    "personality": ["严肃阴沉", "沉稳缜密", "务实果决"],
+    "motivation": "率永眠者同胞走出黑暗教团旧途，在帝国中安身立命。",
+    "arc": "从奥兰戴尔地宫看守者转为帝国计算中心研究员，助建心智枢纽。"
+  },
+  "evidence": [
+    "【第810章】气质严肃阴沉，头发稀疏的大主教塞姆勒正在巡视收容区的最深层",
+    "【第810章】一堆坍塌的石头怎么可能挡得住无形无质的神明",
+    "【第855章】让同胞们开始吧——闭合舱盖，深层连接，梳理自己的记忆与心智"
+  ],
+  "timeline": [
+    {"chapter": 810, "event": "巡视奥兰戴尔地宫收容区最深层"},
+    {"chapter": 842, "event": "赴白沙丘陵集会所与永眠者同僚会合"},
+    {"chapter": 855, "event": "主持心智枢纽首批深层连接"},
+    {"chapter": 923, "event": "参与魔法女神灰烬样本研究方案"},
+    {"chapter": 997, "event": "以帝国研究员身份参与符文铠甲测试"}
+  ],
+  "relationships": [
+    {"name": "尤里", "relation": "同僚挚友"},
+    {"name": "马格南", "relation": "共事同僚"},
+    {"name": "皮特曼", "relation": "研究同事"},
+    {"name": "高文·塞西尔", "relation": "效忠君主"}
+  ],
+  "stages": [
+    {"chapterStart": 810, "chapterEnd": 820, "title": "地宫看守", "cultivationAt": "高阶超凡者", "situation": "坐镇奥兰戴尔收容区，防范上层叙事者信徒渗漏"},
+    {"chapterStart": 842, "chapterEnd": 868, "title": "归附帝国", "cultivationAt": "高阶超凡者", "situation": "永眠者整体归附塞西尔，转任计算中心要职"},
+    {"chapterStart": 919, "chapterEnd": 997, "title": "帝国研究员", "cultivationAt": "高阶超凡者", "situation": "与温蒂皮特曼协作开展脑神经与精神领域研究"}
+  ],
+  "genderNote": "男：文中以中年男人与他相称"
+}

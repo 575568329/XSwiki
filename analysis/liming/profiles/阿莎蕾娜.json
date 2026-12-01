@@ -1,0 +1,39 @@
+{
+  "name": "阿莎蕾娜",
+  "persona": {
+    "appearance": "红发披肩的高阶龙裔，真身为巨龙，眉眼含笑，锋芒毕露。",
+    "personality": ["口无遮拦", "豪爽仗义", "胆大果决", "洒脱念旧"],
+    "motivation": "做龙族文明的活备份，替同胞看管外面新世界。",
+    "arc": "假死归乡的佣兵女剑士，以使节重归人间，终成登临星空的首龙。"
+  },
+  "evidence": [
+    "【第834章】我当年用的化名是莎娜。",
+    "【第1218章】我知道这听上去有些冷漠，但是团长，命运是环环相扣的。",
+    "【第1357章】最安全的地方是躺在家里的床上",
+    "【第1548章】但凡时间往前倒几年，你知道一片龙鳞放在人类世界能值多少钱么"
+  ],
+  "timeline": [
+    {"chapter": 828, "event": "随圣龙公国使团出使塞西尔"},
+    {"chapter": 834, "event": "与旧团长拜伦意外重逢"},
+    {"chapter": 848, "event": "灵能回响传讯龙临堡"},
+    {"chapter": 1218, "event": "与拜伦夜话龙裔天职"},
+    {"chapter": 1357, "event": "解谜起航者高塔准入"},
+    {"chapter": 1449, "event": "苍穹站上建言修复之策"},
+    {"chapter": 1548, "event": "岸休叙旧，互赠龙鳞"}
+  ],
+  "relationships": [
+    {"name": "拜伦", "relation": "旧部战友"},
+    {"name": "玛姬", "relation": "龙裔后辈"},
+    {"name": "戈洛什", "relation": "使团同僚"},
+    {"name": "巴洛格尔", "relation": "效忠大公"},
+    {"name": "卡珊德拉", "relation": "太空搭档"},
+    {"name": "高文·塞西尔", "relation": "敬慕之君"}
+  ],
+  "stages": [
+    {"chapterStart": 828, "chapterEnd": 860, "title": "出使塞西尔", "cultivationAt": "高阶龙裔", "situation": "任使团顾问重游人类世界，重逢旧日战友。"},
+    {"chapterStart": 1218, "chapterEnd": 1240, "title": "夜话天职", "cultivationAt": "高阶龙裔", "situation": "向故人剖白龙印女巫的文明备份使命。"},
+    {"chapterStart": 1357, "chapterEnd": 1470, "title": "登临苍穹", "cultivationAt": "高阶龙裔", "situation": "破解起航者高塔准入，成为最早登站者之一。"},
+    {"chapterStart": 1548, "chapterEnd": 1594, "title": "星港工程", "cultivationAt": "高阶龙裔", "situation": "轮驻苍穹站参与母星屏障工程。"}
+  ],
+  "genderNote": "女：红发女巫，女性代词"
+}

@@ -1,0 +1,42 @@
+{
+  "name": "伽罗树",
+  "persona": {
+    "appearance": "披袈裟袒半胸的金刚体魄菩萨，可化六丈黄金法相，十二臂负火环，垂眸肃立如山岳。",
+    "personality": ["沉稳坚毅", "强硬护教", "崇尚旧法", "身先士卒"],
+    "motivation": "以现有佛法为尊，护卫阿兰陀道统与佛门气运，东征中原扶植叛军。",
+    "arc": "入中原助许平峰夺位，与监正、许七安连番血战，北境惨败后毁约退兵，终在雷州决战受挫。"
+  },
+  "evidence": [
+    "【第423章】分别是掌控“金刚法相、不动明王法相”的伽罗树菩萨",
+    "【第565章】如今凭我二人之力，便与他僵持不分胜负，已经是可喜可贺。",
+    "【第661章】这位佛门战力最强的菩萨,自入中原以来，第一次受伤。",
+    "【第734章】而伽罗树更是早已摆明态度，以现有佛法为尊，不允许推行大乘法佛。"
+  ],
+  "timeline": [
+    {"chapter": 423, "event": "白姬细数佛门四菩萨格局"},
+    {"chapter": 565, "event": "白沙郡与许平峰密会共谋东征"},
+    {"chapter": 626, "event": "联白帝围攻监正，力扛打神鞭"},
+    {"chapter": 661, "event": "浔州城外首遭破防受伤"},
+    {"chapter": 673, "event": "北境缠斗阿苏罗赵守联军"},
+    {"chapter": 688, "event": "迎战新晋一品武夫许七安"},
+    {"chapter": 734, "event": "与神殊许七安再战雷州"},
+    {"chapter": 813, "event": "雷州决战迎战洛玉衡与天狐"}
+  ],
+  "relationships": [
+    {"name": "监正", "relation": "宿敌僵持"},
+    {"name": "许七安", "relation": "死敌"},
+    {"name": "许平峰", "relation": "盟友"},
+    {"name": "阿苏罗", "relation": "叛徒"},
+    {"name": "度厄", "relation": "同门压制"},
+    {"name": "广贤菩萨", "relation": "同门"},
+    {"name": "白帝", "relation": "盟友"},
+    {"name": "神殊", "relation": "死敌"}
+  ],
+  "stages": [
+    {"chapterStart": 423, "chapterEnd": 564, "title": "西域柱石", "cultivationAt": "佛门 一品菩萨", "situation": "统阿兰陀超凡，与监正分庭抗礼，坐镇十万大山。"},
+    {"chapterStart": 565, "chapterEnd": 625, "title": "助叛东征", "cultivationAt": "佛门 一品菩萨", "situation": "与许平峰合流，牵制监正，谋划东西对进中原。"},
+    {"chapterStart": 626, "chapterEnd": 673, "title": "中原血战", "cultivationAt": "佛门 一品菩萨", "situation": "北境连战诸强，金刚不动两大法相岿然，首次负伤。"},
+    {"chapterStart": 674, "chapterEnd": 815, "title": "兵败毁约", "cultivationAt": "佛门 一品菩萨", "situation": "北境战败毁盟退兵，雷州决战独木难支，终陷绝境。"}
+  ],
+  "genderNote": "男：通篇以他相称"
+}

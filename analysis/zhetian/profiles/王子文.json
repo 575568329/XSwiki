@@ -1,0 +1,36 @@
+{
+  "name": "王子文",
+  "persona": {
+    "appearance": "面相斯文清秀，圆滑老练，晚年白发苍苍",
+    "personality": ["圆滑精明", "坚韧沉稳", "重情念旧"],
+    "motivation": "异星立足护家小，盼归故土地球",
+    "arc": "聚会组织者流落北斗，成圣立业天兵古星，晚年归乡"
+  },
+  "evidence": [
+    "【第3章】这个面相斯文的青年名为王子文，是这次聚会的组织者与发起者之一",
+    "【第105章】王子文看似斯文，但并不是一个懦弱的人，眼神明亮",
+    "【第1309章】王子文长相斯文清秀，岁月没有在脸上留下过多的痕迹，而今拥有一身强大的修为，已然成圣",
+    "【第1316章】有了你们，我不想埋骨域外，在我看来，这里最繁华，是我的大世。"
+  ],
+  "timeline": [
+    {"chapter": 3, "event": "组织同学聚会，同游泰山"},
+    {"chapter": 103, "event": "被圣地裹挟赴荒古禁地采药"},
+    {"chapter": 107, "event": "拒为炮灰，趁乱遁入仙宫失踪"},
+    {"chapter": 1309, "event": "天兵古星重逢叶凡，已然成圣"},
+    {"chapter": 1310, "event": "何家逼婚之危，叶凡助解"},
+    {"chapter": 1316, "event": "婉拒同行，留守天兵古星"},
+    {"chapter": 1458, "event": "再逢叶凡庞博，欲归乡未成"},
+    {"chapter": 1791, "event": "晚年回地球，泰山重聚"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "老同学"},
+    {"name": "庞博", "relation": "老同学"},
+    {"name": "李小曼", "relation": "患难同学"}
+  ],
+  "stages": [
+    {"chapterStart": 3, "chapterEnd": 5, "title": "地球同学", "cultivationAt": "", "situation": "聚会组织者，携众游泰山遇九龙拉棺"},
+    {"chapterStart": 99, "chapterEnd": 107, "title": "北斗受困", "cultivationAt": "", "situation": "被圣地裹挟采药荒古禁地，逃入仙宫"},
+    {"chapterStart": 1309, "chapterEnd": 1316, "title": "天兵古星", "cultivationAt": "圣人", "situation": "得仙丹碎片成圣，娶妻生子，赖叶凡解危"},
+    {"chapterStart": 1458, "chapterEnd": 1791, "title": "安居晚年", "cultivationAt": "", "situation": "岳父成大圣，晚年归返地球泰山重聚"}
+  ],
+  "genderNote": "男：面相斯文的青年"}

@@ -1,0 +1,35 @@
+{
+  "name": "柳公子",
+  "persona": {
+    "appearance": "剑眉星目的俊俏年轻剑客，背负七星剑，一副好皮囊。",
+    "personality": ["意气用事", "同仇敌忾", "爱慕美色", "重情慕侠"],
+    "motivation": "随师历练江湖扬名，盼得神兵扬威剑州墨阁。",
+    "arc": "京城被许七安削断佩剑结缘，剑州莲子之争旁观见证，犬戎山亲睹许银锣力挫二品雨师。"
+  },
+  "evidence": [
+    "【第246章】柳公子有着一副好皮囊，剑眉星目，背着一把七星剑。",
+    "【第256章】一旦有外人来削大奉脸面，柳公子立刻涌起同仇敌忾的情绪。",
+    "【第374章】柳公子拱手，沉声道：“是一个神秘的年轻人，穿着白袍，身边领着两个戴斗笠的巨人。",
+    "【第532章】二品啊，在他眼里，这是神仙般的存在。"
+  ],
+  "timeline": [
+    {"chapter": 246, "event": "七星剑被许七安一削两断"},
+    {"chapter": 248, "event": "误会消解，随师赴司天监换法器"},
+    {"chapter": 256, "event": "酒楼观净思擂台，愤外敌辱奉"},
+    {"chapter": 374, "event": "剑州报白袍公子断凌云双腿恶行"},
+    {"chapter": 527, "event": "犬戎山欲随师观三品之战"},
+    {"chapter": 532, "event": "亲见许银锣力挫二品雨师"}
+  ],
+  "relationships": [
+    {"name": "蓉蓉", "relation": "至交好友"},
+    {"name": "许七安", "relation": "仰慕对象"},
+    {"name": "杨崔雪", "relation": "墨阁阁主"},
+    {"name": "萧月奴", "relation": "楼主前辈"}
+  ],
+  "stages": [
+    {"chapterStart": 246, "chapterEnd": 260, "title": "京城结缘", "cultivationAt": "武者（品第未明）", "situation": "佩剑被削，因蓉蓉案与许七安不打不相识。"},
+    {"chapterStart": 368, "chapterEnd": 380, "title": "剑州观局", "cultivationAt": "武者（品第未明）", "situation": "随墨阁赴犬戎山，莲子之争作壁上观。"},
+    {"chapterStart": 523, "chapterEnd": 533, "title": "见证大战", "cultivationAt": "武者（品第未明）", "situation": "武林盟抗外敌之战中观战见证。"}
+  ],
+  "genderNote": "男：墨阁年轻男弟子"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "萨伦阿古",
+  "persona": {
+    "appearance": "麻布长袍白胡遮面的苍老大巫师，灰褐眸子，白眉低垂",
+    "personality": ["老谋深算", "骑墙观望", "睥睨众生", "言出必践"],
+    "motivation": "静待超品博弈分出胜负，为巫神教谋存续",
+    "arc": "数千年的大巫师周旋各方，监正死后收赌注，末路遁入巫神体内"
+  },
+  "evidence": [
+    "【第549章】萨伦阿古抱着一只羊羔，目光眺望西南方。",
+    "【第615章】天纵奇才，但他能创立术士体系，委实是出乎我的预料。我曾困惑了很多年。",
+    "【第626章】大巫师萨伦阿古的法宝，巫神教第一神器，它还有一个名字，叫打神鞭。",
+    "【第788章】萨伦阿古用这一招对付过监正，对付过巅峰状态的魏渊，从未失手。"
+  ],
+  "timeline": [
+    {"chapter": 549, "event": "遣伊尔布送金石结好银锣"},
+    {"chapter": 615, "event": "与白帝论守门人，解多年疑惑"},
+    {"chapter": 626, "event": "打神鞭借监正之手大显神威"},
+    {"chapter": 631, "event": "监正殒落，收天机盘息赌"},
+    {"chapter": 679, "event": "打神鞭助力魏渊魂魄归位"},
+    {"chapter": 729, "event": "卦算血光之灾，示警双方"},
+    {"chapter": 788, "event": "拒银锣清算，举教入巫神体"},
+    {"chapter": 792, "event": "避劫巫神体内，坐视三国易主"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "缠斗清算"},
+    {"name": "监正", "relation": "赌斗旧敌"},
+    {"name": "魏渊", "relation": "放魂还恩"},
+    {"name": "巫神", "relation": "侍奉超品"},
+    {"name": "纳兰天禄", "relation": "雨师部下"},
+    {"name": "伊尔布", "relation": "差遣灵慧师"}
+  ],
+  "stages": [
+    {"chapterStart": 549, "chapterEnd": 599, "title": "布局观局", "cultivationAt": "一品大巫师", "situation": "遥控三国巫师，窥探九州大势"},
+    {"chapterStart": 614, "chapterEnd": 631, "title": "靖山赌局", "cultivationAt": "一品大巫师", "situation": "抽灵力助贞德，输鞭收盘息赌"},
+    {"chapterStart": 679, "chapterEnd": 729, "title": "火中取栗", "cultivationAt": "一品大巫师", "situation": "助魂归位换封印松动，卦算天机"},
+    {"chapterStart": 787, "chapterEnd": 792, "title": "避劫巫神", "cultivationAt": "一品大巫师", "situation": "拒银锣清算，举教入巫神体内"}
+  ],
+  "genderNote": "男：巫神教大巫师，他称"
+}

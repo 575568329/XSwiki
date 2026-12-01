@@ -1,0 +1,41 @@
+{
+  "name": "戴安娜",
+  "persona": {
+    "appearance": "黑发黑眸、端庄柔美却面无表情的黑裙女仆，素体已运转七百年。",
+    "personality": ["一丝不苟", "忠诚坚定", "平静淡然", "外冷内暖"],
+    "motivation": "向收留并修复自己的奥古斯都家族偿还效忠誓言。",
+    "arc": "失忆铁人老兵从宫廷影子走向旧天文台寻根，与高文结为半个朋友。"
+  },
+  "evidence": [
+    "【第835章】一位黑发黑眸、容貌端庄柔美，却面孔木然毫无表情的年轻女子",
+    "【第1035章】没有人能从女仆长戴安娜的面孔中猜到这位效忠奥古斯都家族已经数百年的女士心里究竟在想些什么",
+    "【第1380章】她在七百年前魔潮爆发之前曾是维普兰顿天文台的守卫之一",
+    "【第1382章】编号EX-800，高级警卫戴安娜，您已无故离岗二十七万零三百六十五天"
+  ],
+  "timeline": [
+    {"chapter": 835, "event": "以皇家女仆长身份引勋爵觐见皇帝"},
+    {"chapter": 930, "event": "向罗塞塔密报战神教会的异常"},
+    {"chapter": 970, "event": "隐身潜入大圣堂教皇祈祷间勘查"},
+    {"chapter": 1029, "event": "冬狼堡战后与高文初次正面交谈"},
+    {"chapter": 1065, "event": "由皇家法师协会会长温莎例行保养"},
+    {"chapter": 1382, "event": "员工卡认证开启尘封的观星台大门"},
+    {"chapter": 1420, "event": "深蓝之井修理槽中由奥菲莉亚亲修"},
+    {"chapter": 1554, "event": "应高文之邀登上尘世黎明号作客"}
+  ],
+  "relationships": [
+    {"name": "罗塞塔", "relation": "效忠君主"},
+    {"name": "奥菲莉亚", "relation": "亲修之主"},
+    {"name": "高文·塞西尔", "relation": "半个朋友"},
+    {"name": "维罗妮卡", "relation": "问询者"},
+    {"name": "温莎", "relation": "保养技师"},
+    {"name": "玛姬", "relation": "探索会合"}
+  ],
+  "stages": [
+    {"chapterStart": 835, "chapterEnd": 994, "title": "宫廷女仆长", "cultivationAt": "", "situation": "以皇家女仆长之名执掌内廷与游荡者情报"},
+    {"chapterStart": 1029, "chapterEnd": 1065, "title": "身份浮现", "cultivationAt": "", "situation": "战后与高文会面，铁人身份经维罗妮卡证实"},
+    {"chapterStart": 1380, "chapterEnd": 1385, "title": "重返旧台", "cultivationAt": "", "situation": "随队重返维普兰顿天文台，认证开启尘封大门"},
+    {"chapterStart": 1419, "chapterEnd": 1420, "title": "深井大修", "cultivationAt": "", "situation": "入深蓝之井修理槽，由奥菲莉亚亲手检修素体"},
+    {"chapterStart": 1530, "chapterEnd": 1569, "title": "提丰之使", "cultivationAt": "", "situation": "率提丰探索队转战暗影森林，受邀登空天要塞"}
+  ],
+  "genderNote": "女：女仆长机娘，人称'她'"
+}

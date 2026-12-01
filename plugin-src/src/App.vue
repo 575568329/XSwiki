@@ -9,7 +9,11 @@ import FamilyTable from './components/FamilyTable.vue';
 import FactionGrid from './components/FactionGrid.vue';
 import SystemLadder from './components/SystemLadder.vue';
 import BookShelf from './components/BookShelf.vue';
+import GenerateDialog from './components/GenerateDialog.vue';
+import ArtworkViewer from './components/ArtworkViewer.vue';
+import ShareDialog from './components/ShareDialog.vue';
 import { openBook, goHome } from './store';
+import { initComm, comm, myShares } from './api';
 
 const gearOpen = ref(false);
 const bookOpen = ref(false);
@@ -68,6 +72,31 @@ async function copyPrompt() {
   }
 }
 
+// 生成通道配置（齿轮设置分区）：拉取/保存走 preload state.json（web 预览为内存态）
+const genCfg = ref({ arkKey: '', arkModel: '', d2aUrl: '', channel: 'auto' });
+watch(gearOpen, async v => {
+  if (v) {
+    try { genCfg.value = svc.get().getGenConfig(); } catch {}
+    loadMyShares();
+  }
+});
+function saveGenCfg() {
+  try { genCfg.value = svc.get().setGenCfg({ ...genCfg.value }); toast('生成通道配置已保存'); } catch {}
+}
+
+// 我的分享（设置分区）：打开设置时拉状态（方案 §6.7）
+const myShareList = ref([]);
+async function loadMyShares() {
+  const ids = myShares().map(x => x.id);
+  myShareList.value = ids.length ? await comm.mine(ids) : [];
+}
+const SHARE_TXT = { pending: '审核中', pass: '已展示', reject: '未通过' };
+async function removeShare(id) {
+  if (!confirm('删除这条分享？本机立绘不受影响。')) return;
+  const r = await comm.remove(id);
+  if (r.ok) { loadMyShares(); toast('已删除'); }
+}
+
 const TABS = [
   { v: 'list', label: '人物' }, { v: 'family', label: '世家' },
   { v: 'faction', label: '势力' }, { v: 'system', label: '体系' },
@@ -103,10 +132,14 @@ onMounted(async () => {
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') {
       if (store.promptView) store.promptView = null;
+      else if (store.genTarget) store.genTarget = null;
+      else if (store.shareTarget) store.shareTarget = null;
+      else if (store.viewerArt) store.viewerArt = null;
       else if (store.lightboxSrc) store.lightboxSrc = null;
       else if (store.detailId) store.detailId = null;
     }
   });
+  initComm();
   // 启动静默热更新检查（TTL 受控）
   if (svc.get().checkUpdates) setTimeout(async () => {
     try {
@@ -149,6 +182,19 @@ watch(() => store.spoiler, v => document.body.classList.toggle('hide-spoiler', v
       <div class="row">我读到第 <input type="number" min="0" :max="book?.chapters || 1604" :value="store.progress" @change="setProgress"> 章
         <span style="color:var(--faint)">(0=未设置)</span></div>
       <div class="row" style="margin:0">剧透内容按此进度打码，修改后即时生效</div>
+      <h4 style="margin-top:10px">生成通道</h4>
+      <div class="row">方舟 Key <input type="password" class="ginp" v-model="genCfg.arkKey" placeholder="火山方舟 API Key" @change="saveGenCfg"></div>
+      <div class="row">模型 <input class="ginp" v-model="genCfg.arkModel" placeholder="doubao-seedream-4-0-250828" @change="saveGenCfg"></div>
+      <div class="row">本地服务 <input class="ginp" v-model="genCfg.d2aUrl" placeholder="http://127.0.0.1:9090" @change="saveGenCfg"></div>
+      <div class="row" style="margin:0"><span style="color:var(--faint)">豆包同款 Seedream 走方舟 Key（火山引擎注册送免费额度）；免费直连无需配置</span></div>
+      <h4 style="margin-top:10px">我的分享</h4>
+      <div v-if="!myShareList.length" class="row" style="margin:0"><span style="color:var(--faint)">还没有分享过——角色卡"社区立绘"区分享你的作品</span></div>
+      <div v-for="s in myShareList" :key="s.id" class="row share-row">
+        <img class="share-thumb" :src="comm.imgUrl('/img/' + s.id + '/thumb.webp')" alt="" @error="$el.style.display='none'">
+        <span class="share-st" :class="s.status">{{ SHARE_TXT[s.status] || s.status }}</span>
+        <span v-if="s.status === 'reject'" class="share-rej">· {{ s.reject_note || '未通过审核' }}</span>
+        <span class="share-ops"><a @click.prevent="removeShare(s.id)">删除</a></span>
+      </div>
     </div>
   </header>
 
@@ -163,6 +209,9 @@ watch(() => store.spoiler, v => document.body.classList.toggle('hide-spoiler', v
   </div>
 
   <CharacterCard v-if="store.detailId" />
+  <GenerateDialog v-if="store.genTarget" />
+  <ShareDialog v-if="store.shareTarget" />
+  <ArtworkViewer v-if="store.viewerArt" />
   <div v-if="store.lightboxSrc" id="lightbox" @click="store.lightboxSrc = null"><img :src="store.lightboxSrc"></div>
   <div v-if="store.promptView" id="promptModal" @click.self="store.promptView = null">
     <div class="pm-box">

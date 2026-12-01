@@ -1,0 +1,40 @@
+{
+  "name": "段因",
+  "persona": {
+    "appearance": "身材挺拔，面容清隽，墨色衣袍泛幽光，败后亦带阴郁之气。",
+    "personality": ["矜贵傲气", "执念深重", "外清内躁", "好胜要面"],
+    "motivation": "击败正光洗刷惨败之耻，解开道心心结，重夺最年轻大圣之名。",
+    "arc": "昔日最年轻大圣两败于正光成心魔，搬兄复仇连带惨败，终认命押注宿敌。"
+  },
+  "evidence": [
+    "【第694章】段因身材挺拔，墨色衣诀随风轻拂，衣料泛着淡淡幽光，深色调却不显沉郁。",
+    "【第700章】「降服狂徒，明我道心！」段因面色坚毅，双目炯炯有神",
+    "【第751章】那个死去的人，曾给段因留下无法磨灭的心理阴影。",
+    "【第839章】万万没有想到，段因居然非常果断地押老六赢！"
+  ],
+  "timeline": [
+    {"chapter": 693, "event": "玄黄道场初会正光，暗中较劲"},
+    {"chapter": 695, "event": "出手欲贯穿姜苒，与正光开战"},
+    {"chapter": 696, "event": "近身缠斗惨败，宝药被夺"},
+    {"chapter": 700, "event": "玄黄树下再战，术法领域崩溃"},
+    {"chapter": 751, "event": "威势重临，欲拉司夜璃入伙"},
+    {"chapter": 753, "event": "灵猴酒馆确认正光未死"},
+    {"chapter": 755, "event": "大圣会血斗头颅被斩落仍存活"},
+    {"chapter": 839, "event": "押注秦铭获胜，入光明界"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "生平宿敌"},
+    {"name": "徐源", "relation": "结拜二哥"},
+    {"name": "周天", "relation": "敌对旧怨"},
+    {"name": "沐时年", "relation": "敌对大圣"},
+    {"name": "司夜璃", "relation": "欲拉拢者"},
+    {"name": "姜苒", "relation": "一拳之仇"}
+  ],
+  "stages": [
+    {"chapterStart": 693, "chapterEnd": 697, "title": "玄黄初败", "cultivationAt": "真形境", "situation": "昔日最年轻大圣，与正光两战皆惨败，心结深种。"},
+    {"chapterStart": 699, "chapterEnd": 711, "title": "恩怨发酵", "cultivationAt": "真形境", "situation": "玄黄树下以因果术法再败，与正光阵营结下死仇。"},
+    {"chapterStart": 742, "chapterEnd": 756, "title": "搬兵寻仇", "cultivationAt": "真形境", "situation": "请动结拜大哥阎川出头，反致其被腰斩，己亦遭斩落。"},
+    {"chapterStart": 781, "chapterEnd": 841, "title": "认命共事", "cultivationAt": "真形境", "situation": "大圣会再遭挫，转而押注秦铭获胜，随众人入光明界。"}
+  ],
+  "genderNote": "男：银猊背上的青年男子"
+}

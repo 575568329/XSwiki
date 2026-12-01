@@ -26,5 +26,27 @@
     {"name": "杰拉德", "relation": "父亲"},
     {"name": "克拉拉", "relation": "弟子"}
   ],
-  "stages": []
+  "stages": [
+    {
+      "chapterStart": 44,
+      "chapterEnd": 254,
+      "title": "学界小姨",
+      "cultivationAt": "小精通",
+      "situation": "西塞罗杯评委亮相，帝都古典学系年轻副教授。"
+    },
+    {
+      "chapterStart": 255,
+      "chapterEnd": 502,
+      "title": "护犊规划",
+      "cultivationAt": "小精通",
+      "situation": "为晋升外甥定制规划，研修期匀资料督学业。"
+    },
+    {
+      "chapterStart": 503,
+      "chapterEnd": 552,
+      "title": "守榻之亲",
+      "cultivationAt": "小精通",
+      "situation": "主持门下晋升季，排班守沉睡外甥病榻。"
+    }
+  ]
 }

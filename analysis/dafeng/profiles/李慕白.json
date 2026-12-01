@@ -1,0 +1,42 @@
+{
+  "name": "李慕白",
+  "persona": {
+    "appearance": "灰袍山羊须的儒雅老者，云鹿书院大国手，抚须而笑神态倨傲。",
+    "personality": ["争强好胜", "爱才如命", "嘴硬心热", "痴迷棋道", "蹭名成癖"],
+    "motivation": "胜过魏渊一雪棋耻，收得惊世诗才弟子名留青史。",
+    "arc": "三败于魏渊愤而封棋，抢收许七安顿悟立命，青州筹军京城守土。"
+  },
+  "evidence": [
+    "【第19章】大国手，曾经号称棋道天下第一，五年前与魏渊魏公手谈三局，皆败，怒摔棋盘，从此再不下棋。",
+    "【第20章】辞旧啊，老夫忽然起了收徒之心，今日索性无事，带我去见见你的兄长。",
+    "【第41章】李慕白心态炸裂，大吼道：“所有人裤子都掉。”",
+    "【第45章】惭愧啊，我这些年早已断了仕途的念头，一心只想流芳百世，在青史上留下自己的名字。"
+  ],
+  "timeline": [
+    {"chapter": 19, "event": "绵羊亭送别杨恭赴青州"},
+    {"chapter": 20, "event": "争抢诗才少年为徒"},
+    {"chapter": 39, "event": "矮墙题诗惹三儒斗法"},
+    {"chapter": 45, "event": "顿悟立命惊动同窗"},
+    {"chapter": 48, "event": "安排许铃音书院启蒙"},
+    {"chapter": 251, "event": "惊闻许辞旧春闱夺会元"},
+    {"chapter": 558, "event": "奉派青州佐杨恭筹军"},
+    {"chapter": 690, "event": "言出法随守京城北门"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "爱徒"},
+    {"name": "许新年", "relation": "学生"},
+    {"name": "张慎", "relation": "斗嘴挚友"},
+    {"name": "陈泰", "relation": "同窗大儒"},
+    {"name": "杨恭", "relation": "同门知己"},
+    {"name": "赵守", "relation": "书院院长"},
+    {"name": "魏渊", "relation": "棋枰宿敌"}
+  ],
+  "stages": [
+    {"chapterStart": 19, "chapterEnd": 40, "title": "书院大国手", "cultivationAt": "", "situation": "封棋授业，与同僚抢收惊世诗才为徒。"},
+    {"chapterStart": 41, "chapterEnd": 60, "title": "顿悟立命", "cultivationAt": "儒家 三品立命境", "situation": "劝学诗题名风波中悟道，踏入立命境。"},
+    {"chapterStart": 251, "chapterEnd": 267, "title": "书院风波", "cultivationAt": "儒家 三品立命境", "situation": "会元之喜与亚圣异象间静观时局。"},
+    {"chapterStart": 558, "chapterEnd": 647, "title": "青州筹军", "cultivationAt": "儒家 三品立命境", "situation": "佐杨恭抗云州叛军，谋飞兽军粮道。"},
+    {"chapterStart": 690, "chapterEnd": 797, "title": "京师守土", "cultivationAt": "儒家 三品立命境", "situation": "言出法随守北门，战后与友对弈。"}
+  ],
+  "genderNote": "男：老国手男性大儒"
+}

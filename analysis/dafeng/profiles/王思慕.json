@@ -1,0 +1,41 @@
+{
+  "name": "王思慕",
+  "persona": {
+    "appearance": "温婉秀美的首辅千金，鹅蛋脸眸光灵动，才情与心机并藏。",
+    "personality": ["聪慧过人", "温婉藏锋", "个性要强", "深情专一", "孝敬周全"],
+    "motivation": "以婚事为棋自主择婿，护佑王家与心上人的前程。",
+    "arc": "文会定情许二郎，献密信救父救家，历家变定亲，静待劫后完婚。"
+  },
+  "evidence": [
+    "【第272章】许公子那首行路难，思慕裱在房中，日日观赏。",
+    "【第289章】兰儿，去皇城，我要到衙门找我爹。",
+    "【第612章】许家主母手段极为了得，进了许家，莫要与她冲突，乖顺的做个小媳妇便好。",
+    "【第717章】爹身体有恙，不便出行，让我们兄妹三人前往祝贺许银锣大婚。"
+  ],
+  "timeline": [
+    {"chapter": 272, "event": "王府文会初识许新年"},
+    {"chapter": 288, "event": "遣婢示好许府遭冷遇"},
+    {"chapter": 289, "event": "闻二郎入狱，赴阁求情报"},
+    {"chapter": 302, "event": "与二郎同车话天人之争"},
+    {"chapter": 394, "event": "收曹国公密信解王家危局"},
+    {"chapter": 460, "event": "两府女眷宴上暗自较量"},
+    {"chapter": 612, "event": "点拨临安早定名分"},
+    {"chapter": 796, "event": "婚期因大劫临近延后"}
+  ],
+  "relationships": [
+    {"name": "许新年", "relation": "未婚夫"},
+    {"name": "王贞文", "relation": "父亲"},
+    {"name": "临安", "relation": "闺中密友"},
+    {"name": "许玲月", "relation": "过招小姑"},
+    {"name": "钱青书", "relation": "父亲同窗"},
+    {"name": "许七安", "relation": "未婚夫堂兄"}
+  ],
+  "stages": [
+    {"chapterStart": 272, "chapterEnd": 287, "title": "文会结缘", "cultivationAt": "", "situation": "设文会识许新年，借诗传情暗自试探。"},
+    {"chapterStart": 288, "chapterEnd": 352, "title": "暗助情郎", "cultivationAt": "", "situation": "二郎陷舞弊案，她打探密信暗中递援。"},
+    {"chapterStart": 393, "chapterEnd": 461, "title": "密信救家", "cultivationAt": "", "situation": "转呈曹国公密信，解元景帝问罪之危。"},
+    {"chapterStart": 462, "chapterEnd": 568, "title": "定亲过招", "cultivationAt": "", "situation": "两家定亲，与未来小姑许玲月暗斗立威。"},
+    {"chapterStart": 569, "chapterEnd": 796, "title": "守家待嫁", "cultivationAt": "", "situation": "父病夫从军，持家交际静候劫后完婚。"}
+  ],
+  "genderNote": "女：首辅千金、许二郎未婚妻"
+}

@@ -1,0 +1,27 @@
+{
+  "verdicts": [
+    {"name": "程晟", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "第三境圆满", "note": "密教神种，门面人物"},
+    {"name": "云望舒", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "第五境", "note": "大赤天道场圣徒"},
+    {"name": "猛然", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "副词碎片"},
+    {"name": "沐清", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "扫山领队，金色尾异化路"},
+    {"name": "紫眼乌鸦", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "高等生灵乌鸦，唐瑾同伴"},
+    {"name": "他轻", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "代词动词碎片"},
+    {"name": "崔贺", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "第四境", "note": "崔家四叔，秦铭亲族"},
+    {"name": "蒲恒", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "纯阳", "note": "曹干秋大弟子"},
+    {"name": "擎天", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "尊号", "rank": "祖师", "note": "擎天劲祖师"},
+    {"name": "猛地", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "副词碎片"},
+    {"name": "旭琳", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "太阳精灵族中年精灵"},
+    {"name": "像是在", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "动词碎片"},
+    {"name": "玉皇", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "尊号", "rank": "第四境", "note": "天妖种名号，黄斐之兄"},
+    {"name": "高禅", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "第四境", "note": "土城黑衣少年，修须弥场"},
+    {"name": "她又", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "代词碎片"},
+    {"name": "器灵", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "泛称，非单一具名个体"},
+    {"name": "暗自", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "副词碎片"},
+    {"name": "老蚕", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "第七境", "note": "龙蚕一族守墓者"},
+    {"name": "青牛", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "大圣", "note": "兜率宫隐徒一脉灵牛"},
+    {"name": "温崇光", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "大宗师", "note": "瑶光城大宗师，温灵溪父"},
+    {"name": "老黄牛", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "长庚村灵牛，黄有为之父"},
+    {"name": "徐源", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "大圣", "note": "元墟道场大圣"},
+    {"name": "齐亘", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "祖师境九重天", "note": "长生家族金袍奇才"}
+  ]
+}

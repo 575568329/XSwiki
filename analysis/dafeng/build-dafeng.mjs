@@ -6,6 +6,38 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { pinyin } from 'pinyin-pro';
 
+// 性别定向覆盖（2026-11-02 全员档案轮 genderNote 差分回灌：男频代词统计错标/漏标）
+const GENDER_FIX = {
+  "东方婉蓉": '女',
+  "丽娜": '女',
+  "公孙秀": '女',
+  "天蛊婆婆": '女',
+  "姬白晴": '女',
+  "慕南栀": '女',
+  "柳红棉": '女',
+  "王思慕": '女',
+  "白姬": '女',
+  "苏苏": '女',
+  "蓉蓉": '女',
+  "裱裱": '女',
+  "许元霜": '女',
+  "许铃音": '女',
+  "陈贵妃": '女',
+  "鸾钰": '女',
+  "东方婉清": '女',
+  "九尾天狐": '女',
+  "吕青": '女',
+  "柴杏儿": '女',
+  "淳嫣": '女',
+  "琉璃菩萨": '女',
+  "银发妖姬": '女',
+  '怀庆': '女', '临安': '女', '浮香': '女', '李灵素': '男', '楚元缜': '男', '度厄': '男',
+  "公羊宿": '男',
+  "杨千幻": '男',
+  "许平志": '男',
+  "阿苏罗": '男',
+};
+
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const TODAY = '2026-10-24';
 
@@ -203,7 +235,7 @@ chars.sort((a, b) => a.tier - b.tier || b.mentions - a.mentions);
         oneLiner: `${KIND_TXT[e.kind] || '原著角色'}：原文提及 ${e.mentions} 次`,
         persona: null, relationships: [], timeline: [], evidence: [],
         mentions: e.mentions, chapterCount: e.chapterCount || 0, firstChapter: e.firstChapter, lastChapter: e.lastChapter,
-        gender: e.gender || '', oneLinerSafe: '', seal: '',
+        gender: e.name in GENDER_FIX ? GENDER_FIX[e.name] : (e.gender || ''), oneLinerSafe: '', seal: '',
       });
     }
     chars.sort((a, b) => a.tier - b.tier || b.mentions - a.mentions);
@@ -296,6 +328,7 @@ const book = {
 fs.writeFileSync(path.join(__dirname, 'fqi.json'), JSON.stringify(CODEx.map(([n, s]) => ({ n, s })), null, 1), 'utf8');
 
 const DST = path.join(__dirname, '..', '..', 'plugin', 'data', 'dafengdagengren.json');
+for (const c of book.characters) if (c.name in GENDER_FIX) c.gender = GENDER_FIX[c.name]; // 性别最终覆盖层（主路径+兜底全吃）
 fs.writeFileSync(DST, JSON.stringify(book));
 console.log(`✓ ${DST} (${(fs.statSync(DST).size / 1024).toFixed(0)}KB)`);
 console.log(`人物 ${chars.length}：tier1 ${tiers[1]} / tier2 ${tiers[2]} / tier3 ${tiers[3]}`);

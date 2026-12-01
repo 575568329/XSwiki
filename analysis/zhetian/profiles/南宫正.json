@@ -1,0 +1,75 @@
+{
+  "name": "南宫正",
+  "persona": {
+    "appearance": "青衣白发，身材伟岸，花雨随行，草木不离身",
+    "personality": [
+      "超然",
+      "执拗",
+      "坦荡"
+    ],
+    "motivation": "寿元无多以百年身，入青铜仙殿搏一世仙",
+    "arc": "独自从仙殿生还，揭狠人尸块之秘，再探万龙巢"
+  },
+  "evidence": [
+    "【第149章】南宫正，修炼长生诀，以草木为家，以鲜花充饥，身边从不离植物。",
+    "【第150章】你我联手，进入青铜仙殿，搏一时生死，争一世仙，总强过落寞而终。",
+    "【第519章】“我们见到了狠人大帝的尸块……”南宫正悠悠道来"
+  ],
+  "timeline": [
+    {
+      "chapter": 146,
+      "event": "传已坐化五百年的大能再现世间"
+    },
+    {
+      "chapter": 149,
+      "event": "现身，欲收姬紫月为徒"
+    },
+    {
+      "chapter": 150,
+      "event": "劝孔雀王携手探仙殿，一战未分"
+    },
+    {
+      "chapter": 157,
+      "event": "随活化石入青铜仙殿搏仙"
+    },
+    {
+      "chapter": 518,
+      "event": "独自生还出世，讲述仙殿见闻"
+    },
+    {
+      "chapter": 525,
+      "event": "万龙巢斩紫甲太古生灵，趋古棺"
+    }
+  ],
+  "relationships": [
+    {
+      "name": "孔雀王",
+      "relation": "八百年故敌"
+    },
+    {
+      "name": "姬紫月",
+      "relation": "欲收弟子"
+    },
+    {
+      "name": "叶凡",
+      "relation": "当众点破"
+    }
+  ],
+  "stages": [
+    {
+      "chapterStart": 146,
+      "chapterEnd": 157,
+      "title": "再世寻仙",
+      "cultivationAt": "大能",
+      "situation": "劝孔雀王联袂探仙殿，一战而别"
+    },
+    {
+      "chapterStart": 518,
+      "chapterEnd": 526,
+      "title": "出殿揭秘",
+      "cultivationAt": "大能",
+      "situation": "独活于仙殿，揭狠人之秘，闯万龙巢"
+    }
+  ],
+  "genderNote": "男：青衣男子，称他"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "银发妖姬",
+  "persona": {
+    "appearance": "银发九尾的美艳女皇，妖冶魅惑，笑靥如花",
+    "personality": ["妖冶魅惑", "豪放不羁", "深谙大势", "睥睨九州"],
+    "motivation": "复兴万妖国，夺灵蕴晋升一品",
+    "arc": "二品女皇联奉抗佛，随银锣出海历练，大劫战前踏足一品"
+  },
+  "evidence": [
+    "【第667章】我们是神魔后裔，神魔和当今各大体系是不一样的",
+    "【第667章】对我来说，只要灵蕴完全复苏，融入我的肉身和元神，我便能踏入一品。",
+    "【第709章】美若天仙的银发妖姬，侧卧在妖皇御座，修长白皙的双腿交叠，狐尾缓缓抚动",
+    "【第813章】但无色领域根本困不住迈入一品境的九尾狐。"
+  ],
+  "timeline": [
+    {"chapter": 667, "event": "助夺神殊头颅，论晋升一品"},
+    {"chapter": 709, "event": "万妖殿接见新晋一品银锣"},
+    {"chapter": 713, "event": "遣夜姬随嫁，谋九尾合一本体"},
+    {"chapter": 722, "event": "与银锣密定奇袭阿兰陀之策"},
+    {"chapter": 735, "event": "大日法相下焦黑逃生"},
+    {"chapter": 739, "event": "万妖山与众超凡议佛门虚实"},
+    {"chapter": 748, "event": "亲陪银锣出海寻神魔后裔"},
+    {"chapter": 813, "event": "雷州奇袭战已踏足一品"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "盟友暧昧"},
+    {"name": "神殊", "relation": "旧缘盟友"},
+    {"name": "浮香", "relation": "一体分魂"},
+    {"name": "白姬", "relation": "一体分魂"},
+    {"name": "阿苏罗", "relation": "名义兄长"},
+    {"name": "李妙真", "relation": "盟友相戒"}
+  ],
+  "stages": [
+    {"chapterStart": 606, "chapterEnd": 667, "title": "复国结盟", "cultivationAt": "二品", "situation": "联奉破佛，夺回神殊头颅"},
+    {"chapterStart": 709, "chapterEnd": 740, "title": "南疆邦交", "cultivationAt": "二品", "situation": "接见一品银锣，密议奇袭阿兰陀"},
+    {"chapterStart": 748, "chapterEnd": 767, "title": "出海历险", "cultivationAt": "二品", "situation": "陪银锣出海，追猎神魔荒"},
+    {"chapterStart": 787, "chapterEnd": 813, "title": "大劫血战", "cultivationAt": "一品", "situation": "踏足一品，雷州奇袭战建功"}
+  ],
+  "genderNote": "女：万妖女皇九尾天狐"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "蕾尔娜",
+  "persona": {
+    "appearance": "与菲尔娜容貌一模一样的白银精灵，双生同体，言笑间藏着千年冷意。",
+    "personality": ["讥诮冷淡", "算计深沉", "应声唱和", "蔑视众生"],
+    "motivation": "完成忤逆计划未竟之业，以符文石握住星球的缰绳。",
+    "arc": "千岁白银精灵学者，操纵教团破盾驯星，败亡后灵魂沉眠幽影花园。"
+  },
+  "evidence": [
+    "【第284章】蕾尔娜，菲尔娜，大教长命令你们启动在提丰的备选方案。",
+    "【第1252章】这是你要的新网道入口，请过目",
+    "【第1377章】那需要更高的战争烈度才行，至少要让他们的工业生产完全跟不上前线的消耗才行",
+    "【第684章】富有远见的领袖并不多，除了高文?塞西尔之外，您是唯一合适的选择"
+  ],
+  "timeline": [
+    {"chapter": 284, "event": "同受命启动提丰备选方案"},
+    {"chapter": 684, "event": "夜访奥尔德南游说罗塞塔失败"},
+    {"chapter": 987, "event": "讥奥菲莉亚为不愿死去的亡灵"},
+    {"chapter": 1252, "event": "开启临时网道门投放符文石"},
+    {"chapter": 1303, "event": "统筹全星符文石投放与测试"},
+    {"chapter": 1395, "event": "驱博尔肯根须深扎汲取支流"},
+    {"chapter": 1443, "event": "灵魂沉睡，待阿莫恩再造躯体"}
+  ],
+  "relationships": [
+    {"name": "菲尔娜", "relation": "一体双身"},
+    {"name": "博尔肯", "relation": "操纵对象"},
+    {"name": "罗塞塔", "relation": "游说对象"},
+    {"name": "佩提亚", "relation": "裂隙冲突"}
+  ],
+  "stages": [
+    {"chapterStart": 284, "chapterEnd": 1185, "title": "回归使命", "cultivationAt": "", "situation": "借万物终亡会之势重启忤逆计划"},
+    {"chapterStart": 1186, "chapterEnd": 1303, "title": "驯星布石", "cultivationAt": "", "situation": "主导符文石投放，测试乐土屏障"},
+    {"chapterStart": 1304, "chapterEnd": 1395, "title": "劫持教主", "cultivationAt": "", "situation": "织网缠脑，驱血肉构造体强攻屏障"},
+    {"chapterStart": 1395, "chapterEnd": 1443, "title": "败亡沉眠", "cultivationAt": "", "situation": "图谋败露，灵魂待新躯于幽影界"}
+  ],
+  "genderNote": "女：以精灵姐妹形象示人"
+}

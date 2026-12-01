@@ -1,0 +1,43 @@
+{
+  "name": "东方婉蓉",
+  "persona": {
+    "appearance": "娇媚妖娆的东海龙宫大宫主，肌肤胜雪腰肢纤细，与胞妹容貌一致。",
+    "personality": ["妩媚精明", "孝顺尊师", "谋定后动", "处事圆滑", "下手果决"],
+    "motivation": "救回师尊重塑肉身，为东海龙宫与巫神教谋前程。",
+    "arc": "雷州救师入梦，携师魂收集龙气，联金刚灭武林盟败退，终随教归靖山。"
+  },
+  "evidence": [
+    "【第414章】姐姐叫东方婉蓉，是四品巅峰巫师。妹妹叫东方婉清，四品巅峰武者。",
+    "【第427章】我感应不到师父在哪里，这意味着他没有自我意识，这里确实是梦境，是他的梦境。",
+    "【第513章】师尊，我们已经收集了八位龙气宿主，是否该将他们送回靖山城？",
+    "【第537章】老师，为何要逃？刚才那位白衣术士，是不是你口中的监正大弟子。"
+  ],
+  "timeline": [
+    {"chapter": 414, "event": "平州李郎不辞而别"},
+    {"chapter": 422, "event": "雷州与度难金刚订盟约"},
+    {"chapter": 429, "event": "浮屠塔梦境中唤醒师尊"},
+    {"chapter": 431, "event": "塔外重迎师尊魂魄"},
+    {"chapter": 513, "event": "襄州收八位龙气宿主"},
+    {"chapter": 516, "event": "豫州会盟天机宫密探"},
+    {"chapter": 521, "event": "与姬玄金刚共谋武林盟"},
+    {"chapter": 694, "event": "靖山城奉召共候大劫"}
+  ],
+  "relationships": [
+    {"name": "东方婉清", "relation": "胞妹"},
+    {"name": "纳兰天禄", "relation": "师尊"},
+    {"name": "李灵素", "relation": "旧相好"},
+    {"name": "度难金刚", "relation": "塔外之盟"},
+    {"name": "姬玄", "relation": "联盟少主"},
+    {"name": "净心", "relation": "同行禅师"},
+    {"name": "许七安", "relation": "宿敌"},
+    {"name": "萨伦阿古", "relation": "教中大巫师"}
+  ],
+  "stages": [
+    {"chapterStart": 414, "chapterEnd": 421, "title": "追觅李郎", "cultivationAt": "巫师 四品巅峰", "situation": "相好不辞而别，姐妹追索无果。"},
+    {"chapterStart": 422, "chapterEnd": 435, "title": "雷州救师", "cultivationAt": "巫师 四品巅峰", "situation": "订盟佛门入塔破梦，迎回师尊魂魄。"},
+    {"chapterStart": 513, "chapterEnd": 536, "title": "收龙结盟", "cultivationAt": "巫师 四品巅峰", "situation": "借体载师魂收集龙气，联金刚攻武林盟。"},
+    {"chapterStart": 537, "chapterEnd": 693, "title": "败退疗伤", "cultivationAt": "巫师 四品巅峰", "situation": "犬戎山受反噬重伤，随师远遁调养。"},
+    {"chapterStart": 694, "chapterEnd": 815, "title": "归教赴劫", "cultivationAt": "巫师 四品巅峰", "situation": "师尊重塑肉身，随巫神教归靖山候劫。"}
+  ],
+  "genderNote": "女：东海龙宫女性宫主"
+}

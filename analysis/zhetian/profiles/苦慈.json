@@ -1,0 +1,30 @@
+{
+  "name": "苦慈",
+  "persona": {
+    "appearance": "枯瘦老僧，肌肤如黄金铸成，双目似金灯",
+    "personality": ["庄严守信", "慈悲", "持戒"],
+    "motivation": "护佛门规矩，盼妙依塔中证菩萨果位",
+    "arc": "阻叶凡救妙依落败守诺开塔，见证其坐化复生称异"
+  },
+  "evidence": [
+    "【第1073章】这是一个证得罗汉果位的神僧，只差半步就成圣了，他是一个金身罗汉，法号苦慈。",
+    "【第1073章】“这位施主，佛门有自己的规矩，你不能硬闯，再者镇压塔中对她不见得是坏事。”金身罗汉苦慈说道。",
+    "【第1077章】他将安妙依镇压九层石塔内，倒也没有多少坏心，认为她将来可能会证得菩萨果位"
+  ],
+  "timeline": [
+    {"chapter": 1073, "event": "阻叶凡闯兰陀寺救妙依"},
+    {"chapter": 1074, "event": "唵字音对决，金刚身受创"},
+    {"chapter": 1075, "event": "守诺开启九层石塔"},
+    {"chapter": 1076, "event": "劝叶凡入佛门，忧妙依坐化"},
+    {"chapter": 1077, "event": "见妙依死而复生称异"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "由敌转敬"},
+    {"name": "安妙依", "relation": "镇塔看护"}
+  ],
+  "stages": [
+    {"chapterStart": 1073, "chapterEnd": 1075, "title": "护寺罗汉", "cultivationAt": "大能", "situation": "兰陀寺镇塔，败于圣体而守诺放人"},
+    {"chapterStart": 1076, "chapterEnd": 1077, "title": "护持故人", "cultivationAt": "大能", "situation": "诵经度化妙依，见证其复生异事"}
+  ],
+  "genderNote": "男：老僧，称他"
+}

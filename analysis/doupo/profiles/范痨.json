@@ -1,0 +1,37 @@
+{
+  "name": "范痨",
+  "persona": {
+    "appearance": "面容阴森苍白，枯爪尖齿，血色斗气双翼展开时风中带血腥",
+    "personality": ["阴毒", "残暴", "记仇", "喜怒无常", "护子"],
+    "motivation": "为惨死独子范凌复仇，血洗杀子凶手萧炎",
+    "arc": "黑角域血宗宗主，独子被萧炎所杀，借血镜认仇追杀两年，围攻萧厉时反被萧炎焚成灰烬"
+  },
+  "evidence": [
+    "【第299章】你若是敢毁了阴阳玄龙丹，本宗就废你斗气，然后将你锁在血宗",
+    "【第567章】小杂种，你可是让得我好找，给我儿子陪葬去吧！",
+    "【第602章】萧炎，我们之间的恩怨，全是由你而起。若你不杀我儿子，我也犯不着与你结怨！",
+    "【第606章】血盟范痨范宗主，已经死在了那小子手中。"
+  ],
+  "timeline": [
+    {"chapter": 299, "event": "伏杀天蛇府，夺阴阳玄龙丹予独子"},
+    {"chapter": 567, "event": "随黑盟袭迦南学院抢陨落心炎"},
+    {"chapter": 567, "event": "以子血血镜认出凶手萧炎"},
+    {"chapter": 569, "event": "被紫研柳擎林修崖联手拖住"},
+    {"chapter": 572, "event": "施展地阶斗技大血菩噬"},
+    {"chapter": 601, "event": "围萧厉山寨擒人要挟萧炎"},
+    {"chapter": 602, "event": "血遁遭算计，被异火焚成灰烬"},
+    {"chapter": 606, "event": "死讯震动黑盟群雄"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "杀子死敌"},
+    {"name": "韩枫", "relation": "黑盟同伙"},
+    {"name": "紫妍", "relation": "交手对手"},
+    {"name": "萧厉", "relation": "擒挟对象"}
+  ],
+  "stages": [
+    {"chapterStart": 299, "chapterEnd": 299, "title": "血劫天蛇府", "cultivationAt": "斗皇", "situation": "率血宗伏杀天蛇府众人，夺阴阳玄龙丹交独子范凌"},
+    {"chapterStart": 494, "chapterEnd": 502, "title": "血镜认仇", "cultivationAt": "斗皇", "situation": "随黑盟袭迦南学院，认出杀子凶手疯狂追杀萧炎"},
+    {"chapterStart": 526, "chapterEnd": 529, "title": "围杀毙命", "cultivationAt": "斗皇", "situation": "率黑盟围萧厉山寨擒人要挟，被萧炎异火轰杀"}
+  ],
+  "genderNote": "男：血宗宗主老者，自称本宗"
+}

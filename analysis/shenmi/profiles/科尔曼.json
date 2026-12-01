@@ -1,0 +1,39 @@
+{
+  "name": "科尔曼",
+  "persona": {
+    "appearance": "灰色眼睛的军校生，格斗社公认最强，身手带燃血童子功底，后着军装赴前线。",
+    "personality": ["直来直去", "观察精确", "重情重义", "坚忍耐苦", "幽默务实"],
+    "motivation": "被淘汰后仍想贴近帷幕，靠自己能练的练到极致，换普通人的心安。",
+    "arc": "从淘汰军校生到月钉自疗第一人，参军赴弗兰德斯拖救同袍而死，死后入狂猎，靠一顿欠饭留住人身。"
+  },
+  "evidence": [
+    "【第140章】科尔曼是格斗社里公认实力最强的人。",
+    "【第141章】它是猎手的预备役培养机构。",
+    "【第440章】「我数了十一个。」科尔曼说：「後面的是别人替我数的。」",
+    "【第516章】「查过了，还欠着。」"
+  ],
+  "timeline": [
+    {"chapter": 140, "event": "对练识破李察已入帷幕"},
+    {"chapter": 141, "event": "自述圣乔治猎手预备役淘汰经过"},
+    {"chapter": 196, "event": "被提议月钉治疗，惊骂后应下"},
+    {"chapter": 285, "event": "习月钉·返照，赠四年积蓄送别"},
+    {"chapter": 429, "event": "弗兰德斯遭毒气，湿绷带掩口幸存"},
+    {"chapter": 440, "event": "拖救同袍而死，被猎主带入狂猎"},
+    {"chapter": 471, "event": "死讯以金漆铭于母校正厅"},
+    {"chapter": 541, "event": "随使者入册，免为猎主私产"}
+  ],
+  "relationships": [
+    {"name": "李察", "relation": "挚友"},
+    {"name": "弗雷泽", "relation": "社友"},
+    {"name": "沃伦", "relation": "同窗"},
+    {"name": "莉莉安", "relation": "狂猎队友"},
+    {"name": "猎主", "relation": "队主"}
+  ],
+  "stages": [
+    {"chapterStart": 140, "chapterEnd": 182, "title": "格斗社军校生", "cultivationAt": "无", "situation": "圣乔治淘汰者转学格林伍德，借对练识破李察身份，坦陈猎手预备役过往。"},
+    {"chapterStart": 183, "chapterEnd": 412, "title": "月钉自疗", "cultivationAt": "无", "situation": "接受李察月钉强化，习得返照自疗左臂，赠积蓄送别后参军上前线。"},
+    {"chapterStart": 413, "chapterEnd": 439, "title": "弗兰德斯军旅", "cultivationAt": "无", "situation": "随军战壕历毒气，冒死拖救同袍十一人。"},
+    {"chapterStart": 440, "chapterEnd": 558, "title": "随狂猎入册", "cultivationAt": "无", "situation": "死后入狂猎骑行，靠『随使者入册』未沦为猎主私产，记挂欠饭。"}
+  ],
+  "genderNote": "男：军校生，原文以他称"
+}

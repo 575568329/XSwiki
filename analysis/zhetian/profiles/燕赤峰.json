@@ -1,0 +1,32 @@
+{
+  "name": "燕赤峰",
+  "persona": {
+    "appearance": "金冠束发，甲胄森森，背负赤金战神鞭，骑蛮兽",
+    "personality": ["骄横", "阴狠", "记仇"],
+    "motivation": "借玄祖权势横行古路，除叶凡夺其机缘",
+    "arc": "第二圣城老统领玄孙屡次谋害叶凡，勾结异族执法者，终被一箭毙命"
+  },
+  "evidence": [
+    "【第1263章】他是已退隐下去的老统领的玄孙燕赤峰，在修炼一途上天资非凡。",
+    "【第1266章】燕赤峰蹙眉，认真询问，道：“他怎么破解的，要知道这一箭可以轻易抹杀拥有数千年道行的强大古圣。”",
+    "【第1282章】一声凄厉的惨叫传出，燕赤峰五官扭曲，眉心中箭，一朵鲜血溅起"
+  ],
+  "timeline": [
+    {"chapter": 1263, "event": "第二圣城现身，纠众针对叶凡"},
+    {"chapter": 1266, "event": "持玄祖破法神箭谋刺未遂"},
+    {"chapter": 1268, "event": "引动元磁仙光风暴害叶凡"},
+    {"chapter": 1281, "event": "勾结执法者构陷叶凡"},
+    {"chapter": 1282, "event": "被叶凡白骨箭射杀，形神俱灭"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "死敌"},
+    {"name": "芮玮", "relation": "敌对"},
+    {"name": "龙马", "relation": "追杀其人"}
+  ],
+  "stages": [
+    {"chapterStart": 1263, "chapterEnd": 1268, "title": "圣城玄孙", "cultivationAt": "大能", "situation": "老统领玄孙，屡入太古试炼场夺机缘"},
+    {"chapterStart": 1281, "chapterEnd": 1282, "title": "构陷被诛", "cultivationAt": "大能", "situation": "勾结异族构陷叶凡，兵败形神俱灭"}
+  ],
+  "genderNote": "男：金冠男子，称他"
+}
+

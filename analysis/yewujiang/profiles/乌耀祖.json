@@ -1,0 +1,37 @@
+{
+  "name": "乌耀祖",
+  "persona": {
+    "appearance": "少年老成，满脸络腮胡须遮住青涩面孔，后留寸头，敦实憨相。",
+    "personality": ["嘴贫乐观", "市侩机灵", "重义护友", "敢吹敢拼"],
+    "motivation": "走出闭塞家乡见识红尘万象，凭自身挣出前程，不负奶奶所托。",
+    "arc": "身负奶奶封印随秦铭闯荡求学，外域黑莲轮回死过一次，破尽封印重新审视自身。"
+  },
+  "evidence": [
+    "【第185章】以肉身承载虹光，最早就是从那个月亮上传下来的法",
+    "【第195章】哥，争取在这次的高原拓荒中，九次新生，甚至进入外圣领域",
+    "【第405章】他已经有一年多未见到自己的奶奶，关键时刻，又是她在“显灵”。",
+    "【第529章】大项，我死了一次，若非当年在大虞皇都喝下那碗龟苓膏，我可能彻底迷失，消亡了。"
+  ],
+  "timeline": [
+    {"chapter": 176, "event": "一碗药汤救起血痂重伤的秦铭"},
+    {"chapter": 178, "event": "引秦铭夜游入梦小镇"},
+    {"chapter": 184, "event": "奶奶择日亲送二人离开绝地"},
+    {"chapter": 190, "event": "与秦铭入山河学府做穷学生"},
+    {"chapter": 297, "event": "与项毅武赴仙坟声援秦铭"},
+    {"chapter": 405, "event": "危急关头奶奶玉牌显灵退敌"},
+    {"chapter": 529, "event": "外域黑莲池破尽封印，死过一次"},
+    {"chapter": 711, "event": "闭关中闻秦铭消息，第一时间急眼"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "结伴兄长"},
+    {"name": "项毅武", "relation": "同窗挚友"},
+    {"name": "紫眼乌鸦", "relation": "市井同伴"},
+    {"name": "白蒙", "relation": "同窗旧识"}
+  ],
+  "stages": [
+    {"chapterStart": 176, "chapterEnd": 184, "title": "入梦小镇", "cultivationAt": "新生路初程（虹光在体）", "situation": "祖宅致幻药汤救秦铭，奶奶托付照顾，亲送二人出绝地。"},
+    {"chapterStart": 185, "chapterEnd": 277, "title": "学府求学", "cultivationAt": "新生多次（志在九次新生）", "situation": "与秦铭做穷学生，卖票捞金，结伴闯第二境区域。"},
+    {"chapterStart": 278, "chapterEnd": 414, "title": "结伴拓荒", "cultivationAt": "灵场巅峰（封印未破）", "situation": "随五人组拓荒历险，遇袭欲解封破境，被奶奶显灵拦下。"},
+    {"chapterStart": 415, "chapterEnd": 711, "title": "外域轮回", "cultivationAt": "破封后境界未明", "situation": "赴大雷音下院黑莲轮回，死过一次，破尽全身封印后闭关。"}
+  ]
+}

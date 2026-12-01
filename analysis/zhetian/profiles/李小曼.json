@@ -1,0 +1,39 @@
+{
+  "name": "李小曼",
+  "persona": {
+    "appearance": "肌肤雪白细嫩，大眼长睫很有灵气，白衣雪莲般清丽，婀娜挺秀。",
+    "personality": ["清高自负", "工于心计", "冷漠疏离", "身不由己"],
+    "motivation": "在北斗乱世中谋存求强，渐被幕后势力塑成对付叶凡的棋子。",
+    "arc": "叶凡大学同窗，渡北斗后渐行渐远反成死敌，截杀叶凡后跳下深渊沦为荒奴，终自归深渊。"
+  },
+  "evidence": [
+    "【第5章】李小曼无疑非常美丽，肌肤雪白细嫩，眼睛很大，睫毛很长，显得很有灵气，整个人不张扬但却很自信。",
+    "【第88章】“我和他来自同一个地方，以前应该算是……邻居。”李小曼神色淡然。",
+    "【第920章】“你早已不是李小曼，凭你的手段，根本不用这样离间，想对付我尽管拿出真本事来吧！”",
+    "【第1791章】李小曼选择迈步进入荒古深渊，没有回头。"
+  ],
+  "timeline": [
+    {"chapter": 5, "event": "泰山重聚，与叶凡旧识渐疏"},
+    {"chapter": 87, "event": "北斗重逢，以邻居自称施舍叶凡"},
+    {"chapter": 143, "event": "太玄与华云飞同席，暗通消息"},
+    {"chapter": 620, "event": "持凤凰戈攻心，助华云飞战叶凡"},
+    {"chapter": 919, "event": "持释迦佛像于荒古禁地截杀叶凡"},
+    {"chapter": 922, "event": "决然跳下荒古深渊"},
+    {"chapter": 1777, "event": "化身荒奴，再现于青铜仙殿"},
+    {"chapter": 1791, "event": "泰山一聚后重回深渊不回头"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "旧识成敌"},
+    {"name": "华云飞", "relation": "同盟"},
+    {"name": "庞博", "relation": "昔日同学"},
+    {"name": "王子文", "relation": "同乡同学"},
+    {"name": "狠人大帝", "relation": "荒奴之主"}
+  ],
+  "stages": [
+    {"chapterStart": 5, "chapterEnd": 107, "title": "同窗旧识", "cultivationAt": "", "situation": "地球大学同窗，铜棺渡北斗，拜入灵墟洞天，与落魄叶凡形同陌路。"},
+    {"chapterStart": 136, "chapterEnd": 621, "title": "太玄同党", "cultivationAt": "", "situation": "周旋华云飞身侧，修塑神灵奇功，两度持凤凰戈与叶凡对阵。"},
+    {"chapterStart": 919, "chapterEnd": 922, "title": "深渊一跃", "cultivationAt": "", "situation": "持释迦佛像截杀叶凡，身已非己，决然坠入荒古深渊。"},
+    {"chapterStart": 1777, "chapterEnd": 1791, "title": "荒奴归渊", "cultivationAt": "", "situation": "沦为狠人禁地荒奴，泰山重聚后自择重回深渊，不再回头。"}
+  ],
+  "genderNote": "女：叶凡大学同窗，美丽女子"
+}

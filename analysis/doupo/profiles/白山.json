@@ -1,0 +1,39 @@
+{
+  "name": "白山",
+  "persona": {
+    "appearance": "白衣俊秀青年，笑容温文尔雅，修长手指，身周银色雷电斗气缭绕",
+    "personality": ["自负", "嫉妒", "阴沉", "心胸窄", "好胜"],
+    "motivation": "击败萧炎赢得薰儿芳心，稳坐学院天才之位",
+    "arc": "迦南学院外院风云人物，追求薰儿而屡败于萧炎，入内院后投靠族兄白程与磐门作对"
+  },
+  "evidence": [
+    "【第282章】呵，也好，正好让我看看，你究竟有什么资格让得薰儿学妹对你这般牵挂？",
+    "【第310章】萧炎，希望你不会在选拔赛中被淘汰，弱者，是没有获得任何东西的权利",
+    "【第321章】萧炎，让我来告诉你，什么才叫做真正的天才！你，是配不上薰儿的！",
+    "【第441章】你就嚣张吧我早说过到了内院我就有办法整治你"
+  ],
+  "timeline": [
+    {"chapter": 282, "event": "外院风云人物，垂涎薰儿"},
+    {"chapter": 310, "event": "夜探萧炎，遭薰儿拦截警告"},
+    {"chapter": 317, "event": "外院选拔赛四大种子之一"},
+    {"chapter": 321, "event": "撼雷地弧爆轰击萧炎失败"},
+    {"chapter": 322, "event": "煽动吴昊琥嘉围攻晋级萧炎"},
+    {"chapter": 324, "event": "三人联手仍败于佛怒火莲"},
+    {"chapter": 330, "event": "藏书阁夺宝遭能量罩弹伤"},
+    {"chapter": 444, "event": "向族兄白程通报萧炎底细"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "情敌"},
+    {"name": "萧薰儿", "relation": "追求对象"},
+    {"name": "白程", "relation": "族兄"},
+    {"name": "吴昊", "relation": "联手对手"},
+    {"name": "琥嘉", "relation": "联手对手"}
+  ],
+  "stages": [
+    {"chapterStart": 282, "chapterEnd": 317, "title": "外院风云", "cultivationAt": "五星大斗师", "situation": "外院最耀眼天才，追求薰儿屡遭冷遇"},
+    {"chapterStart": 321, "chapterEnd": 324, "title": "选拔赛落败", "cultivationAt": "五星大斗师", "situation": "撼雷地弧爆与三人围攻皆败于萧炎之手"},
+    {"chapterStart": 330, "chapterEnd": 331, "title": "藏书阁夺宝", "cultivationAt": "五星大斗师", "situation": "强夺光团遭能量罩反震吐血，仅得蚕丝甲"},
+    {"chapterStart": 369, "chapterEnd": 372, "title": "白帮帮凶", "cultivationAt": "", "situation": "入内院依附族兄白程，随白帮欺压磐门"}
+  ],
+  "genderNote": "男：白衣俊秀男学员，薰儿追求者"
+}

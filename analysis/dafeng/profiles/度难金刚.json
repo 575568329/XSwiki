@@ -1,0 +1,42 @@
+{
+  "name": "度难金刚",
+  "persona": {
+    "appearance": "九尺高的暗金皮肤武僧，无发无眉脑后燃火环，如活着的铜塑。",
+    "personality": ["沉稳如山", "杀伐果决", "护徒心切", "奉法虔诚", "骄于金身"],
+    "motivation": "奉菩萨法旨擒佛子皈依，护持佛门东进中原的大业。",
+    "arc": "雷州夺塔失手，湘州雍州设伏连败，剑州血祭金刚法相力战殒落。"
+  },
+  "evidence": [
+    "【第422章】八日后，你务必要登上第三层，与宝塔之灵沟通，以法济菩萨一脉的身份掌控宝塔。",
+    "【第463章】阿弥陀佛，贫僧来度佛子入佛门。",
+    "【第463章】佛门的三品金刚，体魄比三品武夫还要强上一个档次",
+    "【第464章】度难金刚晋升三品以来，金身从未破过，因此信心十足。"
+  ],
+  "timeline": [
+    {"chapter": 422, "event": "雷州浮屠塔外督阵谋龙气"},
+    {"chapter": 426, "event": "塔外验珠，疑来客有罗汉缘"},
+    {"chapter": 433, "event": "宝塔飞天，追之不及"},
+    {"chapter": 435, "event": "铜镜请示伽罗树定夺佛子"},
+    {"chapter": 462, "event": "湘州柴府善后，点评刀意"},
+    {"chapter": 463, "event": "雍州街头重创许七安"},
+    {"chapter": 464, "event": "追塔遭洛玉衡一剑破金身"},
+    {"chapter": 533, "event": "犬戎山坠崖，血祭后殒落"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "追擒之敌"},
+    {"name": "净缘", "relation": "爱徒"},
+    {"name": "净心", "relation": "同门师侄"},
+    {"name": "伽罗树", "relation": "奉法之主"},
+    {"name": "度厄", "relation": "同门尊者"},
+    {"name": "洛玉衡", "relation": "破金身之敌"},
+    {"name": "李灵素", "relation": "欲擒圣子"},
+    {"name": "纳兰天禄", "relation": "暂盟之交"}
+  ],
+  "stages": [
+    {"chapterStart": 422, "chapterEnd": 435, "title": "雷州夺宝", "cultivationAt": "佛门 三品金刚境", "situation": "护持浮屠塔取龙气，塔失而归，识破佛子身份。"},
+    {"chapterStart": 456, "chapterEnd": 470, "title": "连环设伏", "cultivationAt": "佛门 三品金刚境", "situation": "湘州雍州两度设伏擒佛子，皆功败垂成。"},
+    {"chapterStart": 482, "chapterEnd": 486, "title": "瓮中失鳖", "cultivationAt": "佛门 三品金刚境", "situation": "合围再破，度情被擒，遭道门阳神逼退。"},
+    {"chapterStart": 516, "chapterEnd": 533, "title": "剑州殒落", "cultivationAt": "佛门 三品金刚境", "situation": "奉命灭武林盟，血祭金刚法相，力战而亡。"}
+  ],
+  "genderNote": "男：佛门男性护法金刚"
+}

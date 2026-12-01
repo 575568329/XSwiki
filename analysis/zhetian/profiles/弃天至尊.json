@@ -1,0 +1,32 @@
+{
+  "name": "弃天至尊",
+  "persona": {
+    "appearance": "古代皇道至尊，威压滔天，俯视苍生之姿",
+    "personality": ["冷酷无情", "自负决绝", "视众生如蝼蚁"],
+    "motivation": "以众生血续命，逆天踏出长生路",
+    "arc": "黑暗动乱血洗诸星，断情极尽升华，被女帝飞仙之力打爆消亡"
+  },
+  "evidence": [
+    "【第1580章】“逼我恢复到绝巅，你将无活路可言！”弃天至尊喝道，用手一划，一片星河崩碎",
+    "【第1599章】“这一世，我只为自己活，没有什么枷锁，我要逆天而上，踏出长生路！”弃天至尊大吼",
+    "【第1600章】在接下来的半个时辰里，弃天至尊一共四次爆碎，后几次全都是被飞仙之力打爆的"
+  ],
+  "timeline": [
+    {"chapter": 1580, "event": "出世血洗苍天霸体祖星"},
+    {"chapter": 1583, "event": "猎杀原北斗传承，夺生命之能"},
+    {"chapter": 1591, "event": "摄杀老准帝，碾压众生"},
+    {"chapter": 1594, "event": "联石皇等对抗诸帝器"},
+    {"chapter": 1599, "event": "抹泪断情，极尽升华"},
+    {"chapter": 1600, "event": "被飞仙之力打爆，终消亡"}
+  ],
+  "relationships": [
+    {"name": "狠人大帝", "relation": "陨于其手"},
+    {"name": "石皇", "relation": "动乱同盟"},
+    {"name": "轮回之主", "relation": "同乱至尊"}
+  ],
+  "stages": [
+    {"chapterStart": 1580, "chapterEnd": 1598, "title": "黑暗至尊", "cultivationAt": "大帝", "situation": "血洗诸星续命，与帝器大军混战"},
+    {"chapterStart": 1599, "chapterEnd": 1600, "title": "极尽升华", "cultivationAt": "大帝", "situation": "断情复登皇道位，终消亡于飞仙之力"}
+  ],
+  "genderNote": "男：至尊，文中称他"
+}

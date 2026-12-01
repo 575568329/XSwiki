@@ -1,0 +1,38 @@
+{
+  "name": "姬紫月",
+  "persona": {
+    "appearance": "紫衣少女，大眼灵动如月牙，琼鼻俏脸，小虎牙晶莹，莹白娇体，笑靥天真而狡黠。",
+    "personality": ["俏皮活泼", "古灵精怪", "重情痴心", "聪慧义气"],
+    "motivation": "追寻大道与家人，追随叶凡左右，跨越星空两岸不相负。",
+    "arc": "姬家明珠被叶凡所擒结缘，星空两岸苦守，古路磨砺归来，终与圣体大婚成道侣。"
+  },
+  "evidence": [
+    "【第129章】像我这么聪明美丽的未来仙人",
+    "【第152章】她绝不能容忍姬家的明珠与这个少年过于亲密",
+    "【第681章】我在星空的这一端，你在星空的那一端，隔着很远很远……",
+    "【第1474章】“圣人王八层天。”姬紫月如实答道"
+  ],
+  "timeline": [
+    {"chapter": 123, "event": "遗迹乱战中被叶凡所擒"},
+    {"chapter": 129, "event": "自称未来仙人，共闯仙殿"},
+    {"chapter": 152, "event": "族老不容，与叶凡隔绝"},
+    {"chapter": 562, "event": "重逢装不识，戏数叶凡罪状"},
+    {"chapter": 681, "event": "星空送别，泪眼诉永恒之遥"},
+    {"chapter": 1435, "event": "神话古路结盟，义抗金蛇族"},
+    {"chapter": 1474, "event": "古路归来，自报圣人王八层天"},
+    {"chapter": 1554, "event": "与叶凡大婚，兄长严防来客"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "道侣"},
+    {"name": "姬皓月", "relation": "兄长"},
+    {"name": "庞博", "relation": "同伴"},
+    {"name": "黑皇", "relation": "同伴"},
+    {"name": "段德", "relation": "同伴"},
+    {"name": "姜太虚", "relation": "证婚长辈"}
+  ],
+  "stages": [
+    {"chapterStart": 123, "chapterEnd": 681, "title": "结缘离别", "cultivationAt": "彼岸", "situation": "遗迹遭擒结缘叶凡，姬家不容，星空两岸苦守。"},
+    {"chapterStart": 682, "chapterEnd": 1474, "title": "古路磨砺", "cultivationAt": "圣人王八层天", "situation": "远征神话古路，结盟血战，归来已非吴下阿蒙。"},
+    {"chapterStart": 1475, "chapterEnd": 1812, "title": "道侣同行", "cultivationAt": "圣人王以上", "situation": "与叶凡大婚结为道侣，见证万古大变局。"}
+  ]
+}

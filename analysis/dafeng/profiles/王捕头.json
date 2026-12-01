@@ -1,0 +1,34 @@
+{
+  "name": "王捕头",
+  "persona": {
+    "appearance": "皮肤黝黑、宛如田埂老农的中年捕头，常年无精打采模样。",
+    "personality": ["老于世故", "贪小捞油", "讲义气", "爱吹牛"],
+    "motivation": "在长乐县衙安稳当差，罩着手下快班兄弟混口饭吃。",
+    "arc": "许七安的旧日上司与勾栏启蒙人，县衙破案得力，危难时奔走搭救许七安，多年后仍守长乐县。"
+  },
+  "evidence": [
+    "【第11章】皮肤黝黑，宛如田埂老农的王捕头低着脑袋，无精打采的听着县令老爷的呵斥。",
+    "【第24章】有一位朋友让我把这本书捎给采薇姑娘，并附赠一句话：许七安有难，速救。",
+    "【第31章】他笑嘻嘻的答应了，事后我分了五钱银子给他，可他后来悄悄还给人家了。",
+    "【第717章】王捕头和李典史是他的勾栏听曲启蒙人，那段时间，老王和老李天天掉一钱银子"
+  ],
+  "timeline": [
+    {"chapter": 11, "event": "受县令呵斥，苦无张氏命案头绪"},
+    {"chapter": 13, "event": "借许七安推理向县令请牌拿人"},
+    {"chapter": 24, "event": "硬闯摘星楼求褚采薇救许七安"},
+    {"chapter": 31, "event": "对许玲月细数其兄高义"},
+    {"chapter": 717, "event": "赴许府婚宴，拘谨行礼叙旧"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "旧日下属"},
+    {"name": "朱县令", "relation": "县衙主官"},
+    {"name": "许玲月", "relation": "故人之妹"},
+    {"name": "褚采薇", "relation": "求援对象"}
+  ],
+  "stages": [
+    {"chapterStart": 10, "chapterEnd": 23, "title": "县衙当差", "cultivationAt": "凡吏 未入品", "situation": "顶压破张氏命案，倚重许七安的推理。"},
+    {"chapterStart": 24, "chapterEnd": 32, "title": "奔走救人", "cultivationAt": "凡吏 未入品", "situation": "许七安下狱，冒险送书司天监求援。"},
+    {"chapterStart": 601, "chapterEnd": 717, "title": "婚宴重逢", "cultivationAt": "凡吏 未入品", "situation": "以故吏身份赴许七安婚宴贺喜。"}
+  ],
+  "genderNote": "男：长乐县捕快头目"
+}

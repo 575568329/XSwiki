@@ -1,0 +1,34 @@
+{
+ "name": "陈妃",
+ "persona": {
+  "appearance": "雍容华贵、保养得当的丰韵熟妇，眼波含威。",
+  "personality": ["宫斗老手", "护子心切", "怨毒记仇", "装怜善谋"],
+  "motivation": "助太子登基稳固东宫，扳倒皇后报积年宫斗之仇。",
+  "arc": "由贵妃贬妃后遭皇后折辱，装可怜布眼线蓄力，子将登基谋废后夺位。"
+ },
+ "evidence": [
+  "【第229章】陈贵妃怂恿太子醉酒，以致酿成大祸，降为陈妃。",
+  "【第243章】每天天一亮，她就让陈妃过去请安，然后可劲儿的挑错",
+  "【第416章】雍容华贵，保养得当的陈妃容光焕发，走到太子身边，轻轻抚摸他的袖子，激动道"
+ ],
+ "timeline": [
+  {"chapter": 229, "event": "怂恿太子事发，由贵妃贬为妃"},
+  {"chapter": 243, "event": "日日请安受辱，苦肉计中毒"},
+  {"chapter": 250, "event": "向临安哭诉装可怜，曲线求援"},
+  {"chapter": 394, "event": "忧太子处境，教临安密信许七安"},
+  {"chapter": 401, "event": "暗知临安私会事，观望抓把柄"},
+  {"chapter": 416, "event": "献构陷皇后之策，谋太后位"}
+ ],
+ "relationships": [
+  {"name": "太子", "relation": "亲生儿子"},
+  {"name": "临安", "relation": "亲生女儿"},
+  {"name": "元景帝", "relation": "夫主君王"},
+  {"name": "王首辅", "relation": "依托相党"}
+ ],
+ "stages": [
+  {"chapterStart": 229, "chapterEnd": 243, "title": "贬妃受辱", "cultivationAt": "凡人 未入品", "situation": "清风殿案贬位，遭皇后折辱以苦肉计周旋。"},
+  {"chapterStart": 250, "chapterEnd": 401, "title": "宫斗蓄力", "cultivationAt": "凡人 未入品", "situation": "装可怜借临安传声，布眼线窥伺把柄。"},
+  {"chapterStart": 416, "chapterEnd": 416, "title": "谋夺中宫", "cultivationAt": "凡人 未入品", "situation": "子将登基，献旧事构陷皇后谋太后尊位。"}
+ ],
+ "genderNote": "女：太子临安生母"
+}

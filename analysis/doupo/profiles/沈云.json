@@ -1,0 +1,92 @@
+{
+ "persona": {
+  "appearance": "风雷北阁灰衣老者，干枯手掌，双指间常有雷光跳跃",
+  "personality": [
+   "护技如命",
+   "倨傲毒辣",
+   "阴沉记仇",
+   "行事果决"
+  ],
+  "motivation": "追回风雷阁秘技三千雷动，斩杀窥技者以正阁规",
+  "arc": "为阁索技强逼萧炎，三度交手皆败，自爆肉身仍难逃，灵魂被捏碎，魂飞魄散"
+ },
+ "evidence": [
+  "【第937章】老夫风雷北阁沈云",
+  "【第938章】这沈云老家伙虽说是四星巅峰的斗宗强者",
+  "【第941章】你中了我风雷阁的血雷印记",
+  "【第950章】萧炎面无表情，手掌一捏，沈云那道灵魂则是砰然爆裂而开"
+ ],
+ "timeline": [
+  {
+   "chapter": 937,
+   "event": "天石台索问三千雷动来历"
+  },
+  {
+   "chapter": 938,
+   "event": "强行拿人，遭地妖傀压制"
+  },
+  {
+   "chapter": 941,
+   "event": "断指失纳戒，血雷印烙萧炎"
+  },
+  {
+   "chapter": 948,
+   "event": "印记被抹，偕洪天啸搜山"
+  },
+  {
+   "chapter": 949,
+   "event": "遭灵魂之力重击溃逃"
+  },
+  {
+   "chapter": 950,
+   "event": "自爆肉身，灵魂被捏碎"
+  },
+  {
+   "chapter": 952,
+   "event": "北阁发通缉令，韩家遭软禁"
+  }
+ ],
+ "relationships": [
+  {
+   "name": "萧炎",
+   "relation": "死敌"
+  },
+  {
+   "name": "费天",
+   "relation": "阁主"
+  },
+  {
+   "name": "韩池",
+   "relation": "威逼对象"
+  },
+  {
+   "name": "韩雪",
+   "relation": "迁怒对象"
+  }
+ ],
+ "stages": [
+  {
+   "chapterStart": 937,
+   "chapterEnd": 941,
+   "title": "索技结怨",
+   "cultivationAt": "四星斗宗",
+   "situation": "天北城逼问三千雷动来历，出手拿人反遭重创"
+  },
+  {
+   "chapterStart": 948,
+   "chapterEnd": 950,
+   "title": "搜山殒命",
+   "cultivationAt": "四星斗宗",
+   "situation": "追踪萧炎，遭借力天火尊者的萧炎反杀，自爆亡"
+  },
+  {
+   "chapterStart": 952,
+   "chapterEnd": 998,
+   "title": "通缉余波",
+   "cultivationAt": "",
+   "situation": "风雷北阁通缉萧炎，韩家因之遭软禁"
+  }
+ ],
+ "genderNote": "男：自称老夫的灰衣老者",
+ "name": "沈云"
+}

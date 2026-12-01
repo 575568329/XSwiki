@@ -1,0 +1,34 @@
+{
+ "name": "张开泰",
+ "persona": {
+  "appearance": "使剑的金锣，孤傲冷面如独行剑客，神剑堂之主。",
+  "personality": ["孤傲冷漠", "杀伐果决", "内里热血", "赏才惜才"],
+  "motivation": "奉魏渊之命扫除朝堂阴秽，护打更人同僚周全。",
+  "arc": "奉令剿牙子挫咒杀，掌遇刺案卷，后统玉阳关守军成怀庆臂助。"
+ },
+ "evidence": [
+  "【第165章】张开泰像位孤傲的剑客，沉默的时候，给人一种拒人千里之外的冷漠。",
+  "【第166章】这是巫师的咒杀术，取人头发、鲜血、指甲等物，辅以生辰八字，便能杀人于无形。",
+  "【第220章】不需要太在意某些细枝末节，你们身为银锣，都是大奉一等一的人才，并不比谁差。"
+ ],
+ "timeline": [
+  {"chapter": 165, "event": "奉魏渊文书，率队剿牙子组织"},
+  {"chapter": 166, "event": "指剑斩纸人，识破咒杀灭口"},
+  {"chapter": 204, "event": "许府灵堂，见证许七安复生"},
+  {"chapter": 220, "event": "研判遇刺案，呈卷宗于魏渊"},
+  {"chapter": 645, "event": "统玉阳关守军，归怀庆麾下"},
+  {"chapter": 717, "event": "随魏渊车驾，赴许府婚宴"}
+ ],
+ "relationships": [
+  {"name": "魏渊", "relation": "仰奉的魏公"},
+  {"name": "许七安", "relation": "欣赏后辈"},
+  {"name": "南宫倩柔", "relation": "同僚金锣"},
+  {"name": "怀庆", "relation": "效忠之主"}
+ ],
+ "stages": [
+  {"chapterStart": 165, "chapterEnd": 166, "title": "剿灭牙子", "cultivationAt": "炼神境", "situation": "领队突袭会所，斩纸人护人犯未果。"},
+  {"chapterStart": 204, "chapterEnd": 220, "title": "灵堂疑云", "cultivationAt": "炼神境", "situation": "见证复生，掌遇刺案研判上报。"},
+  {"chapterStart": 645, "chapterEnd": 717, "title": "玉阳关统军", "cultivationAt": "炼神境", "situation": "统数万守军归怀庆，随魏渊贺婚宴。"}
+ ],
+ "genderNote": "男：打更人金锣"
+}

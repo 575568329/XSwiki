@@ -1,0 +1,36 @@
+{
+  "name": "李清虚",
+  "persona": {
+    "appearance": "紫衣少年，持紫莹莹竹棍，气质沉静空明",
+    "personality": ["从容沉稳", "骄傲好胜", "隐忍自律"],
+    "motivation": "夺近仙机缘，为师门雪耻，证仙种之名",
+    "arc": "早年重创秦铭，后屡败于其手，家族攻崔家旧事牵出秦铭身世"
+  },
+  "evidence": [
+    "【第103章】一身紫衣的李清虚面色微变，感觉情况不对劲。",
+    "【第120章】唐须弥、江昇宇、胡庭文、苏静姝李清虚，五大核心门徒爆发混战，非常的激烈。",
+    "【第215章】他觉得给师门丢脸了，身为曹千秋的关门弟子",
+    "【第245章】李清虚持剑而行，他面色冷漠，他知道昔日这个险些被他打死的故人如今异常棘手。"
+  ],
+  "timeline": [
+    {"chapter": 103, "event": "罗浮仙镇与黎清月结怨"},
+    {"chapter": 104, "event": "灵洞中对峙黎清月与秦铭"},
+    {"chapter": 120, "event": "五核心门徒混战夺八卦炉"},
+    {"chapter": 211, "event": "秘界中被化身妖魔的秦铭击溃"},
+    {"chapter": 215, "event": "九龙养身术濒尽，重伤败北"},
+    {"chapter": 245, "event": "公开对决被秦铭一刀击退"},
+    {"chapter": 730, "event": "家族攻崔家旧事被揭开"}
+  ],
+  "relationships": [
+    {"name": "曹千秋", "relation": "师徒"},
+    {"name": "秦铭", "relation": "宿敌"},
+    {"name": "黎清月", "relation": "宿敌"},
+    {"name": "唐须弥", "relation": "同门对手"}
+  ],
+  "stages": [
+    {"chapterStart": 103, "chapterEnd": 120, "title": "核心门徒", "cultivationAt": "", "situation": "方外核心门徒，争近仙器物与八卦炉"},
+    {"chapterStart": 211, "chapterEnd": 216, "title": "秘界惨败", "cultivationAt": "", "situation": "被化身妖魔的秦铭打到破而后立"},
+    {"chapterStart": 245, "chapterEnd": 730, "title": "屡败故人", "cultivationAt": "", "situation": "公开对决再败，家族旧事牵出崔家秘辛"}
+  ],
+  "genderNote": "男：紫衣少年/师兄/他"
+}

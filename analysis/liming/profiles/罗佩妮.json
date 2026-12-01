@@ -1,0 +1,38 @@
+{
+  "name": "罗佩妮",
+  "persona": {
+    "appearance": "黑裙宽檐帽的消瘦贵妇，眼窝深颧骨高，病态美人常罩魔法护盾",
+    "personality": ["冷峻刻薄", "隐忍坚毅", "护女情深", "理性果决"],
+    "motivation": "为亡夫复仇，重振葛兰领，让残疾女儿重获健康。",
+    "arc": "隐忍十年的寡妇借高文之力血洗仇敌，执掌葛兰，见证女儿重获生机。"
+  },
+  "evidence": [
+    "【第327章】罗佩妮•葛兰女子爵，南境最富裕，但也可能是最不幸的寡妇。",
+    "【第418章】她正走在自己的复仇之路上，而且一往无前，不惧任何痛苦磨难",
+    "【第431章】你们的骨头呢？全都被酒精溶解掉了么？！",
+    "【第1168章】我是个法师，我只相信研究得到的数据"
+  ],
+  "timeline": [
+    {"chapter": 327, "event": "宴会上冷眼看穿魔网渗透阳谋"},
+    {"chapter": 336, "event": "高文点破亡夫改革失败真相"},
+    {"chapter": 338, "event": "得知女儿头冠连着永眠者"},
+    {"chapter": 403, "event": "战乱中收拢溃兵退往磐石要塞"},
+    {"chapter": 418, "event": "携塞西尔之力踏上复仇之路"},
+    {"chapter": 431, "event": "磐石要塞痛斥怯懦贵族"},
+    {"chapter": 442, "event": "亲手处决仇敌名单复仇落幕"},
+    {"chapter": 1167, "event": "任执政官视察葛兰重工车间"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "盟主"},
+    {"name": "赛琳娜", "relation": "合作者"},
+    {"name": "索尔德林", "relation": "开解者"},
+    {"name": "皮特曼", "relation": "医师"},
+    {"name": "琥珀", "relation": "调查者"}
+  ],
+  "stages": [
+    {"chapterStart": 327, "chapterEnd": 338, "title": "冷眼寡妇", "cultivationAt": "", "situation": "洞悉时局的南境富孀，与高文结盟寻复仇之机"},
+    {"chapterStart": 403, "chapterEnd": 442, "title": "血色复仇", "cultivationAt": "", "situation": "借塞西尔之力收拢溃兵，磐石要塞手刃仇敌"},
+    {"chapterStart": 753, "chapterEnd": 1168, "title": "葛兰执政官", "cultivationAt": "", "situation": "主政葛兰兴办重工，为女儿求医盼新生"}
+  ],
+  "genderNote": "女：寡妇女子爵，帕蒂之母"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "巴德",
+  "persona": {
+    "appearance": "灰白须发疏于打理的落魄中年男人，军人体态未改，后着研究员白制服。",
+    "personality": ["傲骨未折", "认罪坦荡", "舐犊情深", "沉静克己"],
+    "motivation": "赎清邪教罪愆，以余生守夜换父女相认的资格。",
+    "arc": "神眷骑士沦为邪教神官，落网后戴罪立功，在塞西尔重获新生。"
+  },
+  "evidence": [
+    "【第142章】巴德·温德尔，提丰帝国前代狼将军，一个原本有着辉煌地位和无可估量的未来的公爵之子。",
+    "【第705章】绞刑或者斩首都可以，也可以按照邪教徒应有的待遇判处火刑",
+    "【第709章】小心行动，平安回来。",
+    "【第1189章】你是除我之外唯一还幸存于世的万物终亡教徒"
+  ],
+  "timeline": [
+    {"chapter": 136, "event": "领万物终亡会命赴提丰活动"},
+    {"chapter": 142, "event": "狼将军假死叛逃身份曝光"},
+    {"chapter": 705, "event": "磐石城落网，直面罪责"},
+    {"chapter": 709, "event": "戴罪潜入索林巨树地宫"},
+    {"chapter": 991, "event": "转为监听员，上报异常噪波"},
+    {"chapter": 1066, "event": "陪安德莎完成眼睛再生"},
+    {"chapter": 1445, "event": "值守诺依外星信号传输"}
+  ],
+  "relationships": [
+    {"name": "安德莎", "relation": "父女"},
+    {"name": "裴迪南", "relation": "父子"},
+    {"name": "贝尔提拉", "relation": "旧日教长"},
+    {"name": "高文·塞西尔", "relation": "赦罪之主"},
+    {"name": "安德鲁子爵", "relation": "受害领主"},
+    {"name": "皮特曼", "relation": "旧教团关联"}
+  ],
+  "stages": [
+    {"chapterStart": 136, "chapterEnd": 142, "title": "邪教神官", "cultivationAt": "五级堕落德鲁伊", "situation": "以万物终亡神官身份潜伏，罪行累累。"},
+    {"chapterStart": 700, "chapterEnd": 720, "title": "落网赎罪", "cultivationAt": "超凡者", "situation": "被高文起获，以敢死任务换得一命。"},
+    {"chapterStart": 990, "chapterEnd": 1110, "title": "监听研究员", "cultivationAt": "", "situation": "改任塞西尔监听工作站，与女儿重逢。"},
+    {"chapterStart": 1180, "chapterEnd": 1450, "title": "守夜之人", "cultivationAt": "", "situation": "值守诺依监听站，静待与父和解之日。"}
+  ],
+  "genderNote": "男：狼将军，中年男子"
+}

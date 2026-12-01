@@ -1,0 +1,30 @@
+{
+  "name": "白凤",
+  "persona": {
+    "appearance": "白衣如雪，羽扇纶巾，飘逸出尘的妖族男子",
+    "personality": ["温雅重情", "护短", "念旧"],
+    "motivation": "倾慕秦瑶，护妖族秘宝与同门利益",
+    "arc": "妖城三天才之一追截叶凡，同辈凋零后独存，祭故人墓"
+  },
+  "evidence": [
+    "【第269章】这就是白凤哥，道宫五重天的天才，随时可以进入四极秘境",
+    "【第273章】第一艘紫铜战船上，立着一个白衣男子，看起来颇为出尘，正是妖族年轻强者白凤。",
+    "【第827章】三名妖族男子出现，分别为白凤、金羽、苦竹，当年为秦瑶的追求者。"
+  ],
+  "timeline": [
+    {"chapter": 269, "event": "妖城凤翔斋现身，道宫天才"},
+    {"chapter": 270, "event": "聚会出示曲州遗迹古物"},
+    {"chapter": 273, "event": "率战船追截叶凡，索妖族秘宝"},
+    {"chapter": 827, "event": "与叶凡同祭秦瑶之墓"},
+    {"chapter": 1502, "event": "三追求者唯其独存"}
+  ],
+  "relationships": [
+    {"name": "秦瑶", "relation": "倾慕追求"},
+    {"name": "叶凡", "relation": "追截之怨"}
+  ],
+  "stages": [
+    {"chapterStart": 268, "chapterEnd": 273, "title": "妖城天才", "cultivationAt": "道宫", "situation": "道宫五重天天才，追截叶凡索秘宝"},
+    {"chapterStart": 827, "chapterEnd": 1502, "title": "故人独存", "cultivationAt": "四极", "situation": "同辈尽逝唯存，祭秦瑶墓"}
+  ],
+  "genderNote": "男：白衣男子，称哥"
+}

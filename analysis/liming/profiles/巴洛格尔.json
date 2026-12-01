@@ -1,0 +1,42 @@
+{
+  "name": "巴洛格尔",
+  "persona": {
+    "appearance": "灰色短发的坚毅中年人形，高大蓄须；真身为太古银白巨龙",
+    "personality": ["沉稳坚忍", "严谨精密", "外冷内暖", "守口如瓶"],
+    "motivation": "在极北为龙裔留火种，静待时机完成忤逆大计。",
+    "arc": "隐姓千年的龙血大公实为太古机械师，驾船忤逆神明，归乡引领龙族新生。"
+  },
+  "evidence": [
+    "【第756章】灰色短发的中年人，统治圣龙公国已有千年的当代龙血大公巴洛格尔点了点头",
+    "【第788章】以毫无希望的心态去保持希望，我们的耐心才会持久",
+    "【第828章】代码AZ-689，离乡者呼叫欧米伽。",
+    "【第1050章】是迫降，我的老朋友，那是迫降"
+  ],
+  "timeline": [
+    {"chapter": 756, "event": "龙临堡听政，乐见南方商讯"},
+    {"chapter": 774, "event": "同意与塞西尔帝国正式建交"},
+    {"chapter": 788, "event": "遣戈洛什使团南下考察"},
+    {"chapter": 828, "event": "密码呼叫欧米伽暗运大计"},
+    {"chapter": 1031, "event": "弃公国赴塔尔隆德赴成年礼"},
+    {"chapter": 1033, "event": "任首席机械师驾船冲出星球"},
+    {"chapter": 1049, "event": "获神秘钢铁巨龙救援迫降废土"},
+    {"chapter": 1112, "event": "与龙神卵隔网重逢释旧憾"}
+  ],
+  "relationships": [
+    {"name": "赫拉戈尔", "relation": "首领"},
+    {"name": "安达尔", "relation": "战友"},
+    {"name": "戈洛什", "relation": "重臣"},
+    {"name": "阿莎蕾娜", "relation": "属下"},
+    {"name": "梅丽塔", "relation": "联络人"},
+    {"name": "高文·塞西尔", "relation": "盟友"},
+    {"name": "龙神", "relation": "愧对旧神"},
+    {"name": "恩雅", "relation": "旧识神明"}
+  ],
+  "stages": [
+    {"chapterStart": 756, "chapterEnd": 1031, "title": "极北守望", "cultivationAt": "太古巨龙", "situation": "化身龙血大公治圣龙公国，密联欧米伽待机"},
+    {"chapterStart": 1031, "chapterEnd": 1049, "title": "终极忤逆", "cultivationAt": "太古巨龙", "situation": "任首席机械师驾古船突围，历劫生还"},
+    {"chapterStart": 1049, "chapterEnd": 1145, "title": "归乡重建", "cultivationAt": "太古巨龙", "situation": "参与废土搜救重建，身份仍隐而不宣"},
+    {"chapterStart": 1112, "chapterEnd": 1593, "title": "弃旧迎新", "cultivationAt": "太古巨龙", "situation": "与重生龙神和解，引领龙裔融入万族联盟"}
+  ],
+  "genderNote": "男：龙血大公，文中以他相称"
+}

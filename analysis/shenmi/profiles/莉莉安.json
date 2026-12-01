@@ -1,0 +1,36 @@
+{
+  "name": "莉莉安",
+  "persona": {
+    "appearance": "长发灰蓝眼的清寒少女，肤色白得过分，指尖常沾药水，裹白狐皮御寒。",
+    "personality": ["孤僻", "极致严谨", "隐忍", "渴望暖"],
+    "motivation": "以深渊之道换力量救母，把死去的都拼回鲜活的样子。",
+    "arc": "格林伍德清寒才女入帷幕，持斯卡蒂神名弑巴德尔夺席，圣哥达之夜持条子随狂猎，雪中初得暖意。"
+  },
+  "evidence": [
+    "【第7章】餐厅另一端，莉莉安・海沃德一个人坐着。",
+    "【第95章】“……好看。”她想了想，又补了一句：“而且它们不会动。”",
+    "【第210章】「因为它们死的时候的样子不好看。」",
+    "【第296章】莉莉安已经是个从业者了。"
+  ],
+  "timeline": [
+    {"chapter": 7, "event": "格林伍德餐厅独坐清寒"},
+    {"chapter": 95, "event": "赠月桂书签，教希腊读音"},
+    {"chapter": 210, "event": "小屋制骨标本被李察撞见"},
+    {"chapter": 225, "event": "与李察同室共修"},
+    {"chapter": 296, "event": "弑巴德尔，夺神桌席位"},
+    {"chapter": 529, "event": "母亲被霍洛威用作筹码"},
+    {"chapter": 530, "event": "雪中与李察初吻"},
+    {"chapter": 542, "event": "以斯卡蒂持条子随狂猎"}
+  ],
+  "relationships": [
+    {"name": "李察", "relation": "同窗恋人"},
+    {"name": "洛基", "relation": "主上"},
+    {"name": "猎主", "relation": "效力"}
+  ],
+  "stages": [
+    {"chapterStart": 3, "chapterEnd": 95, "title": "清寒才女", "cultivationAt": "", "situation": "寒酸餐盘旁的年级前三，暗恋李察，擅植物解剖图。"},
+    {"chapterStart": 210, "chapterEnd": 296, "title": "入帷幕深渊道", "cultivationAt": "从业者", "situation": "经霍洛威引进戴斯卡蒂神名，根基渐朽仍弑巴德尔夺席。"},
+    {"chapterStart": 529, "chapterEnd": 542, "title": "圣哥达之夜", "cultivationAt": "从业者", "situation": "母成筹码被迫赴局，持代猎主条子随狂猎全身而退。"}
+  ],
+  "genderNote": "女：少女/姑娘/她，白瓷脸"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "橘猫",
+  "persona": {
+    "appearance": "一只琥珀色瞳孔的橘猫，步态优雅慵懒",
+    "personality": ["毒舌机敏", "老谋深算", "连吃带拿", "外慵内韧"],
+    "motivation": "修复阴神重返人形，清除入魔的黑莲分身",
+    "arc": "地宗道首善念残魂，身毁堕猫形，依附许七安运筹天地会棋局"
+  },
+  "evidence": [
+    "【第136章】橘猫微微颔首，道：“我阴神遭受重创，极大可能要跌境了，我需要你帮贫道一个忙。”",
+    "【第136章】“替贫道找洛玉衡，求一枚聚元丹。”橘猫口吐人言。",
+    "【第301章】橘猫有些尴尬：“在师妹眼里，贫道就是连吃带拿的穷亲戚吗",
+    "【第796章】窗边有一只橘猫经过，我怀疑它是金莲道长，但不好意思揭穿。"
+  ],
+  "timeline": [
+    {"chapter": 136, "event": "桑泊之乱中救许七安，托求聚元丹"},
+    {"chapter": 301, "event": "自嘲在师妹洛玉衡处如穷亲戚"},
+    {"chapter": 442, "event": "湘州案中潜入柴杏儿闺房窃听"},
+    {"chapter": 452, "event": "随许七安查案，紧盯柴府动向"},
+    {"chapter": 726, "event": "猫身潜行，吐霞光惊动苗有方"},
+    {"chapter": 796, "event": "窗前过猫，被人怀疑是金莲道长"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "救命之恩"},
+    {"name": "洛玉衡", "relation": "师妹"},
+    {"name": "李妙真", "relation": "会中晚辈"},
+    {"name": "楚元缜", "relation": "天地会同人"},
+    {"name": "孙玄机", "relation": "天地会同人"},
+    {"name": "恒远", "relation": "天地会同人"}
+  ],
+  "stages": [
+    {"chapterStart": 136, "chapterEnd": 148, "title": "身毁堕猫", "cultivationAt": "二品残魂", "situation": "阴神重创跌境，托许七安求聚元丹"},
+    {"chapterStart": 203, "chapterEnd": 306, "title": "潜龙辅弼", "cultivationAt": "二品残魂", "situation": "以猫身随行许七安，运筹天地会事"},
+    {"chapterStart": 442, "chapterEnd": 455, "title": "随行查案", "cultivationAt": "二品残魂", "situation": "湘州案中窥探柴府内情"},
+    {"chapterStart": 726, "chapterEnd": 796, "title": "猫身潜行", "cultivationAt": "二品残魂", "situation": "大战间以猫形穿梭各方耳目"}
+  ],
+  "genderNote": "男：金莲道长残魂，自称贫道"
+}

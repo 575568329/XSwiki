@@ -1,0 +1,37 @@
+{
+  "name": "姜苒",
+  "persona": {
+    "appearance": "青衣少女渐着黑裙，肌理莹白，风姿绝世",
+    "personality": ["清雅自信", "跳脱妩媚", "睥睨果决"],
+    "motivation": "持天戈走玄女之路，于大世争锋证道",
+    "arc": "仙土同辈第一到玄黄道场魔女，与秦铭重逢互怼生情，被器灵撮合道侣"
+  },
+  "evidence": [
+    "【第254章】在黑白山得到最大造化的青衣少女名为姜苒，是仙土目前最强的近仙种子！",
+    "【第483章】姜苒婀娜身段覆甲，挥动天戈，将一位偷袭的修魔者拦腰斩断，似玄女降世",
+    "【第678章】那个魔女姜苒非常高兴地拍手，铁锅都架好了，生起六欲圣火，准备煮凤凰蛋补一补自身。",
+    "【第679章】秦妃，敢不敢同境界与我一战？"
+  ],
+  "timeline": [
+    {"chapter": 254, "event": "黑白山获最大造化，成近仙种子"},
+    {"chapter": 259, "event": "至昆崚城，与黎清月换八景经"},
+    {"chapter": 340, "event": "仙土和光殿亲试秦铭根骨"},
+    {"chapter": 408, "event": "得半截天戈，为器灵所缠"},
+    {"chapter": 483, "event": "太阳秘窍乱军中与秦铭并肩"},
+    {"chapter": 678, "event": "玄黄道场降服年轻血凰"},
+    {"chapter": 679, "event": "与重逢的秦铭同境界切磋"},
+    {"chapter": 686, "event": "万法宗会晤周天牛无为"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "暧昧挚友"},
+    {"name": "黎清月", "relation": "挚友"},
+    {"name": "六欲", "relation": "随身器灵"}
+  ],
+  "stages": [
+    {"chapterStart": 254, "chapterEnd": 260, "title": "黑白山扬名", "cultivationAt": "", "situation": "获最大造化，成仙土最强近仙种子"},
+    {"chapterStart": 340, "chapterEnd": 410, "title": "天戈玄女", "cultivationAt": "", "situation": "得半截天戈与九色甲胄，两器灵相伴"},
+    {"chapterStart": 483, "chapterEnd": 499, "title": "大乱血战", "cultivationAt": "", "situation": "太阳秘窍之乱中与秦铭黎清月并肩突围"},
+    {"chapterStart": 678, "chapterEnd": 841, "title": "玄黄魔女", "cultivationAt": "大圣", "situation": "闯大圣路试炼降服血凰，与秦铭重逢互怼"}
+  ],
+  "genderNote": "女：青衣少女/魔女/她"
+}

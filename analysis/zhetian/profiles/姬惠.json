@@ -1,0 +1,34 @@
+{
+  "name": "姬惠",
+  "persona": {
+    "appearance": "白发苍苍老妪，眼神凌厉，拄龙头拐杖",
+    "personality": ["恃强凉薄", "狠辣记仇", "溺爱后辈"],
+    "motivation": "泄愤雪耻，夺圣体经历烙印",
+    "arc": "冷待恩人反追杀叶凡，虐其友逼战，终被钉死城门"
+  },
+  "evidence": [
+    "【第151章】这是一个白发苍苍的老妪，眼神很凌厉，有些迫人",
+    "【第152章】在这个世上，除了天上的日月，没有我姬家拿不出的东西，我们会彻底还清人情。",
+    "【第432章】我要慢慢剥他的皮、抽他的骨，好好的熬炼。",
+    "【第433章】将姬惠钉死在城门楼上，引起一片轩然大波"
+  ],
+  "timeline": [
+    {"chapter": 151, "event": "小城迎归姬紫月，冷待叶凡"},
+    {"chapter": 152, "event": "以源抵恩，令叶凡远离紫月"},
+    {"chapter": 154, "event": "遣姬仁暗杀叶凡，印记被灭"},
+    {"chapter": 155, "event": "亲率数位名宿围杀叶凡"},
+    {"chapter": 159, "event": "追入火域，叶凡遁入深火"},
+    {"chapter": 432, "event": "燕都虐张文昌逼叶凡现身"},
+    {"chapter": 433, "event": "被叶凡金矛钉死城门楼"}
+  ],
+  "relationships": [
+    {"name": "姬紫月", "relation": "侄孙女"},
+    {"name": "叶凡", "relation": "死敌"},
+    {"name": "姬皓月", "relation": "侄孙"},
+    {"name": "华云飞", "relation": "表侄"}
+  ],
+  "stages": [
+    {"chapterStart": 151, "chapterEnd": 159, "title": "名宿追杀", "cultivationAt": "", "situation": "翻脸灭口，率名宿围杀叶凡直入火域"},
+    {"chapterStart": 421, "chapterEnd": 433, "title": "燕都伏诛", "cultivationAt": "", "situation": "虐张文昌逼叶凡现身，被金矛钉死城门"}
+  ],
+  "genderNote": "女：老妪、姑祖称谓"}

@@ -1,0 +1,40 @@
+{
+  "name": "贝尔塞提娅",
+  "persona": {
+    "appearance": "金发精灵女帝，头戴冠冕，白底金边宫廷长裙，容貌精致高贵，威仪天成。",
+    "personality": ["威仪自持", "冷静睿智", "深藏不露", "童心未泯"],
+    "motivation": "在古老帝国的黄昏中为精灵寻一条生路。",
+    "arc": "自小女皇成长为白银统治者，引帝国入盟转型，直面神明真相，送圣殿落幕。"
+  },
+  "evidence": [
+    "【第537章】宏伟之墙恐怕坚持不了多少年了，而曾经建造起它的白银帝国……没有能力再将其修好。",
+    "【第590章】精灵族的领袖，白银帝国在这个千年以及下一个千年内的女王",
+    "【第1074章】毕竟我已经长大了。",
+    "【第1545章】我们只让神官们向诸神献上炸弹，不告诉他们计划真相"
+  ],
+  "timeline": [
+    {"chapter": 537, "event": "察宏伟之墙恶化，遣游侠北上示警"},
+    {"chapter": 590, "event": "与复活的旧识重建南北信道"},
+    {"chapter": 1043, "event": "圣殿动力改造，决意亲赴北方"},
+    {"chapter": 1074, "event": "亲赴岗哨与会，密谈神明真相"},
+    {"chapter": 1115, "event": "入忤逆庭院，直面阿莫恩"},
+    {"chapter": 1209, "event": "受古神官遗赠，扫清神权羁绊"},
+    {"chapter": 1316, "event": "圣殿坠毁，得阿莫恩相救"},
+    {"chapter": 1545, "event": "献祭炸弹奇计破局解难"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "旧识"},
+    {"name": "阿莫恩", "relation": "拒信之古神"},
+    {"name": "弥尔米娜", "relation": "初识女神"},
+    {"name": "索尼娅", "relation": "信使臣下"},
+    {"name": "薇兰妮亚", "relation": "星术重臣"},
+    {"name": "伊莲", "relation": "贴身侍女"}
+  ],
+  "stages": [
+    {"chapterStart": 537, "chapterEnd": 600, "title": "白银女皇", "cultivationAt": "", "situation": "执掌衰落的白银帝国，暗自支撑古老巨构运转。"},
+    {"chapterStart": 1043, "chapterEnd": 1120, "title": "亲赴北方", "cultivationAt": "", "situation": "率团见证塞西尔-提丰和约，谒见自然之神。"},
+    {"chapterStart": 1209, "chapterEnd": 1330, "title": "扫清神权", "cultivationAt": "", "situation": "以古神官落幕为契机整肃帝国，圣殿坠毁后坚守。"},
+    {"chapterStart": 1342, "chapterEnd": 1593, "title": "南线守护", "cultivationAt": "", "situation": "依托高岭防线抗击魔潮，启动文明埋葬备份。"}
+  ],
+  "genderNote": "女：精灵女皇，女性代词"
+}

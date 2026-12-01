@@ -1,0 +1,35 @@
+{
+  "name": "佩提亚",
+  "persona": {
+    "appearance": "银白长发、雍容典雅的海妖女王，立于水元素王座之侧，仪态端庄。",
+    "personality": ["温和雍容", "坚韧乐观", "果决敢断", "好奇豁达"],
+    "motivation": "修复移民星舰重返星海，寻回失散同胞，护佑深海眷族。",
+    "arc": "百万岁深海主宰，从闭关蛰存到修舰联盟能讯，叩响星海之门。"
+  },
+  "evidence": [
+    "【第228章】但耐心与乐观就是她们最大的倚仗",
+    "【第872章】海妖女王佩提亚微微点了点头，脸上露出些许笑容",
+    "【第872章】一个气质雍容典雅、留着银白长发、容貌极为美丽的女子站在王座前",
+    "【第1230章】只要开始，就不算晚"
+  ],
+  "timeline": [
+    {"chapter": 228, "event": "于滨海望角督战舰引擎点火"},
+    {"chapter": 872, "event": "接纳娜迦化的风暴之子余部"},
+    {"chapter": 1230, "event": "修复超光速阵列，截获异星信号"},
+    {"chapter": 1304, "event": "深蓝裂隙对峙，遭双子关闭通道"},
+    {"chapter": 1518, "event": "阵列全功率重启，联通诺依人"}
+  ],
+  "relationships": [
+    {"name": "提尔", "relation": "旅居族人"},
+    {"name": "罗莎莉亚", "relation": "贴身侍女"},
+    {"name": "凡妮莎", "relation": "心腹武官"},
+    {"name": "高文·塞西尔", "relation": "盟友"}
+  ],
+  "stages": [
+    {"chapterStart": 1, "chapterEnd": 871, "title": "深潜蛰伏", "cultivationAt": "神代存在", "situation": "困守坠毁星舰安塔维恩，缓慢修复舰船"},
+    {"chapterStart": 872, "chapterEnd": 1229, "title": "纳迦归化", "cultivationAt": "神代存在", "situation": "收容转化者，与塞西尔结盟共监网道"},
+    {"chapterStart": 1230, "chapterEnd": 1304, "title": "裂隙风波", "cultivationAt": "神代存在", "situation": "设元素哨站，遭双子闭门强势应对"},
+    {"chapterStart": 1305, "chapterEnd": 1518, "title": "星海重启", "cultivationAt": "神代存在", "situation": "通讯阵列修复完成，与诺依人通话"}
+  ],
+  "genderNote": "女：海妖女王陛下"
+}

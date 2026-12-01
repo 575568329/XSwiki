@@ -1,0 +1,40 @@
+{
+  "name": "骨幽",
+  "persona": {
+    "appearance": "身形佝偻的灰白衣衫老者，拄骷髅拐杖，眼窝深陷泛幽绿光芒，脸如枯骷",
+    "personality": ["阴森", "嘴硬", "狠戾", "狡诈"],
+    "motivation": "奉魂族之命擒杀萧炎，踏平星陨阁，为魂族收割灵魂与血脉",
+    "arc": "古域擒萧炎重伤败走，星陨阁再败于斗圣萧炎，人殿血战终为药老紫妍所制"
+  },
+  "evidence": [
+    "【第1406章】老夫骨幽，当然，你也可以称我为二天尊",
+    "【第1406章】老者身形佝偻，手中拉着一根骷髅拐杖，双眼深陷",
+    "【第1413章】你星陨阁，迟早会被踏成废墟",
+    "【第1468章】但毕竟现在的他依旧只是高级半圣"
+  ],
+  "timeline": [
+    {"chapter": 1406, "event": "受召现身古域擒萧炎"},
+    {"chapter": 1407, "event": "召骷髅王抗金帝焚天炎"},
+    {"chapter": 1408, "event": "万魂骨甲碎，重伤喷血"},
+    {"chapter": 1414, "event": "联手天冥老妖围药老"},
+    {"chapter": 1416, "event": "骇见萧炎一星斗圣出世"},
+    {"chapter": 1418, "event": "濒死被神秘斗圣救走"},
+    {"chapter": 1464, "event": "人殿锁链遭一指弹退"},
+    {"chapter": 1468, "event": "落败遭紫妍出手收拾"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "死敌"},
+    {"name": "药尘", "relation": "两度宿敌"},
+    {"name": "萧薰儿", "relation": "交手受阻"},
+    {"name": "魂玉", "relation": "同族协作"},
+    {"name": "魂殿殿主", "relation": "麾下尊长"},
+    {"name": "紫妍", "relation": "遭其收拾"}
+  ],
+  "stages": [
+    {"chapterStart": 1406, "chapterEnd": 1409, "title": "古域之围", "cultivationAt": "高级半圣", "situation": "受魂玉之召现身莽荒古域，战薰儿萧炎，火莲破甲重伤退走"},
+    {"chapterStart": 1413, "chapterEnd": 1418, "title": "星陨阁之战", "cultivationAt": "高级半圣", "situation": "助冥河盟踏平星陨阁，车轮战药老，败于一星斗圣萧炎被救走"},
+    {"chapterStart": 1464, "chapterEnd": 1465, "title": "人殿血战", "cultivationAt": "高级半圣", "situation": "人殿阻击萧炎联军，鼓动大天尊杀敌，再斗已成斗圣的药老"},
+    {"chapterStart": 1468, "chapterEnd": 1468, "title": "殿破人擒", "cultivationAt": "高级半圣", "situation": "对阵斗圣药老尽落下风，由紫妍出手迅速收拾"}
+  ],
+  "genderNote": "男：自称老夫"
+}

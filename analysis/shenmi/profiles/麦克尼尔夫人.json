@@ -1,0 +1,38 @@
+{
+  "name": "麦克尼尔夫人",
+  "persona": {
+    "appearance": "灰羊毛长裙，头发盘得极紧，颧骨上有颗红痣；腕上常年戴着师传骨手镯。",
+    "personality": ["严正", "干练", "护短", "藏锋"],
+    "motivation": "以师传实务与行会规矩立足北境，护持门下后辈在帷幕两侧活下来。",
+    "arc": "从受雇驱邪的清洁者到封印领队、李察实务导师，黑沟一役硬扛反噬，终以行会长者身份传师门之话。"
+  },
+  "evidence": [
+    "【第7章】女人穿着灰羊毛长裙，头发盘得很紧，颧骨上有颗红痣，似乎是被点上去的。",
+    "【第143章】“领队是麦克尼尔夫人，小精通位阶的隐秘者。”",
+    "【第163章】「骨手镯里坐着的，是我老师的一缕灵。」",
+    "【第186章】「嗯。」麦克尼尔夫人颔首：「他能教的，到这一层就到顶了。」"
+  ],
+  "timeline": [
+    {"chapter": 7, "event": "受聘查验降神盘，看出李察灵性"},
+    {"chapter": 143, "event": "出任惠特康姆磨坊封印领队"},
+    {"chapter": 154, "event": "带新人清缝贴银带授实务"},
+    {"chapter": 186, "event": "接手李察进阶训练"},
+    {"chapter": 191, "event": "携李察接行会外勤分账"},
+    {"chapter": 283, "event": "黑沟行动布灵宿之器"},
+    {"chapter": 511, "event": "出席克拉拉晋升礼，替师传话"}
+  ],
+  "relationships": [
+    {"name": "李察", "relation": "师父"},
+    {"name": "老比格", "relation": "同门师弟"},
+    {"name": "赫顿先生", "relation": "同事"},
+    {"name": "西奥多", "relation": "后辈"},
+    {"name": "克拉拉", "relation": "后辈"}
+  ],
+  "stages": [
+    {"chapterStart": 7, "chapterEnd": 142, "title": "北境清洁者", "cultivationAt": "小精通", "situation": "受富户雇驱邪查验，隐秘方向灵媒，声名不显。"},
+    {"chapterStart": 143, "chapterEnd": 191, "title": "领队收徒", "cultivationAt": "小精通", "situation": "磨坊封印领队，收李察授实务，兼督师弟功课。"},
+    {"chapterStart": 273, "chapterEnd": 283, "title": "黑沟抗灾", "cultivationAt": "小精通", "situation": "验锚布器压制大患，受重创反噬而不退。"},
+    {"chapterStart": 359, "chapterEnd": 511, "title": "行会长者", "cultivationAt": "小精通", "situation": "凭人脉斡旋，见证后辈晋升，代师传行会木牌之礼。"}
+  ],
+  "genderNote": "女：夫人/女人/她，长裙骨镯"
+}

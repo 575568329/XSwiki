@@ -1,0 +1,36 @@
+{
+  "name": "唐震",
+  "persona": {
+    "appearance": "身形瘦小的红发老者，粗布麻衣，笑容常挂，气息收敛至深不可测",
+    "personality": ["慈爱", "惜才", "守诺", "深藏不露", "明断"],
+    "motivation": "炼成火菩丹挽救爱女性命，护焚炎谷基业与传承",
+    "arc": "焚炎谷谷主，为救爱女重金征药师，识萧炎之才力排长老阻挠，倾囊授其完整天火三玄变"
+  },
+  "evidence": [
+    "【第1024章】老夫唐震，没想到小友年纪轻轻，便是达到了斗宗层次，这等天赋，可实在是罕见啊。",
+    "【第1027章】天火三玄变乃是焚炎谷镇谷之宝之一，按照规矩，并不能外传",
+    "【第1039章】十回合已至，吴辰，你输了。",
+    "【第1040章】你救了火儿一命，这也算是老夫的一点报酬吧，毕竟老夫也只有这么一个女儿..."
+  ],
+  "timeline": [
+    {"chapter": 1024, "event": "设九龙雷罡火之试征炼药大师"},
+    {"chapter": 1026, "event": "萧炎凭异火通过测试"},
+    {"chapter": 1027, "event": "拒直接外传天火三玄变，许考核之机"},
+    {"chapter": 1028, "event": "携萧炎幻大师开炉炼火菩丹"},
+    {"chapter": 1031, "event": "幻大师失败后允萧炎独力续炼"},
+    {"chapter": 1036, "event": "定十回合考验回击长老阻挠"},
+    {"chapter": 1039, "event": "撕裂空间收能量风暴，判萧炎过关"},
+    {"chapter": 1040, "event": "开斗技阁授完整天火三玄变传承"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "恩客知己"},
+    {"name": "赤火长老", "relation": "麾下长老"}
+  ],
+  "stages": [
+    {"chapterStart": 946, "chapterEnd": 948, "title": "重金征师", "cultivationAt": "斗尊", "situation": "为救爱女设九龙雷罡火之试，广征炼药大师"},
+    {"chapterStart": 949, "chapterEnd": 953, "title": "炼丹救女", "cultivationAt": "斗尊", "situation": "开炉炼七品高级火菩丹，幻大师败后允萧炎续炼"},
+    {"chapterStart": 958, "chapterEnd": 961, "title": "力排众议", "cultivationAt": "斗尊", "situation": "定十回合之考压下长老非议，判萧炎通过"},
+    {"chapterStart": 962, "chapterEnd": 962, "title": "倾囊相授", "cultivationAt": "斗尊", "situation": "开禁地斗技阁，以传承水晶授完整天火三玄变"}
+  ],
+  "genderNote": "男：红发老者，焚炎谷谷主"
+}

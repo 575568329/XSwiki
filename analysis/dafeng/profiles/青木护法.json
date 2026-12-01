@@ -1,0 +1,34 @@
+{
+ "name": "青木护法",
+ "persona": {
+  "appearance": "绿发绿眉绿须的老者，拄藤蔓拐杖，由木灵凝成的法身。",
+  "personality": ["恭谦温和", "痴迷医道", "憨而怕事", "资历古老"],
+  "motivation": "守护万妖国族人，以医道救治夜姬等族中伤者。",
+  "arc": "聚法身诊夜姬伤势无解，陪护揭秘国主一品旧事，庆功宴上被读心调侃。"
+ },
+ "evidence": [
+  "【第551章】青木护法是万妖国的医道圣手，擅长炼丹、种植草药，他潜心研究医道时，术士体系还没出现呢。",
+  "【第553章】青木护法是我们妖族里的老寿星，活了几千年，据说是看着上一任国主长大的。",
+  "【第553章】老朽只是对生命极为敏感，阁下气血宛如汪洋，只有超凡境才有此等磅礴的生机。"
+ ],
+ "timeline": [
+  {"chapter": 550, "event": "应召赶赴山谷救夜姬"},
+  {"chapter": 551, "event": "聚木灵法身，诊出杀贼果位"},
+  {"chapter": 553, "event": "陪护夜姬，恭迎伪装的许七安"},
+  {"chapter": 554, "event": "讲古揭国主一品与神殊之谜"},
+  {"chapter": 557, "event": "提醒袁护法慎言避祸"},
+  {"chapter": 562, "event": "庆功宴举杯，默握拐杖防读心"}
+ ],
+ "relationships": [
+  {"name": "浮香", "relation": "救治长老"},
+  {"name": "许七安", "relation": "恭待贵客"},
+  {"name": "袁护法", "relation": "读心老伙计"},
+  {"name": "九尾天狐", "relation": "效忠国主"}
+ ],
+ "stages": [
+  {"chapterStart": 550, "chapterEnd": 551, "title": "应诊夜姬", "cultivationAt": "妖族法身", "situation": "聚法身救治，识出杀贼果位无解。"},
+  {"chapterStart": 553, "chapterEnd": 554, "title": "陪护揭密", "cultivationAt": "妖族法身", "situation": "恭待超凡贵客，讲古补全旧史。"},
+  {"chapterStart": 557, "chapterEnd": 563, "title": "庆功护持", "cultivationAt": "妖族法身", "situation": "宴间防读心出丑，同庆救妖功成。"}
+ ],
+ "genderNote": "男：万妖国木灵老护法"
+}

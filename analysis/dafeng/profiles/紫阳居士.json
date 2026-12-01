@@ -1,0 +1,35 @@
+{
+  "name": "紫阳居士",
+  "persona": {
+    "appearance": "两鬓霜白的紫袍大儒，云鹿书院书院气度，谈笑间不拘小节。",
+    "personality": ["厚颜白嫖", "莽中有细", "奖掖后进", "心存书院"],
+    "motivation": "为云鹿书院在官场开疆拓土，重振儒家正统。",
+    "arc": "状元出身遭党争致仕，廿年后出山治青州铁腕肃贪，终执掌书院，大劫时持戒尺召刻刀勤王。"
+  },
+  "evidence": [
+    "【第19章】杨恭，字子谦，号紫阳居士，元景14年的状元。",
+    "【第42章】我听老师说，紫阳居士只差半步便是立命。",
+    "【第189章】紫阳居士才华与手腕可谓当世一流，他初到青州，以雷霆之势清扫了布政使司衙门，而后一月之内",
+    "【第780章】她在云鹿书院求学时，正是拜在紫阳居士门下。"
+  ],
+  "timeline": [
+    {"chapter": 19, "event": "绵羊亭出仕赴青州，紫玉为彩头"},
+    {"chapter": 20, "event": "得许新年送行诗，自题诗名绑定"},
+    {"chapter": 189, "event": "治青州一月罢黜贪官一百七十八"},
+    {"chapter": 190, "event": "宴席之上再欲白嫖许七安诗作"},
+    {"chapter": 191, "event": "赠鹰传书，剖析云州局势利弊"},
+    {"chapter": 780, "event": "以院长之身助怀庆召唤儒圣刻刀"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "白嫖结缘"},
+    {"name": "许新年", "relation": "诗名之谊"},
+    {"name": "张慎", "relation": "书院同侪"},
+    {"name": "怀庆", "relation": "受业弟子"}
+  ],
+  "stages": [
+    {"chapterStart": 19, "chapterEnd": 42, "title": "出仕青州", "cultivationAt": "儒家 四品（半步立命）", "situation": "状元致仕廿年后复出，为书院拓官场根基。"},
+    {"chapterStart": 189, "chapterEnd": 251, "title": "青州肃贪", "cultivationAt": "儒家 四品（半步立命）", "situation": "铁腕清衙门，青州成书院学子净土。"},
+    {"chapterStart": 601, "chapterEnd": 780, "title": "执掌书院", "cultivationAt": "儒家 四品（半步立命）", "situation": "继任院长，大劫中应召勤王共御强敌。"}
+  ],
+  "genderNote": "男：云鹿书院男性大儒"
+}

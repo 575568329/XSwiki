@@ -74,16 +74,16 @@
    "lastChapter": 555
   },
   {
+   "name": "凯萨琳",
+   "mentions": 660,
+   "firstChapter": 56,
+   "lastChapter": 543
+  },
+  {
    "name": "菲利普斯",
    "mentions": 603,
    "firstChapter": 55,
    "lastChapter": 546
-  },
-  {
-   "name": "凯萨琳",
-   "mentions": 590,
-   "firstChapter": 168,
-   "lastChapter": 543
   },
   {
    "name": "麦克尼尔夫人",
@@ -270,6 +270,9 @@
   "李察": [
    "李嘉",
    "墨丘利"
+  ],
+  "凯萨琳": [
+   "凯瑟琳"
   ]
  }
 }

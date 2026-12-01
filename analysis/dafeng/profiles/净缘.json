@@ -1,0 +1,41 @@
+{
+  "name": "净缘",
+  "persona": {
+    "appearance": "五官深邃的西域武僧，魁梧雄壮，运功时眉心金漆游走成金身",
+    "personality": ["冷傲寡言", "悍不畏死", "护短忠师", "粗中有细"],
+    "motivation": "以武证佛，为佛门夺回龙气至宝",
+    "arc": "湘州败于佛子一刀，雍州中毒瞎目，剑州兵败被擒"
+  },
+  "evidence": [
+    "【第422章】身侧的魁梧青年双手合十，躬身，退出禅房。",
+    "【第453章】他有很好的控制自己的力量，保持在五品初期的样子。",
+    "【第457章】净缘体表的金光，宛如瓷器，布满裂缝。",
+    "【第462章】净缘脸色苍白，微微点头，惭愧道：“弟子无能，未能留下佛子。”"
+  ],
+  "timeline": [
+    {"chapter": 422, "event": "奉命随净心入浮屠宝塔夺龙气"},
+    {"chapter": 430, "event": "塔内护禅阵，硬撼许七安火炮"},
+    {"chapter": 448, "event": "屠魔大会亮金刚神功震群雄"},
+    {"chapter": 453, "event": "三水镇斩行尸铁尸，识破尸王计"},
+    {"chapter": 455, "event": "与净心擒柴贤，戒律审柴杏儿"},
+    {"chapter": 457, "event": "金刚神功被一刀破，重伤垂死"},
+    {"chapter": 485, "event": "雍州围战被七绝蛊毒瞎双目"},
+    {"chapter": 539, "event": "兵败武林盟，被持法宝的李灵素擒"}
+  ],
+  "relationships": [
+    {"name": "净心", "relation": "师兄"},
+    {"name": "度难金刚", "relation": "师父"},
+    {"name": "许七安", "relation": "宿敌"},
+    {"name": "李灵素", "relation": "对手"},
+    {"name": "姬玄", "relation": "联军同伙"},
+    {"name": "曹青阳", "relation": "交战对手"}
+  ],
+  "stages": [
+    {"chapterStart": 422, "chapterEnd": 431, "title": "入塔争龙气", "cultivationAt": "四品巅峰", "situation": "随净心入浮屠宝塔，助佛门夺取龙气"},
+    {"chapterStart": 448, "chapterEnd": 457, "title": "湘州查案", "cultivationAt": "四品巅峰", "situation": "追捕柴贤引蛇出洞，金身被许七安一刀所破"},
+    {"chapterStart": 458, "chapterEnd": 462, "title": "疗伤复元", "cultivationAt": "四品巅峰", "situation": "度难金刚出手驱除体内肆虐刀意"},
+    {"chapterStart": 481, "chapterEnd": 485, "title": "围攻佛子", "cultivationAt": "四品巅峰", "situation": "联姬玄等围战许七安，中毒失明"},
+    {"chapterStart": 519, "chapterEnd": 539, "title": "剑州之战", "cultivationAt": "四品巅峰", "situation": "奉命灭武林盟，连退强敌终被擒获"}
+  ],
+  "genderNote": "男：度难金刚座下武僧"
+}

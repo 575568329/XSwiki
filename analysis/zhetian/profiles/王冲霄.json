@@ -1,0 +1,32 @@
+{
+  "name": "王冲霄",
+  "persona": {
+    "appearance": "黑铁战衣，手持黑色战戈，杀气凛凛的青年王者",
+    "personality": ["强势", "冷酷", "好战"],
+    "motivation": "夺覆天宝衣入生命禁区，采不死神药扬王者名",
+    "arc": "追叶慧灵决战遭神秘人袭杀重伤，后于神城瑶池收敛锋芒与叶凡共聚"
+  },
+  "evidence": [
+    "【第419章】“既然你不敢进入，就将覆天宝衣交给我好了，我去采集不死神药！”王冲霄冷笑道。",
+    "【第435章】王冲霄来自中州，乃是一位年轻的王者，他面色冷淡，巍然不动",
+    "【第499章】“叶兄，还是放他一马吧。”王冲霄开口"
+  ],
+  "timeline": [
+    {"chapter": 419, "event": "追叶慧灵至东荒，索覆天宝衣"},
+    {"chapter": 421, "event": "对决殃及大船，遭叶凡拦截"},
+    {"chapter": 434, "event": "传与叶慧灵双双失踪生死不知"},
+    {"chapter": 435, "event": "华云飞宴上重现，敌视叶凡"},
+    {"chapter": 499, "event": "神城劝叶凡饶高林峰一马"},
+    {"chapter": 511, "event": "赴瑶池盛会，群英汇聚"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "敌而后和"},
+    {"name": "叶慧灵", "relation": "生死宿敌"},
+    {"name": "华云飞", "relation": "宴请之谊"}
+  ],
+  "stages": [
+    {"chapterStart": 419, "chapterEnd": 437, "title": "中州王者", "cultivationAt": "四极", "situation": "为不死神药追杀叶慧灵，两败俱伤失踪"},
+    {"chapterStart": 498, "chapterEnd": 511, "title": "神城重现", "cultivationAt": "四极", "situation": "锋芒收敛，与叶凡同赴瑶池盛会"}
+  ],
+  "genderNote": "男：年轻男子，称他"
+}

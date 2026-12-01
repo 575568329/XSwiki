@@ -1,0 +1,37 @@
+{
+  "name": "洛基",
+  "persona": {
+    "appearance": "清瘦男人，肩线松垮陷在高椅里，面具爬满细密针脚，头顶毒蛇垂涎也不躲。",
+    "personality": ["谎话连篇", "精于设局", "唯利是图", "能屈能伸", "舌头不丢"],
+    "motivation": "靠吞桌并席攒力量本钱，败落后改做狂猎生意谋翻身。",
+    "arc": "妄誓殿主吞并诸桌不可一世，被字网拔名沦为狂猎爪牙，改行收门票招活人，条子梦碎。"
+  },
+  "evidence": [
+    "【第295章】厅的最深处有一把高椅，坐在上面的是个男人。",
+    "【第365章】「正餐的菜单，我已经列好了。」",
+    "【第415章】只要还能张嘴就还没算输，洛基这麽想着。",
+    "【第518章】我愿意替您往队伍中招更多活人，不要工钱。"
+  ],
+  "timeline": [
+    {"chapter": 295, "event": "妄誓之殿现身，候补厮杀夺第七椅"},
+    {"chapter": 365, "event": "列吞桌菜单，谋先吃凯尔特"},
+    {"chapter": 388, "event": "吞凯尔特全桌，遭麦克菲伊字网拔名惨败"},
+    {"chapter": 416, "event": "受犬刑被猎主重组，改听狂猎驱使"},
+    {"chapter": 517, "event": "向尊使汇报追查赫尔墨斯半年无果"},
+    {"chapter": 518, "event": "自请免费替狂猎招募活人"},
+    {"chapter": 541, "event": "口袋夜争代猎主条子未果"}
+  ],
+  "relationships": [
+    {"name": "莉莉安", "relation": "下属"},
+    {"name": "猎主", "relation": "上司"},
+    {"name": "麦克菲伊", "relation": "仇敌"},
+    {"name": "赫卡忒", "relation": "觊觎其桌"},
+    {"name": "李察", "relation": "追查对象"}
+  ],
+  "stages": [
+    {"chapterStart": 295, "chapterEnd": 386, "title": "妄誓殿主", "cultivationAt": "大精通", "situation": "坐首座摆假火空盏，驱候补互杀夺椅，谋吞凯尔特诸桌。"},
+    {"chapterStart": 387, "chapterEnd": 417, "title": "败落受制", "cultivationAt": "大精通", "situation": "吞凯尔特反被字网拔名，全殿被端，受犬刑后成狂猎爪牙。"},
+    {"chapterStart": 418, "chapterEnd": 558, "title": "情报贩子", "cultivationAt": "大精通", "situation": "卖消息、替狂猎收门票招活人，口袋夜争条子落空。"}
+  ],
+  "genderNote": "男：首座男人，原文用他"
+}

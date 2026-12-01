@@ -1,0 +1,100 @@
+{
+ "persona": {
+  "appearance": "乌坦城加列家族族长，面色阴沉的老者，惯于堆笑藏刀",
+  "personality": [
+   "老奸巨猾",
+   "睚眦必报",
+   "囤财善贾",
+   "欺软怕硬"
+  ],
+  "motivation": "重振加列家族财势，扳倒萧家，夺回乌坦城商权",
+  "arc": "三族争锋屡中萧战圈套，商战溃败沦为二流；两年后趁虚围萧家，萧炎归来，全族被灭杀"
+ },
+ "evidence": [
+  "【第23章】在乌坦城，能与加列家族相竞争的，便只有萧家与奥巴家族了",
+  "【第87章】你打断了我儿子的手，想安然无恙就走，哪这么容易！",
+  "【第93章】加列毕那家伙，老奸巨猾，说不定又在搞什么鬼主意",
+  "【第258章】加列毕与奥巴帕顿都已经是五星大斗师"
+ ],
+ "timeline": [
+  {
+   "chapter": 23,
+   "event": "重金拍下风卷决，家底耗空"
+  },
+  {
+   "chapter": 58,
+   "event": "竞拍筑基灵液再中萧战圈套"
+  },
+  {
+   "chapter": 80,
+   "event": "米特尔断供药材，商战落败"
+  },
+  {
+   "chapter": 87,
+   "event": "当街偷袭萧炎，被萧战喝退"
+  },
+  {
+   "chapter": 93,
+   "event": "柳席失踪，二长老被焚杀"
+  },
+  {
+   "chapter": 94,
+   "event": "低价抛售坊市，呕血昏迷"
+  },
+  {
+   "chapter": 257,
+   "event": "趁虚围逼萧家，索要坊市"
+  },
+  {
+   "chapter": 258,
+   "event": "萧炎归来，畏威告饶遁走"
+  }
+ ],
+ "relationships": [
+  {
+   "name": "萧炎",
+   "relation": "死敌"
+  },
+  {
+   "name": "萧战",
+   "relation": "商战对手"
+  },
+  {
+   "name": "柳席",
+   "relation": "雇佣炼药师"
+  },
+  {
+   "name": "谷尼",
+   "relation": "同城炼药师"
+  },
+  {
+   "name": "雅妃",
+   "relation": "拍卖场旧识"
+  }
+ ],
+ "stages": [
+  {
+   "chapterStart": 22,
+   "chapterEnd": 59,
+   "title": "拍卖场斗财",
+   "cultivationAt": "",
+   "situation": "乌坦城三大家族争锋，拍卖场连番被萧战戏耍"
+  },
+  {
+   "chapterStart": 80,
+   "chapterEnd": 94,
+   "title": "商战溃败",
+   "cultivationAt": "大斗师",
+   "situation": "药材断供、炼药师被杀、坊市易主，呕血昏厥"
+  },
+  {
+   "chapterStart": 257,
+   "chapterEnd": 260,
+   "title": "趁火打劫",
+   "cultivationAt": "五星大斗师",
+   "situation": "误信萧炎死讯围逼萧家，萧炎归来后灭杀"
+  }
+ ],
+ "genderNote": "男：老者，有子加列奥",
+ "name": "加列毕"
+}

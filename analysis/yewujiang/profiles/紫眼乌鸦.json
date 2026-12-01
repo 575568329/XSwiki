@@ -1,0 +1,32 @@
+{
+  "name": "紫眼乌鸦",
+  "persona": {
+    "appearance": "紫眼流转神秘符号的黑鸦，嘎嘎笑声难听，对生死气息格外敏感。",
+    "personality": ["眼光毒辣", "护短偏心", "嘴碎爱笑", "见多识广"],
+    "motivation": "觅良苗验证眼力，盼改换真形走出适合自己的路。",
+    "arc": "黑白山相中秦铭未被采纳，随唐瑾携凌御试剑天下，见证其败后屡替秦铭说话。"
+  },
+  "evidence": [
+    "【第31章】没有想到，这么偏远的地带居然出了两个不错的苗子",
+    "【第34章】嗯，倒也不是不行，我有天赋，可以改换真形。",
+    "【第197章】它居然替黑白山的少年说话，这让唐瑾有些胸闷。"
+  ],
+  "timeline": [
+    {"chapter": 31, "event": "老贵族府笑评黑白山两苗子"},
+    {"chapter": 34, "event": "差语雀盯秦铭，感应齐怀恩之死"},
+    {"chapter": 190, "event": "随唐瑾携凌御抵昆崚试剑"},
+    {"chapter": 198, "event": "比斗过火时出言劝唐瑾召回凌御"},
+    {"chapter": 279, "event": "立唐瑾肩头游历，感慨精灵族修仙"}
+  ],
+  "relationships": [
+    {"name": "唐瑾", "relation": "随行搭档"},
+    {"name": "秦铭", "relation": "看好苗子"},
+    {"name": "凌御", "relation": "随行考察"}
+  ],
+  "stages": [
+    {"chapterStart": 31, "chapterEnd": 88, "title": "黑白山识苗", "cultivationAt": "", "situation": "随唐瑾寻传人，相中秦铭未被采纳，差语雀暗中盯梢报信。"},
+    {"chapterStart": 189, "chapterEnd": 201, "title": "昆崚试剑", "cultivationAt": "", "situation": "随行试剑天下，认出秦铭并撺掇掂量，比斗中替其说话劝和。"},
+    {"chapterStart": 221, "chapterEnd": 296, "title": "游历随行", "cultivationAt": "", "situation": "随唐瑾游历各方探报异动，自语见多识广，感慨时代疯狂。"}
+  ],
+  "genderNote": "不明：原文以它称之"
+}

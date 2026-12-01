@@ -1,0 +1,36 @@
+{
+  "name": "九尾鳄龙",
+  "persona": {
+    "appearance": "长数百丈的黄金神鳄，真龙头鳄鱼身，生九条尾巴，金鳞灿灿。",
+    "personality": ["凶横霸道", "欺软怕硬", "贪食宝货", "识时务"],
+    "motivation": "守护领地水府与上古传承，迫于强势转而追随叶凡求存进取。",
+    "arc": "一方湖中霸主被龙马降服，随叶凡征战帝路吞血食而精进，跻身座下圣者之列。"
+  },
+  "evidence": [
+    "【第1285章】九尾鳄龙发狂了，吞食了十几位修士",
+    "【第1287章】九尾鳄龙是一头圣兽，为这一区域的霸主",
+    "【第1287章】我的体内流淌有真正的龙血",
+    "【第1289章】上古玉块烙印进它与九尾鳄龙的脑海中，令它们收获巨大"
+  ],
+  "timeline": [
+    {"chapter": 1285, "event": "吞食修士震惊区域，与叶凡比邻而居"},
+    {"chapter": 1287, "event": "与来犯龙马激战落败，洞府被破"},
+    {"chapter": 1288, "event": "水府遭试炼者强索，随叶凡龙马反击"},
+    {"chapter": 1289, "event": "叶凡于水府得蟠桃种子与妖族天书"},
+    {"chapter": 1291, "event": "神鬼葬地力战石狼，险死还生"},
+    {"chapter": 1296, "event": "圣灵大军压境，随叶凡血战突围"},
+    {"chapter": 1307, "event": "洗劫苍炎洞府，获混沌石山炼翻天印"},
+    {"chapter": 1416, "event": "军中煮螣蛇，共享天尊神液"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "主从"},
+    {"name": "龙马", "relation": "同伴"}
+  ],
+  "stages": [
+    {"chapterStart": 1285, "chapterEnd": 1287, "title": "湖中霸主", "cultivationAt": "圣人", "situation": "人族第十关大湖区域圣兽霸主，吞食修士，与叶凡比邻而居。"},
+    {"chapterStart": 1288, "chapterEnd": 1293, "title": "被迫归附", "cultivationAt": "圣人", "situation": "被龙马击败后随叶凡行事，共闯神鬼葬地力战圣灵石狼。"},
+    {"chapterStart": 1296, "chapterEnd": 1307, "title": "帝路血战", "cultivationAt": "圣人", "situation": "圣灵大军之战吞食血食精进，随叶凡洗劫苍炎太阳星洞府。"},
+    {"chapterStart": 1309, "chapterEnd": 1416, "title": "座下圣者", "cultivationAt": "圣人", "situation": "位列叶凡随行圣者之列，东征西讨，共历帝路诸险。"}
+  ],
+  "genderNote": "不明：凶兽以它相称"
+}

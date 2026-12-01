@@ -1,0 +1,40 @@
+{
+  "name": "菲利普",
+  "persona": {
+    "appearance": "挺拔干练的年轻骑士，从破旧皮甲到将军制服，眉眼始终真诚坦率。",
+    "personality": ["忠勇耿直", "热血单纯", "恪守信条", "沉稳成长"],
+    "motivation": "以骑士之名护佑平民，为塞西尔出生入死建功立业。",
+    "arc": "护难民突围的小骑士一路成长为帝国陆军最高统帅，终战坐镇宏伟之墙。"
+  },
+  "evidence": [
+    "【第4章】让菲利普骑士带着一部分士兵掩护平民进行了避难",
+    "【第51章】啊，那一定是用古代骑士的荣誉感和美德感化了这些平常很会偷懒的农奴和平民",
+    "【第435章】菲利普骑士承认磐石要塞的指挥官们确实在积极作战，可惜他们失败了。",
+    "【第1274章】第一军团的直接指挥官，帝国陆军部队的最高统帅"
+  ],
+  "timeline": [
+    {"chapter": 4, "event": "领地陷落时掩护平民撤退"},
+    {"chapter": 21, "event": "率难民抵坦桑镇拜见高文"},
+    {"chapter": 51, "event": "参与营地建设惊叹新装备"},
+    {"chapter": 435, "event": "领兵团南征进抵磐石要塞"},
+    {"chapter": 985, "event": "与狼将军安德莎阵前相敬"},
+    {"chapter": 1274, "event": "贵为陆军最高统帅巡边"},
+    {"chapter": 1306, "event": "坐镇宏伟之墙抗击畸变体"},
+    {"chapter": 1380, "event": "废土发现古代天文台"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "君主"},
+    {"name": "瑞贝卡·塞西尔", "relation": "主君"},
+    {"name": "拜伦", "relation": "同僚"},
+    {"name": "莱特", "relation": "同僚"},
+    {"name": "皮特曼", "relation": "同僚"},
+    {"name": "安德莎", "relation": "亦敌亦友"},
+    {"name": "戈登", "relation": "同僚"}
+  ],
+  "stages": [
+    {"chapterStart": 4, "chapterEnd": 50, "title": "避难骑士", "cultivationAt": "", "situation": "领地沦陷率众突围，忠诚护民。"},
+    {"chapterStart": 51, "chapterEnd": 435, "title": "领军南征", "cultivationAt": "", "situation": "从营地带兵官到兵团统帅，攻抵磐石要塞。"},
+    {"chapterStart": 980, "chapterEnd": 1388, "title": "帝国统帅", "cultivationAt": "", "situation": "陆军最高统帅，终末战争镇守宏伟之墙。"}
+  ],
+  "genderNote": "男：骑士出身，正文以男性代词相称"
+}

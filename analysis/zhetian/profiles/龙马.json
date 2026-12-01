@@ -1,0 +1,40 @@
+{
+  "name": "龙马",
+  "persona": {
+    "appearance": "火红神驹，身披龙鳞，头顶双角，鬃毛如烈焰跳动，四蹄踏焰生电，神骏非凡。",
+    "personality": ["傲气睥睨", "嘴贱毒舌", "贪宝无赖", "重情护主"],
+    "motivation": "凭罕世龙种之资求成圣作祖，随叶凡征战诸天，占尽宝货风流。",
+    "arc": "紫微火神窟凶马被叶凡收为坐骑，载主纵横诸星，成圣封王，嘴贱到天帝临世。"
+  },
+  "evidence": [
+    "【第1001章】这是一头龙马，踩着烈焰，浑身火红，高傲的如同一个神",
+    "【第1002章】叶凡却动了真章，施展出行字诀，下一刻骑坐在了它的身上",
+    "【第1274章】龙马咆哮，成圣后秉性难改，轻狂之态尽显",
+    "【第1624章】比如龙马，它在某一域直接封王了，曾伙同黑皇一起坑败无尽强敌，更是曾伙同段德挖了无尽大坟"
+  ],
+  "timeline": [
+    {"chapter": 1001, "event": "紫微古星域现身，踢飞老蛟与黄金狮子"},
+    {"chapter": 1002, "event": "被叶凡以行字诀制伏，收为坐骑"},
+    {"chapter": 1081, "event": "化作疯马，载叶瞳迎击王旭"},
+    {"chapter": 1192, "event": "野心压境，止步斩道九层天"},
+    {"chapter": 1281, "event": "在化道古星成圣，远超一般圣人"},
+    {"chapter": 1446, "event": "施展踏天步大战神鹿王"},
+    {"chapter": 1624, "event": "一域封王，与众重聚"},
+    {"chapter": 1793, "event": "随叶凡庞博再访奇士府"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "坐骑"},
+    {"name": "叶瞳", "relation": "同伴"},
+    {"name": "黑皇", "relation": "同伙"},
+    {"name": "段德", "relation": "同伙"},
+    {"name": "庞博", "relation": "同伴"},
+    {"name": "圣皇子", "relation": "同伴"}
+  ],
+  "stages": [
+    {"chapterStart": 1001, "chapterEnd": 1002, "title": "紫微出世", "cultivationAt": "斩道王者", "situation": "天地所生罕世龙种，霸火神窟，被叶凡收服为坐骑。"},
+    {"chapterStart": 1003, "chapterEnd": 1266, "title": "载主历险", "cultivationAt": "斩道九层", "situation": "载叶凡纵横紫微古星域，嘴贱贪宝，树敌无数。"},
+    {"chapterStart": 1274, "chapterEnd": 1446, "title": "成圣征战", "cultivationAt": "圣人", "situation": "化道古星成圣后随叶凡返北斗，踏天步力战群雄。"},
+    {"chapterStart": 1624, "chapterEnd": 1812, "title": "封王暮岁", "cultivationAt": "", "situation": "一域封王，与黑皇段德同流合污挖坟坑敌，见证叶凡成帝。"}
+  ],
+  "genderNote": "男：雄健神驹，与黑皇以兄弟相称"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "冯易安",
+  "persona": {
+    "appearance": "一脸大胡子的巡山组汉子，粗率豪放的做派",
+    "personality": ["豪放伪善", "心狠算计"],
+    "motivation": "借扫山之便立威渔利，除掉碍事的各方新生者",
+    "arc": "以巡山豪客面目假意结交，欲拿秦铭探血竹林并除之，反被其掷矛钉杀"
+  },
+  "evidence": [
+    "【第9章】冯易安一脸大胡子，颇为粗率豪放，将杯中的茶水一口喝了个干净。",
+    "【第16章】此前他们谈论血竹林时，冯易安、邵承峰都曾提及过秦铭，想利用这个拥有黄金根底的少年去探路，顺势除掉。",
+    "【第16章】“你果然还没有二次新生。”冯易安吐出一口血沫子，在那里惨笑"
+  ],
+  "timeline": [
+    {"chapter": 9, "event": "巡山组做客许家，与秦铭初识"},
+    {"chapter": 10, "event": "讲兽坟往事，托种救命黑月"},
+    {"chapter": 16, "event": "血竹林合谋杀秦铭，反被钉杀"},
+    {"chapter": 24, "event": "死讯成谜，村人猜为山怪所灭"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "欲杀反被杀"},
+    {"name": "许岳平", "relation": "假意相熟"}
+  ],
+  "stages": [
+    {"chapterStart": 9, "chapterEnd": 10, "title": "巡山豪客", "cultivationAt": "新生", "situation": "讲山中凶险博得好感，暗中图谋"},
+    {"chapterStart": 15, "chapterEnd": 16, "title": "图穷匕见", "cultivationAt": "新生", "situation": "欲借血竹林除秦铭，反遭掷矛击杀"}
+  ],
+  "genderNote": "男：大胡子汉子/他"
+}

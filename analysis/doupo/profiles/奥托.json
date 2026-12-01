@@ -1,0 +1,37 @@
+{
+  "name": "奥托",
+  "persona": {
+    "appearance": "留着长长胡须的老者，神态懒散，惯常翻着白眼对人",
+    "personality": ["懒散", "促狭爱闹", "惜才", "阅历老到"],
+    "motivation": "主持黑岩城炼药师公会事务交易，乐见萧炎这等天才崛起",
+    "arc": "黑岩城公会副会长，考核中识得萧炎紫火之奇，此后引荐帝都大会，屡次援手照拂"
+  },
+  "evidence": [
+    "【第160章】奥托大师不愧是号称黑岩城最强地炼药师之一啊",
+    "【第166章】这老家伙是黑岩城炼药师公会的副会长，虽然平日极为懒散",
+    "【第169章】今天若不是奥托大师帮忙，恐怕我还真的准备满世界去寻找这冰灵寒泉了。",
+    "【第224章】紫心破障丹，成功，并未缺陷！"
+  ],
+  "timeline": [
+    {"chapter": 160, "event": "携徒琳菲赴公会考核识萧炎"},
+    {"chapter": 163, "event": "惊见萧炎紫色火焰，疑为异火"},
+    {"chapter": 165, "event": "自叹教不了萧炎，赞其导师"},
+    {"chapter": 169, "event": "引萧炎入库房取得冰灵寒泉"},
+    {"chapter": 198, "event": "帝都重逢，引萧炎入炼药师大会"},
+    {"chapter": 206, "event": "观萧炎决赛，紧张到手心冒汗"},
+    {"chapter": 224, "event": "主持检验丹药，暗附灵魂印记"},
+    {"chapter": 226, "event": "赠萧炎疗伤丹药，安排静室调养"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "赏识提携"},
+    {"name": "弗兰克", "relation": "同僚好友"},
+    {"name": "法犸", "relation": "公会上下级"},
+    {"name": "海波东", "relation": "因炎相识"}
+  ],
+  "stages": [
+    {"chapterStart": 160, "chapterEnd": 169, "title": "考核识珠", "cultivationAt": "", "situation": "监考黑岩城炼药师考核，识得萧炎紫火与天赋，助其取冰灵寒泉"},
+    {"chapterStart": 198, "chapterEnd": 207, "title": "帝都大会", "cultivationAt": "", "situation": "引萧炎赴加玛帝国炼药师大会，全程观战为其悬心"},
+    {"chapterStart": 224, "chapterEnd": 226, "title": "检验留印", "cultivationAt": "", "situation": "任大会检验，借附魂印记锁定炎利，赛后照料萧炎"}
+  ],
+  "genderNote": "男：黑岩城炼药师老者"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "玛蒂尔达",
+  "persona": {
+    "appearance": "黑发缀金链的提丰公主，黑色宫廷长裙，仪态无瑕，眼神沉静深邃。",
+    "personality": ["聪慧缜密", "端庄克制", "深谋远虑", "进退有度"],
+    "motivation": "以知识与谋略承国，接过父皇手中的帝国未来。",
+    "arc": "从出使的帝国明珠到主导星海对话的储君，稳步走向女帝之位。"
+  },
+  "evidence": [
+    "【第758章】玛蒂尔达·奥古斯都，22岁，罗塞塔长女，聪慧，武技卓越，擅长单手剑术",
+    "【第791章】在国家利益面前，我们是塞西尔和提丰，在这个世界面前，我们都是人类",
+    "【第995章】你的手必须是干净的。",
+    "【第1086章】我崇拜您，甚至仅次于崇拜自己的父亲"
+  ],
+  "timeline": [
+    {"chapter": 758, "event": "奉命率使团出使塞西尔"},
+    {"chapter": 778, "event": "冬狼堡会安德莎纵论大势"},
+    {"chapter": 791, "event": "面呈父皇寄语，谒见高文"},
+    {"chapter": 833, "event": "识破魔方深意谋启蒙复制"},
+    {"chapter": 995, "event": "受父皇干净的手之训诫"},
+    {"chapter": 1086, "event": "洞悉高文海洋棋局"},
+    {"chapter": 1431, "event": "主导星间通讯项目"}
+  ],
+  "relationships": [
+    {"name": "罗塞塔", "relation": "父女"},
+    {"name": "哈迪伦", "relation": "姐弟"},
+    {"name": "安德莎", "relation": "挚友"},
+    {"name": "瑞贝卡·塞西尔", "relation": "书信之友"},
+    {"name": "高文·塞西尔", "relation": "敬慕对手"},
+    {"name": "戴安娜", "relation": "共事同僚"}
+  ],
+  "stages": [
+    {"chapterStart": 758, "chapterEnd": 830, "title": "出使塞西尔", "cultivationAt": "高阶", "situation": "率团开启两国新局，赢得高文另眼相待。"},
+    {"chapterStart": 830, "chapterEnd": 990, "title": "帝国支柱", "cultivationAt": "高阶", "situation": "掌宗教平衡与数理启蒙，推动提丰转向。"},
+    {"chapterStart": 990, "chapterEnd": 1100, "title": "储君养成", "cultivationAt": "高阶", "situation": "奉干净的手之训，历练治国手腕。"},
+    {"chapterStart": 1431, "chapterEnd": 1590, "title": "星海储君", "cultivationAt": "高阶", "situation": "主导星间通讯与献祭密谋，女帝之路铺开。"}
+  ],
+  "genderNote": "女：公主殿下，罗塞塔长女"
+}

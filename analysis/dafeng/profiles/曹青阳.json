@@ -1,0 +1,38 @@
+{
+  "name": "曹青阳",
+  "persona": {
+    "appearance": "年过四十，五官端正，眸光锐利，面相方正，气度沉稳凝练",
+    "personality": ["沉稳凝练", "刚正不阿", "重诺守信", "战意炽烈"],
+    "motivation": "守护剑州武林与武林盟基业，不受朝廷与外敌胁迫",
+    "arc": "半步三品的剑州第一人，力抗佛门与朝廷施压，终随武林盟成为许七安一方柱石"
+  },
+  "evidence": [
+    "【第369章】曹青阳，年过四十，五官端正，眸光锐利，面相上完美契合一个“正”字。",
+    "【第369章】曹青阳是剑州第一武夫，武榜魁首。",
+    "【第526章】曹青阳竟能吸收三品武夫的精血，短暂的踏足超凡领域，这就是半步三品的强者独有的底蕴啊。",
+    "【第692章】张慎、楚元缜、曹青阳等武林盟高手。"
+  ],
+  "timeline": [
+    {"chapter": 369, "event": "剑州武林盟主现身，武榜魁首执掌江湖"},
+    {"chapter": 379, "event": "拒天机金牌施压，一掌将其推出门外"},
+    {"chapter": 384, "event": "寒池夺莲子，力战国师分身震动剑州"},
+    {"chapter": 526, "event": "受许七安精血，短暂具备金刚神功威能"},
+    {"chapter": 529, "event": "剑州大战对阵佛门金刚与苍龙七宿"},
+    {"chapter": 692, "event": "与张慎楚元缜等武林盟高手并肩赴战"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "化敌为友"},
+    {"name": "苍龙", "relation": "对阵强敌"},
+    {"name": "天机", "relation": "抗其施压"},
+    {"name": "张慎", "relation": "并肩盟友"},
+    {"name": "楚元缜", "relation": "并肩盟友"},
+    {"name": "孙玄机", "relation": "同阵作战"}
+  ],
+  "stages": [
+    {"chapterStart": 369, "chapterEnd": 380, "title": "武林盟主", "cultivationAt": "半步三品", "situation": "执掌剑州武林十余年，顶住朝廷施压"},
+    {"chapterStart": 381, "chapterEnd": 388, "title": "夺莲子扬名", "cultivationAt": "半步三品", "situation": "力战国师分身，被外界视为踏入三品"},
+    {"chapterStart": 517, "chapterEnd": 530, "title": "剑州大战", "cultivationAt": "半步三品", "situation": "借许七安精血撼苍龙七宿与佛门金刚"},
+    {"chapterStart": 656, "chapterEnd": 719, "title": "武林盟从龙", "cultivationAt": "半步三品", "situation": "率高手归于许七安阵营，转战各方"}
+  ],
+  "genderNote": "男：年过四十的武林盟主，文中皆以他称"
+}

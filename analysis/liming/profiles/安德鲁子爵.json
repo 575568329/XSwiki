@@ -1,0 +1,40 @@
+{
+  "name": "安德鲁子爵",
+  "persona": {
+    "appearance": "高瘦苍白的中年贵族，小胡子黑礼服一丝不苟，病气与精明并存",
+    "personality": ["精明逐利", "坦诚敢言", "善冒险", "知恩重情"],
+    "motivation": "押注塞西尔复兴，带莱斯利家族搭上时代快车。",
+    "arc": "高文最早的投资者，历邪教之祸大难不死，蜕变为坦桑市执政官。"
+  },
+  "evidence": [
+    "【第18章】一个消瘦而高挑的男人走进房间，他穿着贴身的黑色长摆礼服",
+    "【第20章】抱歉，我确实是有那么一点……贪婪的。",
+    "【第130章】只怪我挖出了不该挖的东西。",
+    "【第133章】我还以为自己发现了一座宝藏，却现在才意识到莱斯利家族祖祖辈辈都坐在一座火山上……"
+  ],
+  "timeline": [
+    {"chapter": 18, "event": "收留塞西尔难民初会复活先祖"},
+    {"chapter": 20, "event": "坦承贪婪决意押注高文"},
+    {"chapter": 22, "event": "发密函向国王自证亲历"},
+    {"chapter": 130, "event": "被邪教徒操控心智获救"},
+    {"chapter": 131, "event": "供出矿山下的刚铎遗迹"},
+    {"chapter": 219, "event": "痊愈访塞西尔购魔能引擎"},
+    {"chapter": 392, "event": "拒响应霍斯曼反塞西尔号召"},
+    {"chapter": 705, "event": "任坦桑执政官亲审巴德"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "靠山盟友"},
+    {"name": "赫蒂·塞西尔", "relation": "邻邦之谊"},
+    {"name": "琥珀", "relation": "救援者"},
+    {"name": "巴德", "relation": "仇敌"},
+    {"name": "皮特曼", "relation": "施救者"},
+    {"name": "菲利普", "relation": "故交骑士"}
+  ],
+  "stages": [
+    {"chapterStart": 18, "chapterEnd": 22, "title": "押注新贵", "cultivationAt": "凡人", "situation": "收留难民识破赌局，押注复活先祖谋长远"},
+    {"chapterStart": 128, "chapterEnd": 133, "title": "邪教之祸", "cultivationAt": "凡人", "situation": "遭管家出卖被邪术操控，获救后献出石板"},
+    {"chapterStart": 219, "chapterEnd": 392, "title": "商业盟友", "cultivationAt": "凡人", "situation": "引入魔能引擎与魔网，坦桑借势繁荣"},
+    {"chapterStart": 705, "chapterEnd": 706, "title": "弃旧执政", "cultivationAt": "凡人", "situation": "戒断魔药重获健康，治坦桑市亲审仇敌"}
+  ],
+  "genderNote": "男：子爵先生，文中以他相称"
+}

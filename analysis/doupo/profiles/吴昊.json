@@ -1,0 +1,39 @@
+{
+  "name": "吴昊",
+  "persona": {
+    "appearance": "一袭宽大血袍，面貌平凡却眼神森寒，背负血红重剑，杀气凛然",
+    "personality": ["嗜战", "冷厉", "重义", "坚韧", "内敛"],
+    "motivation": "在生死杀伐中磨砺己身，护住磐门与迦南学院",
+    "arc": "外院血修罗败于萧炎而生敬重，共创磐门，浴血成血剑之名，终成一星斗尊死守学院"
+  },
+  "evidence": [
+    "【第317章】这男子有着一个令人又敬又惧号：血修罗！",
+    "【第325章】他很强，比我们都强！",
+    "【第434章】我在执法队待了这么多年，还第一次看见你这种不负责任的头儿",
+    "【第1595章】即便他已是一星斗尊但却依然能够从这两人身体上感觉到一种压迫"
+  ],
+  "timeline": [
+    {"chapter": 316, "event": "内院选拔赛血修罗显名"},
+    {"chapter": 317, "event": "执法队杀伐历练出身"},
+    {"chapter": 325, "event": "选拔赛败于萧炎心生敬"},
+    {"chapter": 434, "event": "与萧炎共创立磐门"},
+    {"chapter": 538, "event": "强榜大赛不敌姚盛"},
+    {"chapter": 793, "event": "血剑之名重归黑角域"},
+    {"chapter": 851, "event": "晋内院长老共议御敌"},
+    {"chapter": 1595, "event": "一星斗尊死守迦南学院"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "挚友"},
+    {"name": "萧薰儿", "relation": "同伴"},
+    {"name": "琥嘉", "relation": "同伴"},
+    {"name": "白山", "relation": "宿敌"},
+    {"name": "姚盛", "relation": "对手"}
+  ],
+  "stages": [
+    {"chapterStart": 316, "chapterEnd": 330, "title": "血修罗", "cultivationAt": "大斗师", "situation": "外院执法队杀伐出身，选拔赛围攻仍败于萧炎"},
+    {"chapterStart": 434, "chapterEnd": 560, "title": "磐门元老", "cultivationAt": "斗灵", "situation": "共创磐门主持门务，强榜大赛虽败犹荣"},
+    {"chapterStart": 790, "chapterEnd": 862, "title": "血剑长老", "cultivationAt": "", "situation": "黑角域浴血成血剑之名，晋内院长老共御强敌"},
+    {"chapterStart": 1594, "chapterEnd": 1597, "title": "学院柱石", "cultivationAt": "一星斗尊", "situation": "魂族压境，以一星斗尊之躯死守迦南学院"}
+  ],
+  "genderNote": "男：执法队血修罗，男学员"
+}

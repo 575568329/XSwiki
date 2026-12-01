@@ -1,0 +1,34 @@
+{
+  "name": "凡妮莎",
+  "persona": {
+    "appearance": "身材高大、天蓝色长发的海妖将军，手持三叉戟的深海战争领主",
+    "personality": ["悍勇果决", "豪爽自尊", "粗中带细"],
+    "motivation": "奉佩提亚之命驰援陆上联盟，护佑深海与诸族共存。",
+    "arc": "率安塔维恩远征军迷航偏航，反成南线奇兵，后为中继核心。"
+  },
+  "evidence": [
+    "【第156章】那些脑子有病的人类跑了，凡妮莎将军。",
+    "【第655章】将军凡妮莎高高举起了手中的三叉戟",
+    "【第1362章】我们是安塔维恩远征军，奉深海主宰佩提亚陛下的命令前往支援洛伦大陆的联盟前线"
+  ],
+  "timeline": [
+    {"chapter": 156, "event": "巡查邪教徒遗弃的岛礁"},
+    {"chapter": 655, "event": "高举三叉戟令全军蒸发迎敌"},
+    {"chapter": 1362, "event": "率远征军迷航西南海域"},
+    {"chapter": 1365, "event": "改援南线并联络佩提亚增兵"},
+    {"chapter": 1372, "event": "与奥德里斯共商陆战补给"},
+    {"chapter": 1448, "event": "充任跨洋通讯冷却回路"}
+  ],
+  "relationships": [
+    {"name": "佩提亚", "relation": "效忠女王"},
+    {"name": "提尔", "relation": "同族联络官"},
+    {"name": "卡珊德拉", "relation": "同族前辈"},
+    {"name": "拜伦", "relation": "联盟战友"}
+  ],
+  "stages": [
+    {"chapterStart": 156, "chapterEnd": 655, "title": "深海巡弋", "cultivationAt": "深海战争领主", "situation": "统海妖军团巡弋海域，监视陆上邪潮"},
+    {"chapterStart": 1362, "chapterEnd": 1372, "title": "迷航驰援", "cultivationAt": "深海战争领主", "situation": "率远征军因时空畸变偏航，转战南线"},
+    {"chapterStart": 1399, "chapterEnd": 1448, "title": "南线中继", "cultivationAt": "深海战争领主", "situation": "参与决战并充任跨洋通讯的中继回路"}
+  ],
+  "genderNote": "女：文中以她与女士相称"
+}

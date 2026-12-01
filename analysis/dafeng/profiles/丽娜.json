@@ -1,0 +1,39 @@
+{
+  "name": "丽娜",
+  "persona": {
+    "appearance": "小麦色肌肤，浅蓝瞳眸，五官精致身姿矫健，食量惊人，如一头灵动雌豹。",
+    "personality": ["天真烂漫", "力大无穷", "贪吃直率", "重情护友", "心无杂念"],
+    "motivation": "弄清蛊神复苏隐秘，护住族人与徒弟，吃遍中原美食。",
+    "arc": "力蛊部首领之女，奉命携七绝蛊入京寻有缘人；寄居许府收徒铃音，南疆解围后随部驰援中原战事。"
+  },
+  "evidence": [
+    "【第133章】小麦色的肌肤让她看起来既健康，又充满野性，像一头矫健的雌豹。",
+    "【第134章】我近来结识了一位朋友，他说他有一位朋友，总是莫名其妙的捡钱",
+    "【第293章】我不是要教她吃饭，我是要教她蛊术。",
+    "【第578章】救命，许七安要死了，我们蛊族的首领们在杀他。"
+  ],
+  "timeline": [
+    {"chapter": 133, "event": "随七部跋涉极渊，遇天蛊婆婆"},
+    {"chapter": 240, "event": "雍州被骗子道人蒙骗"},
+    {"chapter": 278, "event": "陷襄城古墓，靠干粮苦撑"},
+    {"chapter": 293, "event": "收许铃音为徒，授力蛊之法"},
+    {"chapter": 552, "event": "携徒归南疆，力蛊入成熟期"},
+    {"chapter": 578, "event": "首领欲杀许七安，急传书求救"},
+    {"chapter": 623, "event": "力蛊部战士随军勤王"},
+    {"chapter": 714, "event": "自道四品修为，护徒拒外人"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "生死之交"},
+    {"name": "许铃音", "relation": "师徒"},
+    {"name": "天蛊婆婆", "relation": "授蛊前辈"},
+    {"name": "金莲道长", "relation": "信赖前辈"}
+  ],
+  "stages": [
+    {"chapterStart": 133, "chapterEnd": 145, "title": "极渊历练", "cultivationAt": "", "situation": "随蛊族七部探蛊神沉睡之地，受命携七绝蛊北上"},
+    {"chapterStart": 240, "chapterEnd": 300, "title": "中原历练", "cultivationAt": "", "situation": "雍州遇险获救，客居许府，收铃音为徒授蛊"},
+    {"chapterStart": 550, "chapterEnd": 600, "title": "携徒归族", "cultivationAt": "", "situation": "带铃音回力蛊部，为结盟之争周旋两方"},
+    {"chapterStart": 623, "chapterEnd": 700, "title": "随军勤王", "cultivationAt": "四品", "situation": "力蛊部劲旅入中原，与许家同袍共赴战事"},
+    {"chapterStart": 704, "chapterEnd": 815, "title": "许府终局", "cultivationAt": "四品", "situation": "督徒修行，惊闻徒弟梦蛊神，共渡大劫"}
+  ],
+  "genderNote": "女：龙图之女，莫桑之妹"
+}

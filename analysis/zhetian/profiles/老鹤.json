@@ -1,0 +1,33 @@
+{
+  "name": "老鹤",
+  "persona": {
+    "appearance": "雪白仙鹤修成的老者，发丝雪白，精神矍铄",
+    "personality": ["谨慎重诺", "慈和", "念旧愧疚"],
+    "motivation": "寻地仙之谜，为乱古大帝觅传人补憾",
+    "arc": "育王腾授乱古传承，陪叶凡寻地仙，掷蓝金封湖后坐化留承"
+  },
+  "evidence": [
+    "【第876章】乱古大帝的传承就是那只老鹤赋予他的，在其幼年时将其背负走。",
+    "【第959章】修成了人形，而今已经有六百载的寿元，据说曾在蜀山得到过部分上古剑仙道统",
+    "【第1079章】老鹤悲叹，王腾毕竟是被它培养起来的，而今得知其死亡，自然免不了一阵唏嘘。"
+  ],
+  "timeline": [
+    {"chapter": 876, "event": "衔首救王腾之事闻于叶凡"},
+    {"chapter": 962, "event": "出关随叶凡寻九十九龙山"},
+    {"chapter": 964, "event": "同探龙虎山地仙悬棺"},
+    {"chapter": 968, "event": "见容成氏黄泥棺，知昆仑图"},
+    {"chapter": 1079, "event": "痛王腾之死，许千年择传人"},
+    {"chapter": 1080, "event": "掷永恒蓝金封湖"}
+  ],
+  "relationships": [
+    {"name": "王腾", "relation": "养育传功"},
+    {"name": "叶凡", "relation": "结伴寻仙"},
+    {"name": "三谷主", "relation": "同道妖修"}
+  ],
+  "stages": [
+    {"chapterStart": 876, "chapterEnd": 968, "title": "蜀中鹤仙", "cultivationAt": "化龙", "situation": "得蜀山剑统，育王腾，陪寻地仙"},
+    {"chapterStart": 1079, "chapterEnd": 1080, "title": "封金待徒", "cultivationAt": "化龙", "situation": "掷蓝金封湖，许千年后择乱古传人"},
+    {"chapterStart": 1793, "chapterEnd": 1793, "title": "坐化留承", "cultivationAt": "化龙", "situation": "早已坐化，乱古大帝后继有人"}
+  ],
+  "genderNote": "男：鹤妖，文中称它"
+}

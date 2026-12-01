@@ -1,0 +1,36 @@
+{
+  "name": "皮特曼",
+  "persona": {
+    "appearance": "一大把年纪的小老头，眼珠精明灵活，常着德鲁伊袍服，屋里摆满药剂与炼金器皿。",
+    "personality": ["老奸巨猾", "不着调", "多才多艺", "热心靠谱"],
+    "motivation": "攒钱蹭饭顺便钻研德鲁伊法术，把新领地当安乐窝。",
+    "arc": "财迷老德鲁伊投奔塞西尔领，务农炼药样样精通，终成帝国农业与技术元老。"
+  },
+  "evidence": [
+    "【第69章】皮特曼·劳伦很乐意为您效劳。",
+    "【第118章】这个看上去一大把年纪的小老头却有着一双比年轻奸商更加精明灵活的眼珠",
+    "【第197章】我就想骗点实验经费我容易么！你到底是哪头的？",
+    "【第1393章】以皮特曼这种比琥珀还不要脸的行事风格，他能高寿至今且未曾留下任何终生残疾就已经很能说明问题了。"
+  ],
+  "timeline": [
+    {"chapter": 69, "event": "以德鲁伊身份投效塞西尔领"},
+    {"chapter": 73, "event": "探测晶簇球体生命反应"},
+    {"chapter": 118, "event": "木屋为高文配药水施祝福"},
+    {"chapter": 197, "event": "兼职古董鉴定并骗实验经费"},
+    {"chapter": 823, "event": "与拜伦搭手照料哭闹婴儿"},
+    {"chapter": 1057, "event": "就合成脑技术向贝尔提拉进言"},
+    {"chapter": 1393, "event": "终末战争中以百艺支援前线"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "主公"},
+    {"name": "琥珀", "relation": "养育半子"},
+    {"name": "拜伦", "relation": "老同事"},
+    {"name": "贝尔提拉", "relation": "同僚"}
+  ],
+  "stages": [
+    {"chapterStart": 69, "chapterEnd": 196, "title": "草创元老", "cultivationAt": "", "situation": "领地草创期唯一德鲁伊，务农炼药两开花。"},
+    {"chapterStart": 197, "chapterEnd": 1056, "title": "多面老手", "cultivationAt": "", "situation": "鉴定药剂农技样样沾，蹭饭喝酒不误正业。"},
+    {"chapterStart": 1057, "chapterEnd": 1393, "title": "帝国支柱", "cultivationAt": "", "situation": "德鲁伊技艺融入魔导工业与终末战争后勤。"}
+  ],
+  "genderNote": "男：小老头，正文以男性代词相称"
+}

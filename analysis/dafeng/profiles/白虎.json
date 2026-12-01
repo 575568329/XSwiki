@@ -1,0 +1,35 @@
+{
+  "name": "白虎",
+  "persona": {
+    "appearance": "人形为魁梧威严的壮汉，原形体长两丈的白虎大妖，断肢后以纱布缠臂。",
+    "personality": ["嗜杀暴戾", "睚眦必报", "识时保命", "贪恋女色"],
+    "motivation": "为国师许平峰猎杀龙气宿主，报断臂之仇。",
+    "arc": "潜龙城二十八星宿四首领之一，雍州断臂、剑州被俘泄密获释，其后军中传其已死。"
+  },
+  "evidence": [
+    "【第437章】是国师许平峰培养的，二十八新宿组织中的四首领之一，白虎。",
+    "【第484章】白虎伏地，脊椎拉长，白色的兽毛破体而出，鼻子变的宽大，眼睛化作琥珀色",
+    "【第543章】识时务者为俊杰，修行到四品不容易，保住命才是最紧要的。",
+    "【第677章】白虎是秘卫，负责保护云州的高层，原本由大妖白虎率领。"
+  ],
+  "timeline": [
+    {"chapter": 437, "event": "随姬玄团队赴江湖猎捕龙气宿主"},
+    {"chapter": 475, "event": "雍州会合苍龙七宿共设杀局"},
+    {"chapter": 484, "event": "雍州围战许七安，被斩右前肢"},
+    {"chapter": 538, "event": "袭李灵素，元神被摄入浑天神镜"},
+    {"chapter": 543, "event": "被俘交代潜龙城情报换命"},
+    {"chapter": 677, "event": "云州军中盛传其死于剑州"}
+  ],
+  "relationships": [
+    {"name": "许平峰", "relation": "主上国师"},
+    {"name": "姬玄", "relation": "护卫少主"},
+    {"name": "柳红棉", "relation": "同行四品"},
+    {"name": "苍龙", "relation": "同僚星宿"}
+  ],
+  "stages": [
+    {"chapterStart": 437, "chapterEnd": 478, "title": "江湖猎龙气", "cultivationAt": "妖修 四品", "situation": "任姬玄团队打手，辗转青州雷州搜捕龙气宿主。"},
+    {"chapterStart": 479, "chapterEnd": 543, "title": "兵败被俘", "cultivationAt": "妖修 四品", "situation": "雍州断臂剑州被擒，泄密保命获释。"},
+    {"chapterStart": 544, "chapterEnd": 677, "title": "传死易主", "cultivationAt": "妖修 四品", "situation": "军中盛传死于剑州武林盟，白虎七宿另委首领。"}
+  ],
+  "genderNote": "男：雄性虎妖，自称老子"
+}

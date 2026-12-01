@@ -1,0 +1,41 @@
+{
+  "name": "琥嘉",
+  "persona": {
+    "appearance": "一袭红衣的俏丽少女，柳腰缠鞭，眼波狡黠，英气与娇俏并存",
+    "personality": ["火爆", "天不怕地不怕", "真性情", "心思玲珑"],
+    "motivation": "在迦南学院闯出强榜名声，与挚友共创磐门并使其壮大",
+    "arc": "外院小妖女，选拔赛败服萧炎后共创磐门，历经强榜、地魔之战，多年后跻身斗宗巅峰"
+  },
+  "evidence": [
+    "【第325章】该死的，早知道就不该听你煽动，这个萧炎，根本惹不得！",
+    "【第494章】琥嘉学姐虽然含怒击伤了一位，可自己也是挨了对方一掌，受了不轻的伤。",
+    "【第510章】她竟然是因祸得福的突破到了九星大斗师的地步",
+    "【第1595章】而琥嘉与吴昊，则更是已至斗宗巅峰，踏入斗尊，都是指日可待。"
+  ],
+  "timeline": [
+    {"chapter": 317, "event": "副院长祖父点评其择友之事"},
+    {"chapter": 323, "event": "三人联手围攻萧炎薰儿"},
+    {"chapter": 325, "event": "惨败于突破后的萧炎"},
+    {"chapter": 329, "event": "前五名同入神秘藏书阁"},
+    {"chapter": 445, "event": "与吴昊共辅萧炎立磐门"},
+    {"chapter": 494, "event": "塔中与白帮冲突负伤"},
+    {"chapter": 510, "event": "因祸得福破入九星大斗师"},
+    {"chapter": 851, "event": "重逢萧炎，痛陈其甩手掌柜"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "挚友"},
+    {"name": "萧薰儿", "relation": "闺蜜"},
+    {"name": "吴昊", "relation": "磐门搭档"},
+    {"name": "琥乾", "relation": "祖孙"},
+    {"name": "白山", "relation": "前对手"},
+    {"name": "苏千", "relation": "学院长辈"}
+  ],
+  "stages": [
+    {"chapterStart": 317, "chapterEnd": 325, "title": "选拔赛折戟", "cultivationAt": "大斗师", "situation": "外院选拔赛与白山吴昊联手，反被突破的萧炎正面击溃"},
+    {"chapterStart": 433, "chapterEnd": 510, "title": "磐门共主", "cultivationAt": "九星大斗师", "situation": "与吴昊执掌磐门日常，塔中负伤后因祸破境"},
+    {"chapterStart": 594, "chapterEnd": 598, "title": "强榜双璧", "cultivationAt": "斗灵巅峰", "situation": "与吴昊并列内院顶尖，替萧炎守掌磐门声势"},
+    {"chapterStart": 850, "chapterEnd": 907, "title": "内院重逢", "cultivationAt": "", "situation": "短发干练再会萧炎，地魔老鬼之战时全校戒备"},
+    {"chapterStart": 1594, "chapterEnd": 1594, "title": "后来居上", "cultivationAt": "斗宗巅峰", "situation": "多年后成为迦南学院中坚，踏入斗尊指日可待"}
+  ],
+  "genderNote": "女：红衣少女，琥乾孙女"
+}

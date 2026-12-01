@@ -1,0 +1,72 @@
+{
+  "name": "熊战",
+  "persona": {
+    "appearance": "壮硕如巨塔的大汉，现出本体为八道龙纹的黑毛龙熊",
+    "personality": [
+      "憨直嗜战",
+      "豪爽重诺",
+      "敬畏血脉",
+      "粗中有细"
+    ],
+    "motivation": "守望万药山脉宝物，追随身负祖龙血脉的小主",
+    "arc": "丹界万药山脉之主，力抗慕骨老人护萧炎，随行护送出界结为盟友"
+  },
+  "evidence": [
+    "【第1150章】他叫熊战，我叫他大个子，是这万药山脉的老大",
+    "【第1150章】大个子几年前就彻底晋入斗尊了。",
+    "【第1151章】而现在这熊战，已是拥有了八道龙纹"
+  ],
+  "timeline": [
+    {
+      "chapter": 1150,
+      "event": "万药山脉阻慕骨护萧炎"
+    },
+    {
+      "chapter": 1151,
+      "event": "现龙熊本体轰退强敌"
+    },
+    {
+      "chapter": 1152,
+      "event": "开药材广场结交萧炎"
+    },
+    {
+      "chapter": 1154,
+      "event": "命群兽清场护其闭关"
+    },
+    {
+      "chapter": 1155,
+      "event": "驾玄鸟兽赶往丹界出口"
+    },
+    {
+      "chapter": 1156,
+      "event": "随行出界充当保镖"
+    }
+  ],
+  "relationships": [
+    {
+      "name": "紫妍",
+      "relation": "敬畏小主"
+    },
+    {
+      "name": "萧炎",
+      "relation": "并肩盟友"
+    }
+  ],
+  "stages": [
+    {
+      "chapterStart": 1150,
+      "chapterEnd": 1152,
+      "title": "丹界护萧",
+      "cultivationAt": "斗尊",
+      "situation": "万药山脉之主，力抗慕骨老人，庇护萧炎紫研"
+    },
+    {
+      "chapterStart": 1154,
+      "chapterEnd": 1156,
+      "title": "出界同行",
+      "cultivationAt": "斗尊",
+      "situation": "清场护关，驾玄鸟兽护送二人出丹界"
+    }
+  ],
+  "genderNote": "男：大汉，自称老子"
+}

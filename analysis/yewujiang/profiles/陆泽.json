@@ -1,0 +1,30 @@
+{
+  "name": "陆泽",
+  "persona": {
+    "appearance": "身体结实有力的年轻农夫，秦铭石村旧邻，性子实在",
+    "personality": ["实在知恩", "勤恳顾家"],
+    "motivation": "护住小家熬过长夜，盼一双儿女出息",
+    "arc": "雪夜接济病中秦铭，后得其暗中赠药五次新生，晚年随长子文睿沾光"
+  },
+  "evidence": [
+    "【第1章】院门被推开，陆泽来了，身体结实有力，用铁锨将积雪铲向两旁，快速清理出一条通向屋门的路。",
+    "【第5章】陆泽也有些感触，自己身强体健，在青壮中也算是个厉害人物，可现在都二十三岁了，却还未“新生”。",
+    "【第486章】这四年来，他曾带回过一些秘药，通过红松鼠悄然送给陆泽，后者目前已经新生五次。"
+  ],
+  "timeline": [
+    {"chapter": 1, "event": "雪夜送炭，接济病中的秦铭"},
+    {"chapter": 5, "event": "叹己二十三岁仍未新生"},
+    {"chapter": 267, "event": "迎归乡的秦铭，获赠灵性物质"},
+    {"chapter": 486, "event": "得秘药已新生五次，思念文睿"},
+    {"chapter": 709, "event": "热情招待来访的黎清月"},
+    {"chapter": 726, "event": "随秦铭宴席忙前忙后"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "近邻恩交"}
+  ],
+  "stages": [
+    {"chapterStart": 1, "chapterEnd": 267, "title": "石村农夫", "cultivationAt": "未新生", "situation": "接济病中秦铭，盼自己迎来新生"},
+    {"chapterStart": 486, "chapterEnd": 726, "title": "安享余泽", "cultivationAt": "新生(五次)", "situation": "受秦铭暗中馈赠灵物，儿女有靠"}
+  ],
+  "genderNote": "男：丈夫/他"
+}

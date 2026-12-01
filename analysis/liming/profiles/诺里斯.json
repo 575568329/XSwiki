@@ -1,0 +1,40 @@
+{
+  "name": "诺里斯",
+  "persona": {
+    "appearance": "黝黑消瘦的老农，手脚粗大满脸沟壑，早衰多病，常揣回春药瓶",
+    "personality": ["谦卑勤朴", "坚韧仁厚", "睿智务实"],
+    "motivation": "让每个塞西尔人吃饱饭，把荒废的土地夺回来。",
+    "arc": "从怕被抓的识字农夫到帝国农业部长，病逝后灵魂获存，成首位不朽者。"
+  },
+  "evidence": [
+    "【第56章】他紧张，畏缩，谦卑，诚惶诚恐，但却没有麻木",
+    "【第58章】我当年差点就要进了教会，变成一个侍奉丰收女神的神官了",
+    "【第744章】没有任何人是应该被饿死的。",
+    "【第867章】诺里斯将成为帝国的第一个‘不朽者’"
+  ],
+  "timeline": [
+    {"chapter": 55, "event": "受赫蒂之邀指点开荒"},
+    {"chapter": 58, "event": "识字身份暴露，自述神官往事"},
+    {"chapter": 95, "event": "任农业主管主持营地垦殖"},
+    {"chapter": 510, "event": "执掌农业部，编写农书育人"},
+    {"chapter": 697, "event": "赴圣灵平原勘察战后农田"},
+    {"chapter": 698, "event": "建言组建联合重建团收流民"},
+    {"chapter": 865, "event": "病逝，高文启动灵魂保存"},
+    {"chapter": 867, "event": "网络中苏醒成为首位不朽者"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "知遇之主"},
+    {"name": "赫蒂·塞西尔", "relation": "伯乐"},
+    {"name": "贝尔提拉", "relation": "守候者"},
+    {"name": "皮特曼", "relation": "医师"},
+    {"name": "娜瑞提尔", "relation": "引路人"},
+    {"name": "尤里", "relation": "技术执行"}
+  ],
+  "stages": [
+    {"chapterStart": 55, "chapterEnd": 95, "title": "开荒老农", "cultivationAt": "凡人", "situation": "被寻来指点农事，以真才实学获领主倚重"},
+    {"chapterStart": 510, "chapterEnd": 698, "title": "农业部长", "cultivationAt": "凡人", "situation": "执掌帝国农业，战后主导平原复耕重建"},
+    {"chapterStart": 865, "chapterEnd": 865, "title": "溘然长逝", "cultivationAt": "凡人", "situation": "鞠躬尽瘁病逝于重建一线，灵魂获高文保存"},
+    {"chapterStart": 867, "chapterEnd": 1160, "title": "首位不朽者", "cultivationAt": "不朽者", "situation": "以数据心智在网络中延续，继续为帝国效力"}
+  ],
+  "genderNote": "男：文中年迈老农，以他相称"
+}

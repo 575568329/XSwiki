@@ -1,0 +1,35 @@
+{
+  "name": "南宫倩柔",
+  "persona": {
+    "appearance": "容貌俊美胜似女子，气质阴柔的男子",
+    "personality": ["面冷心细", "毒舌", "阴柔", "忠心耿耿"],
+    "motivation": "辅佐义父魏渊，撑起打更人门面",
+    "arc": "从面瘫美男查案者到破城铁血将领，四品巅峰苦盼超凡之门"
+  },
+  "evidence": [
+    "【第85章】以及容貌与许二郎不相上下的南宫倩柔，长年脸部瘫痪的上司的上司杨砚。",
+    "【第723章】南宫倩柔早已是四品巅峰，但迈入超凡的可谓遥遥无期。",
+    "【第689章】南宫倩柔拎着战刀，站在山顶，俯瞰着燃起硝烟的城池，气质阴柔的他，罕见的多了几分铁血英武。",
+    "【第202章】南宫倩柔皱了皱眉，想到许七安的死，心里不由的一沉。"
+  ],
+  "timeline": [
+    {"chapter": 85, "event": "浩气楼议事，容貌直追许新年"},
+    {"chapter": 202, "event": "许七安死讯后登门许府问案"},
+    {"chapter": 681, "event": "随军参战，铁血英武渐显"},
+    {"chapter": 689, "event": "攻破潜龙城，擒皇室族人问生母"},
+    {"chapter": 723, "event": "与义父魏渊茶叙，仍滞四品巅峰"},
+    {"chapter": 746, "event": "新朝人事中与同僚争宠斗嘴"}
+  ],
+  "relationships": [
+    {"name": "魏渊", "relation": "义父"},
+    {"name": "杨砚", "relation": "同僚"},
+    {"name": "许七安", "relation": "上司"}
+  ],
+  "stages": [
+    {"chapterStart": 85, "chapterEnd": 117, "title": "打更人高层", "cultivationAt": "", "situation": "位列打更人高层，参预浩气楼机务"},
+    {"chapterStart": 202, "chapterEnd": 306, "title": "查案问邸", "cultivationAt": "", "situation": "许七安死后主持查问许府"},
+    {"chapterStart": 680, "chapterEnd": 689, "title": "破城擒宫", "cultivationAt": "四品武夫", "situation": "领军攻破潜龙城，俘审皇室族人"},
+    {"chapterStart": 717, "chapterEnd": 815, "title": "新朝柱石", "cultivationAt": "四品巅峰", "situation": "侍魏渊侧理打更人事，苦盼超凡"}
+  ],
+  "genderNote": "男：容貌阴柔胜似女子，文中作他"
+}

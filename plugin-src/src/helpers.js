@@ -32,9 +32,11 @@ export function roleOf(c) {
   if ((c.mentions||0) >= 20) return ['episodic','出场过'];
   return ['mention','仅提及'];
 }
-// 通用境界阶梯表：generation 恰为境界名的书（凡人/斗破）直接映射，无需按书分支
+// 通用境界阶梯表：generation 恰为境界名的书（凡人/斗破/夜无疆）直接映射，无需按书分支
 // 斗气阶梯置顶（'大斗师'不受 startsWith('斗师') 误配——首字不同）
-const CN_REALM_CLS = [['隐席', 'rv-sm7'], ['大师', 'rv-sm6'], ['达人', 'rv-sm5'], ['大精通', 'rv-sm4'], ['小精通', 'rv-sm3'], ['从业者', 'rv-sm2'], ['新入者', 'rv-sm1'], ['超品', 'rv-p0'], ['一品', 'rv-p1'], ['二品', 'rv-p2'], ['三品', 'rv-p3'], ['四品', 'rv-p4'], ['五品', 'rv-p5'], ['六品', 'rv-p6'], ['七品', 'rv-p7'], ['八品', 'rv-p8'], ['九品', 'rv-p9'], ['斗帝', 'rv-doudi'], ['斗圣', 'rv-dousheng'], ['斗尊', 'rv-douzun'], ['斗宗', 'rv-douzong'], ['斗皇', 'rv-douhuang'], ['斗王', 'rv-douwang'], ['斗灵', 'rv-douling'], ['大斗师', 'rv-dadou'], ['斗师', 'rv-doushi'], ['斗者', 'rv-douzhe'], ['斗之气', 'rv-douzhi'], ['真仙', 'rv-zhenxian'], ['大乘', 'rv-dacheng'], ['合体', 'rv-heti'], ['炼虚', 'rv-lianxu'], ['化神', 'rv-huashen'], ['元婴', 'rv-yuanying'], ['结丹', 'rv-jindan'], ['筑基', 'rv-foundation'], ['练气', 'rv-lianqi'], ['凡人', 'rv-mortal']];
+// 夜无疆词组必须放在 '真仙'（凡人 rv-zhenxian）之前：'真仙（七）' 会被 startsWith('真仙') 抢配
+// 遮天词组：'大圣路'（夜无疆）前置于 '大圣'、'圣人王' 前置于 '圣人'（否则短词抢配长代）
+const CN_REALM_CLS = [['红尘仙', 'rv-zt12'], ['大帝', 'rv-zt11'], ['准帝', 'rv-zt10'], ['大圣路', 'rv-ywds'], ['大圣', 'rv-zt9'], ['圣人王', 'rv-zt8'], ['圣人', 'rv-zt7'], ['大能', 'rv-zt6'], ['仙台', 'rv-zt5'], ['化龙', 'rv-zt4'], ['四极', 'rv-zt3'], ['道宫', 'rv-zt2'], ['轮海', 'rv-zt1'], ['新生境（一）', 'rv-yw1'], ['外显境（二）', 'rv-yw2'], ['灵场境（三）', 'rv-yw3'], ['心灯境（四）', 'rv-yw4'], ['真形境（五）', 'rv-yw5'], ['混元境（六）', 'rv-yw6'], ['真仙（七）', 'rv-yw7'], ['天仙（八）', 'rv-yw8'], ['至强者（九）', 'rv-yw9'], ['大圣路', 'rv-ywds'], ['隐席', 'rv-sm7'], ['大师', 'rv-sm6'], ['达人', 'rv-sm5'], ['大精通', 'rv-sm4'], ['小精通', 'rv-sm3'], ['从业者', 'rv-sm2'], ['新入者', 'rv-sm1'], ['超品', 'rv-p0'], ['一品', 'rv-p1'], ['二品', 'rv-p2'], ['三品', 'rv-p3'], ['四品', 'rv-p4'], ['五品', 'rv-p5'], ['六品', 'rv-p6'], ['七品', 'rv-p7'], ['八品', 'rv-p8'], ['九品', 'rv-p9'], ['斗帝', 'rv-doudi'], ['斗圣', 'rv-dousheng'], ['斗尊', 'rv-douzun'], ['斗宗', 'rv-douzong'], ['斗皇', 'rv-douhuang'], ['斗王', 'rv-douwang'], ['斗灵', 'rv-douling'], ['大斗师', 'rv-dadou'], ['斗师', 'rv-doushi'], ['斗者', 'rv-douzhe'], ['斗之气', 'rv-douzhi'], ['真仙', 'rv-zhenxian'], ['大乘', 'rv-dacheng'], ['合体', 'rv-heti'], ['炼虚', 'rv-lianxu'], ['化神', 'rv-huashen'], ['元婴', 'rv-yuanying'], ['结丹', 'rv-jindan'], ['筑基', 'rv-foundation'], ['练气', 'rv-lianqi'], ['凡人', 'rv-mortal']];
 export function realmCls(c) {
   const t = c.cultivation || '';
   const g = c.generation || '';

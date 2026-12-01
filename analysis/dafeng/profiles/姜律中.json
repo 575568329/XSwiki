@@ -1,0 +1,40 @@
+{
+  "name": "姜律中",
+  "persona": {
+    "appearance": "四十余岁的打更人金锣，鹰眼锐利，眼角鱼尾纹密布",
+    "personality": ["惜才爱才", "老成持重", "风趣老练", "恪尽职守"],
+    "motivation": "为衙门招揽良才，办大案守京城",
+    "arc": "与杨砚争抢许七安，携其云州查案，见证后辈反超"
+  },
+  "evidence": [
+    "【第83章】一双眼睛锐利如鹰眼，闪烁着锐利冰冷的瞳光。",
+    "【第88章】再打一架，这人我要了。",
+    "【第179章】无妨，以你的天资，迟早是金锣。",
+    "【第185章】我问，你答，隐瞒或欺骗一次，切一根指头。"
+  ],
+  "timeline": [
+    {"chapter": 83, "event": "领队夜查平远伯遇刺案"},
+    {"chapter": 88, "event": "与杨砚为争许七安演武对拳"},
+    {"chapter": 136, "event": "主持平远伯府灭门案勘查"},
+    {"chapter": 159, "event": "桑泊案后赴教坊司庆功宴"},
+    {"chapter": 179, "event": "奉旨押队赴云州，官船论漕政"},
+    {"chapter": 185, "event": "截趸船查获云州铁运阴谋"},
+    {"chapter": 193, "event": "途中识破剪径疑点救商队"},
+    {"chapter": 306, "event": "闻许七安胜天人之争而感慨"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "惜才争抢"},
+    {"name": "杨砚", "relation": "对拳同僚"},
+    {"name": "魏渊", "relation": "上司"},
+    {"name": "张巡抚", "relation": "云州同行"},
+    {"name": "南宫倩柔", "relation": "金锣同僚"},
+    {"name": "李玉春", "relation": "同僚"},
+    {"name": "张开泰", "relation": "金锣同僚"}
+  ],
+  "stages": [
+    {"chapterStart": 83, "chapterEnd": 136, "title": "京城办要案", "cultivationAt": "四品武夫", "situation": "主持平远伯系列案，初识许七安断案之才"},
+    {"chapterStart": 159, "chapterEnd": 193, "title": "云州押队", "cultivationAt": "四品武夫", "situation": "率打更人护送钦差赴云州，途中连破要案"},
+    {"chapterStart": 273, "chapterEnd": 306, "title": "京中值守", "cultivationAt": "四品巅峰", "situation": "护卫皇室出行，见证许七安声名鹊起"}
+  ],
+  "genderNote": "男：打更人十金锣之一"
+}

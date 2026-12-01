@@ -1,0 +1,40 @@
+{
+  "name": "燕一夕",
+  "persona": {
+    "appearance": "丰神如玉的白衣公子，雅致风流，俨然一代风流圣子的气度。",
+    "personality": ["风流雅致", "道心坚定", "博学机敏", "重情重义"],
+    "motivation": "于红尘美色中修不动道心，历万花而不沾身，求证己身大道。",
+    "arc": "紫微人欲道传人，随叶凡横渡星域历尽大战，同养叶瞳，陪天帝走到仙路终章。"
+  },
+  "evidence": [
+    "【第705章】“他就是是大名鼎鼎的燕一夕，万花丛中过片叶不沾身。”",
+    "【第774章】燕一夕站在寺院前，依然一动不动，他像是与古庙连接在一起，被金色朝霞笼罩，空明入道。",
+    "【第1526章】时间太久远，连叶凡都快遗忘了，身边的厉天、燕一夕都是紫微星域的人，并非生在北斗，这是他们的诞生地。",
+    "【第1763章】叶瞳不仅是叶凡的弟子，也是他与燕一夕还有黑皇的弟子，是他们将他养大的，传授了他各种法门。"
+  ],
+  "timeline": [
+    {"chapter": 705, "event": "现身自报名号，以道心自证清白"},
+    {"chapter": 707, "event": "与师弟厉天同现，拒其邪道之说"},
+    {"chapter": 748, "event": "随叶凡自紫微横渡星域归北斗"},
+    {"chapter": 774, "event": "古庙前空明入道，触及模糊之道"},
+    {"chapter": 846, "event": "常赴神城石坊请教求道"},
+    {"chapter": 1526, "event": "阔别百载重返紫微故乡"},
+    {"chapter": 1763, "event": "与叶凡黑皇共养叶瞳成人"},
+    {"chapter": 1812, "event": "仙路终章，伴天帝至最后"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "生死之交"},
+    {"name": "厉天", "relation": "同门师弟"},
+    {"name": "李黑水", "relation": "损友同游"},
+    {"name": "涂飞", "relation": "损友同游"},
+    {"name": "黑皇", "relation": "共同养徒"},
+    {"name": "叶瞳", "relation": "养大徒弟"}
+  ],
+  "stages": [
+    {"chapterStart": 705, "chapterEnd": 748, "title": "紫微岁月", "cultivationAt": "", "situation": "人欲道传人游历紫微，与叶凡结识，随其横渡星域归北斗。"},
+    {"chapterStart": 774, "chapterEnd": 898, "title": "北斗历险", "cultivationAt": "", "situation": "随叶凡历圣崖诸战，古庙悟道，屡经生死而不离。"},
+    {"chapterStart": 1478, "chapterEnd": 1537, "title": "重返故乡", "cultivationAt": "", "situation": "阔别百载重返紫微，照拂小囡囡，与故人重逢话旧。"},
+    {"chapterStart": 1625, "chapterEnd": 1812, "title": "仙路终章", "cultivationAt": "", "situation": "伴天帝征战帝路，共养叶瞳，陪至仙路落幕终章。"}
+  ],
+  "genderNote": "男：白衣公子，与叶凡称兄道弟"
+}

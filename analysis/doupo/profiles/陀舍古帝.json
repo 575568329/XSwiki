@@ -1,0 +1,38 @@
+{
+  "name": "陀舍古帝",
+  "persona": {
+    "appearance": "身着朴素袍服的老者，一头绚丽长发升腾火苗，气息如天地主宰",
+    "personality": ["莫测", "布局深远", "超然"],
+    "motivation": "以万载潜修登临斗帝，遗府藏传承，待有缘者承其帝业",
+    "arc": "斗气大陆最后一位斗帝，本体为异火榜第一异火；洞府藏帝品雏丹与帝之本源，最终传承择定萧炎"
+  },
+  "evidence": [
+    "【第1317章】陀舍古帝，是斗气大陆最后的一位斗帝",
+    "【第1411章】远古八族便是爆发过大战，而大战的起因，便是陀舍古帝玉！",
+    "【第1615章】陀舍古帝……就是异火榜上排名第一的异火……",
+    "【第1618章】吾之传承，需心如磐石，一念尚存，便可不灭！"
+  ],
+  "timeline": [
+    {"chapter": 453, "event": "萧家祖玉被识破为古帝玉"},
+    {"chapter": 517, "event": "魂殿夺玉之图谋浮出水面"},
+    {"chapter": 881, "event": "古玉于岩浆世界异动示警"},
+    {"chapter": 1317, "event": "古元道破其最后斗帝身份"},
+    {"chapter": 1411, "event": "八族大战起因，古玉一分为八"},
+    {"chapter": 1592, "event": "魂天帝集八玉，古玉合一"},
+    {"chapter": 1615, "event": "烛坤道破其异火本体之谜"},
+    {"chapter": 1617, "event": "残魂现世，授萧炎帝之本源"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "授帝之传承"},
+    {"name": "魂天帝", "relation": "觊觎其府"},
+    {"name": "古元", "relation": "敬慕求玉"},
+    {"name": "烛坤", "relation": "困于空间"}
+  ],
+  "stages": [
+    {"chapterStart": 453, "chapterEnd": 517, "title": "古玉现世", "cultivationAt": "斗帝", "situation": "萧家祖传古玉实为其遗留钥匙，引魂殿夺玉杀机"},
+    {"chapterStart": 881, "chapterEnd": 1411, "title": "遗产之谜", "cultivationAt": "斗帝", "situation": "洞府疑现迦南学院地底岩浆世界，八族为玉缠斗万载"},
+    {"chapterStart": 1592, "chapterEnd": 1599, "title": "古玉合一", "cultivationAt": "斗帝", "situation": "魂天帝凑齐八玉探得洞府，其布下的空间困锁逐一显现"},
+    {"chapterStart": 1615, "chapterEnd": 1618, "title": "传承归属", "cultivationAt": "斗帝", "situation": "残魂于洞府现世，以帝之本源择定萧炎为传人"}
+  ],
+  "genderNote": "男：朴素袍服的老者"
+}

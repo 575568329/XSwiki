@@ -1,0 +1,40 @@
+{
+  "name": "许平志",
+  "persona": {
+    "appearance": "国字脸粗犷武人，御刀卫官服佩刀，眉眼间市侩与憨厚并存，一手笼袖爱算计家用。",
+    "personality": ["市侩爱财", "惧内顾家", "重情重义", "胆小惜命", "老于世故"],
+    "motivation": "守着一家老小过安稳富足日子，把侄儿侄女拉扯成才。",
+    "arc": "税银案死里逃生，靠侄儿一路升到御刀卫千户；云州叛军围城时，忍看亲兄与养大的侄儿对决。"
+  },
+  "evidence": [
+    "【第6章】许平志一生爱国忠君，满门忠烈诶，你说什么？",
+    "【第9章】当年我与你爹在‘山海战役’中抵背而战，说过要一起活下来，一起飞黄腾达。",
+    "【第202章】他养在身边二十年，与亲儿子何异？不，甚至比亲儿子更疼爱。",
+    "【第446章】许平志现在是御刀卫千户，职位高，权力大，成为京城五卫中的新贵"
+  ],
+  "timeline": [
+    {"chapter": 1, "event": "押运税银失踪，满门下狱待斩"},
+    {"chapter": 6, "event": "税银案洗冤出狱，阖家团聚"},
+    {"chapter": 23, "event": "赴长乐县衙为幼女出头"},
+    {"chapter": 202, "event": "误闻侄儿殉职，阖家恸哭"},
+    {"chapter": 211, "event": "私房钱风波，识破青橘疑点"},
+    {"chapter": 288, "event": "刑部探监许新年受阻受辱"},
+    {"chapter": 446, "event": "升任御刀卫千户，跻身新贵"},
+    {"chapter": 690, "event": "内城戒严巡街，忧心骨肉对决"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "侄儿如子"},
+    {"name": "许新年", "relation": "父子"},
+    {"name": "许玲月", "relation": "父女"},
+    {"name": "许铃音", "relation": "父女"},
+    {"name": "许平峰", "relation": "兄长"}
+  ],
+  "stages": [
+    {"chapterStart": 1, "chapterEnd": 40, "title": "税银案蒙冤", "cultivationAt": "八品练气境", "situation": "押银失职判死罪全家连坐，狱中煎熬待斩"},
+    {"chapterStart": 54, "chapterEnd": 201, "title": "百户岁月", "cultivationAt": "八品练气境", "situation": "官复原职任御刀卫百户，撑起许家暗贴侄儿"},
+    {"chapterStart": 202, "chapterEnd": 445, "title": "失侄复得", "cultivationAt": "八品练气境", "situation": "误闻许七安殉职恸哭，其后家宅复安教子养女"},
+    {"chapterStart": 446, "chapterEnd": 689, "title": "千户新贵", "cultivationAt": "八品练气境", "situation": "升御刀卫千户成京城新贵，子弟各自成才"},
+    {"chapterStart": 690, "chapterEnd": 700, "title": "围城之冬", "cultivationAt": "八品练气境", "situation": "内城戒严巡街，亲兄兵临城下，忍痛看骨肉相残"}
+  ],
+  "genderNote": "男：许新年许铃音之父"
+}

@@ -1,0 +1,88 @@
+{
+  "name": "莫崖",
+  "persona": {
+    "appearance": "白衣飘飘的英俊青年，潇洒中带阴柔气，黑皇宗少宗主",
+    "personality": [
+      "自负阴柔",
+      "道貌岸然",
+      "贪恋美色",
+      "睚眦必报"
+    ],
+    "motivation": "借破宗丹冲击斗宗，继承黑皇宗大业",
+    "arc": "黑皇宗少宗主，觊觎小医仙结怨萧炎，截杀紫研遭暴走重创，中毒沦为筹码"
+  },
+  "evidence": [
+    "【第808章】竟然是黑皇宗少宗主莫崖？",
+    "【第808章】听说这莫崖年龄尚还不过三十，便已至六星斗皇",
+    "【第810章】岩枭是吧，好，好，本少记下了！",
+    "【第843章】速度将这小女孩抓住，以她为人质，逼萧炎交出菩提化体涎与破宗丹。"
+  ],
+  "timeline": [
+    {
+      "chapter": 808,
+      "event": "黑皇阁阻斗初见小医仙"
+    },
+    {
+      "chapter": 810,
+      "event": "登门示好遭紫研暗劲下毒"
+    },
+    {
+      "chapter": 823,
+      "event": "黑皇宗谋破宗丹为继位"
+    },
+    {
+      "chapter": 840,
+      "event": "联齐山腾空欲擒紫研"
+    },
+    {
+      "chapter": 843,
+      "event": "被暴走紫研一腿重创"
+    },
+    {
+      "chapter": 888,
+      "event": "中毒昏迷成其父筹码"
+    }
+  ],
+  "relationships": [
+    {
+      "name": "莫天行",
+      "relation": "父子"
+    },
+    {
+      "name": "小医仙",
+      "relation": "倾慕对象"
+    },
+    {
+      "name": "萧炎",
+      "relation": "结怨"
+    },
+    {
+      "name": "齐山",
+      "relation": "联手同门"
+    }
+  ],
+  "stages": [
+    {
+      "chapterStart": 808,
+      "chapterEnd": 813,
+      "title": "黑皇城结怨",
+      "cultivationAt": "六星斗皇",
+      "situation": "少宗主管黑皇阁，借奎刹试探萧炎，暗慕小医仙"
+    },
+    {
+      "chapterStart": 840,
+      "chapterEnd": 843,
+      "title": "城外截杀",
+      "cultivationAt": "六星斗皇",
+      "situation": "与齐山联手擒紫研，遭暴走龙威一腿重创"
+    },
+    {
+      "chapterStart": 888,
+      "chapterEnd": 888,
+      "title": "毒卧为质",
+      "cultivationAt": "六星斗皇",
+      "situation": "中小医仙之毒昏迷，其父被迫退出韩枫联盟"
+    }
+  ],
+  "genderNote": "男：白衣少宗主，莫天行之子"
+}

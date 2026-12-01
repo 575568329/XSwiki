@@ -1,0 +1,40 @@
+{
+  "name": "琉璃菩萨",
+  "persona": {
+    "appearance": "白衣赤足青丝如瀑，眸子泛琉璃光泽，倾国倾城而不带感情",
+    "personality": ["不掺感情", "杀伐果断", "傲上矜贵", "忠于佛门"],
+    "motivation": "维护佛门气运，寻回法济菩萨，剿除大奉之敌",
+    "arc": "一品女菩萨屡挫于大奉联手围杀，兵败雷州，佛门大势倾颓"
+  },
+  "evidence": [
+    "【第423章】掌控“行者法相、无色琉璃法相”的琉璃菩萨。",
+    "【第442章】这位掌控行者法相的女菩萨，速度可以称之为当世第一人。",
+    "【第611章】监正伤了我根基，短期内伤势难愈",
+    "【第805章】这位倾国倾城的菩萨身躯四分五裂，殷红的鲜血洒落，而她的元神迅速消亡。"
+  ],
+  "timeline": [
+    {"chapter": 425, "event": "欲擒许七安回西域做佛子"},
+    {"chapter": 426, "event": "被监正打伤，数年难离阿兰陀"},
+    {"chapter": 611, "event": "与广贤议南妖复国之势"},
+    {"chapter": 694, "event": "受伽罗树广贤合力疗伤"},
+    {"chapter": 782, "event": "封魔钉摄度厄献祭佛陀"},
+    {"chapter": 792, "event": "奉派赴南疆探武神之法"},
+    {"chapter": 805, "event": "刀斩蛊族首领，遭联手反杀"},
+    {"chapter": 813, "event": "遭九尾狐奇袭，再折一阵"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "欲度化死敌"},
+    {"name": "伽罗树", "relation": "同门菩萨"},
+    {"name": "广贤菩萨", "relation": "同门菩萨"},
+    {"name": "度厄", "relation": "叛门罗汉"},
+    {"name": "监正", "relation": "伤其根基"},
+    {"name": "阿苏罗", "relation": "同门罗汉"}
+  ],
+  "stages": [
+    {"chapterStart": 422, "chapterEnd": 442, "title": "寻塔夺龙气", "cultivationAt": "一品菩萨", "situation": "觊觎浮屠宝塔龙气，欲度化许七安"},
+    {"chapterStart": 611, "chapterEnd": 694, "title": "阿兰陀议战", "cultivationAt": "一品菩萨", "situation": "根基受创，坐镇圣山筹谋战局"},
+    {"chapterStart": 722, "chapterEnd": 783, "title": "雷州绞杀", "cultivationAt": "一品菩萨", "situation": "封度厄献佛陀，斩杀蛊族首领"},
+    {"chapterStart": 805, "chapterEnd": 813, "title": "连遭反杀", "cultivationAt": "一品菩萨", "situation": "被联手重创，又遭九尾狐奇袭"}
+  ],
+  "genderNote": "女：佛门女菩萨，倾国倾城"
+}

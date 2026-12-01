@@ -1,0 +1,42 @@
+{
+  "name": "轮回之主",
+  "persona": {
+    "appearance": "高大雄伟的古代至尊，浓密长发披散，身披羽化青金战衣。",
+    "personality": ["冷酷漠然", "傲慢自负", "嗜血残忍", "睚眦必报"],
+    "motivation": "不见仙不死心，血食亿万生灵补足帝血，以待成仙路开启。",
+    "arc": "出世掀起黑暗动乱，重创荒主血洗宇宙，终被虚空帝镜与叶凡联手格杀。"
+  },
+  "evidence": [
+    "【第1575章】他就是轮回之主，来自七大生命禁区——轮回海",
+    "【第1575章】他所走过的路，是尸山血海，由亿万生灵的尸骨堆积",
+    "【第1576章】我掌天下轮回，乃是世间之主，昔日九天十地无一抗手",
+    "【第1579章】道德天尊，你……竟然还活着！",
+    "【第1592章】一脚就可踏死像你这样的千万只虫子，一只蝼蚁而已",
+    "【第1595章】轮回至尊的头颅碎掉，而身体也破烂了"
+  ],
+  "timeline": [
+    {"chapter": 1575, "event": "出世进食，北斗亿万生灵惨死"},
+    {"chapter": 1575, "event": "被荒主一掌震伤吐血结怨"},
+    {"chapter": 1576, "event": "与荒主至尊对决，再遭重创"},
+    {"chapter": 1579, "event": "兵临地球函谷关，受阻离去"},
+    {"chapter": 1583, "event": "设伏重创出关的炎黄诸贤"},
+    {"chapter": 1586, "event": "遭虚空帝阵仙镜伏击，双臂被断"},
+    {"chapter": 1592, "event": "与叶凡肉搏，被生生折断小臂"},
+    {"chapter": 1594, "event": "被虚空无始合力斩落头颅"},
+    {"chapter": 1595, "event": "诈死欲遁，被仙镜震杀陨落"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "死敌"},
+    {"name": "狠人大帝", "relation": "大敌"},
+    {"name": "石皇", "relation": "同伙"},
+    {"name": "弃天至尊", "relation": "同伙"},
+    {"name": "无始大帝", "relation": "死敌"}
+  ],
+  "stages": [
+    {"chapterStart": 1575, "chapterEnd": 1577, "title": "出世肆虐", "cultivationAt": "大帝", "situation": "轮回海至尊出世血洗北斗，与荒主对决负创，欲斩仙茧未果。"},
+    {"chapterStart": 1578, "chapterEnd": 1583, "title": "巡猎宇宙", "cultivationAt": "大帝", "situation": "血洗多颗星辰，兵临地球遇炎黄诸贤与帝阵，转而设伏重创之。"},
+    {"chapterStart": 1584, "chapterEnd": 1594, "title": "至尊之战", "cultivationAt": "大帝", "situation": "遭虚空帝阵仙镜伏击断臂破体，又受叶凡袭杀与无始经重创。"},
+    {"chapterStart": 1595, "chapterEnd": 1595, "title": "兵解陨落", "cultivationAt": "大帝", "situation": "舍头诈死欲遁，元神被虚空道则与仙镜震杀，身死道消。"}
+  ],
+  "genderNote": "男：古代至尊称他"
+}

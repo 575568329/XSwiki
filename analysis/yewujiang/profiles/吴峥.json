@@ -1,0 +1,32 @@
+{
+  "name": "吴峥",
+  "persona": {
+    "appearance": "十七岁少年，黑白山吴家子弟，热情爱笑，受伤时会眼圈发红。",
+    "personality": ["热情重义", "崇拜强者", "随和嘴甜", "踏实不忘本"],
+    "motivation": "外出见世面重振家道，练祖传枪箭双绝，追赶秦铭。",
+    "arc": "随秦铭同出黑白山，猎途受挫获赠灵性物质，后成赤霞城三店铺店主，视秦铭为一生追赶目标。"
+  },
+  "evidence": [
+    "【第69章】“秦哥，他乡遇故知，真是一大幸事，你没事就好，终于平安来到赤霞城。”",
+    "【第87章】“秦哥！”十七岁的吴峥眼里含着热泪，重重地点过头后带着灵性物质离去。",
+    "【第457章】如今在赤霞城已有三个店铺，改变了家道中落的颓败局面"
+  ],
+  "timeline": [
+    {"chapter": 63, "event": "随商队离黑白山赴赤霞城见世面"},
+    {"chapter": 69, "event": "赤霞城重遇秦铭，同游醉霞楼听消息"},
+    {"chapter": 73, "event": "山下送别秦铭入雷火炼金殿"},
+    {"chapter": 87, "event": "进山猎异类受挫，受秦铭赠灵性物质"},
+    {"chapter": 457, "event": "开三店铺振兴家道，练枪箭双绝"},
+    {"chapter": 735, "event": "赤霞城街头与秦铭重聚"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "同乡挚友"},
+    {"name": "徐晟", "relation": "同乡引路人"}
+  ],
+  "stages": [
+    {"chapterStart": 63, "chapterEnd": 74, "title": "黑白山少年", "cultivationAt": "一次新生", "situation": "随徐晟商队赴赤霞城，与秦铭结伴，见证其雷火炼金殿新生神迹。"},
+    {"chapterStart": 78, "chapterEnd": 273, "title": "赤霞城猎人", "cultivationAt": "一次新生", "situation": "独自进山猎异类谋灵性物质，同伴死伤受挫，得秦铭慷慨相助。"},
+    {"chapterStart": 457, "chapterEnd": 735, "title": "三店铺店主", "cultivationAt": "", "situation": "经营三店铺改变家道中落，闲暇练祖传枪箭双绝，将成婚。"}
+  ],
+  "genderNote": "男：文中称十七岁少年"
+}

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<!-- 立绘社区人工审核台（方案 §7.2）：token 静态页，手机可开。pending 列表 + 通过/拒绝(原因) + 举报处理 + 封禁 -->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>立绘社区审核台</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --line:#e5e7eb; --txt:#1f2328; --sub:#6b7280; --pri:#4f6ef7; --cin:#c0392b; --ok:#34d399; }
+  * { box-sizing:border-box; margin:0; }
+  body { font:14px/1.6 system-ui,'Microsoft YaHei',sans-serif; background:var(--bg); color:var(--txt); padding:14px; max-width:760px; margin:0 auto; }
+  h1 { font-size:17px; margin-bottom:4px; }
+  .sub { color:var(--sub); font-size:12px; margin-bottom:12px; }
+  .stats span { margin-right:12px; }
+  .stats b.warn { color:var(--cin); }
+  #login { display:flex; gap:8px; margin:20px 0; }
+  input { border:1px solid var(--line); border-radius:8px; padding:8px 10px; font-size:14px; flex:1; }
+  button { border:none; border-radius:8px; padding:8px 14px; font-size:13px; cursor:pointer; background:var(--pri); color:#fff; }
+  button.ghost { background:var(--card); color:var(--txt); border:1px solid var(--line); }
+  button.ok { background:var(--ok); }
+  button.rej { background:var(--cin); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; margin-bottom:12px; display:flex; gap:12px; }
+  .card img { width:96px; height:128px; object-fit:cover; border-radius:8px; cursor:zoom-in; background:var(--bg); }
+  .card .info { flex:1; min-width:0; font-size:13px; }
+  .card .meta { color:var(--sub); font-size:12px; margin:2px 0 8px; word-break:break-all; }
+  .card .prompt { font-size:12px; color:var(--sub); background:var(--bg); border-radius:6px; padding:6px 8px; max-height:72px; overflow:auto; margin-bottom:8px; }
+  .flag { display:inline-block; font-size:11px; color:var(--cin); border:1px solid var(--cin); border-radius:10px; padding:0 8px; margin-right:6px; }
+  .ops { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .rejbox { display:none; margin-top:8px; padding-top:8px; border-top:1px dashed var(--line); }
+  .rejbox.open { display:block; }
+  select, .rejbox input { margin-right:6px; }
+  #full { display:none; position:fixed; inset:0; background:rgba(0,0,0,.82); z-index:9; align-items:center; justify-content:center; cursor:zoom-out; }
+  #full img { max-width:96vw; max-height:96vh; border-radius:8px; }
+  #full.on { display:flex; }
+  .empty { text-align:center; color:var(--sub); padding:40px 0; }
+</style>
+</head>
+<body>
+  <h1>立绘社区审核台</h1>
+  <div class="sub">通过前核对：内容合规 + 与角色形象相符 + 画质（着装/兵器/气质四项心里过一遍，盲审 SOP 口径）</div>
+  <div id="login"><input id="token" type="password" placeholder="ADMIN_TOKEN"><button onclick="boot()">进入</button></div>
+  <div id="main" style="display:none">
+    <div class="stats sub" id="stats"></div>
+    <div id="list"></div>
+    <button class="ghost" onclick="load()">刷新</button>
+  </div>
+  <div id="full" onclick="this.classList.remove('on')"><img id="fullImg" alt=""></div>
+<script>
+const $ = s => document.querySelector(s);
+const REASONS = { content:'内容不合规', offchar:'与角色形象明显不符', quality:'画质过差', rights:'疑似侵权或真人肖像', other:'其他' };
+let TOKEN = sessionStorage.getItem('at') || '';
+async function api(path, body) {
+  const res = await fetch(path, body ? { method:'POST', headers:{ 'Content-Type':'application/json', Authorization:'Bearer ' + TOKEN }, body:JSON.stringify(body) } : { headers:{ Authorization:'Bearer ' + TOKEN } });
+  const j = await res.json().catch(() => ({}));
+  if (!j.ok) throw new Error(j.error && j.error.msg || res.status);
+  return j.data;
+}
+async function boot() {
+  TOKEN = $('#token').value.trim();
+  try {
+    await api('/api/v1/admin/pending');
+    sessionStorage.setItem('at', TOKEN);
+    $('#login').style.display = 'none'; $('#main').style.display = '';
+    load();
+  } catch (e) { alert('Token 无效或服务不可达：' + e.message); }
+}
+async function load() {
+  try {
+    const d = await api('/api/v1/admin/pending');
+    const st = $('#stats');
+    st.innerHTML = `待审 <b>${d.items.length}</b> ｜ 磁盘 <b class="${d.diskPct>=80?'warn':''}">${d.diskPct}%</b> ｜ 今日处理 <b>${d.todayHandled}</b>` +
+      (d.items.length > 50 ? ' ｜ <b class="warn">积压告警：先批量过画质明显 OK 的</b>' : '');
+    const list = $('#list');
+    if (!d.items.length) { list.innerHTML = '<div class="empty">队列为空，喝口茶 ☕</div>'; return; }
+    list.innerHTML = '';
+    for (const it of d.items) {
+      const el = document.createElement('div'); el.className = 'card';
+      el.innerHTML = `<img src="${it.thumbUrl}" loading="lazy" onclick="zoom('${it.displayUrl}')" alt="">
+        <div class="info">
+          ${it.reports ? `<span class="flag">被举报×${it.reports}</span>` : ''}<b>${esc(it.title || '（无题）')}</b>
+          <div class="meta">${esc(it.nickname)} · ${esc(it.book_id)}/${esc(it.cid)} · ${new Date(it.created_at).toLocaleString()}</div>
+          <div class="prompt">${esc(it.prompt || '（无提示词）')}</div>
+          <div class="ops">
+            <button class="ok" onclick="verdict('${it.id}',1)">通过</button>
+            <button class="rej" onclick="this.closest('.info').querySelector('.rejbox').classList.toggle('open')">拒绝…</button>
+            <button class="ghost" onclick="ban('${it.uid}','${esc(it.nickname)}')">封禁用户</button>
+          </div>
+          <div class="rejbox">
+            <select class="code">${Object.entries(REASONS).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select>
+            <input class="note" placeholder="一句话建议（选填，对上传者可见）" maxlength="50">
+            <button class="rej" onclick="verdict('${it.id}',0,this)">确认打回</button>
+          </div>
+        </div>`;
+      list.appendChild(el);
+    }
+  } catch (e) { $('#list').innerHTML = '<div class="empty">加载失败：' + esc(e.message) + '</div>'; }
+}
+async function verdict(id, pass, btn) {
+  const body = { pass };
+  if (!pass) {
+    const box = btn.closest('.rejbox');
+    body.code = box.querySelector('.code').value;
+    body.note = box.querySelector('.note').value;
+  }
+  try { await api('/api/v1/admin/' + id + '/verdict', body); load(); }
+  catch (e) { alert('失败：' + e.message); }
+}
+async function ban(uid, name) {
+  const remove = confirm(`封禁「${name}」？其后再上传将被拒绝。`);
+  if (!remove) return;
+  try { await api('/api/v1/admin/ban', { uid, reason:'审核台封禁', removeWorks:false }); load(); }
+  catch (e) { alert('失败：' + e.message); }
+}
+function zoom(url) { $('#fullImg').src = url; $('#full').classList.add('on'); }
+function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+if (TOKEN) { $('#token').value = TOKEN; boot(); }
+</script>
+</body>
+</html>

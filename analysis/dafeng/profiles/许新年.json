@@ -2,7 +2,13 @@
   "name": "许新年",
   "persona": {
     "appearance": "剑眉星目，嘴唇很薄，模样俊俏，月白长袍束发玉簪，一派清俊张扬的书生气象。",
-    "personality": ["心高气傲", "嘴毒好辩", "外冷内热", "重情重义", "胆大敢言"],
+    "personality": [
+      "心高气傲",
+      "嘴毒好辩",
+      "外冷内热",
+      "重情重义",
+      "胆大敢言"
+    ],
     "motivation": "科举夺魁重振家门，护佑家人与堂兄，在朝堂一展经世抱负。",
     "arc": "云鹿书院学子起步，高中会元即遭构陷下狱，昭雪后入朝舌战诸公，娶首辅之女，云州之乱领军御敌。"
   },
@@ -13,21 +19,89 @@
     "【第499章】许二郎舌战诸公，骂的满殿朱紫贵无人应战。"
   ],
   "timeline": [
-    { "chapter": 1, "event": "税银案后探监赠银托护堂兄，口硬心软" },
-    { "chapter": 105, "event": "奔走皇城求见长公主，设法营救许七安" },
-    { "chapter": 250, "event": "春闱放榜高中会元，为云鹿书院正名" },
-    { "chapter": 288, "event": "被诬科举舞弊，遭刑部缉拿下狱" },
-    { "chapter": 302, "event": "冤情得雪，与王思慕同游情谊渐笃" },
-    { "chapter": 499, "event": "金銮殿舌战诸公力推捐款策，名动京城" },
-    { "chapter": 677, "event": "云州之乱率骑兵精锐守雍州防线连捷" }
+    {
+      "chapter": 1,
+      "event": "税银案后探监赠银托护堂兄，口硬心软"
+    },
+    {
+      "chapter": 105,
+      "event": "奔走皇城求见长公主，设法营救许七安"
+    },
+    {
+      "chapter": 250,
+      "event": "春闱放榜高中会元，为云鹿书院正名"
+    },
+    {
+      "chapter": 288,
+      "event": "被诬科举舞弊，遭刑部缉拿下狱"
+    },
+    {
+      "chapter": 302,
+      "event": "冤情得雪，与王思慕同游情谊渐笃"
+    },
+    {
+      "chapter": 499,
+      "event": "金銮殿舌战诸公力推捐款策，名动京城"
+    },
+    {
+      "chapter": 677,
+      "event": "云州之乱率骑兵精锐守雍州防线连捷"
+    }
   ],
   "relationships": [
-    { "name": "许七安", "relation": "堂兄" },
-    { "name": "许玲月", "relation": "姐妹" },
-    { "name": "王思慕", "relation": "伴侣" },
-    { "name": "怀庆", "relation": "君臣" },
-    { "name": "赵守", "relation": "师父" },
-    { "name": "李妙真", "relation": "盟友" }
+    {
+      "name": "许七安",
+      "relation": "堂兄"
+    },
+    {
+      "name": "许玲月",
+      "relation": "姐妹"
+    },
+    {
+      "name": "王思慕",
+      "relation": "伴侣"
+    },
+    {
+      "name": "怀庆",
+      "relation": "君臣"
+    },
+    {
+      "name": "赵守",
+      "relation": "师父"
+    },
+    {
+      "name": "李妙真",
+      "relation": "盟友"
+    }
   ],
-  "stages": []
+  "stages": [
+    {
+      "chapterStart": 1,
+      "chapterEnd": 120,
+      "title": "家变探监营救",
+      "cultivationAt": "九品开窍境",
+      "situation": "税银案后奔走营救堂兄，口硬心软"
+    },
+    {
+      "chapterStart": 121,
+      "chapterEnd": 249,
+      "title": "书院砺学备考",
+      "cultivationAt": "九品开窍境",
+      "situation": "云鹿书院苦读，久困开窍境寸步难进"
+    },
+    {
+      "chapterStart": 250,
+      "chapterEnd": 676,
+      "title": "会元冤案昭雪",
+      "cultivationAt": "",
+      "situation": "高中会元遭构陷下狱，昭雪后舌战名动京师"
+    },
+    {
+      "chapterStart": 677,
+      "chapterEnd": 804,
+      "title": "云州领军御敌",
+      "cultivationAt": "六品儒生",
+      "situation": "率骑兵精锐守雍州连捷，张慎指点儒生境"
+    }
+  ]
 }

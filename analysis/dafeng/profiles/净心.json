@@ -1,0 +1,36 @@
+{
+  "name": "净心",
+  "persona": {
+    "appearance": "身着纳衣的僧人，眉目沉静肃穆",
+    "personality": ["持戒森严", "坦荡诚恳", "执拗", "外和内刚"],
+    "motivation": "证得杀贼果位，涤荡世间罪业",
+    "arc": "湘州以戒律审凶助破迷案，其后破庙清修，志求罗汉果位"
+  },
+  "evidence": [
+    "【第421章】净心和尚摇头：“这便由不得施主了。",
+    "【第454章】净心缓缓道：“贫僧能把自己遵守过的戒律，施加在柴施主身上，出家人不打诳语，你便无法说谎。",
+    "【第519章】净心不做隐瞒：“我选的是杀贼果位。",
+    "【第425章】净心这样的四品禅师，都无法自如行走"
+  ],
+  "timeline": [
+    {"chapter": 421, "event": "三花寺前与许七安对峙，被火炮慑退"},
+    {"chapter": 425, "event": "率寺僧退回，静观巫师祛毒"},
+    {"chapter": 448, "event": "介入湘州凶案，欲携柴贤归寺对质"},
+    {"chapter": 454, "event": "以戒律之力审柴贤，令其不能说谎"},
+    {"chapter": 459, "event": "见证柴贤自尽与天机宫暗子供词"},
+    {"chapter": 519, "event": "破庙清修，自陈所求为杀贼果位"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "对峙转和"},
+    {"name": "净缘", "relation": "同门僧侣"},
+    {"name": "度难金刚", "relation": "可资联络"},
+    {"name": "柴贤", "relation": "戒律审问"},
+    {"name": "柴杏儿", "relation": "审讯对象"}
+  ],
+  "stages": [
+    {"chapterStart": 421, "chapterEnd": 431, "title": "三花寺当值", "cultivationAt": "四品禅师", "situation": "镇守湘州寺院，与朝廷打更人周旋"},
+    {"chapterStart": 447, "chapterEnd": 459, "title": "戒律审凶", "cultivationAt": "四品禅师", "situation": "以戒律之力助破湘州弑父迷案"},
+    {"chapterStart": 481, "chapterEnd": 543, "title": "游方清修", "cultivationAt": "四品禅师", "situation": "与净缘游方在外，破庙清修求果位"}
+  ],
+  "genderNote": "男：僧人，自称贫僧"
+}

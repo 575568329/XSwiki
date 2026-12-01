@@ -1,0 +1,41 @@
+{
+  "name": "林修崖",
+  "persona": {
+    "appearance": "一袭青衫的挺拔青年，眉目温润俊朗，平易近人中自有一股强者的从容气度",
+    "personality": ["温和", "磊落", "重情", "谦和", "坚韧"],
+    "motivation": "以内院之巅为目标砥砺武道，与知己同行天下",
+    "arc": "强榜第二的青衫强者，魔兽山脉识萧炎，塔底血战护院，随其赴加玛历练后别去"
+  },
+  "evidence": [
+    "【第527章】希望我们别在大赛一开始便是撞在了一起，那样的话，可实在是有些尴尬了",
+    "【第542章】对于这位在强榜排名上比柳擎还要靠前的强者",
+    "【第552章】林修崖也是再次坐稳了这强榜第二的名次",
+    "【第595章】没和你交手，一直是遗憾，今天最好补上。"
+  ],
+  "timeline": [
+    {"chapter": 483, "event": "魔兽山脉围猎雪魔天猿"},
+    {"chapter": 485, "event": "猿爪下重伤得萧炎相救"},
+    {"chapter": 527, "event": "大赛前与萧炎惺惺相惜"},
+    {"chapter": 542, "event": "赛场青衫折服满场学员"},
+    {"chapter": 552, "event": "落幕后坐稳强榜第二"},
+    {"chapter": 569, "event": "战范痨重伤犹自力战"},
+    {"chapter": 595, "event": "与萧炎试手了却遗憾"},
+    {"chapter": 642, "event": "离内院随萧炎赴加玛"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "挚友"},
+    {"name": "柳擎", "relation": "挚友"},
+    {"name": "林焱", "relation": "同伴"},
+    {"name": "韩月", "relation": "同伴"},
+    {"name": "严浩", "relation": "同伴"},
+    {"name": "范痨", "relation": "宿敌"},
+    {"name": "苏千", "relation": "相识"}
+  ],
+  "stages": [
+    {"chapterStart": 482, "chapterEnd": 501, "title": "强榜第二", "cultivationAt": "斗灵", "situation": "魔兽山脉猎猿负伤结识萧炎，内院人气极高的青衫强者"},
+    {"chapterStart": 536, "chapterEnd": 552, "title": "大赛扬名", "cultivationAt": "斗灵巅峰", "situation": "强榜大赛连战连捷，落幕后坐稳第二之位"},
+    {"chapterStart": 557, "chapterEnd": 594, "title": "塔底血战", "cultivationAt": "斗灵巅峰", "situation": "随入天焚炼气塔底，心炎暴动战范痨重伤不退"},
+    {"chapterStart": 595, "chapterEnd": 642, "title": "试手践行", "cultivationAt": "", "situation": "与突破后的萧炎试手了却遗憾，同赴加玛历练"}
+  ],
+  "genderNote": "男：青衫温和的男学员"
+}

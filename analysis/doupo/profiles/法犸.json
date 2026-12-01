@@ -1,0 +1,38 @@
+{
+  "name": "法犸",
+  "persona": {
+    "appearance": "浑浊目光的白发老者，常着公会袍服，举止平和中透出炼药界宿老的持重",
+    "personality": ["持重", "惜才", "审慎", "护短", "圆融"],
+    "motivation": "守成加玛炼药师公会，乱世中为公会寻一个稳妥靠山",
+    "arc": "主持炼药师大会赏识异火少年，由迟疑观望到率公会入炎盟，举荐古河掌丹堂"
+  },
+  "evidence": [
+    "【第204章】那就是加玛帝国炼药师公会的会长，法犸大人",
+    "【第213章】嘿嘿，认识出云帝国炼药师公会的副会长",
+    "【第215章】这三纹青灵丹。是我们炼药师公会珍藏已久地宝贝",
+    "【第736章】萧炎小友，我们炼药师公会与家族不同"
+  ],
+  "timeline": [
+    {"chapter": 204, "event": "贵宾席主持炼药师大会"},
+    {"chapter": 213, "event": "席间点破出云帝国毒师来客"},
+    {"chapter": 215, "event": "赠萧炎三纹青灵丹药方拷贝"},
+    {"chapter": 217, "event": "主持第二轮考核压场"},
+    {"chapter": 667, "event": "帝都重见凯旋的萧炎"},
+    {"chapter": 706, "event": "联盟议事迟疑不肯押会"},
+    {"chapter": 707, "event": "目睹公会入盟炎盟成立"},
+    {"chapter": 762, "event": "引萧炎招揽丹王古河"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "盟友"},
+    {"name": "古河", "relation": "故交"},
+    {"name": "加刑天", "relation": "故交"},
+    {"name": "奥托", "relation": "同僚"},
+    {"name": "弗兰克", "relation": "同僚"}
+  ],
+  "stages": [
+    {"chapterStart": 204, "chapterEnd": 226, "title": "大会主持", "cultivationAt": "", "situation": "以会长身份坐镇加玛炼药师大会，赏识异火少年"},
+    {"chapterStart": 594, "chapterEnd": 707, "title": "入盟炎盟", "cultivationAt": "", "situation": "帝都重逢后由迟疑到首肯，率炼药师公会纳入炎盟"},
+    {"chapterStart": 708, "chapterEnd": 762, "title": "公会谋划", "cultivationAt": "", "situation": "联盟既成与炎盟共谋，并举荐古河执掌丹堂"}
+  ],
+  "genderNote": "男：加玛炼药师公会男会长"
+}

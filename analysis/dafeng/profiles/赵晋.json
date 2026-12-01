@@ -1,0 +1,33 @@
+{
+ "name": "赵晋",
+ "persona": {
+  "appearance": "楚州本地游侠，中年豪客，笑声爽朗不拘小节。",
+  "personality": ["豪爽重义", "谨慎多疑", "坚定执拗", "乡情深重"],
+  "motivation": "助布政使郑兴怀把屠城真相传回京城，为楚州乡亲讨公道。",
+  "arc": "潜伏李妙真身侧辨真伪，引许七安连线郑兴怀，护主回京遭禁军羞辱。"
+ },
+ "evidence": [
+  "【第337章】此人修为还可以，每次杀蛮子都身先士卒。",
+  "【第337章】我家大人是楚州布政使郑兴怀。",
+  "【第340章】幸而有两位在，否则方才赵某必死无疑。"
+ ],
+ "timeline": [
+  {"chapter": 337, "event": "蘸茶密书，向李妙真递消息"},
+  {"chapter": 338, "event": "梦境受询，吐露大人身份"},
+  {"chapter": 339, "event": "向许七安剖白证屠城为真"},
+  {"chapter": 340, "event": "引路山谷会李瀚，遭追杀"},
+  {"chapter": 348, "event": "随郑兴怀回楚州吊亡"},
+  {"chapter": 356, "event": "怒斥禁军闯驿，被扇碎牙"}
+ ],
+ "relationships": [
+  {"name": "郑兴怀", "relation": "效忠故主"},
+  {"name": "李妙真", "relation": "借力的女侠"},
+  {"name": "许七安", "relation": "倚仗的银锣"}
+ ],
+ "stages": [
+  {"chapterStart": 337, "chapterEnd": 338, "title": "密信投诚", "cultivationAt": "未入品 武者", "situation": "借飞燕女侠之名为故主递冤信。"},
+  {"chapterStart": 339, "chapterEnd": 340, "title": "引荐引路", "cultivationAt": "未入品 武者", "situation": "穿线许七安与郑兴怀，险死于密探。"},
+  {"chapterStart": 348, "chapterEnd": 358, "title": "护主回京", "cultivationAt": "未入品 武者", "situation": "随主回楚州吊亡，驿站抗禁军受辱。"}
+ ],
+ "genderNote": "男：楚州游侠"
+}

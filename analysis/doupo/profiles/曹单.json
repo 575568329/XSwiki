@@ -1,0 +1,37 @@
+{
+  "name": "曹单",
+  "persona": {
+    "appearance": "曹家年轻英俊的公子，紫色炼药师袍服佩七星丹塔徽章，眉宇间带傲气",
+    "personality": ["傲气", "好胜", "急躁", "输不起"],
+    "motivation": "强娶欣蓝联姻叶家，扬曹家炼丹声威，压过同辈天骄",
+    "arc": "登门索婚与萧炎玩火赌约惨败，五族考核随行屡被压服，嫉恨难平"
+  },
+  "evidence": [
+    "【第1044章】曹单更是曹家难得一遇的炼药奇才",
+    "【第1099章】号称曹家百年难得一遇的炼丹奇才，年纪轻轻便是达到了七品炼药师的地步",
+    "【第1100章】我这火，名天阴魔火，取自八阶魔兽夭阴三头狮体内…",
+    "【第1101章】尚还顶多只能操控四种火焰"
+  ],
+  "timeline": [
+    {"chapter": 1044, "event": "叶家议厅决意悔婚约"},
+    {"chapter": 1098, "event": "携苦供奉登门索婚"},
+    {"chapter": 1099, "event": "与萧炎立玩火之赌"},
+    {"chapter": 1100, "event": "天阴魔火化鹰出战"},
+    {"chapter": 1101, "event": "四火兽尽碎惨淡败北"},
+    {"chapter": 1119, "event": "随曹家入圣丹城考核"},
+    {"chapter": 1122, "event": "目睹萧炎破家族纪录"},
+    {"chapter": 1126, "event": "讥萧炎侥幸暗自认栽"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "火赌结怨"},
+    {"name": "欣蓝", "relation": "逼婚对象"},
+    {"name": "叶重", "relation": "登门结怨"},
+    {"name": "天火尊者", "relation": "请其莫插手"}
+  ],
+  "stages": [
+    {"chapterStart": 1044, "chapterEnd": 1098, "title": "婚约风波", "cultivationAt": "", "situation": "曹叶婚约生变，携族中供奉强势登门索人立威"},
+    {"chapterStart": 1099, "chapterEnd": 1101, "title": "玩火落败", "cultivationAt": "", "situation": "以八阶兽火天阴魔火赴赌，四火兽尽毁，灵魂受创傲气受挫"},
+    {"chapterStart": 1119, "chapterEnd": 1126, "title": "考核随行", "cultivationAt": "", "situation": "随曹颖曹休赴圣丹城五族考核，屡遭萧炎压服心生嫉恨"}
+  ],
+  "genderNote": "男：曹家少爷"
+}

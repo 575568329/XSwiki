@@ -1,0 +1,39 @@
+{
+  "name": "老疯子",
+  "persona": {
+    "appearance": "白发苍苍的疯癫老人，时而呆傻傻笑，时而老泪长流，仙字隐于额间，气势如山岳。",
+    "personality": ["疯癫痴傻", "深藏不露", "护短重情", "霸气盖世"],
+    "motivation": "背负天璇圣地覆灭之痛，疯癫度世，护叶凡周全，求帝路上终极一搏。",
+    "arc": "荒古禁地外疯叟救叶凡，护其横渡紫微独战大圣，暮年强行成道，终在上苍古洞含笑而眠。"
+  },
+  "evidence": [
+    "【第101章】一个白发苍苍的老疯子在大山外又哭又笑",
+    "【第141章】那一年，夕阳如血，天璇染血。那一天，万物凋零，天璇殒落",
+    "【第1299章】老疯子以大圣境界的力量，将圣灵敖莽的肉圣精血打碎",
+    "【第1784章】十几年后，人魔、老疯子相继走到了人生的终点，于上苍古洞中微笑而眠。"
+  ],
+  "timeline": [
+    {"chapter": 101, "event": "荒古禁地外疯癫现世，哭笑无常"},
+    {"chapter": 103, "event": "禁地浩劫应验，蛮兽避其救叶凡"},
+    {"chapter": 142, "event": "刻道纹携叶凡横渡虚空脱险"},
+    {"chapter": 489, "event": "护送众人横渡星域，独抗火鸦"},
+    {"chapter": 696, "event": "紫微化身少年，独战紫铜战船大圣"},
+    {"chapter": 1299, "event": "星空古路重逢叶凡，两拳打穿圣灵"},
+    {"chapter": 1779, "event": "九千余岁强行成道，叶凡代其受劫"},
+    {"chapter": 1784, "event": "于上苍古洞含笑而眠"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "恩人"},
+    {"name": "杨熙", "relation": "忘年"},
+    {"name": "黑皇", "relation": "同伴"},
+    {"name": "庞博", "relation": "同伴"},
+    {"name": "龙马", "relation": "同伴"}
+  ],
+  "stages": [
+    {"chapterStart": 101, "chapterEnd": 142, "title": "荒古疯叟", "cultivationAt": "", "situation": "天璇圣地覆灭的幸存者，疯癫游荡禁地外，救叶凡于浩劫。"},
+    {"chapterStart": 480, "chapterEnd": 748, "title": "护道紫微", "cultivationAt": "圣人", "situation": "行走人间另类闭关，护叶凡横渡星域，独对一船古圣三大圣。"},
+    {"chapterStart": 1299, "chapterEnd": 1778, "title": "壮年纵横", "cultivationAt": "大圣", "situation": "星空古路重逢叶凡，大圣境拳碎圣灵，随天庭征战至暮年。"},
+    {"chapterStart": 1779, "chapterEnd": 1784, "title": "帝路终搏", "cultivationAt": "准帝", "situation": "九千余岁强行成道，叶凡轰开万道后渡大帝劫，终含笑而眠。"}
+  ],
+  "genderNote": "男：白发老叟，人魔并称"
+}

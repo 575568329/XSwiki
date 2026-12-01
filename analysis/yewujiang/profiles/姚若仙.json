@@ -1,0 +1,42 @@
+{
+  "name": "姚若仙",
+  "persona": {
+    "appearance": "明眸皓齿，亭亭玉立，红裙如神莲覆体，妩媚与飒爽并存。",
+    "personality": ["明媚练达", "重利重情", "果决侠气", "念旧护友"],
+    "motivation": "为大虞皇族蓄势拓荒，押注并守护秦铭这潜力之友，保境安民。",
+    "arc": "四公主由雇佣识才到赠鸟结盟，血战重伤不退，终以灵药救回秦铭道途。"
+  },
+  "evidence": [
+    "【第274章】她是大虞四公主姚若仙，比肩顶级仙种，一身火红长裙，如神莲覆体，肤色白皙，眸若秋水",
+    "【第299章】条件是，你为我大虞皇族效力十年，这很公平，属于等价交易。",
+    "【第492章】这两年她也一直在怀疑，秦铭可能是太一。",
+    "【第725章】「秦铭，我这里有一株毫药，可以让第四境废掉的修士重新涅盘。」"
+  ],
+  "timeline": [
+    {"chapter": 226, "event": "率皇族高手探索阴土鬼路遗迹"},
+    {"chapter": 228, "event": "亲取黑印鬼药，引老鬼复苏"},
+    {"chapter": 292, "event": "认出旧雇工秦铭，邀探仙坟"},
+    {"chapter": 299, "event": "提出雷霆皇鸟换十年效力"},
+    {"chapter": 310, "event": "赠秦铭雷霆王鸟"},
+    {"chapter": 424, "event": "皇都秘会秦铭，共议玉京之变"},
+    {"chapter": 426, "event": "带队清剿妖魔安定大虞东南"},
+    {"chapter": 492, "event": "福光洗礼禀赋拔高，疑秦铭是太一"},
+    {"chapter": 554, "event": "血战中断剑穿胸劫后余生"},
+    {"chapter": 725, "event": "献灵药救秦铭道途"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "挚友盟友"},
+    {"name": "雷霆王鸟", "relation": "所赠坐骑"},
+    {"name": "黎清月", "relation": "闺中密友"},
+    {"name": "裴书砚", "relation": "拓荒同伴"},
+    {"name": "程晟", "relation": "拓荒同伴"},
+    {"name": "唐羽裳", "relation": "闺中密友"}
+  ],
+  "stages": [
+    {"chapterStart": 226, "chapterEnd": 301, "title": "阴土拓荒", "cultivationAt": "灵场境", "situation": "四公主率队探阴土鬼路，雇佣并识得秦铭，邀探仙坟。"},
+    {"chapterStart": 310, "chapterEnd": 431, "title": "皇都盟友", "cultivationAt": "灵场境", "situation": "赠雷霆王鸟结好，秘会接待秦铭，带队安定大虞东南。"},
+    {"chapterStart": 492, "chapterEnd": 533, "title": "拓荒中坚", "cultivationAt": "", "situation": "福光洗礼禀赋拔高，为秦铭安排宗师护送，天空之城会盟。"},
+    {"chapterStart": 545, "chapterEnd": 733, "title": "乱局守望", "cultivationAt": "", "situation": "血战重伤劫后余生，闻秦铭重现急赴双树村，献灵药全其道途。"}
+  ],
+  "genderNote": "女：大虞四公主"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "蒙塔古",
+  "persona": {
+    "appearance": "伊顿金发少年，音色醇厚如铜管，深色西装剪裁合体，从容松弛脊椎挺直。",
+    "personality": ["从容", "周全", "克制", "温厚"],
+    "motivation": "担起蒙塔古家四百年太阳传统的门楣，做家族需要的那个能做事的人。",
+    "arc": "西塞罗杯夺冠的完美贵公子，研修入榜后与李察化敌为友，战时从家命提前结业，走向家族前排。"
+  },
+  "evidence": [
+    "【第56章】他站的位置离讲台边缘恰好半臂远，太远显得怯，太近显得挤，大方得体。",
+    "【第86章】蒙塔古家都是太阳传统的修行者，目前家里掌门人是蒙塔古的祖父索尔兹伯里伯爵。",
+    "【第244章】「这是雄辩术，你的话已经具备了雏形。」",
+    "【第531章】「我挺想在预科再待一年。」蒙塔古笑了下。"
+  ],
+  "timeline": [
+    {"chapter": 55, "event": "伊顿夺标热门，王室近臣之家"},
+    {"chapter": 56, "event": "《论老年》演讲技惊全场"},
+    {"chapter": 60, "event": "夺西塞罗杯冠军"},
+    {"chapter": 244, "event": "压堂弟护李察，赞其雄辩"},
+    {"chapter": 254, "event": "研修入榜，受麦克菲伊注目"},
+    {"chapter": 410, "event": "训练场以光壁御凯萨琳"},
+    {"chapter": 531, "event": "预科提前结业，从家命做事"}
+  ],
+  "relationships": [
+    {"name": "李察", "relation": "同窗挚友"},
+    {"name": "凯萨琳", "relation": "同窗对手"},
+    {"name": "菲利普斯", "relation": "同窗"},
+    {"name": "伊莎贝拉", "relation": "师长"}
+  ],
+  "stages": [
+    {"chapterStart": 55, "chapterEnd": 61, "title": "西塞罗杯", "cultivationAt": "", "situation": "伊顿大热门，底蕴天成，以完美无瑕的演讲夺冠。"},
+    {"chapterStart": 243, "chapterEnd": 254, "title": "研修入榜", "cultivationAt": "", "situation": "报研修顺利入二十席，与李察、凯萨琳同席受业。"},
+    {"chapterStart": 332, "chapterEnd": 410, "title": "学者修行", "cultivationAt": "从业者", "situation": "帝都大学预科，太阳传统光壁防御无破绽，与友切磋。"},
+    {"chapterStart": 531, "chapterEnd": 556, "title": "家族担子", "cultivationAt": "从业者", "situation": "战时提前结业入本科，家族需其早出仕，憾别校园。"}
+  ],
+  "genderNote": "男：金发少年/少爷/他"
+}

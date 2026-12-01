@@ -1,0 +1,31 @@
+{
+  "name": "戈登",
+  "persona": {
+    "appearance": "肌肉扎实的老石匠出身的南境人，多年后依旧一身工装立于工地",
+    "personality": ["勤勉坚韧", "精益求精", "质朴自豪"],
+    "motivation": "用双手把废土与旧土建成帝国的新家园。",
+    "arc": "从首批获封自由民的石匠到帝国大建筑师，主持刚铎能源站。"
+  },
+  "evidence": [
+    "【第93章】这让这位肌肉扎实的老工匠竟一下子手脚发抖起来",
+    "【第574章】在建筑主管戈登的指挥下，工程队已经用永固水泥工事加固了洞窟南部的山壁",
+    "【第1432章】这位出身自工匠世家的老南境人脸上带着自豪的神采"
+  ],
+  "timeline": [
+    {"chapter": 93, "event": "台前受领首批自由民土地"},
+    {"chapter": 574, "event": "主持南门堡垒与暗影之门保护"},
+    {"chapter": 685, "event": "率队赴庞贝城开工王国大道"},
+    {"chapter": 1198, "event": "南门堡垒备战，构想黑森林铁路"},
+    {"chapter": 1432, "event": "主持深蓝之井一号能源站工程"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "效忠领主"},
+    {"name": "薇兰妮亚", "relation": "工程搭档"}
+  ],
+  "stages": [
+    {"chapterStart": 93, "chapterEnd": 111, "title": "首批自由民", "cultivationAt": "凡人", "situation": "石匠出身，获赐土地与新居，扎根新领"},
+    {"chapterStart": 551, "chapterEnd": 699, "title": "建设部长", "cultivationAt": "凡人", "situation": "执掌建设部，督造南门堡垒与王国大道"},
+    {"chapterStart": 1198, "chapterEnd": 1432, "title": "大建筑师", "cultivationAt": "凡人", "situation": "主持刚铎遗迹能源站，与精灵星术师共事"}
+  ],
+  "genderNote": "男：文中以他与老爷子相称"
+}

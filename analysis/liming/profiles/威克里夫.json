@@ -1,0 +1,36 @@
+{
+  "name": "威克里夫",
+  "persona": {
+    "appearance": "银色短发的中年人类国王，脸上总带着笑，断臂后装合金机械义肢。",
+    "personality": ["乐观坚毅", "开明务实", "临危沉稳", "风趣自嘲"],
+    "motivation": "率人类部族跟上新时代，让部族国在剧变中站稳脚跟。",
+    "arc": "五王中最乐观的人类王，失臂换义肢，战后代部族国整顿市场秩序。"
+  },
+  "evidence": [
+    "【第1013章】威克里夫是奥古雷部族国中人类部族的领袖",
+    "【第1044章】这位留着银色短发的中年男人脸上总是带着笑",
+    "【第1336章】为我准备一条机械义肢吧，说真的……我现在甚至有点期待它了",
+    "【第1432章】他以双手撑着面前的栏杆，一只合金打造的手臂在夕阳下泛着冰冷的光辉"
+  ],
+  "timeline": [
+    {"chapter": 1013, "event": "提议先祖之峰建魔网总枢纽"},
+    {"chapter": 1044, "event": "五王共治议事通过枢纽方案"},
+    {"chapter": 1336, "event": "法尔姆死战断臂，医疗舰装义肢"},
+    {"chapter": 1351, "event": "出院重返地表，感慨塞西尔基建"},
+    {"chapter": 1432, "event": "主导战后重建，严打投机商人"}
+  ],
+  "relationships": [
+    {"name": "卡米拉", "relation": "多年老友"},
+    {"name": "雯娜", "relation": "五王同僚"},
+    {"name": "高文·塞西尔", "relation": "联盟盟主"},
+    {"name": "金娜", "relation": "接洽军官"},
+    {"name": "皮特曼", "relation": "义肢主治"}
+  ],
+  "stages": [
+    {"chapterStart": 1013, "chapterEnd": 1297, "title": "枢纽推手", "cultivationAt": "", "situation": "力推魔网枢纽，五王中最开明之声"},
+    {"chapterStart": 1298, "chapterEnd": 1336, "title": "保卫人族", "cultivationAt": "", "situation": "法尔姆要塞死守畸变体，重伤断臂"},
+    {"chapterStart": 1336, "chapterEnd": 1432, "title": "义肢重生", "cultivationAt": "", "situation": "接受机械义肢，重返政务一线"},
+    {"chapterStart": 1432, "chapterEnd": 1576, "title": "重建中枢", "cultivationAt": "", "situation": "主持圣盔城重建与市场整肃"}
+  ],
+  "genderNote": "男：部族国人类国王"
+}

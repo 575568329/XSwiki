@@ -1,0 +1,37 @@
+{
+  "name": "费天",
+  "persona": {
+    "appearance": "银袍男子，一双银白色双瞳，外表看似年轻的老怪，气息恐怖慑人",
+    "personality": ["老辣", "阴狠", "贪婪", "护短"],
+    "motivation": "为风雷阁夺回三千雷幻身，兼吞萧炎能融合异火的焚决",
+    "arc": "追杀萧炎未果反失颜面，四方阁大会再挫，此后沦为萧炎战力参照的劲敌"
+  },
+  "evidence": [
+    "【第960章】外人称呼老夫天雷子",
+    "【第960章】据说好些年前便是八星斗宗了",
+    "【第961章】将三千雷幻身交给老夫，你即便凑齐了四卷",
+    "【第996章】小子，将你脸上的东西，给本座取下来!"
+  ],
+  "timeline": [
+    {"chapter": 960, "event": "客栈亮名索三千雷幻身"},
+    {"chapter": 961, "event": "拦路索焚决，萧炎遁走"},
+    {"chapter": 962, "event": "凝幻身分头追人夺轴"},
+    {"chapter": 990, "event": "随雷尊者列席雷山大会"},
+    {"chapter": 996, "event": "认出萧炎当场欲擒人"},
+    {"chapter": 997, "event": "出手被风尊者所慑阻"},
+    {"chapter": 1006, "event": "目睹三色火莲心惊"},
+    {"chapter": 1008, "event": "凤清儿落败恩怨勾销"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "追杀死敌"},
+    {"name": "风尊者", "relation": "忌惮其威"},
+    {"name": "天火尊者", "relation": "隔空对峙"},
+    {"name": "金石", "relation": "宿战之敌"}
+  ],
+  "stages": [
+    {"chapterStart": 960, "chapterEnd": 963, "title": "化骨城追杀", "cultivationAt": "八星斗宗", "situation": "凭卷轴印记千里锁踪，索三千雷幻身与焚决，萧炎弃轴匿迹脱身"},
+    {"chapterStart": 990, "chapterEnd": 1008, "title": "雷山大会", "cultivationAt": "八星斗宗", "situation": "四方阁大会上认出萧炎欲动手，被风尊者所阻，观其败凤清儿而罢手"},
+    {"chapterStart": 1013, "chapterEnd": 1056, "title": "强敌坐标", "cultivationAt": "八星斗宗", "situation": "恩怨虽了，仍被各方反复引作衡量萧炎地妖傀等战力的标尺"}
+  ],
+  "genderNote": "男：自称老夫本座"
+}

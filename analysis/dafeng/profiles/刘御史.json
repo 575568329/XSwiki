@@ -1,0 +1,33 @@
+{
+ "name": "刘御史",
+ "persona": {
+  "appearance": "都察院御史，随团查案的清瘦文官，高风亮节做派。",
+  "personality": ["清流自持", "正义激愤", "嘴上不饶", "力薄不甘"],
+  "motivation": "奉旨查清血屠三千里，回京弹劾镇北王与护国公。",
+  "arc": "使团查案屡遭羞辱，亲见屠城惨状成心魔，誓以言官之职抗争。"
+ },
+ "evidence": [
+  "【第331章】郑大人，京城一别，已有三年了。",
+  "【第335章】护国公，我等奉旨查案，你敢违命？",
+  "【第344章】怎可如此，怎可如此，本官不甘啊。"
+ ],
+ "timeline": [
+  {"chapter": 331, "event": "随使团入楚州，与郑兴怀叙旧"},
+  {"chapter": 334, "event": "与大理寺丞斗嘴，排查公文"},
+  {"chapter": 335, "event": "闯都指挥司，遭阙永修羞辱"},
+  {"chapter": 337, "event": "提议以郑兴怀为突破口"},
+  {"chapter": 344, "event": "闻屠城真相，愤呼不甘成心魔"},
+  {"chapter": 348, "event": "励郑兴怀：胜利靠争取"}
+ ],
+ "relationships": [
+  {"name": "郑兴怀", "relation": "旧识良臣"},
+  {"name": "杨砚", "relation": "查案同僚"},
+  {"name": "许七安", "relation": "使团主办官"}
+ ],
+ "stages": [
+  {"chapterStart": 326, "chapterEnd": 331, "title": "奉旨使楚", "cultivationAt": "凡吏 未入品", "situation": "随团入楚州，与旧识布政使寒暄。"},
+  {"chapterStart": 334, "chapterEnd": 337, "title": "排查受阻", "cultivationAt": "凡吏 未入品", "situation": "查军营遭羞辱，转向布政使寻突破。"},
+  {"chapterStart": 344, "chapterEnd": 352, "title": "目击血祭", "cultivationAt": "凡吏 未入品", "situation": "亲见屠城惨状立志弹劾，随团归京。"}
+ ],
+ "genderNote": "男：都察院御史"
+}

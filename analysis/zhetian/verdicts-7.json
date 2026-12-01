@@ -1,0 +1,58 @@
+{
+ "verdicts": [
+  {
+   "name": "杨云腾",
+   "verdict": "character",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": "人名",
+   "rank": null,
+   "note": "圣体一脉没落后人，杨熙祖父"
+  },
+  {
+   "name": "老神",
+   "verdict": "not",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": null,
+   "rank": null,
+   "note": "泛称，两个个体共用此号"
+  },
+  {
+   "name": "轮回之主",
+   "verdict": "character",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": "尊号",
+   "rank": null,
+   "note": "轮回海禁区至尊，动乱元凶"
+  },
+  {
+   "name": "兽神",
+   "verdict": "character",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": "尊号",
+   "rank": null,
+   "note": "神墟太古生灵得道，仙路至尊"
+  },
+  {
+   "name": "白虎道人",
+   "verdict": "character",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": "尊号",
+   "rank": null,
+   "note": "白虎得道，成仙路至尊之一"
+  },
+  {
+   "name": "灵皇",
+   "verdict": "character",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": "尊号",
+   "rank": null,
+   "note": "先天精气所化圣灵，神墟至尊"
+  }
+ ]
+}

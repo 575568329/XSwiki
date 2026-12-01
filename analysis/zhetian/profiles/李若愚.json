@@ -1,0 +1,37 @@
+{
+  "name": "李若愚",
+  "persona": {
+    "appearance": "枯瘦虚弱老者，貌若乡村老人，无出尘气质",
+    "personality": ["质朴坚忍", "大智若愚", "和善淡泊"],
+    "motivation": "守拙悟道，重振拙峰传承，护叶凡成长",
+    "arc": "没落拙峰唯一门人，悟自然大道崛起，千余年后至准帝"
+  },
+  "evidence": [
+    "【第131章】这个身体枯瘦、显得有些虚弱的老人，是拙峰当今唯一的门人，名为李若愚",
+    "【第135章】荒古圣体果然不凡，金色的苦海交织有雷电，闻所未闻见所未见。",
+    "【第135章】我的体质很平凡与普通，但我一直在坚持，终究有所成了。",
+    "【第1792章】而今李若愚老人身在准帝境，虽然还不曾屹立绝巅，但是没有人敢轻视"
+  ],
+  "timeline": [
+    {"chapter": 131, "event": "叶凡姬紫月登拙峰受天梯考验"},
+    {"chapter": 134, "event": "拙峰传承开启，悟自然大道"},
+    {"chapter": 135, "event": "识破圣体，收叶凡为拙峰弟子"},
+    {"chapter": 142, "event": "收留沉眠老疯子于拙峰"},
+    {"chapter": 434, "event": "叶凡携张文昌归山，收为新徒"},
+    {"chapter": 436, "event": "力退圣主级杀手，护叶凡周全"},
+    {"chapter": 801, "event": "受叶凡赠自然大道古经"},
+    {"chapter": 1792, "event": "云游归来，寿元充足已至准帝"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "护道恩师"},
+    {"name": "姬紫月", "relation": "门下弟子"},
+    {"name": "老疯子", "relation": "曾予收留"}
+  ],
+  "stages": [
+    {"chapterStart": 131, "chapterEnd": 133, "title": "拙峰独守", "cultivationAt": "", "situation": "没落主峰唯一门人，守九阶天梯候传人"},
+    {"chapterStart": 134, "chapterEnd": 146, "title": "悟道崛起", "cultivationAt": "", "situation": "得拙峰传承悟自然大道，收叶凡，拙峰重兴"},
+    {"chapterStart": 434, "chapterEnd": 436, "title": "再护叶凡", "cultivationAt": "大能", "situation": "败圣主级杀手，收张文昌，为叶凡压阵"},
+    {"chapterStart": 801, "chapterEnd": 1792, "title": "云游证道", "cultivationAt": "准帝", "situation": "受赠古经云游天下，厚积薄发终至准帝境"}
+  ],
+  "genderNote": "男：称老人/师伯/前辈"
+}

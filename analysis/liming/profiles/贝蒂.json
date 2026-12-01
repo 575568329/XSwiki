@@ -1,0 +1,39 @@
+{
+  "name": "贝蒂",
+  "persona": {
+    "appearance": "个头不高的呆萌小侍女，粗布侍女裙不离手的大茶壶，笑容灿烂。",
+    "personality": ["单纯迟钝", "勤恳尽职", "心地善良", "乐观知足"],
+    "motivation": "伺候好主家与每位客人，把日子越过越好。",
+    "arc": "从洗碗女童到帝国首席女仆，见证并守望新秩序的黎明。"
+  },
+  "evidence": [
+    "【第2章】稀里糊涂跟过来的小侍女贝蒂则紧握着那个被她拿了一路的平底锅",
+    "【第63章】我不睡，老爷还没睡，我不睡！",
+    "【第111章】贝蒂……喜欢……这里。",
+    "【第1079章】我是贝蒂，是这里的女仆长。"
+  ],
+  "timeline": [
+    {"chapter": 2, "event": "抱平底锅逃出土堡幸存"},
+    {"chapter": 63, "event": "睡梦中为主人取来图纸"},
+    {"chapter": 111, "event": "练字写下喜欢这里"},
+    {"chapter": 285, "event": "与卡迈尔闲谈身世"},
+    {"chapter": 448, "event": "执着给铁球客人奉茶"},
+    {"chapter": 1079, "event": "照料初醒的金色巨蛋"},
+    {"chapter": 1458, "event": "推蛋车花园晒太阳"},
+    {"chapter": 1587, "event": "押恩雅回房睡觉"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "启蒙恩师"},
+    {"name": "瑞贝卡·塞西尔", "relation": "旧主小姐"},
+    {"name": "赫蒂·塞西尔", "relation": "主家夫人"},
+    {"name": "恩雅", "relation": "忘年之交"},
+    {"name": "卡迈尔", "relation": "茶友"}
+  ],
+  "stages": [
+    {"chapterStart": 2, "chapterEnd": 60, "title": "落难侍女", "cultivationAt": "凡人", "situation": "随主家逃出土堡，成为幸存七人之一。"},
+    {"chapterStart": 60, "chapterEnd": 300, "title": "蒙学识字", "cultivationAt": "凡人", "situation": "得高文开蒙习字，从洗碗女童成长起来。"},
+    {"chapterStart": 300, "chapterEnd": 1070, "title": "女仆长", "cultivationAt": "凡人", "situation": "升任领主府女仆长，打理内廷事务。"},
+    {"chapterStart": 1079, "chapterEnd": 1590, "title": "守护恩雅", "cultivationAt": "凡人", "situation": "朝夕照料金色巨蛋恩雅，结下忘年情谊。"}
+  ],
+  "genderNote": "女：小侍女，十六岁姑娘"
+}

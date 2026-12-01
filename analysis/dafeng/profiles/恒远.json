@@ -1,0 +1,40 @@
+{
+  "name": "恒远",
+  "persona": {
+    "appearance": "国字脸浓眉大眼的魁梧武僧，着青色朴素纳衣，眼神明亮沉静，气质深沉内敛。",
+    "personality": ["慈悲度人", "木讷寡言", "坚韧硬汉", "心善易信", "荤素不忌"],
+    "motivation": "度化世间苦厄，护养生堂孤老，以武证佛门正果。",
+    "arc": "青龙寺弃徒出身的天地会六号；桑泊案与许七安结缘，金刚神功跻身超凡，终借罗汉果位护中原。"
+  },
+  "evidence": [
+    "【第85章】贫僧会解决银子问题。",
+    "【第153章】僧不言名，贫僧恒远。",
+    "【第281章】为什么要带我出来，我欠他一条命",
+    "【第791章】人人都在度己，偏你要度人，自是排斥你的。"
+  ],
+  "timeline": [
+    {"chapter": 85, "event": "养生堂化缘，抚孤喂狗"},
+    {"chapter": 149, "event": "讲述恒慧旧事，道破桑泊隐情"},
+    {"chapter": 153, "event": "落网受审，自陈八品武僧"},
+    {"chapter": 255, "event": "遭许七安冒名连累，被净尘扣押"},
+    {"chapter": 281, "event": "古墓历劫，自欠许七安一命"},
+    {"chapter": 478, "event": "金刚神功大成，战力跨入四品"},
+    {"chapter": 670, "event": "随许新年部游击作战，诵佛悲城"},
+    {"chapter": 791, "event": "重回青龙寺，解半生排斥之惑"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "恩人知己"},
+    {"name": "金莲道长", "relation": "同会道长"},
+    {"name": "楚元缜", "relation": "同会好友"},
+    {"name": "李妙真", "relation": "同会道友"},
+    {"name": "度厄", "relation": "同门罗汉"}
+  ],
+  "stages": [
+    {"chapterStart": 85, "chapterEnd": 280, "title": "养生堂武僧", "cultivationAt": "八品武僧", "situation": "寄居南城养生堂，因桑泊案涉险与打更人结缘"},
+    {"chapterStart": 281, "chapterEnd": 470, "title": "古墓与历练", "cultivationAt": "八品武僧", "situation": "古墓欠命后随众历练，访天宗获舍利机缘"},
+    {"chapterStart": 471, "chapterEnd": 700, "title": "金刚神功成", "cultivationAt": "四品", "situation": "掌控金刚神功跻身四品，随军游击护卫中原"},
+    {"chapterStart": 700, "chapterEnd": 800, "title": "果位加身", "cultivationAt": "四品武僧", "situation": "初纳罗汉果位可借杀贼之力，随众抗强敌"},
+    {"chapterStart": 800, "chapterEnd": 815, "title": "大劫存续", "cultivationAt": "四品武僧", "situation": "雷州血战断臂犹战，度劫后归寺重续佛缘"}
+  ],
+  "genderNote": "男：青龙寺武僧"
+}

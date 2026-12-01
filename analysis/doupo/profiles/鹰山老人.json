@@ -1,0 +1,39 @@
+{
+  "name": "鹰山老人",
+  "persona": {
+    "appearance": "灰发鹰鼻的干瘦老者，独来独往，气息阴沉难测",
+    "personality": ["孤僻", "谨慎多疑", "心狠手辣", "识时务"],
+    "motivation": "独占菩提化体涎以求更进一步，量力而行绝不轻掷性命",
+    "arc": "黑榜前三的老一辈强者，为菩提化体涎几番算计，目睹萧炎底牌后断然收手全身而退"
+  },
+  "evidence": [
+    "【第827章】那个老家伙是黑角域中的老一辈强者，实力极强，即便是我。怕也是要逊他一筹",
+    "【第834章】这下方山林之中的鹰山老人，并非是真身，而是由其灵魂凝聚成形的一个假体！",
+    "【第847章】竟然能够将灵魂力量藏在菩提化体涎之中，连我都是寻不出来",
+    "【第896章】宝贝虽好，可也得有命享受才好。"
+  ],
+  "timeline": [
+    {"chapter": 823, "event": "以返命丹胜出，换得菩提化体涎"},
+    {"chapter": 832, "event": "高调出城，引黑皇城群雄尾随"},
+    {"chapter": 834, "event": "灵魂假体惑众，真身携宝脱身"},
+    {"chapter": 838, "event": "现身山坳，交出藏魂之涎"},
+    {"chapter": 847, "event": "回头盗涎，遭萧炎小医仙截击"},
+    {"chapter": 886, "event": "出席韩枫黑角域结盟，坐次席"},
+    {"chapter": 896, "event": "目睹火莲之威，贪意顿消"},
+    {"chapter": 897, "event": "受萧炎警告，罢手退场"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "夺宝对手"},
+    {"name": "莫天行", "relation": "角域同辈"},
+    {"name": "韩枫", "relation": "结盟对象"},
+    {"name": "苏千", "relation": "虚战周旋"},
+    {"name": "小医仙", "relation": "截击之人"}
+  ],
+  "stages": [
+    {"chapterStart": 823, "chapterEnd": 832, "title": "夺涎出城", "cultivationAt": "斗宗", "situation": "以七品返命丹换得菩提化体涎，招摇出城引群雄争抢"},
+    {"chapterStart": 834, "chapterEnd": 838, "title": "金蝉脱壳", "cultivationAt": "斗宗", "situation": "以灵魂假体瞒天过海，纳回分身恢复巅峰震慑全场"},
+    {"chapterStart": 846, "chapterEnd": 847, "title": "回头盗涎", "cultivationAt": "斗宗", "situation": "在涎中藏魂欲暗中取回，被萧炎与小医仙当场截杀"},
+    {"chapterStart": 886, "chapterEnd": 897, "title": "结盟自保", "cultivationAt": "斗宗", "situation": "附韩枫结盟对抗萧炎，见势不妙虚与委蛇，抽身而退"}
+  ],
+  "genderNote": "男：鹰鼻灰发老者"
+}

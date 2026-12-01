@@ -1,0 +1,86 @@
+{
+  "name": "姜义",
+  "persona": {
+    "appearance": "铁衣寒光，骑狻猊兽，背插十五杆血色大旗",
+    "personality": [
+      "暴烈",
+      "护短",
+      "蔑权贵"
+    ],
+    "motivation": "为兄长姜哲一脉讨公道，护姜老伯与婷婷",
+    "arc": "反出姜家的第九大寇，救神王后重归姜家护血脉"
+  },
+  "evidence": [
+    "【第174章】“我姜义来此，何人敢挡？！”正中央那名骑坐在狻猊兽上的中年男子",
+    "【第174章】“自我大哥姜哲离开姜家后，我便彻底脱离了这个家族，不要再给我提这个身份！”姜义虎眸绽放冷光",
+    "【第397章】“孤寡祖孙，是我大哥仅有的两条血脉，你们竟敢如此对他们？！”"
+  ],
+  "timeline": [
+    {
+      "chapter": 174,
+      "event": "单骑闯摇光源区，连毙圣地名宿"
+    },
+    {
+      "chapter": 175,
+      "event": "以八神蛮劲震退太上长老，掠源而遁"
+    },
+    {
+      "chapter": 387,
+      "event": "借吞天魔罐破神城封印救神王"
+    },
+    {
+      "chapter": 397,
+      "event": "怒斥姜家，掌掴姜逸晨护婷婷"
+    },
+    {
+      "chapter": 503,
+      "event": "重返姜家，痛揍姜逸晨与灰发人"
+    },
+    {
+      "chapter": 505,
+      "event": "力战姜川夺鼎，携婷婷疗太阴体"
+    }
+  ],
+  "relationships": [
+    {
+      "name": "姜太虚",
+      "relation": "护佑宗祖"
+    },
+    {
+      "name": "姜怀仁",
+      "relation": "孙子"
+    },
+    {
+      "name": "叶凡",
+      "relation": "夺鼎同盟"
+    },
+    {
+      "name": "姜逸晨",
+      "relation": "掌掴族恶"
+    }
+  ],
+  "stages": [
+    {
+      "chapterStart": 174,
+      "chapterEnd": 175,
+      "title": "劫掠摇光",
+      "cultivationAt": "大能",
+      "situation": "单骑闯源区，连毙摇光名宿掠源"
+    },
+    {
+      "chapterStart": 387,
+      "chapterEnd": 397,
+      "title": "神城护王",
+      "cultivationAt": "大能",
+      "situation": "借吞天魔罐救神王，怒惩族人"
+    },
+    {
+      "chapterStart": 501,
+      "chapterEnd": 505,
+      "title": "重归姜家",
+      "cultivationAt": "大能",
+      "situation": "为叶凡夺鼎力战姜川，携婷婷疗疾"
+    }
+  ],
+  "genderNote": "男：中年男子，称亲叔叔"
+}

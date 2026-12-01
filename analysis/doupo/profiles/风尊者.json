@@ -1,0 +1,41 @@
+{
+  "name": "风尊者",
+  "persona": {
+    "appearance": "青袍长发散披肩头，眉目隐存英俊之姿，笑容和煦，气息飘渺莫测",
+    "personality": ["重情义", "洒脱", "和善", "果决", "善理务"],
+    "motivation": "为生死至交药尘奔走多年，寻其下落并助其弟子撑起星陨阁",
+    "arc": "星陨阁之主风闲，与药尘共创星陨阁，多年寻找挚友，认下萧炎后倾力相助，终成天府联盟重臣"
+  },
+  "evidence": [
+    "【第997章】老家伙，你可是让我这些年好找啊。",
+    "【第997章】老夫本名风闲，我与他的关系，也不细说",
+    "【第997章】今日他有事，最后的结果，便是两阁开战。",
+    "【第1013章】星陨阁当年是我与药尘一手创建"
+  ],
+  "timeline": [
+    {"chapter": 852, "event": "多年寻药尘，屡与魂殿交手"},
+    {"chapter": 979, "event": "弟子慕青鸾向萧炎透露其行踪"},
+    {"chapter": 991, "event": "出席四方阁大会，四尊者之一"},
+    {"chapter": 997, "event": "认下萧炎师侄身份，力保对峙雷尊者"},
+    {"chapter": 1008, "event": "见萧炎胜凤清儿，暗赞药老眼光"},
+    {"chapter": 1013, "event": "闻药尘被害真相反怒，审韩枫之魂"},
+    {"chapter": 1194, "event": "携铁剑尊者赴丹塔共商营救"},
+    {"chapter": 1195, "event": "率队潜入亡魂山脉寒雾"}
+  ],
+  "relationships": [
+    {"name": "药尘", "relation": "生死至交"},
+    {"name": "萧炎", "relation": "亦师亦友"},
+    {"name": "慕青鸾", "relation": "弟子"},
+    {"name": "韩枫", "relation": "仇人"},
+    {"name": "玄空子", "relation": "盟友"},
+    {"name": "天火尊者", "relation": "盟友"}
+  ],
+  "stages": [
+    {"chapterStart": 775, "chapterEnd": 917, "title": "寻友岁月", "cultivationAt": "斗尊", "situation": "药尘失踪后满大陆追寻多年，多次与魂殿交手"},
+    {"chapterStart": 918, "chapterEnd": 934, "title": "大会认徒", "cultivationAt": "斗尊", "situation": "四方阁大会认下故人之徒，不惜与风雷阁开战相胁"},
+    {"chapterStart": 935, "chapterEnd": 936, "title": "旧案震怒", "cultivationAt": "斗尊", "situation": "审韩枫之魂得药尘被囚真相，派人探冥城分殿"},
+    {"chapterStart": 1116, "chapterEnd": 1119, "title": "亡魂营救", "cultivationAt": "斗尊", "situation": "领铁剑尊者助萧炎闯亡魂山脉魂殿分殿救药尘"},
+    {"chapterStart": 1253, "chapterEnd": 1326, "title": "联盟重臣", "cultivationAt": "斗尊", "situation": "主理天府联盟事务，大战中向药老汇报战况"}
+  ],
+  "genderNote": "男：青袍老者，自称老夫、本名风闲"
+}

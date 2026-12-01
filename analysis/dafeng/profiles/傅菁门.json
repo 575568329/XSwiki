@@ -1,0 +1,34 @@
+{
+ "name": "傅菁门",
+ "persona": {
+  "appearance": "神拳帮帮主，穿深青色短打的健壮武夫，面相粗豪。",
+  "personality": ["暴躁直率", "重义护短", "恩怨分明", "胸无城府"],
+  "motivation": "护武林盟存亡与盟主安危，不肯与有恩之人为敌。",
+  "arc": "月氏山庄痛失盟主转而护道，龙气之战拳撼白虎，雍州抗命死战不退。"
+ },
+ "evidence": [
+  "【第379章】我神拳帮的拳法，在刚，在直，在心胸坦荡。",
+  "【第385章】神拳门傅菁门双膝一软，跪在曹青阳身前，右拳不停捶打地面。",
+  "【第523章】真当我中原人族没人了？狗屁的金刚，他赶来，老子就敢打。"
+ ],
+ "timeline": [
+  {"chapter": 379, "event": "联手挡道士，拒与许银锣为敌"},
+  {"chapter": 385, "event": "盟主陨落跪地捶地，转而求救"},
+  {"chapter": 523, "event": "盟主府议事，力主抗金刚"},
+  {"chapter": 525, "event": "与断臂白虎硬撼一拳"},
+  {"chapter": 545, "event": "宴上醉言，乱点萧月奴姻缘"},
+  {"chapter": 682, "event": "雍州抗命，武林盟不退"}
+ ],
+ "relationships": [
+  {"name": "曹青阳", "relation": "效忠盟主"},
+  {"name": "许七安", "relation": "敬重银锣"},
+  {"name": "杨崔雪", "relation": "并肩好友"},
+  {"name": "萧月奴", "relation": "盟中同僚"}
+ ],
+ "stages": [
+  {"chapterStart": 379, "chapterEnd": 388, "title": "山庄之变", "cultivationAt": "四品武夫", "situation": "挡道护许七安，痛失盟主后护持金莲。"},
+  {"chapterStart": 523, "chapterEnd": 545, "title": "龙气之战", "cultivationAt": "四品武夫", "situation": "力主迎战佛门巫神教，拳撼白虎。"},
+  {"chapterStart": 656, "chapterEnd": 682, "title": "雍州死战", "cultivationAt": "四品武夫", "situation": "抗朝廷撤令留守，誓与雍州共存亡。"}
+ ],
+ "genderNote": "男：神拳帮帮主"
+}

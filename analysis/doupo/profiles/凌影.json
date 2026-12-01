@@ -1,0 +1,39 @@
+{
+  "name": "凌影",
+  "persona": {
+    "appearance": "黑袍裹身的苍老护卫，面孔黝黑，擅化身影匿于暗处，来去无踪",
+    "personality": ["忠谨", "爽朗", "护主", "深藏不露"],
+    "motivation": "奉薰儿与族长之命，暗中护卫萧炎与小姐，守望古族格局",
+    "arc": "云岚宗救萧炎后长年暗中守护，往返传讯，终见证其登临巅峰"
+  },
+  "evidence": [
+    "【第251章】老夫受人之命，这个叫做萧炎的小家伙，今日我却是要毫发无损的将他带走",
+    "【第252章】凌影这一击，竟然强悍如斯，真不愧是斗皇强者",
+    "【第452章】我便是听从小姐的派谴，来到加玛帝国，并且寻找到了你的踪迹",
+    "【第1579章】萧炎少爷，祝凯旋归来！"
+  ],
+  "timeline": [
+    {"chapter": 251, "event": "现身云岚宗索走萧炎"},
+    {"chapter": 252, "event": "魔蛇噬破云海轰云棱"},
+    {"chapter": 282, "event": "迦南学院向薰儿复命"},
+    {"chapter": 452, "event": "摊牌护主旧事释疑"},
+    {"chapter": 514, "event": "传族长死令催小姐归"},
+    {"chapter": 760, "event": "为小姐打探萧炎讯息"},
+    {"chapter": 1304, "event": "古界竹房恭迎萧炎"},
+    {"chapter": 1579, "event": "大军出动前含笑送行"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "暗中护主"},
+    {"name": "萧薰儿", "relation": "侍奉小姐"},
+    {"name": "古元", "relation": "奉族长命"},
+    {"name": "云山", "relation": "对峙威慑"},
+    {"name": "云棱", "relation": "击破惩戒"}
+  ],
+  "stages": [
+    {"chapterStart": 251, "chapterEnd": 255, "title": "云岚宗救援", "cultivationAt": "斗皇", "situation": "受命现身云岚宗，力破云海击溃云棱，威慑云山护萧炎离山"},
+    {"chapterStart": 282, "chapterEnd": 543, "title": "暗护传讯", "cultivationAt": "", "situation": "驻迦南学院暗中护卫薰儿，往来传话，宣达族长召回之命"},
+    {"chapterStart": 760, "chapterEnd": 1304, "title": "音讯纽带", "cultivationAt": "", "situation": "长年为薰儿打探萧炎动向，引其入古界与小姐相会"},
+    {"chapterStart": 1562, "chapterEnd": 1579, "title": "巅峰见证", "cultivationAt": "", "situation": "见证萧炎登临绝巅，联军出动前于竹房外含笑送行"}
+  ],
+  "genderNote": "男：自称老夫"
+}

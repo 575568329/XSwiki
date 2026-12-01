@@ -1,0 +1,198 @@
+{
+ "jixuan": {
+  "keptBy": {
+   "file": "dafengdagengren.json",
+   "name": "姬玄"
+  },
+  "renamed": [
+   {
+    "book": "fanrenxiuxianzhuan",
+    "name": "极炫",
+    "newId": "jixuan2",
+    "relationshipRefsUpdated": 0
+   }
+  ]
+ },
+ "luanyu": {
+  "keptBy": {
+   "file": "dafengdagengren.json",
+   "name": "鸾钰"
+  },
+  "renamed": [
+   {
+    "book": "xuanjianxianzu",
+    "name": "卢安宇",
+    "newId": "luanyu2",
+    "relationshipRefsUpdated": 0
+   }
+  ]
+ },
+ "ziyan": {
+  "keptBy": {
+   "file": "doupocangqiong.json",
+   "name": "紫妍"
+  },
+  "renamed": [
+   {
+    "book": "xuanjianxianzu",
+    "name": "紫烟",
+    "newId": "ziyan2",
+    "relationshipRefsUpdated": 0
+   }
+  ]
+ },
+ "suqian": {
+  "keptBy": {
+   "file": "doupocangqiong.json",
+   "name": "苏千"
+  },
+  "renamed": [
+   {
+    "book": "guimizhizhu",
+    "name": "苏茜",
+    "newId": "suqian2",
+    "relationshipRefsUpdated": 1
+   }
+  ]
+ },
+ "guyou": {
+  "keptBy": {
+   "file": "xuanjianxianzu.json",
+   "name": "顾攸"
+  },
+  "renamed": [
+   {
+    "book": "doupocangqiong",
+    "name": "骨幽",
+    "newId": "guyou2",
+    "relationshipRefsUpdated": 1
+   }
+  ]
+ },
+ "yanli": {
+  "keptBy": {
+   "file": "fanrenxiuxianzhuan.json",
+   "name": "妍丽"
+  },
+  "renamed": [
+   {
+    "book": "doupocangqiong",
+    "name": "炎利",
+    "newId": "yanli2",
+    "relationshipRefsUpdated": 1
+   }
+  ]
+ },
+ "pingling": {
+  "keptBy": {
+   "file": "fanrenxiuxianzhuan.json",
+   "name": "瓶灵"
+  },
+  "renamed": [
+   {
+    "book": "xuanjianxianzu",
+    "name": "屏灵",
+    "newId": "pingling2",
+    "relationshipRefsUpdated": 0
+   }
+  ]
+ },
+ "chenyang": {
+  "keptBy": {
+   "file": "xuanjianxianzu.json",
+   "name": "陈鸯"
+  },
+  "renamed": [
+   {
+    "book": "fanrenxiuxianzhuan",
+    "name": "晨阳",
+    "newId": "chenyang2",
+    "relationshipRefsUpdated": 0
+   }
+  ]
+ },
+ "liuyu": {
+  "keptBy": {
+   "file": "yewujiang.json",
+   "name": "六欲"
+  },
+  "renamed": [
+   {
+    "book": "fanrenxiuxianzhuan",
+    "name": "柳玉",
+    "newId": "liuyu2",
+    "relationshipRefsUpdated": 0
+   }
+  ]
+ },
+ "jiangyun": {
+  "keptBy": {
+   "file": "zhetian.json",
+   "name": "姜云"
+  },
+  "renamed": [
+   {
+    "book": "fanrenxiuxianzhuan",
+    "name": "姜云",
+    "newId": "jiangyun2",
+    "relationshipRefsUpdated": 0
+   }
+  ]
+ },
+ "yilian": {
+  "keptBy": {
+   "file": "guimizhizhu.json",
+   "name": "伊莲"
+  },
+  "renamed": [
+   {
+    "book": "limingzhijian",
+    "name": "伊莲",
+    "newId": "yilian2",
+    "relationshipRefsUpdated": 0
+   }
+  ]
+ },
+ "daixi": {
+  "keptBy": {
+   "file": "xuanjianxianzu.json",
+   "name": "骀悉"
+  },
+  "renamed": [
+   {
+    "book": "guimizhizhu",
+    "name": "黛西",
+    "newId": "daixi2",
+    "relationshipRefsUpdated": 0
+   }
+  ]
+ },
+ "maji": {
+  "keptBy": {
+   "file": "limingzhijian.json",
+   "name": "玛姬"
+  },
+  "renamed": [
+   {
+    "book": "wojiazaileshenmixuemianban",
+    "name": "玛姬",
+    "newId": "maji2",
+    "relationshipRefsUpdated": 3
+   }
+  ]
+ },
+ "aidemeng": {
+  "keptBy": {
+   "file": "limingzhijian.json",
+   "name": "埃德蒙"
+  },
+  "renamed": [
+   {
+    "book": "wojiazaileshenmixuemianban",
+    "name": "爱德蒙",
+    "newId": "aidemeng2",
+    "relationshipRefsUpdated": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "朱广孝",
+  "persona": {
+    "appearance": "不苟言笑的青年打更人，面瘫脸惜字如金，佩制式铜锣与佩刀的实干派。",
+    "personality": ["沉默寡言", "老实肯干", "憨直重情", "务实谨慎", "藏拙可爱"],
+    "motivation": "攒够彩礼娶青梅竹马的邻家妹子，安稳当好打更人。",
+    "arc": "与许七安宋廷风同袍一生，云州历战，京城守土，终成银锣娶妻抱子。"
+  },
+  "evidence": [
+    "【第62章】“朱广孝。”不苟言笑的青年说完，便不再说话。",
+    "【第70章】闷葫芦摇摇头：“不碍事，只是断了两根肋骨。”",
+    "【第365章】离开京城，便不要再回来了，我们兄弟仨也许再没有相见之日。不过挺好，总比没命强。",
+    "【第689章】快没箭矢和弹丸了，最多再顶一波，接下来就要跟这群叛军玩命了。"
+  ],
+  "timeline": [
+    {"chapter": 62, "event": "入衙与许七安宋廷风同队"},
+    {"chapter": 69, "event": "太康县协力猎杀炼神妖物"},
+    {"chapter": 103, "event": "抄家案为许七安作证押送"},
+    {"chapter": 183, "event": "云州行前攒彩礼议亲"},
+    {"chapter": 365, "event": "劝许七安离京避祸话别"},
+    {"chapter": 641, "event": "已升银锣带新人当值"},
+    {"chapter": 689, "event": "外城防线血战云州叛军"},
+    {"chapter": 716, "event": "随迎亲队伍贺许七安大婚"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "同袍兄弟"},
+    {"name": "宋廷风", "relation": "多年搭档"},
+    {"name": "李玉春", "relation": "直属上司"},
+    {"name": "杨砚", "relation": "相护金锣"},
+    {"name": "魏渊", "relation": "衙门之主"},
+    {"name": "吕青", "relation": "办案相识"},
+    {"name": "姬远", "relation": "看押囚犯"}
+  ],
+  "stages": [
+    {"chapterStart": 62, "chapterEnd": 126, "title": "京城铜锣", "cultivationAt": "武夫 练气境", "situation": "李玉春麾下铜锣，与许七安结为莫逆。"},
+    {"chapterStart": 142, "chapterEnd": 238, "title": "云州历练", "cultivationAt": "武夫 练气境", "situation": "随巡抚赴云州办案剿匪，历经战火归京。"},
+    {"chapterStart": 253, "chapterEnd": 400, "title": "同袍聚散", "cultivationAt": "", "situation": "佛门斗法、北行诸案中随侍照应同僚。"},
+    {"chapterStart": 641, "chapterEnd": 796, "title": "银锣岁月", "cultivationAt": "", "situation": "升任银锣，京城保卫战守外城，贺大婚。"}
+  ],
+  "genderNote": "男：娶妻生子的打更人汉子"
+}

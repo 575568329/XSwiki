@@ -1,0 +1,35 @@
+{
+  "name": "六欲",
+  "persona": {
+    "appearance": "玄女天戈中的上古器灵，源自玄黄道场，言谈热络如絮叨老者。",
+    "personality": ["热情嘴碎", "锲而不舍", "老魔做派", "重诺兜底"],
+    "motivation": "为玄黄道场拉拢秦铭这等异数，重振玄门正宗的声威。",
+    "arc": "从天戈碎片器灵到玄黄老魔，一路死缠招揽秦铭，终如愿亲传圣火解其惑。"
+  },
+  "evidence": [
+    "【第410章】我这里有一篇真经，名为六欲圣火篇，可以帮你炼神。",
+    "【第412章】我只是一块碎片，往事成尘，很多都难以追溯了。",
+    "【第679章】铭子来了就不要走了，玄黄道场比夜州更适合你",
+    "【第680章】老夫着实不喜，甚至都有了亲自教导你的念头。"
+  ],
+  "timeline": [
+    {"chapter": 410, "event": "天戈器灵现身，荐六欲圣火"},
+    {"chapter": 412, "event": "自述只是碎片，往事成尘"},
+    {"chapter": 475, "event": "借姜苒书信私邀秦铭"},
+    {"chapter": 499, "event": "招揽不成，暗谋作罢"},
+    {"chapter": 678, "event": "玄黄道场喜迎秦铭上门"},
+    {"chapter": 685, "event": "担保借药，亲传六欲圣火"},
+    {"chapter": 693, "event": "为秦铭解体内门之疑"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "热忱招揽"},
+    {"name": "姜苒", "relation": "寄灵兵器主"},
+    {"name": "黎清月", "relation": "护持同行"}
+  ],
+  "stages": [
+    {"chapterStart": 410, "chapterEnd": 415, "title": "天戈器灵", "cultivationAt": "", "situation": "玄女天戈内残存的碎片器灵，向秦铭荐功劝行。"},
+    {"chapterStart": 475, "chapterEnd": 499, "title": "招揽说客", "cultivationAt": "", "situation": "私传讯息邀秦铭入玄黄道场，屡试屡败仍不死心。"},
+    {"chapterStart": 678, "chapterEnd": 707, "title": "玄黄老魔", "cultivationAt": "", "situation": "迎秦铭入道场，亲传圣火并解大圣体内门之惑。"}
+  ],
+  "genderNote": "男：器灵自称老夫"
+}

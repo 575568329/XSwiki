@@ -1,0 +1,30 @@
+{
+  "verdicts": [
+    {"name": "秦铭", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "祖师境", "note": "主角，全书核心人物"},
+    {"name": "有人", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "泛称，无固定指代"},
+    {"name": "周天", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "妖庭殿下，非周天术语"},
+    {"name": "孟星海", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "第四境", "note": "具体人物，独立言行"},
+    {"name": "黎清月", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "第三境", "note": "具体人物，独立言行"},
+    {"name": "小乌", "verdict": "aliasOf", "aliasOf": "乌耀祖", "corrected": null, "kind": null, "rank": null, "note": "昵称，与正名混用"},
+    {"name": "乌耀祖", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "第三境", "note": "具体人物，小乌即其昵称"},
+    {"name": "项毅武", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "具体人物，独立言行"},
+    {"name": "陆自在", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "第五境", "note": "具体人物，独立言行"},
+    {"name": "牛无为", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "具体人物，独立言行"},
+    {"name": "沐时年", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "祖师境", "note": "具体人物，独立言行"},
+    {"name": "刘墨", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "第八境", "note": "具体人物，即刘老头"},
+    {"name": "直接", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "副词，无指代"},
+    {"name": "余根生", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "第五境", "note": "具体人物，独立言行"},
+    {"name": "很多人", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "泛称，无固定指代"},
+    {"name": "梦知语", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "祖师境", "note": "具体人物，独立言行"},
+    {"name": "刘老头", "verdict": "aliasOf", "aliasOf": "刘墨", "corrected": null, "kind": null, "rank": null, "note": "村中称呼，指同一人"},
+    {"name": "他又", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "代词加副词碎片"},
+    {"name": "司夜璃", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "具体人物，独立言行"},
+    {"name": "白蒙", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "具体人物，独立言行"},
+    {"name": "青年男子", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "外貌泛称，指代多人"},
+    {"name": "会长", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "尊号", "rank": null, "note": "银发女子绰号，另涉老会长"},
+    {"name": "许岳平", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "双树村村长，具体人物"},
+    {"name": "金色身影", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "描写短语，指代多变"},
+    {"name": "后他", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "代词碎片，无指代"},
+    {"name": "姜苒", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "第五境（纯阳境）", "note": "具体人物，独立言行"}
+  ]
+}

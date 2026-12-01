@@ -1,0 +1,34 @@
+{
+ "name": "陈泰",
+ "persona": {
+  "appearance": "长须飘飘的云鹿书院大儒，爱抚须大笑的老顽童。",
+  "personality": ["毒舌爱嘲", "好为人师", "通透豁达", "重浩然气"],
+  "motivation": "与老友斗嘴抢学生，守护书院传承与读书人风骨。",
+  "arc": "考校许七安诗才并护其家眷，学宫斗法看家，云州平后向杨恭通报战局。"
+ },
+ "evidence": [
+  "【第38章】我笑你们被名利遮了眼，哦，还有嫉妒。",
+  "【第39章】宁宴啊，你是块璞玉，想要成材，尚需雕琢。这两老匹夫活糙的很，你转投老夫门下吧。",
+  "【第697章】院长让我留在书院看家,半点军功都没捞到。"
+ ],
+ "timeline": [
+  {"chapter": 38, "event": "考诗许诺，保许府女眷周全"},
+  {"chapter": 39, "event": "品劝学诗，顺带挖角抢学生"},
+  {"chapter": 41, "event": "与张慎李慕白斗法背刺双杀"},
+  {"chapter": 59, "event": "品浮香诗，议招紫阳居士"},
+  {"chapter": 504, "event": "学宫言出法随，白嫖兵书大战"},
+  {"chapter": 697, "event": "书院看家，向杨恭通报平叛"}
+ ],
+ "relationships": [
+  {"name": "张慎", "relation": "斗嘴老友"},
+  {"name": "李慕白", "relation": "互怼老友"},
+  {"name": "赵守", "relation": "书院院长"},
+  {"name": "许七安", "relation": "欣赏的璞玉"}
+ ],
+ "stages": [
+  {"chapterStart": 37, "chapterEnd": 45, "title": "书院论诗", "cultivationAt": "六品儒生", "situation": "考校许七安，与张李二友笔墨斗法。"},
+  {"chapterStart": 503, "chapterEnd": 504, "title": "学宫斗法", "cultivationAt": "六品儒生", "situation": "言出法随大战二儒，被院长喝止。"},
+  {"chapterStart": 697, "chapterEnd": 797, "title": "看家叙旧", "cultivationAt": "六品儒生", "situation": "战后守书院通报平叛，续与老友弈棋。"}
+ ],
+ "genderNote": "男：云鹿书院大儒"
+}

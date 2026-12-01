@@ -1,0 +1,42 @@
+{
+  "name": "温灵溪",
+  "persona": {
+    "appearance": "亭亭玉立，鹅蛋脸白皙晶莹，眼眸如清泉澄澈，青丝垂腰，气质冷艳",
+    "personality": ["高傲冷艳", "坚韧坦然", "口快带刺"],
+    "motivation": "寻大凶大恶之徒为道侣替天行道，后欲离开异界返乡",
+    "arc": "道子归乡择婿，神藕之身历险烧毁后成大圣，异界认秦铭为小叔"
+  },
+  "evidence": [
+    "【第642章】以瑶光城为中心，八百万里内，温灵溪为我辈之中第一人",
+    "【第643章】温灵溪走了过来，亭亭玉立，鹅蛋脸白皙晶莹，眼眸如清泉般澄澈，气质趋于冷艳。",
+    "【第784章】来人正是温灵溪，修真文明本土大圣。",
+    "【第851章】如今看来似乎没吃亏，我这小叔居然有道尊之资"
+  ],
+  "timeline": [
+    {"chapter": 642, "event": "瑶光仙城亮相，被誉同辈第一人"},
+    {"chapter": 643, "event": "父与秦铭牛无为称兄，被迫矮一辈"},
+    {"chapter": 645, "event": "神藕之身随队探易命之地，过三重关"},
+    {"chapter": 660, "event": "藕身烧毁垂危，师尊白凤亲临"},
+    {"chapter": 662, "event": "真身亲临瑶光城，亮出大圣身份"},
+    {"chapter": 784, "event": "万神山剧变，被吸入异界"},
+    {"chapter": 820, "event": "异界入大秦，与故人聚首"},
+    {"chapter": 851, "event": "认定小叔秦铭有道尊之资"}
+  ],
+  "relationships": [
+    {"name": "温崇光", "relation": "父亲"},
+    {"name": "秦铭", "relation": "认作小叔"},
+    {"name": "牛无为", "relation": "被喊叔叔"},
+    {"name": "季星然", "relation": "瑶光旧识"},
+    {"name": "周天", "relation": "同行旧识"},
+    {"name": "梦知语", "relation": "同行同伴"},
+    {"name": "司夜璃", "relation": "并肩同伴"},
+    {"name": "钱诚", "relation": "师门故交"}
+  ],
+  "stages": [
+    {"chapterStart": 642, "chapterEnd": 643, "title": "瑶光道子", "cultivationAt": "", "situation": "修真文明道子归乡，家族急为择婿，父亲与秦铭牛无为结拜"},
+    {"chapterStart": 644, "chapterEnd": 660, "title": "易命历险", "cultivationAt": "", "situation": "神藕之身随行探易命之地，过三重关取经，藕身烧毁垂危"},
+    {"chapterStart": 662, "chapterEnd": 786, "title": "本土大圣", "cultivationAt": "", "situation": "真身亲临瑶光城亮出大圣身份，万神山剧变中被吸入异界"},
+    {"chapterStart": 820, "chapterEnd": 851, "title": "异界大秦", "cultivationAt": "", "situation": "入大秦阵营与故人并肩作战，认定小叔秦铭有道尊之资"}
+  ],
+  "genderNote": "女：温崇光之女，鹅蛋脸仙子"
+}

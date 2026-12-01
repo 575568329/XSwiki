@@ -1,0 +1,38 @@
+{
+  "name": "雅妃",
+  "persona": {
+    "appearance": "成熟妩媚的美人，桃花眸眼波流转，旗袍衬玲珑身段，举手投足风情动人",
+    "personality": ["妩媚", "机敏", "重义", "干练", "隐忍"],
+    "motivation": "在米特尔与萧家之间经营生意与情义，护萧家周全",
+    "arc": "从乌坦城首席拍卖师到米特尔当家，三年苦撑萧家危局，终迎萧炎归来"
+  },
+  "evidence": [
+    "【第22章】米特尔拍卖场首席拍卖师：雅妃，乌坦城几乎无人不晓的美人",
+    "【第274章】云岚宗的三位长老暂时被海老拖住了",
+    "【第644章】萧鼎大哥叫我雅妃便可",
+    "【第657章】你这臭小子，还舍得回来啊。"
+  ],
+  "timeline": [
+    {"chapter": 22, "event": "拍卖会初识少年萧炎"},
+    {"chapter": 61, "event": "拍卖会外与三大家族周旋"},
+    {"chapter": 77, "event": "侯客厅接洽丹药生意"},
+    {"chapter": 103, "event": "为萧炎备齐远行物资"},
+    {"chapter": 201, "event": "帝都宴会借萧炎挡木战"},
+    {"chapter": 274, "event": "森林赠图助萧炎脱追杀"},
+    {"chapter": 644, "event": "察云岚宗动静召集众议"},
+    {"chapter": 657, "event": "庄园死守喜迎萧炎归来"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "挚友"},
+    {"name": "海波东", "relation": "盟友"},
+    {"name": "谷尼", "relation": "同僚"},
+    {"name": "萧战", "relation": "故交"}
+  ],
+  "stages": [
+    {"chapterStart": 22, "chapterEnd": 103, "title": "乌坦城主事", "cultivationAt": "", "situation": "米特尔拍卖场首席拍卖师，以生意结交萧家"},
+    {"chapterStart": 197, "chapterEnd": 274, "title": "帝都与援手", "cultivationAt": "", "situation": "帝都宴会重遇萧炎，森林赠图助其逃离云岚宗追杀"},
+    {"chapterStart": 592, "chapterEnd": 658, "title": "苦撑危局", "cultivationAt": "", "situation": "萧家罹难后与海波东勉力支撑，独迎萧炎归来"},
+    {"chapterStart": 659, "chapterEnd": 736, "title": "炎盟岁月", "cultivationAt": "", "situation": "米特尔随海波东并入炎盟，继续执掌加玛生意"}
+  ],
+  "genderNote": "女：米特尔拍卖场女拍卖师"
+}

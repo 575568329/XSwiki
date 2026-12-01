@@ -1,0 +1,35 @@
+{
+  "name": "夏一鸣",
+  "persona": {
+    "appearance": "白衣皇子，龙行虎步，身材健硕，雄姿飞扬，有气吞山河之势。",
+    "personality": ["豪爽好客", "谨慎知机", "重故旧情", "仗义疏财"],
+    "motivation": "维系大夏皇朝源脉与传承，广结天下强援，稳居中州。",
+    "arc": "北域神城豪爽皇子，与叶凡结为故交互赠源礼，继位大夏皇主，晚年与旧友醉忆当年。"
+  },
+  "evidence": [
+    "【第332章】大夏皇子名为夏一鸣，白衣小尼姑名为夏一琳，相熟后几人称呼便随便了起来。",
+    "【第333章】我们家族的祖辈切源时，从石中得到一部天书，令我们无可阻挡的崛起，因此而开创了大夏皇朝",
+    "【第855章】为首者正是夏一鸣，而今已成为了夏主",
+    "【第1482章】叶兄，一别多年，甚是想念。"
+  ],
+  "timeline": [
+    {"chapter": 332, "event": "北域神城结识叶凡，泄佛门秘辛"},
+    {"chapter": 363, "event": "神城迎归叶凡，把酒重聚"},
+    {"chapter": 402, "event": "赠叶凡五万斤源"},
+    {"chapter": 500, "event": "神城迎叶凡安然归来"},
+    {"chapter": 855, "event": "已继位成为大夏皇主"},
+    {"chapter": 1482, "event": "以皇主之身率众声援叶凡"},
+    {"chapter": 1745, "event": "与妖月空等故友醉忆神城岁月"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "故交挚友"},
+    {"name": "妖月空", "relation": "老友"},
+    {"name": "李黑水", "relation": "酒友"}
+  ],
+  "stages": [
+    {"chapterStart": 332, "chapterEnd": 500, "title": "大夏皇子", "cultivationAt": "", "situation": "常驻北域神城，与叶凡、妖月空等结识，赌石论源，泄露佛门秘辛。"},
+    {"chapterStart": 855, "chapterEnd": 1545, "title": "继位夏主", "cultivationAt": "", "situation": "继任大夏皇主，成中州一方雄主，屡赴盛会声援叶凡。"},
+    {"chapterStart": 1744, "chapterEnd": 1745, "title": "故友重逢", "cultivationAt": "", "situation": "盛世聚会与旧友重逢，醉忆当年纵横东荒中州岁月。"}
+  ],
+  "genderNote": "男：大夏皇子，龙行虎步"
+}

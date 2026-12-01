@@ -12,6 +12,10 @@ export const store = reactive({
   detailId: null,
   lightboxSrc: null,
   promptView: null, // {name, text} 立绘生成提示词弹窗（CharacterCard 角标触发）
+  genTarget: null,  // {bookId, cid, name, presetPrompt?} 生成弹窗目标（生成立绘按钮触发，P0-b 消费）
+  viewerArt: null,  // {kind:'official'|'community', bookId, cid, name, src?, item?} 社区/官方查看器（P1-b）
+  shareTarget: null, // {bookId, cid, name} 分享弹窗目标
+  portraitsDirty: 0, // 时间戳：本地立绘库变更信号（下载保存后 CharacterCard 刷新）
   // 阅读设置（按书持久化）
   spoiler: true,
   progress: 0,

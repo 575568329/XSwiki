@@ -1,0 +1,42 @@
+{
+  "name": "许平峰",
+  "persona": {
+    "appearance": "白衣如雪的清逸术士，云淡风轻智珠在握，眼底藏着算计苍生的凉意。",
+    "personality": ["机关算尽", "冷血无情", "志吞天下", "轻慢亲情", "坚韧隐忍"],
+    "motivation": "夺中原练化九州气运，弑师晋升天命师，登临超凡之巅。",
+    "arc": "潜龙城国师、监正叛徒；以长子为气运容器布局多年，云州举兵终兵败，被嫡长子亲手了结。"
+  },
+  "evidence": [
+    "【第402章】佛门之外，能解封魔钉的只有神殊",
+    "【第535章】许平峰生下嫡长子的目的，只是为了作承载国运的容器。",
+    "【第534章】这就是为父当年窃取大奉国运的阵法",
+    "【第693章】兵败了，陛下做好出海的准备吧。"
+  ],
+  "timeline": [
+    {"chapter": 402, "event": "观星阁密议，评点亲子处境"},
+    {"chapter": 495, "event": "遭监正点破，忌惮设局不敢亲出"},
+    {"chapter": 534, "event": "傀儡赴云州，布聚气运大阵"},
+    {"chapter": 556, "event": "沙盘折服戚广伯，收为潜龙城用"},
+    {"chapter": 584, "event": "催醒蛊神，钳制蛊族超凡"},
+    {"chapter": 626, "event": "联白帝佛门，云海围杀监正"},
+    {"chapter": 689, "event": "亲率云州军攻打京城"},
+    {"chapter": 693, "event": "兵败护帝出海，后为亲子所杀"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "父子相仇"},
+    {"name": "许元霜", "relation": "父女"},
+    {"name": "许元槐", "relation": "父子"},
+    {"name": "姬白晴", "relation": "夫妻"},
+    {"name": "姬玄", "relation": "国师少主"},
+    {"name": "监正", "relation": "弑师叛徒"},
+    {"name": "戚广伯", "relation": "麾下大将"}
+  ],
+  "stages": [
+    {"chapterStart": 402, "chapterEnd": 470, "title": "潜龙国师", "cultivationAt": "二品练气士", "situation": "蛰伏云州布局中原，以长子为容器谋夺气运"},
+    {"chapterStart": 534, "chapterEnd": 590, "title": "双线谋局", "cultivationAt": "二品练气士", "situation": "傀儡赴南疆聚气运，唤醒蛊神钳制蛊族"},
+    {"chapterStart": 620, "chapterEnd": 660, "title": "弑师监正", "cultivationAt": "二品练气士", "situation": "联合白帝佛门围杀监正，策动云州称帝南侵"},
+    {"chapterStart": 689, "chapterEnd": 693, "title": "兵败出逃", "cultivationAt": "二品练气士", "situation": "攻京城失利，护姬氏帝出海遁走"},
+    {"chapterStart": 694, "chapterEnd": 700, "title": "穷途末路", "cultivationAt": "二品练气士", "situation": "赴海底裂谷寻白帝真身求翻盘，终被亲子格杀"}
+  ],
+  "genderNote": "男：许七安生父，国师"
+}

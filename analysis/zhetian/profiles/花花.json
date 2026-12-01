@@ -1,0 +1,44 @@
+{
+  "name": "花花",
+  "persona": {
+    "appearance": "地球灵山孩童，天生佛骨，光头粉嫩大眼，长大后朴实如农家青年。",
+    "personality": ["古灵精怪", "匪气油滑", "佛慧虔诚", "嘴贫告状"],
+    "motivation": "以释迦佛骨满腹经文修佛成道，随师傅叶凡护人族、斗佛门诸敌。",
+    "arc": "地球灵山得佛骨经文被叶凡剃度，古灵精怪的小神棍长成天庭佛徒，终证准帝未来佛之身。"
+  },
+  "evidence": [
+    "【第1017章】孩童花花佛感十足，不多时就寻到了一部残经，引起了叶凡的注意",
+    "【第1110章】叶凡摸了摸他亲自剃度的小和尚花花的光头",
+    "【第1110章】我很虔诚与认真，争取干一票大的，呼唤出人族大帝来，将古族那帮孙子都灭掉。",
+    "【第1499章】多年过去后，他早已长大成人，看起来很朴实，一个老实巴交的年轻人，颇有佛家气韵。",
+    "【第1789章】花花而今是准帝，实力强大之极，怎么会发生这种变故。"
+  ],
+  "timeline": [
+    {"chapter": 1017, "event": "地球灵山得释迦佛骨传承经文"},
+    {"chapter": 1110, "event": "叶凡亲自剃度，收为弟子"},
+    {"chapter": 1111, "event": "太初矿外祷告，感召大帝神念"},
+    {"chapter": 1176, "event": "天之村以进化液淬体蜕变"},
+    {"chapter": 1499, "event": "须弥山长大成人，佛骨护身无恙"},
+    {"chapter": 1616, "event": "以万朵道花战佛门女尼等"},
+    {"chapter": 1789, "event": "准帝位自封神坛，证未来佛"},
+    {"chapter": 1812, "event": "随师同赴终局"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "师傅"},
+    {"name": "叶瞳", "relation": "大师兄"},
+    {"name": "小松", "relation": "同门"},
+    {"name": "杨熙", "relation": "师弟"},
+    {"name": "黑皇", "relation": "损友长辈"},
+    {"name": "段德", "relation": "交易师伯"},
+    {"name": "龙马", "relation": "损友"},
+    {"name": "齐罗", "relation": "偷酒忘年"}
+  ],
+  "stages": [
+    {"chapterStart": 1017, "chapterEnd": 1022, "title": "灵山佛骨", "cultivationAt": "", "situation": "地球灵山天生佛骨孩童，得释迦牟尼头盖骨传承经文，随叶凡赴北斗。"},
+    {"chapterStart": 1110, "chapterEnd": 1212, "title": "剃度小神棍", "cultivationAt": "", "situation": "被叶凡剃度收徒，天之村进化液淬体，随师历练油滑好货。"},
+    {"chapterStart": 1475, "chapterEnd": 1502, "title": "须弥证佛心", "cultivationAt": "", "situation": "长大成人赴须弥山，被度化又凭佛骨无恙，见识佛门本相。"},
+    {"chapterStart": 1614, "chapterEnd": 1668, "title": "天庭佛徒", "cultivationAt": "", "situation": "自称天庭佛徒，口生莲花万朵道花战群雄，护师门扬威。"},
+    {"chapterStart": 1789, "chapterEnd": 1812, "title": "准帝佛身", "cultivationAt": "准帝", "situation": "自封神坛体悟信仰，眉心溢血证未来佛之身，由叶凡唤醒抉择。"}
+  ],
+  "genderNote": "男：小和尚光头，自称贫僧佛爷"
+}

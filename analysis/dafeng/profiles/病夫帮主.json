@@ -1,0 +1,33 @@
+{
+ "name": "病夫帮主",
+ "persona": {
+  "appearance": "眼眶深陷、气血虚浮的憔悴汉子，一双浑浊眸子。",
+  "personality": ["老江湖稳", "知恩图报", "危急仗义", "外弱内韧"],
+  "motivation": "带后土帮兄弟活着出墓，守住盗墓贼的道义名号。",
+  "arc": "困墓折损苦撑，迎援脱险，阴尸出洞时折返救丽娜，立碑谢恩公。"
+ },
+ "evidence": [
+  "【第277章】那是一个怪物，很强大的怪物，它在狩猎我们，每天吃两个人，多了不要，少了不行。",
+  "【第283章】请道长告诉我们恩人的大名。后土帮虽然是掘墓的窃贼，江湖下九流，但我们一样懂的知恩图报。",
+  "【第283章】病夫帮主心里怒骂，忍着强烈的恐惧折返，试图带走丽娜。"
+ ],
+ "timeline": [
+  {"chapter": 277, "event": "困迷宫墓，兄弟日日失踪"},
+  {"chapter": 278, "event": "钱友携救兵归，闻讯大惊"},
+  {"chapter": 279, "event": "以老经验建议先摸墙探墓"},
+  {"chapter": 280, "event": "惊见干尸拜主，战战兢兢"},
+  {"chapter": 283, "event": "忍惧折返救丽娜，脱险立碑"}
+ ],
+ "relationships": [
+  {"name": "钱友", "relation": "舵主下属"},
+  {"name": "公羊宿", "relation": "副帮主"},
+  {"name": "丽娜", "relation": "倚仗恩人"},
+  {"name": "许七安", "relation": "立碑谢的恩公"}
+ ],
+ "stages": [
+  {"chapterStart": 277, "chapterEnd": 277, "title": "困墓苦撑", "cultivationAt": "凡人 未入品", "situation": "魔物猎食兄弟日减，倚丽娜苟延残喘。"},
+  {"chapterStart": 278, "chapterEnd": 279, "title": "迎援探墓", "cultivationAt": "凡人 未入品", "situation": "接纳天地会救援，随队重探主墓。"},
+  {"chapterStart": 283, "chapterEnd": 283, "title": "救人谢恩", "cultivationAt": "凡人 未入品", "situation": "阴尸出洞折返救丽娜，誓立长生碑。"}
+ ],
+ "genderNote": "男：后土帮帮主"
+}

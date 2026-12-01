@@ -1,0 +1,37 @@
+{
+  "name": "加刑天",
+  "persona": {
+    "appearance": "一身麻袍的老者，目光浑浊却藏着锋芒，举手投足间是皇室宿老的气度",
+    "personality": ["老成", "审慎", "务实", "圆滑", "忧国"],
+    "motivation": "以一身维系加玛皇室威严，为皇室寻一个可靠的将来",
+    "arc": "加玛皇室唯一斗皇，从冷眼观望萧炎到押注炎盟，独木撑皇室终得传承之诺"
+  },
+  "evidence": [
+    "【第237章】这个小家伙，不简单啊",
+    "【第668章】呵呵，萧炎小兄弟，没想到三年不见，你竟然便是到了这般地步",
+    "【第736章】这等大事，我皇室自然也是要来凑凑热闹",
+    "【第707章】整个皇室除了那头幽海蛟兽之外，便只有加刑天一人"
+  ],
+  "timeline": [
+    {"chapter": 237, "event": "三年之约上惊叹斗气铠甲"},
+    {"chapter": 253, "event": "云岚宗前共观斗宗威压"},
+    {"chapter": 668, "event": "帝都重见凯旋的萧炎"},
+    {"chapter": 680, "event": "决战云山皇室压阵观战"},
+    {"chapter": 706, "event": "联盟议事皇室凑热闹"},
+    {"chapter": 707, "event": "观公会入盟暗叹炎盟势"},
+    {"chapter": 766, "event": "旧敌晋斗宗自感处境危"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "盟友"},
+    {"name": "夭夜", "relation": "同僚"},
+    {"name": "法犸", "relation": "故交"},
+    {"name": "纳兰桀", "relation": "同僚"},
+    {"name": "海波东", "relation": "相识"}
+  ],
+  "stages": [
+    {"chapterStart": 229, "chapterEnd": 253, "title": "皇室柱石", "cultivationAt": "斗皇", "situation": "加玛皇室顶梁老者，三年之约时与法犸同观风云"},
+    {"chapterStart": 668, "chapterEnd": 681, "title": "押注萧炎", "cultivationAt": "斗皇", "situation": "帝都迎回萧炎，随其决战云岚宗压阵观战"},
+    {"chapterStart": 706, "chapterEnd": 766, "title": "炎盟共存", "cultivationAt": "斗皇巅峰", "situation": "皇室入炎盟共荣，忧皇室后继唯己一人"}
+  ],
+  "genderNote": "男：加玛皇室男性老者"
+}

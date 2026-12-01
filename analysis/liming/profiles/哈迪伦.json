@@ -1,0 +1,32 @@
+{
+  "name": "哈迪伦",
+  "persona": {
+    "appearance": "黑色短发微卷、身材高大挺拔的奥古斯都皇子，斗篷上皇家纹章夺目",
+    "personality": ["克制坚忍", "锐意整肃", "开朗念亲"],
+    "motivation": "以禁军之权守护帝国安稳，与姐姐共担皇室责任。",
+    "arc": "掌黑曜石禁军的皇位竞争者，历整肃与革新，共守帝国文脉。"
+  },
+  "evidence": [
+    "【第758章】她的弟弟，哈迪伦·奥古斯都亲王是她强有力的竞争对手",
+    "【第845章】黑色短发微卷、身材高大挺拔的哈迪伦·奥古斯都站在奥兰戴尔之喉附近的一处山岗上",
+    "【第1516章】这项工作我记得最后是哈迪伦和你在共同负责。"
+  ],
+  "timeline": [
+    {"chapter": 758, "event": "被评估为帝位竞争者，掌禁军"},
+    {"chapter": 845, "event": "督察奥兰戴尔之喉寻永眠者遗痕"},
+    {"chapter": 993, "event": "坐镇黑曜石宫主导贵族清查"},
+    {"chapter": 1271, "event": "与玛蒂尔达研战神教会去神圣化"},
+    {"chapter": 1380, "event": "暂代游荡者部队事务"},
+    {"chapter": 1516, "event": "与玛蒂尔达共掌帝国典籍编纂"}
+  ],
+  "relationships": [
+    {"name": "玛蒂尔达", "relation": "姐姐政敌"},
+    {"name": "罗塞塔", "relation": "父皇"}
+  ],
+  "stages": [
+    {"chapterStart": 758, "chapterEnd": 845, "title": "禁军亲王", "cultivationAt": "超凡者", "situation": "执掌黑曜石禁军，巡视旧帝都诅咒之地"},
+    {"chapterStart": 987, "chapterEnd": 1271, "title": "整肃与革新", "cultivationAt": "超凡者", "situation": "主持贵族清查，参赞战神教会世俗化"},
+    {"chapterStart": 1380, "chapterEnd": 1516, "title": "文脉守护", "cultivationAt": "超凡者", "situation": "与玛蒂尔达共编帝国典籍，存续文明火种"}
+  ],
+  "genderNote": "男：文中以他与殿下相称"
+}

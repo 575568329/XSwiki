@@ -1,0 +1,36 @@
+{
+  "name": "金娜",
+  "persona": {
+    "appearance": "束马尾辫的年轻女骑士，狮鹫骑士世家出身，军装干练眼神坚毅。",
+    "personality": ["稳重上进", "勤学善思", "忠勇果决", "居安思危"],
+    "motivation": "在军事技术迭代中不掉队，率空军为联盟赢下每一场硬仗。",
+    "arc": "从子爵信使到狮鹫骑士，再执掌龙骑兵与空天要塞的空军名将。"
+  },
+  "evidence": [
+    "【第623章】狮鹫骑士金娜驾驭着与自己搭档了八年的伙伴，掩护着精灵巨鹰划过晴空",
+    "【第623章】曾经效忠莱斯利子爵的女骑士深刻地理解到了这一点",
+    "【第746章】塞西尔帝国第一期龙骑兵部队，今日成立！",
+    "【第1336章】我是塞西尔空中部队最高指挥官金娜·普林斯"
+  ],
+  "timeline": [
+    {"chapter": 623, "event": "侦察掩护，引导黑龙玛姬突围"},
+    {"chapter": 746, "event": "受训百日，出任首任龙骑兵指挥官"},
+    {"chapter": 841, "event": "与玛姬搭档驾机执行任务"},
+    {"chapter": 1336, "event": "以空中部队统帅调查法尔姆战役"},
+    {"chapter": 1398, "event": "尘世黎明号力战蠕行之灾负伤"},
+    {"chapter": 1399, "event": "下令超临界加速器齐射破敌"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "君主"},
+    {"name": "索尼娅", "relation": "飞行教官"},
+    {"name": "索尔德林", "relation": "同僚"},
+    {"name": "玛姬", "relation": "战友"},
+    {"name": "威克里夫", "relation": "问询对象"}
+  ],
+  "stages": [
+    {"chapterStart": 623, "chapterEnd": 745, "title": "狮鹫侦察", "cultivationAt": "", "situation": "北方战场空中侦察与救援任务"},
+    {"chapterStart": 746, "chapterEnd": 841, "title": "龙骑建队", "cultivationAt": "", "situation": "统训帝国第一期魔导空战兵种"},
+    {"chapterStart": 1336, "chapterEnd": 1399, "title": "空天统帅", "cultivationAt": "", "situation": "执掌尘世黎明号，指挥决战蠕行之灾"}
+  ],
+  "genderNote": "女：未婚女军官，文中以她相称"
+}

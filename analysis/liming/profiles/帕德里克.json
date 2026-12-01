@@ -1,0 +1,34 @@
+{
+  "name": "帕德里克",
+  "persona": {
+    "appearance": "矮矮胖胖的中年文士，黑色外衣礼数周全，儒雅中带着商人式精明。",
+    "personality": ["谨慎恭谨", "精于理财", "勤勉可靠", "勇于进言"],
+    "motivation": "把旧学见识用于帝国的钱袋与商路，佐成高文的新政大业。",
+    "arc": "从丧主小顾问到帝国商业财政主管，主持商路连锁与信用货币改革。"
+  },
+  "evidence": [
+    "【第184章】我是康德子爵的顾问，帕德里克·波姆，有些事我想跟您谈谈",
+    "【第184章】一位矮矮胖胖、穿着黑色外衣的中年人便走了过来",
+    "【第216章】我虽然精于纹章学和文法、礼仪方面的学识，但却在金钱上投入了更多的精力",
+    "【第727章】帕德里克确实是个人才，出众程度远超我想象"
+  ],
+  "timeline": [
+    {"chapter": 184, "event": "康德领剧变后求高文代管领地"},
+    {"chapter": 216, "event": "应召入塞西尔领筹建连锁经销"},
+    {"chapter": 368, "event": "打通炼金药剂商路入圣灵平原"},
+    {"chapter": 726, "event": "献策信用货币与双结算区方略"},
+    {"chapter": 727, "event": "定粮食锚点，推进币制改革"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "主君"},
+    {"name": "菲利普", "relation": "联络骑士"},
+    {"name": "罗佩妮", "relation": "商务协作"},
+    {"name": "卡迈尔", "relation": "技术协作"}
+  ],
+  "stages": [
+    {"chapterStart": 184, "chapterEnd": 215, "title": "康德丧主", "cultivationAt": "", "situation": "危局中维持领地秩序与财政运转"},
+    {"chapterStart": 216, "chapterEnd": 724, "title": "商路总管", "cultivationAt": "", "situation": "建连锁经销网，铺开帝国商业版图"},
+    {"chapterStart": 725, "chapterEnd": 800, "title": "币制操盘", "cultivationAt": "", "situation": "主导信用货币与结算区大战略"}
+  ],
+  "genderNote": "男：中年男性文士顾问"
+}

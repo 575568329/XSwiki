@@ -1,0 +1,42 @@
+{
+  "name": "陈贵妃",
+  "persona": {
+    "appearance": "端庄温婉的丰腴美妇人，鹅蛋脸保养得宜，华服珠钗气度雍容。",
+    "personality": ["心思深沉", "护犊情深", "坚韧隐忍", "野心勃勃", "段位极高"],
+    "motivation": "为儿子保住储位，为自己谋后位，与后宫权臣步步周旋。",
+    "arc": "设局构陷皇后事败降位，儿子登基后谋联姻结好，兵变后仍图后路。"
+  },
+  "evidence": [
+    "【第131章】陈贵妃四十出头的年纪，早已过了女子风华正茂的年岁，处在女人最饱满丰腴的阶段。",
+    "【第226章】太子终究是太子，一日不登基，就有易主的可能。皇后一直是皇后，四皇子便永远是嫡子。",
+    "【第229章】陈贵妃怂恿太子醉酒，以致酿成大祸，降为陈妃。",
+    "【第491章】他非你良配，不会有好下场的。"
+  ],
+  "timeline": [
+    {"chapter": 131, "event": "景秀宫家宴儿女绕膝"},
+    {"chapter": 203, "event": "灌太子百日春设局福妃"},
+    {"chapter": 218, "event": "太子下狱，整日以泪洗面"},
+    {"chapter": 226, "event": "景秀宫拉拢许七安事败"},
+    {"chapter": 229, "event": "被元景帝降位为陈妃"},
+    {"chapter": 491, "event": "劝临安改嫁定国公次子"},
+    {"chapter": 637, "event": "遣人暗通姬远求和谈"},
+    {"chapter": 787, "event": "煽动朝臣逼女帝立储"}
+  ],
+  "relationships": [
+    {"name": "元景帝", "relation": "帝妃"},
+    {"name": "太子", "relation": "亲子"},
+    {"name": "临安", "relation": "亲女"},
+    {"name": "许七安", "relation": "招揽未遂"},
+    {"name": "魏渊", "relation": "政敌"},
+    {"name": "怀庆", "relation": "逼立储对象"},
+    {"name": "姬远", "relation": "暗通使团"}
+  ],
+  "stages": [
+    {"chapterStart": 96, "chapterEnd": 202, "title": "景秀宫主", "cultivationAt": "", "situation": "后宫无皇贵妃，她一人之下众妃之上。"},
+    {"chapterStart": 203, "chapterEnd": 232, "title": "福妃设局", "cultivationAt": "", "situation": "构陷皇后扶太子，事败被降为陈妃。"},
+    {"chapterStart": 243, "chapterEnd": 285, "title": "冷宫岁月", "cultivationAt": "", "situation": "遭皇后日日折辱，隐忍蛰伏待机。"},
+    {"chapterStart": 491, "chapterEnd": 637, "title": "太妃谋身", "cultivationAt": "", "situation": "子登基为永兴帝，劝嫁临安，暗通使团。"},
+    {"chapterStart": 645, "chapterEnd": 796, "title": "劫后折腾", "cultivationAt": "", "situation": "兵变后借太妃名分，煽动立储谋位。"}
+  ],
+  "genderNote": "女：元景帝宠妃、临安生母"
+}

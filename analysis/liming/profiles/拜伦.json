@@ -2,7 +2,12 @@
   "name": "拜伦",
   "persona": {
     "appearance": "体格健壮、声若洪钟的中年骑士，佣兵出身，笑容粗犷，着旧式披风与船长制服，佩剑而行的老兵做派。",
-    "personality": ["豪爽乐天", "忠诚耿直", "能说会道", "勇敢质朴"],
+    "personality": [
+      "豪爽乐天",
+      "忠诚耿直",
+      "能说会道",
+      "勇敢质朴"
+    ],
     "motivation": "守护塞西尔家人与领地，以骑士之身追随高文开疆拓海、探索未知。",
     "arc": "从没落领地的家族骑士起步，历经守土布防、征战与出使，一路成长为帝国海军旗舰舰长。"
   },
@@ -13,19 +18,81 @@
     "【第1548章】帝国海军总旗舰“寒冬号”的舰首甲板上，拜伦迎着海风眺望着远处"
   ],
   "timeline": [
-    {"chapter": 2, "event": "退守祖先墓室，力战潜行者护主"},
-    {"chapter": 88, "event": "与菲利普挖陷阱布防，歪理辩骑士精神"},
-    {"chapter": 137, "event": "照料获救少女，视若家人"},
-    {"chapter": 832, "event": "以将军身份出访北方名城"},
-    {"chapter": 1150, "event": "率开拓舰队抵达塔尔隆德海岸"},
-    {"chapter": 1200, "event": "乘骑红龙阿莎蕾娜执行任务"},
-    {"chapter": 1548, "event": "以寒冬号舰长执行巨塔运输任务"}
+    {
+      "chapter": 2,
+      "event": "退守祖先墓室，力战潜行者护主"
+    },
+    {
+      "chapter": 88,
+      "event": "与菲利普挖陷阱布防，歪理辩骑士精神"
+    },
+    {
+      "chapter": 137,
+      "event": "照料获救少女，视若家人"
+    },
+    {
+      "chapter": 832,
+      "event": "以将军身份出访北方名城"
+    },
+    {
+      "chapter": 1150,
+      "event": "率开拓舰队抵达塔尔隆德海岸"
+    },
+    {
+      "chapter": 1200,
+      "event": "乘骑红龙阿莎蕾娜执行任务"
+    },
+    {
+      "chapter": 1548,
+      "event": "以寒冬号舰长执行巨塔运输任务"
+    }
   ],
   "relationships": [
-    {"name": "瑞贝卡·塞西尔", "relation": "上司"},
-    {"name": "高文·塞西尔", "relation": "上司"},
-    {"name": "卡珊德拉", "relation": "同僚"},
-    {"name": "提尔", "relation": "同僚"}
+    {
+      "name": "瑞贝卡·塞西尔",
+      "relation": "上司"
+    },
+    {
+      "name": "高文·塞西尔",
+      "relation": "上司"
+    },
+    {
+      "name": "卡珊德拉",
+      "relation": "同僚"
+    },
+    {
+      "name": "提尔",
+      "relation": "同僚"
+    }
   ],
-  "stages": []
+  "stages": [
+    {
+      "chapterStart": 2,
+      "chapterEnd": 88,
+      "title": "守墓力战护主",
+      "cultivationAt": "凡人",
+      "situation": "退守祖先墓室力战潜行者，护主周全"
+    },
+    {
+      "chapterStart": 137,
+      "chapterEnd": 486,
+      "title": "布防操练干将",
+      "cultivationAt": "凡人",
+      "situation": "挖陷阱布防，照料获救少女视若家人"
+    },
+    {
+      "chapterStart": 487,
+      "chapterEnd": 1149,
+      "title": "领军晋升将军",
+      "cultivationAt": "超凡者",
+      "situation": "领地武事支柱，以将军身份出访北方名城"
+    },
+    {
+      "chapterStart": 1150,
+      "chapterEnd": 1594,
+      "title": "开拓舰队舰长",
+      "cultivationAt": "超凡者",
+      "situation": "率开拓舰队远航塔尔隆德，执掌寒冬号"
+    }
+  ]
 }

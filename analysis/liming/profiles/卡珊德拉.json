@@ -1,0 +1,40 @@
+{
+  "name": "卡珊德拉",
+  "persona": {
+    "appearance": "黑色长发眼角带泪痣的美丽海妖，人身蛇尾，仪态从容优雅。",
+    "personality": ["圆融随和", "博识老练", "促狭幽默", "念远重情"],
+    "motivation": "为海妖一族探路，让古老同胞融入凡人新纪元。",
+    "arc": "率族出海底结好诸族，随舰队远征，终成重返星空的工程师。"
+  },
+  "evidence": [
+    "【第1062章】我叫卡珊德拉，来自安塔维恩，效忠于深海的主宰，佩提亚女王陛下",
+    "【第1148章】还是北极地区刷出来的水元素口感好啊……能量充沛，冰凉提神",
+    "【第1449章】气态巨行星可是不会发光发热的‘冷天体’啊……",
+    "【第1549章】弱小者不懦弱，则弱者永生；强大者无节制，则强者无存……"
+  ],
+  "timeline": [
+    {"chapter": 1053, "event": "率使团抵北港助查永恒风暴"},
+    {"chapter": 1062, "event": "误入塔尔隆德，结识梅丽塔"},
+    {"chapter": 1071, "event": "游塞西尔城，拽提尔当向导"},
+    {"chapter": 1148, "event": "领航北极舰队，析元素裂隙"},
+    {"chapter": 1360, "event": "登苍穹站助高文重启舱段"},
+    {"chapter": 1449, "event": "深探失能舱段，省思族群过去"},
+    {"chapter": 1549, "event": "驾深空鱼执行太空焊接"}
+  ],
+  "relationships": [
+    {"name": "佩提亚", "relation": "效忠女王"},
+    {"name": "高文·塞西尔", "relation": "奉命效力"},
+    {"name": "梅丽塔", "relation": "龙族新友"},
+    {"name": "维多利亚", "relation": "合作盟友"},
+    {"name": "拜伦", "relation": "舰上同僚"},
+    {"name": "阿莎蕾娜", "relation": "太空搭档"},
+    {"name": "提尔", "relation": "同族晚辈"}
+  ],
+  "stages": [
+    {"chapterStart": 1053, "chapterEnd": 1075, "title": "北港使者", "cultivationAt": "深海女巫", "situation": "助塞西尔探索风暴海域，意外登陆巨龙故土。"},
+    {"chapterStart": 1148, "chapterEnd": 1360, "title": "远洋领航", "cultivationAt": "深海女巫", "situation": "引导舰队往来极地，参与塔尔隆德航路开拓。"},
+    {"chapterStart": 1360, "chapterEnd": 1470, "title": "苍穹探秘", "cultivationAt": "深海女巫", "situation": "以牺牲换经验的先锋探索，重启太空巨构。"},
+    {"chapterStart": 1548, "chapterEnd": 1594, "title": "星港工匠", "cultivationAt": "深海女巫", "situation": "常驻苍穹站执行舱外工程，见证母星屏障合拢。"}
+  ],
+  "genderNote": "女：海妖女士，女性代词"
+}

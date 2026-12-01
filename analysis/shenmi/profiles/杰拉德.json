@@ -25,5 +25,34 @@
     {"name": "李察", "relation": "盟友"},
     {"name": "伊莎贝拉", "relation": "父亲"}
   ],
-  "stages": []
+  "stages": [
+    {
+      "chapterStart": 41,
+      "chapterEnd": 73,
+      "title": "以太试金",
+      "cultivationAt": "大精通",
+      "situation": "宅邸以太试外孙，定调三代皆走猎手之路。"
+    },
+    {
+      "chapterStart": 74,
+      "chapterEnd": 370,
+      "title": "主家岁月",
+      "cultivationAt": "大精通",
+      "situation": "冷面持家督课，托小姨关照外甥学业。"
+    },
+    {
+      "chapterStart": 371,
+      "chapterEnd": 405,
+      "title": "血战换名",
+      "cultivationAt": "大精通",
+      "situation": "淹没区血战后气衰疑命，借达人真名自猎册脱身。"
+    },
+    {
+      "chapterStart": 406,
+      "chapterEnd": 553,
+      "title": "老骥终章",
+      "cultivationAt": "大精通",
+      "situation": "咳血仍携银刃赴猎守宅，码头认回海外归子。"
+    }
+  ]
 }

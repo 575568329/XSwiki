@@ -1,0 +1,38 @@
+{
+  "name": "庞博",
+  "persona": {
+    "appearance": "身材魁梧高大，比常人高出两头，体格壮硕如小山，与叶凡同为同窗中体质最佳者。",
+    "personality": ["豪爽重义", "直率冲动", "幽默豁达", "坚韧不屈"],
+    "motivation": "重情重义，与叶凡同闯万界，承妖帝遗留，走出自己的大道。",
+    "arc": "遭大妖夺舍失身，神魂受压多年，终压灭夺舍者重掌己体，继妖帝传承闯古路冲准帝。"
+  },
+  "evidence": [
+    "【第59章】尽管被未知的存在主导了身体，但那毕竟是庞博的肉身。",
+    "【第266章】不错，我乃妖帝第十九代孙！",
+    "【第751章】庞博占据身体主动权、压灭了夺舍者这一事实败露",
+    "【第938章】这样一个肝胆相照的朋友，怎么可能会有假"
+  ],
+  "timeline": [
+    {"chapter": 6, "event": "同窗聚会后共登泰山"},
+    {"chapter": 59, "event": "妖帝坟中身躯被夺舍"},
+    {"chapter": 265, "event": "夺舍者以四极修为施妖帝九斩"},
+    {"chapter": 644, "event": "圣主级神莲代死，体质亚于叶凡"},
+    {"chapter": 751, "event": "压灭夺舍者实情败露于妖族"},
+    {"chapter": 938, "event": "叶凡归地球，发现庞博死讯之谜"},
+    {"chapter": 1392, "event": "共进神话古路，猎强敌之血"},
+    {"chapter": 1693, "event": "与黑皇组队，冲击准帝境"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "挚友"},
+    {"name": "黑皇", "relation": "挚友"},
+    {"name": "姬紫月", "relation": "同伴"},
+    {"name": "段德", "relation": "同伴"},
+    {"name": "颜如玉", "relation": "妖坟恩怨"}
+  ],
+  "stages": [
+    {"chapterStart": 6, "chapterEnd": 59, "title": "同窗坠北斗", "cultivationAt": "苦海初开", "situation": "随叶凡流落北斗，于妖帝坟中被大妖夺舍。"},
+    {"chapterStart": 60, "chapterEnd": 750, "title": "妖躯岁月", "cultivationAt": "四极秘境", "situation": "夺舍者主导肉身，祭妖帝九斩，本我神魂受压。"},
+    {"chapterStart": 751, "chapterEnd": 1693, "title": "重掌己身", "cultivationAt": "大圣", "situation": "压灭夺舍者重掌身体，继妖帝古经，随行闯古路。"},
+    {"chapterStart": 1694, "chapterEnd": 1812, "title": "进军准帝", "cultivationAt": "大圣巅峰", "situation": "与黑皇组队游历宇宙，冲击准帝最后一关。"}
+  ]
+}

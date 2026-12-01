@@ -1,0 +1,38 @@
+{
+  "name": "卡米拉",
+  "persona": {
+    "appearance": "兽人大酋长，身形高大健美，具猫科兽人特征：绒毛、竖起的尖耳与尾巴，淡金色竖瞳，惯扛一把斩斧。",
+    "personality": ["豪爽直率", "勇武念旧", "直觉先行", "护族心切"],
+    "motivation": "守护奥古雷山林与族人，率兽人在废土战争中活下来。",
+    "arc": "从五王中最莽直的战酋，历经国土沦陷与反攻，战后目睹圣山工业化的时代巨变。"
+  },
+  "evidence": [
+    "【第1044章】身材高大、带着猫科动物特征的卡米拉女士正坐在对面",
+    "【第1044章】作为从小玩到大的伙伴以及性格豪爽的兽人，她一向不介意在正式且非公开的场合下批评雯娜·白芷的缺点",
+    "【第1318章】兽人的统治者，山林之主卡米拉正在那里注视着走进来的莫拉克将军",
+    "【第1432章】卡米拉的尾巴瞬间耷拉下来，眼神望向别处"
+  ],
+  "timeline": [
+    {"chapter": 1013, "event": "部族国推动先祖之峰魔网枢纽计划"},
+    {"chapter": 1044, "event": "五王共治议事，表决枢纽与入盟案"},
+    {"chapter": 1318, "event": "红玉城血战惨败，负伤撤下前线"},
+    {"chapter": 1336, "event": "医疗舰养伤，探望断臂的威克里夫"},
+    {"chapter": 1351, "event": "陪威克里夫调试机械义肢"},
+    {"chapter": 1413, "event": "向高文通报先祖之峰异星信号异常"},
+    {"chapter": 1432, "event": "战后重建议事，扬言砍了投机商人"},
+    {"chapter": 1576, "event": "登圣山之巅，感叹枢纽工程巨变"}
+  ],
+  "relationships": [
+    {"name": "雯娜", "relation": "童年挚友"},
+    {"name": "威克里夫", "relation": "五王同僚"},
+    {"name": "莫拉克", "relation": "心腹大将"},
+    {"name": "高文·塞西尔", "relation": "联盟盟主"}
+  ],
+  "stages": [
+    {"chapterStart": 1013, "chapterEnd": 1297, "title": "五王共治", "cultivationAt": "", "situation": "部族国兽人之王，魔网枢纽与入盟议题中的关键票"},
+    {"chapterStart": 1298, "chapterEnd": 1336, "title": "山林之战", "cultivationAt": "", "situation": "畸变体突破群山屏障，红玉城血战负伤"},
+    {"chapterStart": 1336, "chapterEnd": 1432, "title": "反攻重建", "cultivationAt": "", "situation": "联军收复失地，参与战后重建与市场整肃"},
+    {"chapterStart": 1432, "chapterEnd": 1576, "title": "圣山新生", "cultivationAt": "", "situation": "见证先祖之峰化为魔网枢纽与感应阵列"}
+  ],
+  "genderNote": "女：兽人女酋长，文中以她相称"
+}

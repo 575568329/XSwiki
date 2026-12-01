@@ -1,0 +1,41 @@
+{
+  "name": "宋廷风",
+  "persona": {
+    "appearance": "笑起来就眯眼的银锣武夫，一身打更人差服，腰悬制式长刀。",
+    "personality": ["市侩爱财", "重义护友", "嘴贱心热", "恋栈享乐"],
+    "motivation": "捞钱快活当差，护住兄弟们，在打更人衙门安稳混出头。",
+    "arc": "带许七安入职的铜锣老油条，抄家案力保同僚，历经生死重逢终升银锣，独身守望打更街巷。"
+  },
+  "evidence": [
+    "【第62章】宋廷风回以更真诚的眼神：“我什么时候收过你的钱？”",
+    "【第103章】许七安险些杀了朱银锣，头儿，速速救他。",
+    "【第253章】你怎么没死的，你明明都死透了。",
+    "【第641章】许宁宴是我一手带出来的，现在他飞黄腾达了，见了我还是要喊我一声宋哥"
+  ],
+  "timeline": [
+    {"chapter": 62, "event": "迎新入职称兄道弟"},
+    {"chapter": 69, "event": "大黄山并肩战蝾螈妖"},
+    {"chapter": 103, "event": "抄家案押送并报信救人"},
+    {"chapter": 171, "event": "养生堂随行捐俸助人"},
+    {"chapter": 253, "event": "误信战死重逢痛哭"},
+    {"chapter": 641, "event": "银锣硬刚云州使团"},
+    {"chapter": 645, "event": "掌地牢押姬远协查"},
+    {"chapter": 796, "event": "战后勾栏听曲独身"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "换命兄弟"},
+    {"name": "朱广孝", "relation": "搭档"},
+    {"name": "李玉春", "relation": "直属上司"},
+    {"name": "杨砚", "relation": "金锣上司"},
+    {"name": "姜律中", "relation": "同僚"},
+    {"name": "姬远", "relation": "结怨"}
+  ],
+  "stages": [
+    {"chapterStart": 62, "chapterEnd": 102, "title": "铜锣带教", "cultivationAt": "", "situation": "李玉春麾下铜锣，带新人办差巡街。"},
+    {"chapterStart": 103, "chapterEnd": 252, "title": "秉公护友", "cultivationAt": "", "situation": "抄家案押送犯官，奔走报信力保许七安。"},
+    {"chapterStart": 253, "chapterEnd": 640, "title": "重逢与新职", "cultivationAt": "", "situation": "痛失又重逢故友，克己进取晋身银锣。"},
+    {"chapterStart": 641, "chapterEnd": 795, "title": "硬刚使团", "cultivationAt": "", "situation": "驿站值卫硬顶云州使团，掌地牢协查大案。"},
+    {"chapterStart": 796, "chapterEnd": 815, "title": "战后守望", "cultivationAt": "", "situation": "勾栏听曲，孑然一身守望打更人的清晨黄昏。"}
+  ],
+  "genderNote": "男：自称老子"
+}

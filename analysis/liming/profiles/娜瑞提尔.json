@@ -1,0 +1,41 @@
+{
+  "name": "娜瑞提尔",
+  "persona": {
+    "appearance": "白发垂地的小小少女，寡言懵懂；神形为无目放光的圣洁白蜘蛛",
+    "personality": ["寡言懵懂", "单纯执拗", "守网尽责", "凡事认真"],
+    "motivation": "曾想带茧看世界，如今守好网络，看遍真星空。",
+    "arc": "沙箱中诞生的年轻神明，败于高文后弃神位守网络，成最尽责的管理员。"
+  },
+  "evidence": [
+    "【第809章】被称作娜瑞提尔的女孩小心翼翼地抬头看了周围一眼",
+    "【第818章】他们想出去，我也这么想，这就是一切……",
+    "【第920章】你弄坏了魔网，你赔。",
+    "【第1161章】只有最高级别和最特殊的违规行为才会招来上层叙事者并被带到这个‘界层’"
+  ],
+  "timeline": [
+    {"chapter": 809, "event": "与杜瓦尔特于沙箱废墟遇高文"},
+    {"chapter": 811, "event": "半夜看星星，寡言少女露天性"},
+    {"chapter": 818, "event": "神形毕露战高文，败而被吞纳保存"},
+    {"chapter": 858, "event": "经数据修复复生"},
+    {"chapter": 859, "event": "受任叙事者神经网络管理员"},
+    {"chapter": 921, "event": "网中追捕擅闯的魔法女神"},
+    {"chapter": 980, "event": "蛛丝封印战神疯化使者化身"},
+    {"chapter": 1161, "event": "封禁违规阿莫恩，暗助帕蒂"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "收录庇护"},
+    {"name": "赛琳娜", "relation": "解惑者"},
+    {"name": "阿莫恩", "relation": "受管者"},
+    {"name": "弥尔米娜", "relation": "追捕对象"},
+    {"name": "马格南", "relation": "同僚"},
+    {"name": "尤里", "relation": "同僚"},
+    {"name": "卡迈尔", "relation": "技术协作"}
+  ],
+  "stages": [
+    {"chapterStart": 809, "chapterEnd": 818, "title": "沙箱之神", "cultivationAt": "神明", "situation": "沙箱中觉醒的上层叙事者，欲携众茧出走"},
+    {"chapterStart": 818, "chapterEnd": 858, "title": "败而获存", "cultivationAt": "神明", "situation": "不敌高文被心智吞纳，后经数据修复复生"},
+    {"chapterStart": 859, "chapterEnd": 1004, "title": "弃位守网", "cultivationAt": "昔日之神", "situation": "褪去神位与杜瓦尔特共掌神经网络"},
+    {"chapterStart": 1004, "chapterEnd": 1464, "title": "织网看星", "cultivationAt": "昔日之神", "situation": "管理网络秩序，借天文台圆观星之梦"}
+  ],
+  "genderNote": "女：白发少女形态，文中称她"
+}

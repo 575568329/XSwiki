@@ -1,0 +1,37 @@
+{
+  "name": "黎青云",
+  "persona": {
+    "appearance": "白发晶莹、面色红润的长者，平和从容，交游广，气度温润。",
+    "personality": ["平和豁达", "博闻广识", "提携后进", "交游广阔"],
+    "motivation": "看好秦铭并一路护持，也为黎家与清月在方外的处境奔走。",
+    "arc": "以母经试才见证奇迹，从指点者变为随行者，晚年客居双树村候秦铭。"
+  },
+  "evidence": [
+    "【第125章】它算是一本母经，或许不能给你具体的法，但却能带给你不少启发与可能。",
+    "【第126章】黎青云曾经潜心揣摩，闭关数载，却不如一个少年一朝顿悟。",
+    "【第164章】黎青云是双路同走的人，交游甚广",
+    "【第295章】小秦，我没有想到，你竟然将罗浮教的根本经挖出来，送给清月。"
+  ],
+  "timeline": [
+    {"chapter": 125, "event": "携三页母经试秦铭悟性"},
+    {"chapter": 126, "event": "见证一朝顿悟，豁颜同学"},
+    {"chapter": 164, "event": "守神城外，被老家伙架走"},
+    {"chapter": 169, "event": "亲自护送秦铭赴昆崚"},
+    {"chapter": 295, "event": "密告清月修真经暴露之危"},
+    {"chapter": 507, "event": "随队入神土厮杀护友"},
+    {"chapter": 561, "event": "天渊外受托照拂学子"},
+    {"chapter": 725, "event": "移居双树村长住候秦铭"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "忘年长辈"},
+    {"name": "孟星海", "relation": "老友"},
+    {"name": "黎清月", "relation": "族中尊长"},
+    {"name": "余根生", "relation": "同道战友"}
+  ],
+  "stages": [
+    {"chapterStart": 125, "chapterEnd": 169, "title": "试才长者", "cultivationAt": "", "situation": "携母经试秦铭悟性，见证顿悟后豁颜同学新悟。"},
+    {"chapterStart": 295, "chapterEnd": 561, "title": "护道随行", "cultivationAt": "", "situation": "密告清月危机，随队入神土厮杀，受托照拂学子。"},
+    {"chapterStart": 723, "chapterEnd": 725, "title": "村中客居", "cultivationAt": "", "situation": "随余根生等移居双树村，长住等候秦铭出关。"}
+  ],
+  "genderNote": "男：白发长者，称黎叔"
+}

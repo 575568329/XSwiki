@@ -1,0 +1,39 @@
+{
+  "name": "语雀",
+  "persona": {
+    "appearance": "巴掌长淡蓝色小鸟，眼如黑宝石，贼头贼脑，愈发神异灿烂。",
+    "personality": ["嘴碎招祸", "机灵滑头", "忠心社恐", "上进要强"],
+    "motivation": "追随山主不掉队，求进化求上进，做好传讯探报的本分。",
+    "arc": "黑白山贼鸟被擒给文睿作伴，渐成秦铭耳目眼线，终坐镇双树村管束群鸟。"
+  },
+  "evidence": [
+    "【第61章】两脚兽，放开那只语雀，不然的话我去请老公熊下山",
+    "【第85章】语雀，巴掌长，通体淡蓝色，眼睛如黑宝石，一看就是很精明的贼鸟。",
+    "【第129章】现在，黑白山所有的语雀都说我是伟丈夫，父爱如山。",
+    "【第419章】“其实，小雀很社恐，但是想到为山主尽力，我就什么都不怕了。”"
+  ],
+  "timeline": [
+    {"chapter": 31, "event": "黑白山嘴臭报信，得罪曹龙"},
+    {"chapter": 61, "event": "被秦铭捕获，送文睿作伴"},
+    {"chapter": 85, "event": "中箭被俘，引紫电兽寻黑市"},
+    {"chapter": 96, "event": "报信助秦铭退黄金盗，护送至赤霞城"},
+    {"chapter": 129, "event": "获灵性物质进化，求随山主"},
+    {"chapter": 170, "event": "背着小包裹入山求学"},
+    {"chapter": 421, "event": "服宝笋蜕变，统鸟类建情报网"},
+    {"chapter": 568, "event": "自告奋勇替秦铭散药算计崔家"},
+    {"chapter": 713, "event": "双树村侍奉忧心病弱秦铭"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "忠心山主"},
+    {"name": "紫眼乌鸦", "relation": "奉命报信"},
+    {"name": "雷霆王鸟", "relation": "同村同伴"},
+    {"name": "吴峥", "relation": "同乡猎伴"}
+  ],
+  "stages": [
+    {"chapterStart": 31, "chapterEnd": 61, "title": "黑白山野雀", "cultivationAt": "", "situation": "变异雀嘴臭引祸得罪猎队，被秦铭抓回双树村给文睿作伴。"},
+    {"chapterStart": 84, "chapterEnd": 201, "title": "赤霞城探子", "cultivationAt": "诞生神性", "situation": "报信退敌，得灵性物质进化，栖居赤霞城自请追随。"},
+    {"chapterStart": 325, "chapterEnd": 505, "title": "情报眼线", "cultivationAt": "", "situation": "随雷霆王鸟往返传讯，以雀朋隼友织就情报网，护村练功。"},
+    {"chapterStart": 568, "chapterEnd": 737, "title": "双树村老臣", "cultivationAt": "", "situation": "替秦铭散药施计，忧其安危，管束群鸟静候山主。"}
+  ],
+  "genderNote": "男：自述伟丈夫有妻儿"
+}

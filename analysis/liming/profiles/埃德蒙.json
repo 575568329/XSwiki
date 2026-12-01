@@ -1,0 +1,39 @@
+{
+  "name": "埃德蒙",
+  "persona": {
+    "appearance": "十足的美男子，英武气质与沉稳书卷气兼具，后蓄须着黑甲狼皮披风，举止如教科书般标准。",
+    "personality": ["天赋卓绝", "抱负远大", "自信过盛", "礼数周全"],
+    "motivation": "重振安苏至第一王朝的全盛，把真正的王权握在自己手中。",
+    "arc": "从完美王储到弑父篡位、引晶簇神灾自毁，晶簇化中残存人性而求死。"
+  },
+  "evidence": [
+    "【第27章】埃德蒙·摩恩是一个十足的美男子，同时又英武气质和沉稳的书卷气息兼具",
+    "【第564章】我们是为了安苏的未来而战，而不是单纯地为了白银堡里的那个位置",
+    "【第387章】他想要……第一王朝的辉煌，想要……安苏全盛，他想要的是……真正的王权",
+    "【第609章】杀了我，立即动手。"
+  ],
+  "timeline": [
+    {"chapter": 26, "event": "王都皇冠街四号初访高文"},
+    {"chapter": 27, "event": "试探复活先祖的来意与诉求"},
+    {"chapter": 368, "event": "随父王率使节团出访边境缔约"},
+    {"chapter": 387, "event": "弑父真相曝光，与万物终亡会合流"},
+    {"chapter": 528, "event": "遣贝尔克赴塞西尔购药剂建厂"},
+    {"chapter": 608, "event": "神灾降临，被贝尔提拉晶簇化"},
+    {"chapter": 609, "event": "残存理智，命贝尔克杀死自己"},
+    {"chapter": 682, "event": "古代忤逆者早已拉拢利用埃德蒙"}
+  ],
+  "relationships": [
+    {"name": "威尔士", "relation": "异母兄"},
+    {"name": "维罗妮卡", "relation": "孪生姐"},
+    {"name": "罗伦", "relation": "头号追随者"},
+    {"name": "高文·塞西尔", "relation": "敬仰先辈"},
+    {"name": "贝尔提拉", "relation": "合谋者"}
+  ],
+  "stages": [
+    {"chapterStart": 26, "chapterEnd": 367, "title": "完美王储", "cultivationAt": "", "situation": "以继承人之身礼贤下士，暗中窥探时局"},
+    {"chapterStart": 368, "chapterEnd": 387, "title": "弑父夺位", "cultivationAt": "", "situation": "趁边境缔约弑父，勾结邪教挑起内战"},
+    {"chapterStart": 528, "chapterEnd": 607, "title": "内战枭雄", "cultivationAt": "", "situation": "据东境与王国军对峙，引晶簇神灾入局"},
+    {"chapterStart": 608, "chapterEnd": 682, "title": "晶簇之殇", "cultivationAt": "", "situation": "晶簇化后残存人性，殁于神灾，身后王权终结"}
+  ],
+  "genderNote": "男：安苏王子殿下"
+}

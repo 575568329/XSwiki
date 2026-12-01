@@ -1,0 +1,32 @@
+{
+  "name": "张百忍",
+  "persona": {
+    "appearance": "容貌普通，平淡无奇的青年，中正平和",
+    "personality": ["随和从容", "深藏不露", "守中立"],
+    "motivation": "以凡体感悟天地自然，求道之极致",
+    "arc": "帝关刻名结识叶凡，黑暗动乱应召出手，共平生命禁区"
+  },
+  "evidence": [
+    "【第1471章】这个容貌普通的青年笑了笑，答道：“张百忍。”他是一介凡体，感悟天地自然，实力强到惊世骇俗。",
+    "【第1622章】他生具凡体，没有特别的血脉，但是却让人难以揣度深浅，中正平和",
+    "【第1769章】“我不管其他，但只要发生黑暗动乱，我只能出手。”张百忍很平静的说道"
+  ],
+  "timeline": [
+    {"chapter": 1471, "event": "帝关晶碑刻名，位列五十四"},
+    {"chapter": 1606, "event": "帝关中名列诸雄之列"},
+    {"chapter": 1622, "event": "携酒访叶凡，论成帝之问"},
+    {"chapter": 1769, "event": "声言黑暗动乱必出手"},
+    {"chapter": 1774, "event": "响应叶凡共平生命禁区"},
+    {"chapter": 1775, "event": "观神话战场，叹皆字秘"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "帝关道友"},
+    {"name": "花花", "relation": "戏谑之交"},
+    {"name": "庞博", "relation": "初识之友"}
+  ],
+  "stages": [
+    {"chapterStart": 1471, "chapterEnd": 1608, "title": "帝关凡体", "cultivationAt": "大圣", "situation": "晶碑刻名，与诸天骄并列闻名帝关"},
+    {"chapterStart": 1622, "chapterEnd": 1775, "title": "隐世至强", "cultivationAt": "准帝", "situation": "访叶凡论道，应召共平禁区"}
+  ],
+  "genderNote": "男：青年兄台，称他"
+}

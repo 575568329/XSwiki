@@ -1,0 +1,39 @@
+{
+  "name": "苏苏",
+  "persona": {
+    "appearance": "倾国倾城的艳鬼，白衣白裙撑红伞，媚态天成",
+    "personality": ["娇蛮妩媚", "口是心非", "善于拱火", "重情念旧"],
+    "motivation": "重塑肉身重获新生，查明父亲问斩真相",
+    "arc": "灭门枉死为鬼二十年，伴李妙真左右，盼肉身与名分"
+  },
+  "evidence": [
+    "【第294章】我就说自己是许七安未过门的妻子。",
+    "【第298章】你帮我重塑肉身，再替我查明当年父亲因何斩首。",
+    "【第378章】我家夫君好色如命，饥不择食，我劝姑娘还是保持距离，长点心",
+    "【第715章】许宁宴明日就要与临安公主成亲啦。"
+  ],
+  "timeline": [
+    {"chapter": 232, "event": "随李妙真剿匪云州，叹查灭门旧案"},
+    {"chapter": 294, "event": "入京途中收敛无头尸，惦念许七安"},
+    {"chapter": 295, "event": "召残魂问出血屠三千里遗言"},
+    {"chapter": 296, "event": "纸人化形，入住许府"},
+    {"chapter": 298, "event": "道出身世，求重塑肉身查父冤"},
+    {"chapter": 312, "event": "司天监附身失败，空欢喜一场"},
+    {"chapter": 364, "event": "得曹国公密信，知父死于党争构陷"},
+    {"chapter": 718, "event": "大婚日随主人闹场，讨妾室名分"}
+  ],
+  "relationships": [
+    {"name": "李妙真", "relation": "主仆"},
+    {"name": "许七安", "relation": "倾慕"},
+    {"name": "宋卿", "relation": "求塑肉身"},
+    {"name": "许铃音", "relation": "玩伴"}
+  ],
+  "stages": [
+    {"chapterStart": 232, "chapterEnd": 293, "title": "云州随行", "cultivationAt": "", "situation": "以鬼仆身份随李妙真剿匪，惦念灭门旧案"},
+    {"chapterStart": 294, "chapterEnd": 299, "title": "入京查案", "cultivationAt": "", "situation": "化纸人入京，助查血屠三千里尸案"},
+    {"chapterStart": 311, "chapterEnd": 312, "title": "求身受挫", "cultivationAt": "", "situation": "司天监附身石躯失败，肉身之愿落空"},
+    {"chapterStart": 364, "chapterEnd": 378, "title": "身世线索", "cultivationAt": "", "situation": "得知父亲因党争问斩，以夫人自居护许七安"},
+    {"chapterStart": 715, "chapterEnd": 728, "title": "婚宴风波", "cultivationAt": "", "situation": "许七安大婚临安，随主人闹场讨名分"}
+  ],
+  "genderNote": "女：江州知府苏航之女，艳鬼"
+}

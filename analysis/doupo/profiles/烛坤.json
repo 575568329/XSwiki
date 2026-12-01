@@ -1,0 +1,39 @@
+{
+  "name": "烛坤",
+  "persona": {
+    "appearance": "人形为凶悍中年男子，真身是数万丈庞大的紫金巨龙，龙威浩瀚",
+    "personality": ["威猛", "重诺", "豪爽", "舐犊情深"],
+    "motivation": "重归世间再造古龙辉煌，履诺取魂天帝性命，护女儿与萧炎周全",
+    "arc": "困于古帝洞府无数岁月，出世认女加盟联军，抗帝受挫后见证萧炎成帝"
+  },
+  "evidence": [
+    "【第1607章】原来是太虚古龙一族的老龙皇，真是眼拙了。",
+    "【第1607章】同样是处于九星斗圣后期的地步",
+    "【第1615章】陀舍古帝所留下的帝之本源！",
+    "【第1622章】依靠丹药进入斗帝，果然算不得上乘"
+  ],
+  "timeline": [
+    {"chapter": 1607, "event": "古帝洞府现身认回爱女"},
+    {"chapter": 1609, "event": "联手古元擒帝品雏丹"},
+    {"chapter": 1611, "event": "雏丹被魂天帝吞服失手"},
+    {"chapter": 1614, "event": "抛出制造斗帝奇策"},
+    {"chapter": 1615, "event": "揭秘帝之本源最珍贵"},
+    {"chapter": 1616, "event": "认可萧炎受古帝传承"},
+    {"chapter": 1621, "event": "化巨龙迎战被一足踹落"},
+    {"chapter": 1622, "event": "获斗帝之光疗伤让贤"}
+  ],
+  "relationships": [
+    {"name": "紫妍", "relation": "亲生父女"},
+    {"name": "萧炎", "relation": "伯父之谊"},
+    {"name": "古元", "relation": "联军并肩"},
+    {"name": "魂天帝", "relation": "誓杀之敌"},
+    {"name": "陀舍古帝", "relation": "洞府渊源"}
+  ],
+  "stages": [
+    {"chapterStart": 1607, "chapterEnd": 1611, "title": "洞府出世", "cultivationAt": "九星斗圣后期", "situation": "困居古帝洞府无数岁月，认女后联手古元争帝品雏丹功败垂成"},
+    {"chapterStart": 1613, "chapterEnd": 1616, "title": "联军智囊", "cultivationAt": "九星斗圣后期", "situation": "揭帝之本源为联军指制造斗帝之路，见证萧炎得古帝传承"},
+    {"chapterStart": 1617, "chapterEnd": 1621, "title": "抗帝之战", "cultivationAt": "九星斗圣后期", "situation": "封帝魂天帝压垮联军，化巨龙独战被一脚踹落虚空重伤"},
+    {"chapterStart": 1622, "chapterEnd": 1623, "title": "见证双帝", "cultivationAt": "九星斗圣后期", "situation": "获萧炎疗伤退居后阵，观异火恒古尺现世见证乾坤逆转"}
+  ],
+  "genderNote": "男：自称本皇"
+}

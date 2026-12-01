@@ -1,0 +1,40 @@
+{
+  "name": "厉天",
+  "persona": {
+    "appearance": "英俊邪气的年轻男子，手摇折扇，风骨超凡，却一看便知不是好人。",
+    "personality": ["邪气凛然", "好色嘴贫", "外邪内义", "桀骜狂放"],
+    "motivation": "承紫微人欲道传承，与燕一夕并称中兴祖师，随叶凡闯荡求道途风流。",
+    "arc": "紫微邪客随叶凡远走北斗，历太古之乱建天庭，暮年白发犹自嘴贫好色。"
+  },
+  "evidence": [
+    "【第707章】他名为厉天，是一个充满邪气的年轻男子",
+    "【第1526章】身边的厉天、燕一夕都是紫微星域的人，并非生在北斗",
+    "【第1526章】我厉天大帝回来了！",
+    "【第1794章】厉天即便白发如雪，可依旧心不老"
+  ],
+  "timeline": [
+    {"chapter": 707, "event": "紫微初现，与叶凡燕一夕联手斗伊轻舞"},
+    {"chapter": 739, "event": "随叶凡避尹天德锋芒游历紫微"},
+    {"chapter": 748, "event": "随叶凡乘五色祭坛离紫微赴北斗"},
+    {"chapter": 826, "event": "在北斗与黑皇谋划开教立派"},
+    {"chapter": 1028, "event": "重逢叶瞳，被尊称厉天师傅"},
+    {"chapter": 1526, "event": "随叶凡重返紫微故地省乡"},
+    {"chapter": 1627, "event": "随叶凡驻神罚城对峙大军"},
+    {"chapter": 1794, "event": "白发如雪，犹纠缠姚曦套近乎"}
+  ],
+  "relationships": [
+    {"name": "燕一夕", "relation": "同门"},
+    {"name": "叶凡", "relation": "同伴"},
+    {"name": "叶瞳", "relation": "师徒"},
+    {"name": "黑皇", "relation": "同伙"},
+    {"name": "姚曦", "relation": "纠缠"},
+    {"name": "李黑水", "relation": "同伴"}
+  ],
+  "stages": [
+    {"chapterStart": 707, "chapterEnd": 748, "title": "紫微邪客", "cultivationAt": "", "situation": "人欲道传人、燕一夕师弟，与叶凡结识共闯紫微。"},
+    {"chapterStart": 749, "chapterEnd": 1027, "title": "北斗立身", "cultivationAt": "", "situation": "随叶凡远走北斗，历太古出山之乱，与黑皇谋划开教。"},
+    {"chapterStart": 1028, "chapterEnd": 1525, "title": "天庭元老", "cultivationAt": "", "situation": "授业叶瞳，随叶凡征战诸天，跻身天庭核心。"},
+    {"chapterStart": 1526, "chapterEnd": 1812, "title": "暮年犹狂", "cultivationAt": "", "situation": "重返紫微故地，白发犹自嘴贫好色，子嗣成天庭中坚。"}
+  ],
+  "genderNote": "男：邪气美男子，自命风流好女色"
+}

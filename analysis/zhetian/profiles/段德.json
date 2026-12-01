@@ -1,0 +1,39 @@
+{
+  "name": "段德",
+  "persona": {
+    "appearance": "身穿道袍、头戴紫金冠，大腹便便红光满面，全无出家人清苦相，胖大身躯却灵活异常。",
+    "personality": ["无良缺德", "贪财盗墓", "奸猾惜命", "嘴炮无双", "大智若愚"],
+    "motivation": "挖遍古陵寻大秘，潜意识里寻回前世一切，誓进仙域不错过此世。",
+    "arc": "无良道人盗遍北斗，真身破而后立，终揭为渡劫天尊曹雨生、冥皇转世，累积轮回印。"
+  },
+  "evidence": [
+    "【第63章】怪不得这么缺德，段德，断德，明显是断了德性！",
+    "【第116章】身穿道袍，头戴紫金冠，但却没有一点出家人的样子，大腹便便，红光满面",
+    "【第300章】段德将自己的修为压制在道宫秘境，在同阶修士间东躲西藏",
+    "【第1791章】渡劫天尊与冥皇是同一个肉身，不是同一个元神"
+  ],
+  "timeline": [
+    {"chapter": 63, "event": "自报姓名段德，被讥断了德性"},
+    {"chapter": 66, "event": "为一块废铜狂追叶凡"},
+    {"chapter": 116, "event": "魏都盗墓行，重现叶凡眼前"},
+    {"chapter": 276, "event": "率众深挖地下古陵园"},
+    {"chapter": 300, "event": "扮叶凡狂言，独战圣地群雄"},
+    {"chapter": 1178, "event": "来历神秘，道行越发不凡"},
+    {"chapter": 1560, "event": "肉身重立，誓进仙域不出北斗"},
+    {"chapter": 1791, "event": "揭示冥皇转世，名为曹雨生"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "损友"},
+    {"name": "黑皇", "relation": "冤家"},
+    {"name": "龙马", "relation": "同伙"},
+    {"name": "庞博", "relation": "同伴"},
+    {"name": "姬紫月", "relation": "同伴"},
+    {"name": "姚曦", "relation": "旧识"}
+  ],
+  "stages": [
+    {"chapterStart": 63, "chapterEnd": 301, "title": "无良现世", "cultivationAt": "压制于道宫", "situation": "盗墓夺宝，被圣地围困禁地，修为深浅莫测。"},
+    {"chapterStart": 302, "chapterEnd": 1177, "title": "盗遍古陵", "cultivationAt": "高深莫测", "situation": "与叶凡亦友亦坑，一路掘墓寻秘，身家丰厚。"},
+    {"chapterStart": 1178, "chapterEnd": 1560, "title": "真身重立", "cultivationAt": "道行诡异", "situation": "洗炼真身，肉身来历惊人，誓不错过成仙路。"},
+    {"chapterStart": 1561, "chapterEnd": 1812, "title": "冥皇揭底", "cultivationAt": "不弱于大帝", "situation": "携吞天魔罐走成仙路，轮回印累积，前世层层揭开。"}
+  ]
+}

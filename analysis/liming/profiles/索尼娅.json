@@ -1,0 +1,42 @@
+{
+  "name": "索尼娅",
+  "persona": {
+    "appearance": "娇小的金发短发精灵信使，貌似年轻少女，实为数百岁长者",
+    "personality": ["直率犀利", "尽职干练", "诙谐豁达", "怀旧重情"],
+    "motivation": "传帝国使命修友好桥梁，盼儿子索尔德林成家。",
+    "arc": "从斡旋安苏的信使到帝国交流大使，修墙练兵，见证精灵与人类新路。"
+  },
+  "evidence": [
+    "【第555章】这位短发精灵看上去年轻而娇弱，但她很有可能是一个已经见证了人类诸国数个世纪兴衰的“长者”",
+    "【第569章】拿出点勇气来！你是一只巨鹰！！",
+    "【第569章】他可是整整七个世纪没回家。",
+    "【第746章】把精灵的反重力技术和人类的符文学结合在一起……竟然还真的成功了"
+  ],
+  "timeline": [
+    {"chapter": 555, "event": "衔命赴安苏斡旋内战"},
+    {"chapter": 567, "event": "乘巨鹰咕咕南下考察塞西尔"},
+    {"chapter": 568, "event": "与复活的高文重逢"},
+    {"chapter": 583, "event": "查哨兵之塔发现记录被篡改"},
+    {"chapter": 585, "event": "随琥珀入暗影界查藤蔓"},
+    {"chapter": 590, "event": "经新信道向女王急报墙漏"},
+    {"chapter": 746, "event": "任龙骑兵总教官主持成军"},
+    {"chapter": 1073, "event": "以东道主身份参112峰会"}
+  ],
+  "relationships": [
+    {"name": "白银女皇", "relation": "君主"},
+    {"name": "索尔德林", "relation": "母子"},
+    {"name": "高文·塞西尔", "relation": "故友"},
+    {"name": "金娜", "relation": "教官学员"},
+    {"name": "维多利亚", "relation": "邦交对象"},
+    {"name": "琥珀", "relation": "同盟"},
+    {"name": "瑞贝卡·塞西尔", "relation": "照拂"},
+    {"name": "罗塞塔", "relation": "送信对象"}
+  ],
+  "stages": [
+    {"chapterStart": 555, "chapterEnd": 569, "title": "北上传讯", "cultivationAt": "", "situation": "高阶信使衔命斡旋安苏，继而转赴塞西尔"},
+    {"chapterStart": 572, "chapterEnd": 590, "title": "修缮壁垒", "cultivationAt": "", "situation": "督建哨兵之塔，揪出暗影藤蔓与暗桥之患"},
+    {"chapterStart": 746, "chapterEnd": 757, "title": "训练龙骑", "cultivationAt": "", "situation": "出任首期龙骑兵总教官，见证技术成军"},
+    {"chapterStart": 1073, "chapterEnd": 1432, "title": "峰会东道", "cultivationAt": "", "situation": "以白银帝国东道主身份襄助联盟峰会"}
+  ],
+  "genderNote": "女：精灵女性，索尔德林之母"
+}

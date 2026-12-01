@@ -1,0 +1,36 @@
+{
+  "name": "无始大帝",
+  "persona": {
+    "appearance": "幼年粉雕玉琢、眸子清亮；成道后风貌不见于世，只留道台背影传说",
+    "personality": ["强势", "无敌", "深情", "孤独"],
+    "motivation": "若不能成仙，便重立天庭，镇压仙路守护万世",
+    "arc": "圣体与西皇之子，横扫诸敌慑万古；晚年独坐紫山镇仙路，八万年生死成谜，终以红尘仙现身斩敌"
+  },
+  "evidence": [
+    "【第193章】“仙路尽头谁为峰，一见无始道成空……”",
+    "【第1070章】它只是一只凡兽，无始大帝见它将要饿死时收养，带在身边",
+    "【第1524章】西皇牵着一个幼童的手，留下一道窈窕背影，带着落寞与凄伤，就此远去",
+    "【第1812章】无始大帝杀了一位红尘仙！"
+  ],
+  "timeline": [
+    {"chapter": 1524, "event": "传说出身：大成圣体与西皇之子"},
+    {"chapter": 1070, "event": "传说收养黑皇，封古天舒入神源"},
+    {"chapter": 1333, "event": "强势入主紫山，占不死天皇大坟"},
+    {"chapter": 1558, "event": "成仙路开，无始经自启授法"},
+    {"chapter": 1594, "event": "帝血经书现世，掌掴轮回之主"},
+    {"chapter": 1690, "event": "揭示晚年镇仙路，钟镇肉球真身"},
+    {"chapter": 1810, "event": "无始经传叶依水，九玉集全"},
+    {"chapter": 1812, "event": "现身仙路尽头，斩杀红尘仙"}
+  ],
+  "relationships": [
+    {"name": "黑皇", "relation": "旧主"},
+    {"name": "叶凡", "relation": "传承"},
+    {"name": "狠人大帝", "relation": "末世并肩"}
+  ],
+  "stages": [
+    {"chapterStart": 1, "chapterEnd": 422, "title": "古史传说", "cultivationAt": "大帝", "situation": "帝子出身横扫诸敌，败尽九天十地，无始钟镇紫山"},
+    {"chapterStart": 423, "chapterEnd": 1557, "title": "暮年成谜", "cultivationAt": "大帝（暮年）", "situation": "气血枯竭独坐紫山，八万年前紫山波动，生死不明"},
+    {"chapterStart": 1558, "chapterEnd": 1811, "title": "威临末世", "cultivationAt": "大帝（镇仙路）", "situation": "经启血出护叶凡，钟镇仙路肉球，黑皇苦候旧主"},
+    {"chapterStart": 1812, "chapterEnd": 1812, "title": "红尘仙现", "cultivationAt": "红尘仙", "situation": "仙路尽头镇压红尘仙，与叶凡女帝会师"}
+  ]
+}

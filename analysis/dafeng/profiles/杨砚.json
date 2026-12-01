@@ -1,0 +1,43 @@
+{
+  "name": "杨砚",
+  "persona": {
+    "appearance": "面容僵硬如雕刻的面瘫金锣，负银色长枪，一身打更人差服。",
+    "personality": ["沉默寡言", "武痴入骨", "外冷内热", "忠于义父", "沉稳可靠"],
+    "motivation": "锤炼枪意攀登武道，继承魏渊遗志执掌打更人一脉。",
+    "arc": "魏渊义子面瘫金锣，楚州办屠城案，兵变拥立怀庆登基，雍州抗命撤军，终迎义父复生。"
+  },
+  "evidence": [
+    "【第64章】义父，这人给我吧。",
+    "【第306章】可我已是四品巅峰，没有机缘，不可能晋升三品。",
+    "【第643章】义父生前没能扶上六皇子登基，如今，该是我们这一派执掌乾坤了",
+    "【第682章】大概过了几秒，杨砚额头青筋凸显，一字一句道："
+  ],
+  "timeline": [
+    {"chapter": 64, "event": "茶室阅档讨要新人"},
+    {"chapter": 88, "event": "与姜律中争抢许七安"},
+    {"chapter": 148, "event": "集结金锣围捕恒慧"},
+    {"chapter": 306, "event": "禀报天人之争变局"},
+    {"chapter": 322, "event": "使团途中遭蛮妖伏杀"},
+    {"chapter": 348, "event": "查楚州屠城魂魄去向"},
+    {"chapter": 643, "event": "回京兵变拥立怀庆"},
+    {"chapter": 682, "event": "雍州军议抗命撤军"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "麾下爱将"},
+    {"name": "魏渊", "relation": "义父"},
+    {"name": "姜律中", "relation": "同僚"},
+    {"name": "李玉春", "relation": "下属"},
+    {"name": "南宫倩柔", "relation": "同僚"},
+    {"name": "怀庆", "relation": "拥立之君"},
+    {"name": "张慎", "relation": "并肩同僚"},
+    {"name": "褚相龙", "relation": "共事护卫"}
+  ],
+  "stages": [
+    {"chapterStart": 64, "chapterEnd": 147, "title": "金锣义子", "cultivationAt": "武夫 四品", "situation": "魏渊义子执掌神枪堂，看好新人许七安。"},
+    {"chapterStart": 148, "chapterEnd": 305, "title": "围捕恒慧", "cultivationAt": "武夫 四品", "situation": "率金锣围杀魔手附体妖僧，无果而终。"},
+    {"chapterStart": 306, "chapterEnd": 642, "title": "楚州办案", "cultivationAt": "武夫 四品", "situation": "护使团遭伏杀，办楚州屠城案留任总兵。"},
+    {"chapterStart": 643, "chapterEnd": 681, "title": "兵变扶主", "cultivationAt": "武夫 四品", "situation": "率打更人旧部闯金銮殿，拥立怀庆登基。"},
+    {"chapterStart": 682, "chapterEnd": 815, "title": "雍州决断", "cultivationAt": "武夫 四品", "situation": "支持张慎抗命撤军，迎来魏渊复生。"}
+  ],
+  "genderNote": "男：面瘫金锣"
+}

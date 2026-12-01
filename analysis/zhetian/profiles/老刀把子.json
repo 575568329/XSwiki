@@ -1,0 +1,41 @@
+{
+  "name": "老刀把子",
+  "persona": {
+    "appearance": "叼旱烟袋、浑浊老眼的干瘦老者，居于源城低矮瓦房，后持一口黑色魔刀。",
+    "personality": ["唯利市侩", "精明谨慎", "重情重义", "果敢狠辣"],
+    "motivation": "以太初秘路讨生活，后守护祖父齐罗，为死去的叔伯复仇。",
+    "arc": "坑人著称的太初古矿引路人，历禁地变故后成斩道高手随军杀伐，寿尽坐化落幕。"
+  },
+  "evidence": [
+    "【第219章】我是本分人，不会去杀人，这些都是委托书，我只是一个中间联络人",
+    "【第219章】老刀把子不愧在这条道路上行走了数十年，竟真的避过了圣地的封锁区",
+    "【第830章】你无需担心，我祖父并没有恶意，只是单纯的想要见你一面。",
+    "【第1785章】在此期间，杀圣齐罗之孙老刀把子坐化，人生走向了终点。"
+  ],
+  "timeline": [
+    {"chapter": 219, "event": "源城受雇，引叶凡一行赴太初古矿"},
+    {"chapter": 220, "event": "队伍陷迷域，识破真龙咳血凶地"},
+    {"chapter": 227, "event": "矿中遇真魔领域，见证摇光圣子之威"},
+    {"chapter": 830, "event": "寻访叶凡，引其见祖父齐罗"},
+    {"chapter": 1194, "event": "持魔刀杀伐，名列五大高手"},
+    {"chapter": 1196, "event": "齐罗抱养身世揭开"},
+    {"chapter": 1197, "event": "随齐罗为七位叔伯复仇"},
+    {"chapter": 1785, "event": "寿尽坐化，人生落幕"}
+  ],
+  "relationships": [
+    {"name": "齐罗", "relation": "祖父"},
+    {"name": "叶凡", "relation": "引路故交"},
+    {"name": "摇光圣子", "relation": "同行猜忌"},
+    {"name": "瑶池圣女", "relation": "太初同行"},
+    {"name": "东方野", "relation": "并肩战友"},
+    {"name": "厉天", "relation": "并肩战友"},
+    {"name": "燕一夕", "relation": "并肩战友"}
+  ],
+  "stages": [
+    {"chapterStart": 219, "chapterEnd": 231, "title": "太初引路人", "cultivationAt": "", "situation": "源城老中介，数十年行走秘路，引叶凡一行深入太初古矿死里逃生。"},
+    {"chapterStart": 829, "chapterEnd": 830, "title": "引见祖父", "cultivationAt": "", "situation": "变故后寻访叶凡，引见祖父齐罗，吐露神秘强者护摇光圣子之谜。"},
+    {"chapterStart": 1194, "chapterEnd": 1197, "title": "杀阵先锋", "cultivationAt": "仙台", "situation": "与东方野等并称五大高手，持魔刀驾古圣战争工具杀伐，随齐罗复仇。"},
+    {"chapterStart": 1785, "chapterEnd": 1785, "title": "坐化落幕", "cultivationAt": "仙台", "situation": "寿元将尽安然坐化，人生走向终点。"}
+  ],
+  "genderNote": "男：叼烟袋老者，齐罗之孙"
+}

@@ -96,6 +96,20 @@
    "gender": "男"
   },
   {
+   "name": "凯萨琳",
+   "aliases": [
+    "凯瑟琳"
+   ],
+   "kind": "人名",
+   "rank": "",
+   "note": "",
+   "mentions": 625,
+   "chapterCount": 112,
+   "firstChapter": 56,
+   "lastChapter": 543,
+   "gender": "男"
+  },
+  {
    "name": "菲利普斯",
    "aliases": [],
    "kind": "人名",
@@ -105,18 +119,6 @@
    "chapterCount": 70,
    "firstChapter": 55,
    "lastChapter": 546,
-   "gender": "男"
-  },
-  {
-   "name": "凯萨琳",
-   "aliases": [],
-   "kind": "人名",
-   "rank": "",
-   "note": "",
-   "mentions": 590,
-   "chapterCount": 101,
-   "firstChapter": 168,
-   "lastChapter": 543,
    "gender": "男"
   },
   {

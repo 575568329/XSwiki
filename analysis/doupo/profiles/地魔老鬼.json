@@ -1,0 +1,40 @@
+{
+  "name": "地魔老鬼",
+  "persona": {
+    "appearance": "脸庞如骷髅般的枯瘦老者，周身弥漫漆黑寒气，凶煞逼人",
+    "personality": ["睚眦必报", "嚣张跋扈", "护短", "临死惜命"],
+    "motivation": "为惨死的三名长老复仇，索萧炎性命，重立魔炎谷黑角域威权",
+    "arc": "魔炎谷创始人，受韩枫之请出山索命，败于毁灭火莲，被千百二老诛杀，遗产反哺萧炎"
+  },
+  "evidence": [
+    "【第845章】魔炎谷的创建者，而且也算是黑角域中的一些真正老人",
+    "【第861章】老夫也能饶他们一命，不过，那萧炎的命，却是必须得收！",
+    "【第869章】这位魔炎谷的创始人，黑角域当年鼎鼎大名的强者，却是变成了一具冰凉尸体",
+    "【第885章】那可是七星斗宗阶别的强者啊"
+  ],
+  "timeline": [
+    {"chapter": 845, "event": "苏千示警：魔炎谷老怪物难缠"},
+    {"chapter": 858, "event": "韩枫通风报信，请动老鬼出山"},
+    {"chapter": 860, "event": "兵临迦南学院，喝声索命"},
+    {"chapter": 861, "event": "力压苏千，扬言必取萧炎性命"},
+    {"chapter": 866, "event": "祭出血寒极冻天困杀萧炎"},
+    {"chapter": 868, "event": "毁灭火莲下重创，千百二老出手"},
+    {"chapter": 869, "event": "被诛杀，尸身弃于大厅"},
+    {"chapter": 905, "event": "躯体被萧炎炼入天妖傀"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "索命仇敌"},
+    {"name": "韩枫", "relation": "请出入山"},
+    {"name": "苏千", "relation": "阵前对峙"},
+    {"name": "小医仙", "relation": "联手抗己"},
+    {"name": "方言", "relation": "麾下长老"},
+    {"name": "莫天行", "relation": "角域后辈"}
+  ],
+  "stages": [
+    {"chapterStart": 845, "chapterEnd": 859, "title": "闭关老怪", "cultivationAt": "七星斗宗", "situation": "常年闭关的魔炎谷创始者，因三长老被杀而出山"},
+    {"chapterStart": 860, "chapterEnd": 861, "title": "兵临内院", "cultivationAt": "七星斗宗", "situation": "携魔炎谷大军压境迦南学院，只索萧炎一命"},
+    {"chapterStart": 862, "chapterEnd": 866, "title": "鏖战萧炎", "cultivationAt": "七星斗宗", "situation": "鬼爪冰锥连番出手，血寒极冻天困杀四星斗皇萧炎"},
+    {"chapterStart": 867, "chapterEnd": 869, "title": "火莲殒命", "cultivationAt": "七星斗宗", "situation": "藏身空间裂缝侥幸避过毁灭火莲，仍被千百二老诛杀"}
+  ],
+  "genderNote": "男：魔炎谷创始人老者"
+}

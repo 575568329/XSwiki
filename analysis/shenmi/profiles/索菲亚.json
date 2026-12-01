@@ -1,0 +1,36 @@
+{
+  "name": "索菲亚",
+  "persona": {
+    "appearance": "梳两条大辫子的活泼学姐，笑嘻嘻的脸，裙兜里藏得下一把全手工女士手枪。",
+    "personality": ["活泼", "贪吃", "乐天", "重情"],
+    "motivation": "在导师门下稳稳走到小精通，用笑话和点心把日子过暖。",
+    "arc": "从伊莎贝拉门下研究生到海峡前线负伤归来的志愿者，立论屡败却以故事立形，全力冲刺晋升。"
+  },
+  "evidence": [
+    "【第136章】“叫我索菲亚就行。”对方说：“索菲亚·哈代。”",
+    "【第136章】“去年升上研究生才成为从业者。”索菲亚很坦然：“你的小姨就是我的引路人。”",
+    "【第306章】「蹭了一下。」索菲亚低着头。",
+    "【第504章】「我就是记不住正经知识点，导师说我脑子里装的全是废纸。」"
+  ],
+  "timeline": [
+    {"chapter": 136, "event": "电话自报家门，伊莎贝拉门下研究生"},
+    {"chapter": 257, "event": "与师门同席，初识李察灵物"},
+    {"chapter": 306, "event": "海峡前线封印负伤归来"},
+    {"chapter": 503, "event": "听导师小精通晋升课"},
+    {"chapter": 504, "event": "立论崩塌，笑话反立实形"},
+    {"chapter": 512, "event": "李察以家事劝其戒躁"},
+    {"chapter": 546, "event": "阿什福德家蹭饭打牌"}
+  ],
+  "relationships": [
+    {"name": "伊莎贝拉", "relation": "导师"},
+    {"name": "克拉拉", "relation": "挚友"},
+    {"name": "李察", "relation": "挚友"},
+    {"name": "伊芙琳", "relation": "亲近后辈"}
+  ],
+  "stages": [
+    {"chapterStart": 136, "chapterEnd": 306, "title": "研究生岁月", "cultivationAt": "从业者", "situation": "伊莎贝拉引路入门，六年前西塞罗杯第四，随导师做编修。"},
+    {"chapterStart": 353, "chapterEnd": 504, "title": "前线与立论", "cultivationAt": "从业者", "situation": "志愿赴海峡重镇封印，腕上被邪物蹭伤，立论屡败。"},
+    {"chapterStart": 511, "chapterEnd": 546, "title": "冲刺小精通", "cultivationAt": "从业者", "situation": "见证克拉拉晋升，自悟故事之道，备考中仍贪嘴爱热闹。"}
+  ],
+  "genderNote": "女：学姐/她/女士手枪辫子"
+}

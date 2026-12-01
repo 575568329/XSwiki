@@ -1,0 +1,40 @@
+{
+  "name": "戚广伯",
+  "persona": {
+    "appearance": "五官清俊，眉心一道深深的川字纹，临阵一身戎装披猩红大氅",
+    "personality": ["帅才无双", "快人快语", "嗜军如命", "平静自持"],
+    "motivation": "与魏渊对弈沙场，率云州军马踏中原",
+    "arc": "潜龙城十五年练兵的帅才，兵临京城功败垂成，被斩于菜市口"
+  },
+  "evidence": [
+    "【第556章】戚广伯出身云州显赫大族，年幼时习武，天资绝佳",
+    "【第556章】戚广伯义无反顾的加入了潜龙城，开始了长达十五年的潜心修行。",
+    "【第685章】京城，终于到了！",
+    "【第697章】云州叛乱已经平息，许平峰死了,戚广伯等一干叛军将领,三日后菜市口斩首示众。"
+  ],
+  "timeline": [
+    {"chapter": 556, "event": "沙盘败于许平峰，入潜龙城"},
+    {"chapter": 556, "event": "率九万大军踏入青州地界"},
+    {"chapter": 596, "event": "定围宛郡的钝刀割肉之策"},
+    {"chapter": 633, "event": "以议和攻心榨取大奉利益"},
+    {"chapter": 652, "event": "和谈失败，决意进兵雍州"},
+    {"chapter": 675, "event": "奇袭浔州，重创飞燕女侠"},
+    {"chapter": 685, "event": "大军兵临京城志在必得"},
+    {"chapter": 697, "event": "兵败被擒，三日后斩于市"}
+  ],
+  "relationships": [
+    {"name": "许平峰", "relation": "主公知遇"},
+    {"name": "姬玄", "relation": "启蒙学生"},
+    {"name": "葛文宣", "relation": "帐下谋士"},
+    {"name": "魏渊", "relation": "毕生假想敌"},
+    {"name": "许七安", "relation": "兵败所致"},
+    {"name": "杨川南", "relation": "麾下部将"}
+  ],
+  "stages": [
+    {"chapterStart": 556, "chapterEnd": 569, "title": "出征青州", "cultivationAt": "", "situation": "十五年练兵，率虎狼之师伐奉"},
+    {"chapterStart": 596, "chapterEnd": 653, "title": "攻心谋略", "cultivationAt": "", "situation": "围城议和，榨取大奉钱粮土地"},
+    {"chapterStart": 675, "chapterEnd": 685, "title": "兵锋指京", "cultivationAt": "", "situation": "奇袭浔州，饮马京城城下"},
+    {"chapterStart": 691, "chapterEnd": 697, "title": "兵败伏诛", "cultivationAt": "", "situation": "政变翻盘，被擒后斩于菜市口"}
+  ],
+  "genderNote": "男：云州军主帅，通篇他称"
+}

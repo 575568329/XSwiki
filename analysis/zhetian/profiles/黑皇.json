@@ -1,0 +1,39 @@
+{
+  "name": "黑皇",
+  "persona": {
+    "appearance": "通体漆黑的大黑狗，体型庞大、敏捷如黑色闪电，血盆大口常流口水，咧嘴一副奸相慵懒之态。",
+    "personality": ["贪婪无耻", "狂傲嘴硬", "阴险奸猾", "忠义内藏", "恩怨分明"],
+    "motivation": "追寻故主无始大帝遗泽，求无始经与至宝，贪宝成性却护同伴周全。",
+    "arc": "石寨通灵黑狗起家，追随叶凡纵横万界，暮年不再压制冲击准帝，见证天帝临世。"
+  },
+  "evidence": [
+    "【第233章】它是张五爷领回来的，叫黑皇，已经通灵。",
+    "【第234章】这只大黑狗并不是太古生物，修有妖圣心法，且亲近无始大帝。",
+    "【第362章】本皇是谁，什么能难倒我？",
+    "【第1808章】真成为至高天帝了，可比肩无始大帝。"
+  ],
+  "timeline": [
+    {"chapter": 233, "event": "石寨初遇，通灵黑狗咬叶凡"},
+    {"chapter": 234, "event": "修妖圣心法，亲近无始大帝"},
+    {"chapter": 357, "event": "指认孕龙之地，忆无始择紫山"},
+    {"chapter": 826, "event": "甘当小囡囡坐骑，泄圣崖秘辛"},
+    {"chapter": 1541, "event": "徒手抓帝兵杀剑而无损"},
+    {"chapter": 1558, "event": "传无始经相关禁忌秘术"},
+    {"chapter": 1693, "event": "与庞博组队，冲击准帝境"},
+    {"chapter": 1808, "event": "见证叶凡成至高天帝"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "同伴"},
+    {"name": "无始大帝", "relation": "旧主"},
+    {"name": "段德", "relation": "冤家"},
+    {"name": "龙马", "relation": "臭味相投"},
+    {"name": "庞博", "relation": "挚友"},
+    {"name": "姬紫月", "relation": "同伴"}
+  ],
+  "stages": [
+    {"chapterStart": 233, "chapterEnd": 362, "title": "石寨出世", "cultivationAt": "通灵", "situation": "张五爷所领黑狗，遇叶凡后共谋紫山无始传承。"},
+    {"chapterStart": 363, "chapterEnd": 1029, "title": "东荒行走", "cultivationAt": "妖圣境", "situation": "随叶凡夺宝结怨，紫山封神榜等秘辛尽出，老而弥奸。"},
+    {"chapterStart": 1030, "chapterEnd": 1693, "title": "随军建庭", "cultivationAt": "大圣", "situation": "布大阵抗敌，徒手抓帝兵杀剑，与庞博冲准帝关。"},
+    {"chapterStart": 1694, "chapterEnd": 1812, "title": "暮年冲帝", "cultivationAt": "准帝边缘", "situation": "不再压制冲击准帝，随军见证叶凡证天帝之战。"}
+  ]
+}

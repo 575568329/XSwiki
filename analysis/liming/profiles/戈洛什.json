@@ -1,0 +1,40 @@
+{
+  "name": "戈洛什",
+  "persona": {
+    "appearance": "胡须浓密、身材高大的龙裔爵士，表情威严沉稳如山岩。",
+    "personality": ["沉稳威严", "恪礼尽忠", "外拙内柔", "求知务实"],
+    "motivation": "为封闭千年的龙裔公国打开通往新世界的门。",
+    "arc": "首任出使塞西尔的龙裔使臣促成建交，送君北征后直面族源真相。"
+  },
+  "evidence": [
+    "【第788章】戈洛什爵士，由你带队，想必是万无一失的。",
+    "【第833章】戈洛什爵士骑在高大的地龙兽上，表情威严沉稳地踏入了这座人类的要塞",
+    "【第1031章】胡须浓密、身材高大的戈洛什·希克尔爵士看着眼前的龙血大公，脸上带着复杂莫名的神色",
+    "【第1063章】我们龙裔，从出生开始便不曾前往过北方，也被禁止了解有关北部海洋另一侧的任何事情"
+  ],
+  "timeline": [
+    {"chapter": 756, "event": "御前议政，回应冰雪领主通商之请"},
+    {"chapter": 788, "event": "受龙血大公之命，率首支使团出山"},
+    {"chapter": 828, "event": "与龙印女巫阿莎蕾娜自龙临堡启程"},
+    {"chapter": 833, "event": "率团踏入风盾要塞，开龙裔使节之先"},
+    {"chapter": 847, "event": "与高文会谈，惊觉公国闭塞迟缓"},
+    {"chapter": 849, "event": "停机坪与归家的黑龙女儿玛姬重逢"},
+    {"chapter": 854, "event": "闭门定约，公国加入塞西尔结算区"},
+    {"chapter": 1145, "event": "随大公深入无名龙冢，直面龙裔起源"}
+  ],
+  "relationships": [
+    {"name": "巴洛格尔", "relation": "君臣"},
+    {"name": "玛姬", "relation": "父女"},
+    {"name": "阿莎蕾娜", "relation": "同僚顾问"},
+    {"name": "高文·塞西尔", "relation": "建交对象"},
+    {"name": "梅丽塔", "relation": "接待来使"}
+  ],
+  "stages": [
+    {"chapterStart": 756, "chapterEnd": 788, "title": "御前廷臣", "cultivationAt": "超凡者", "situation": "龙临堡御前议政，受命率首支使团出山"},
+    {"chapterStart": 828, "chapterEnd": 841, "title": "率团出使", "cultivationAt": "超凡者", "situation": "与阿莎蕾娜跨入人类国度，首开龙裔使途"},
+    {"chapterStart": 847, "chapterEnd": 860, "title": "建交定约", "cultivationAt": "超凡者", "situation": "与高文谈判定约，公国加入塞西尔结算区"},
+    {"chapterStart": 1031, "chapterEnd": 1063, "title": "代守故国", "cultivationAt": "超凡者", "situation": "送大公赴北方战场，主持公布流放真相"},
+    {"chapterStart": 1107, "chapterEnd": 1145, "title": "融合探源", "cultivationAt": "超凡者", "situation": "接待梅丽塔来访，随大公深入无名龙冢"}
+  ],
+  "genderNote": "男：爵士/父亲，人称'他'"
+}

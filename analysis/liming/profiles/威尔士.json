@@ -1,0 +1,39 @@
+{
+  "name": "威尔士",
+  "persona": {
+    "appearance": "淡金色短卷发、容貌普通的中年男人，常穿黑色镶金边长外套或银白铠甲。",
+    "personality": ["隐忍淡泊", "清醒透彻", "外懦内刚", "果决决绝"],
+    "motivation": "不做旧秩序的殉葬品，为新时代让路铺路。",
+    "arc": "被视为懦弱影子的王子在末世称王八日，主动摘冠亲手终结安苏王政。"
+  },
+  "evidence": [
+    "【第27章】长子威尔士资质极为平庸，而且生性懦弱不善权谋",
+    "【第368章】那是个身穿黑色镶金边长外套、有着淡金色短卷发、容貌普通气质也不出众的中年男人",
+    "【第645章】在众目睽睽之下，威尔士坦然地摘下了自己的王冠",
+    "【第646章】我曾经离开这里二十年，回来之后却发现这里没有一点变化"
+  ],
+  "timeline": [
+    {"chapter": 27, "event": "王储十七年被废，沦为王室影子"},
+    {"chapter": 368, "event": "奉父命移驻白银堡，坐镇西境"},
+    {"chapter": 421, "event": "父王死讯后与东境埃德蒙开战"},
+    {"chapter": 526, "event": "摄政公爵议定拥立其为新王"},
+    {"chapter": 631, "event": "圣苏尼尔遭晶簇怪物围城，披甲守城"},
+    {"chapter": 636, "event": "金橡木厅加冕为王，清洗叛乱贵族"},
+    {"chapter": 643, "event": "塞西尔军轰击乌鸦台地，决意开城"},
+    {"chapter": 645, "event": "在位八天当众摘冠退位，终结王政"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "禅让其位"},
+    {"name": "维多利亚", "relation": "拥立摄政"},
+    {"name": "柏德文", "relation": "股肱摄政"},
+    {"name": "维罗妮卡", "relation": "胞妹"},
+    {"name": "埃德蒙", "relation": "叛乱王弟"}
+  ],
+  "stages": [
+    {"chapterStart": 27, "chapterEnd": 368, "title": "影子王子", "cultivationAt": "凡人", "situation": "被废黜的王储，如王室影子般隐于视线之外"},
+    {"chapterStart": 421, "chapterEnd": 526, "title": "乱世摄政", "cultivationAt": "凡人", "situation": "父王暴毙东境叛乱，与摄政公爵共撑危局"},
+    {"chapterStart": 631, "chapterEnd": 636, "title": "八日国王", "cultivationAt": "凡人", "situation": "围城之危中自加冕为王，誓死坚守圣苏尼尔"},
+    {"chapterStart": 643, "chapterEnd": 676, "title": "禅让终局", "cultivationAt": "凡人", "situation": "开城迎塞西尔，当众摘冠终结七百年王政"}
+  ],
+  "genderNote": "男：王子/国王，人称'他'"
+}

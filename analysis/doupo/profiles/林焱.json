@@ -1,0 +1,40 @@
+{
+  "name": "林焱",
+  "persona": {
+    "appearance": "赤红眼瞳的高瘦青年，性起时戾气逼人，毒去后眉目间多了几分沉静",
+    "personality": ["暴烈", "重诺", "倔强", "直肠", "好战"],
+    "motivation": "驱除体内火毒，追随强者脚步走出内院闯荡天下",
+    "arc": "火毒缠身的疯斧强榜第十，受萧炎驱毒之恩，随其转战加玛与中州，终成独当一面强者"
+  },
+  "evidence": [
+    "【第456章】对了，我叫林焱，你直接叫名字吧。",
+    "【第502章】哈哈，萧炎，两个月时间不见，没想到你竟然突破到了斗灵",
+    "【第594章】林焱那顽固的家伙，说他答应了萧炎要和他一起走",
+    "【第1043章】我跟你一起去吧，我对丹域也还是有些熟悉的。"
+  ],
+  "timeline": [
+    {"chapter": 456, "event": "托萧炎驱火毒换青木藤"},
+    {"chapter": 469, "event": "白帮压门时出手援磐门"},
+    {"chapter": 502, "event": "火毒尽去贺萧炎晋斗灵"},
+    {"chapter": 522, "event": "强榜大赛登场激战"},
+    {"chapter": 569, "event": "心炎暴动随紫研战范痨"},
+    {"chapter": 594, "event": "誓随萧炎同离内院"},
+    {"chapter": 642, "event": "与萧炎同赴加玛帝国"},
+    {"chapter": 1043, "event": "请缨救小医仙被婉拒"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "挚友"},
+    {"name": "柳擎", "relation": "同伴"},
+    {"name": "林修崖", "relation": "挚友"},
+    {"name": "白程", "relation": "宿敌"},
+    {"name": "范痨", "relation": "宿敌"},
+    {"name": "紫妍", "relation": "同伴"}
+  ],
+  "stages": [
+    {"chapterStart": 455, "chapterEnd": 470, "title": "疯斧火毒", "cultivationAt": "斗灵", "situation": "强榜第十的疯斧火毒缠身暴戾，托萧炎驱毒换青木藤"},
+    {"chapterStart": 502, "chapterEnd": 594, "title": "毒去名扬", "cultivationAt": "斗灵", "situation": "火毒清除气质转稳实力精进，心炎乱后决意随萧炎同行"},
+    {"chapterStart": 594, "chapterEnd": 760, "title": "随行历练", "cultivationAt": "", "situation": "随萧炎赴加玛历练，云岚宗战后与柳擎林修崖辞行"},
+    {"chapterStart": 991, "chapterEnd": 1043, "title": "中州同行", "cultivationAt": "斗皇", "situation": "血潭大会重逢，随萧炎行走中州，请缨救小医仙未果"}
+  ],
+  "genderNote": "男：内院男学员，外号疯斧"
+}

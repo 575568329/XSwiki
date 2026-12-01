@@ -1,0 +1,32 @@
+{
+  "name": "姜婷婷",
+  "persona": {
+    "appearance": "姜家小公主，太阴之体，美丽温婉，泪水蕴眸。",
+    "personality": ["重情念恩", "温婉坚韧", "守护亲人"],
+    "motivation": "追随兄长般的叶凡修行太阴之道，护佑亲友渡劫历劫。",
+    "arc": "被绝代神王带走多年后归家，终成太阴女帝级强者，嫁叶瞳后被封印避劫再出世。"
+  },
+  "evidence": [
+    "【第497章】沉寂已久的北域，这一日惊起无边波澜，姜家小公主姜婷婷归来，返回家族内。",
+    "【第1781章】太阴仙光四溅，汹涌澎湃，那是姜婷婷屹立宇宙中，如绝代女帝般",
+    "【第1794章】叶瞳与姜婷婷也在座，一个是太阳之体，一个是太阴之体，早已结为夫妻"
+  ],
+  "timeline": [
+    {"chapter": 497, "event": "被绝代神王带走多年后归返姜家"},
+    {"chapter": 1781, "event": "太阴之力渡此生最大劫难，如女帝"},
+    {"chapter": 1794, "event": "与太阳之体叶瞳结为夫妻"},
+    {"chapter": 1805, "event": "被叶凡封印避大劫"},
+    {"chapter": 1809, "event": "时隔数十万年出世，随众轰杀向天"}
+  ],
+  "relationships": [
+    {"name": "叶瞳", "relation": "夫妻"},
+    {"name": "叶凡", "relation": "师尊义兄"},
+    {"name": "姜太虚", "relation": "携其修行"}
+  ],
+  "stages": [
+    {"chapterStart": 497, "chapterEnd": 1779, "title": "太阴归来", "cultivationAt": "", "situation": "绝代神王携其隐世多年，归来时身负太阴之体，下落成谜。"},
+    {"chapterStart": 1781, "chapterEnd": 1794, "title": "渡劫成道", "cultivationAt": "大帝", "situation": "屹立宇宙引太阴仙光渡此生最大劫难，后与叶瞳结为夫妻。"},
+    {"chapterStart": 1805, "chapterEnd": 1811, "title": "封印出世", "cultivationAt": "大帝", "situation": "被叶凡封印避劫，数十万年后出世，随群雄轰杀向天。"}
+  ],
+  "genderNote": "女：姜家小公主，叶瞳之妻"
+}

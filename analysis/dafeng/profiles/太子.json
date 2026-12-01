@@ -1,0 +1,41 @@
+{
+  "name": "太子",
+  "persona": {
+    "appearance": "俊朗挺拔的年轻储君，蟒袍玉带，眉宇沉稳，却少了些人君锐气。",
+    "personality": ["稳重守成", "敏感多疑", "重亲情", "工于心计", "优柔少断"],
+    "motivation": "坐稳东宫继而九五之尊，护住母妃与胞妹的地位体面。",
+    "arc": "历福妃案构陷而位望不坠，终登基为永兴帝；割地求和失尽人心，被许七安逼宫退位，幽禁司天监。"
+  },
+  "evidence": [
+    "【第127章】当时临安骑乘灵龙在水面嬉戏，是怀庆吹了声口哨",
+    "【第203章】孩儿觉得，还是尽早把临安嫁出去吧。",
+    "【第416章】母妃，再过半月，而孩儿就要登基了。",
+    "【第644章】你要逼朕退位？"
+  ],
+  "timeline": [
+    {"chapter": 127, "event": "奏对灵龙异象，引帝疑怀庆"},
+    {"chapter": 177, "event": "景秀宫家宴，陪母妃用膳"},
+    {"chapter": 203, "event": "劝母妃早嫁临安，暗防许七安"},
+    {"chapter": 208, "event": "福妃案发，幽闭待勘"},
+    {"chapter": 229, "event": "福妃案翻案，沉冤得雪"},
+    {"chapter": 416, "event": "父皇驾崩，定半月后登基"},
+    {"chapter": 643, "event": "签城下之盟，割地进贡云州"},
+    {"chapter": 644, "event": "被许七安逼宫，禅位退居"}
+  ],
+  "relationships": [
+    {"name": "元景帝", "relation": "父子"},
+    {"name": "陈贵妃", "relation": "母子"},
+    {"name": "临安", "relation": "兄妹"},
+    {"name": "怀庆", "relation": "君臣"},
+    {"name": "四皇子", "relation": "异母兄弟"},
+    {"name": "许七安", "relation": "被其逼宫"}
+  ],
+  "stages": [
+    {"chapterStart": 97, "chapterEnd": 205, "title": "储位惊澜", "cultivationAt": "未至炼精境", "situation": "桑泊封禁旧案阴影下的储君，朝野暗流涌动"},
+    {"chapterStart": 206, "chapterEnd": 229, "title": "福妃案蒙冤", "cultivationAt": "未至炼精境", "situation": "被构陷幽闭勘问，终沉冤得雪复位望回升"},
+    {"chapterStart": 356, "chapterEnd": 415, "title": "储位摇摆", "cultivationAt": "未至炼精境", "situation": "遇刺风波与京察党争，东宫位望左摇右晃"},
+    {"chapterStart": 416, "chapterEnd": 643, "title": "永兴帝在位", "cultivationAt": "未至炼精境", "situation": "仓促登基号永兴，云州兵锋下签盟割地"},
+    {"chapterStart": 644, "chapterEnd": 715, "title": "退位幽禁", "cultivationAt": "未至炼精境", "situation": "被许七安逼宫退位，废居司天监"}
+  ],
+  "genderNote": "男：元景帝嫡子，临安胞兄"
+}

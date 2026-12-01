@@ -1,0 +1,34 @@
+{
+  "name": "紫电兽",
+  "persona": {
+    "appearance": "虎豹躯干长腿马蹄，头似马，绸缎紫毛流光神骏；可化紫衣少女。",
+    "personality": ["高傲易怒", "极重颜面", "记仇嫌隙"],
+    "motivation": "守住紫电兽一族的体面，抹去被骑的黑历史，不轻易卷入纷争。",
+    "arc": "被秦铭强征坐骑共灭金鸡岭留下黑历史；后为怀安镇公主，拒妖魔拉拢，认出故人。"
+  },
+  "evidence": [
+    "【第56章】一身绸缎子似的皮毛，流动着蒙蒙紫光，非常神骏。",
+    "【第57章】是这头紫电兽先给了他一蹄子，换成普通人的话已被踏碎脑袋",
+    "【第85章】感觉太耻辱，居然遇到同一个人类，连着被骑两次！",
+    "【第326章】当初和他一起马踏金鸡岭的紫电兽公主。"
+  ],
+  "timeline": [
+    {"chapter": 56, "event": "山林跃出踏秦铭，反被黏住"},
+    {"chapter": 58, "event": "驮秦铭马踏金鸡岭灭寨"},
+    {"chapter": 60, "event": "获释遁走，扬言日后报复"},
+    {"chapter": 85, "event": "二度被骑，怒而无奈"},
+    {"chapter": 86, "event": "被迫同赴夜雾黑市"},
+    {"chapter": 247, "event": "昆崚观战，觉秦铭眼熟"},
+    {"chapter": 327, "event": "怀安镇拒妖魔阵营拉拢"},
+    {"chapter": 328, "event": "化少女现身，暗认旧识"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "冤家坐骑"}
+  ],
+  "stages": [
+    {"chapterStart": 56, "chapterEnd": 62, "title": "被迫坐骑", "cultivationAt": "变异三次", "situation": "被秦铭制伏充坐骑，共踏金鸡岭成其黑历史。"},
+    {"chapterStart": 84, "chapterEnd": 87, "title": "黑市同行", "cultivationAt": "", "situation": "二度被骑，陪秦铭赴夜雾黑市充当门面。"},
+    {"chapterStart": 326, "chapterEnd": 328, "title": "怀安公主", "cultivationAt": "", "situation": "坐镇西境怀安镇，拒妖魔拉拢，暗中认出秦铭。"}
+  ],
+  "genderNote": "女：兽族公主，化少女"
+}

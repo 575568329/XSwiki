@@ -1,0 +1,274 @@
+{
+ "verdicts": [
+  {
+   "name": "砍柴老人",
+   "verdict": "character",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": "人名",
+   "rank": null,
+   "note": "天庭遗址老道人自号"
+  },
+  {
+   "name": "大鹏皇",
+   "verdict": "character",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": "尊号",
+   "rank": null,
+   "note": "葬天岛四大至尊之一"
+  },
+  {
+   "name": "他不",
+   "verdict": "not",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": null,
+   "rank": null,
+   "note": "代词粘连碎片"
+  },
+  {
+   "name": "暗自",
+   "verdict": "not",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": null,
+   "rank": null,
+   "note": "副词碎片"
+  },
+  {
+   "name": "第一个",
+   "verdict": "not",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": null,
+   "rank": null,
+   "note": "序数泛用词"
+  },
+  {
+   "name": "摇光圣女",
+   "verdict": "aliasOf",
+   "aliasOf": "姚曦",
+   "corrected": null,
+   "kind": "尊号",
+   "rank": null,
+   "note": "文中明写即姚曦本人"
+  },
+  {
+   "name": "小声",
+   "verdict": "not",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": null,
+   "rank": null,
+   "note": "副词碎片"
+  },
+  {
+   "name": "姬家圣主",
+   "verdict": "not",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": null,
+   "rank": null,
+   "note": "职衔，书中明写接替换代"
+  },
+  {
+   "name": "大胡子",
+   "verdict": "not",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": null,
+   "rank": null,
+   "note": "绰号碎片，涉及多个个体"
+  },
+  {
+   "name": "他霍",
+   "verdict": "not",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": null,
+   "rank": null,
+   "note": "代词加状语碎片"
+  },
+  {
+   "name": "他也",
+   "verdict": "not",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": null,
+   "rank": null,
+   "note": "代词粘连碎片"
+  },
+  {
+   "name": "夏九幽",
+   "verdict": "character",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": "人名",
+   "rank": "准帝",
+   "note": "盖九幽之徒，明写准帝境"
+  },
+  {
+   "name": "叶凡一",
+   "verdict": "not",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": null,
+   "rank": null,
+   "note": "人名粘连碎片"
+  },
+  {
+   "name": "他一",
+   "verdict": "not",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": null,
+   "rank": null,
+   "note": "代词粘连碎片"
+  },
+  {
+   "name": "他不禁",
+   "verdict": "not",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": null,
+   "rank": null,
+   "note": "代词加副词碎片"
+  },
+  {
+   "name": "阴阳圣子",
+   "verdict": "not",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": null,
+   "rank": null,
+   "note": "教派职衔，曾两人任之"
+  },
+  {
+   "name": "姜逸晨",
+   "verdict": "character",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": "人名",
+   "rank": null,
+   "note": "姜家年轻子弟，姜锐之孙"
+  },
+  {
+   "name": "病老人",
+   "verdict": "aliasOf",
+   "aliasOf": "盖九幽",
+   "corrected": null,
+   "kind": "人名",
+   "rank": null,
+   "note": "文中明写即盖九幽"
+  },
+  {
+   "name": "伯逸",
+   "verdict": "character",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": "人名",
+   "rank": "化龙",
+   "note": "天鳞一族族长之弟"
+  },
+  {
+   "name": "叶凡没有",
+   "verdict": "not",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": null,
+   "rank": null,
+   "note": "人名粘连碎片"
+  },
+  {
+   "name": "乾仑大圣",
+   "verdict": "character",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": "尊号",
+   "rank": "大圣",
+   "note": "万龙巢太古巨头"
+  },
+  {
+   "name": "时会",
+   "verdict": "not",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": null,
+   "rank": null,
+   "note": "副词性碎片"
+  },
+  {
+   "name": "梵天",
+   "verdict": "character",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": "人名",
+   "rank": null,
+   "note": "天堂梵姓青年，非体质名"
+  },
+  {
+   "name": "一位老者",
+   "verdict": "not",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": null,
+   "rank": null,
+   "note": "泛称，指代多人"
+  },
+  {
+   "name": "齐云",
+   "verdict": "character",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": "人名",
+   "rank": null,
+   "note": "仙羽星海齐家子弟"
+  },
+  {
+   "name": "芮玮",
+   "verdict": "character",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": "人名",
+   "rank": "圣人",
+   "note": "古路故交，明写圣人境"
+  },
+  {
+   "name": "中年道姑",
+   "verdict": "not",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": null,
+   "rank": null,
+   "note": "泛称描述，无具名"
+  },
+  {
+   "name": "燕赤峰",
+   "verdict": "character",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": "人名",
+   "rank": null,
+   "note": "第二圣城燕家子弟"
+  },
+  {
+   "name": "执法者",
+   "verdict": "not",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": null,
+   "rank": null,
+   "note": "组织职衔泛称"
+  },
+  {
+   "name": "王子文",
+   "verdict": "character",
+   "aliasOf": null,
+   "corrected": null,
+   "kind": "人名",
+   "rank": null,
+   "note": "叶凡大学同学，聚会组织者"
+  }
+ ]
+}

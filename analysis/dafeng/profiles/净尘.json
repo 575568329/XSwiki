@@ -1,0 +1,39 @@
+{
+  "name": "净尘",
+  "persona": {
+    "appearance": "西域来的中年僧人，脸庞圆润耳垂肥厚，气息内敛",
+    "personality": ["温润平和", "执着佛法", "精于试探", "好辩护教"],
+    "motivation": "弘扬佛门正法，探明桑泊封印物与大乘真义",
+    "arc": "五品律者随团入京斗法，闻大乘佛法顿悟，终随度厄弘扬大乘"
+  },
+  "evidence": [
+    "【第254章】一位脸庞圆润，耳垂肥厚的僧人盘坐在塌，微笑的望着房门。",
+    "【第255章】身不能移，手不能动，口不能言。",
+    "【第273章】直到昨日了悟大乘佛法，才知追求品级，追求罗汉和菩萨果味，是度己，是小乘。度苍生才是大乘佛法。",
+    "【第767章】我们可以不信大奉，但可以相信许银锣。"
+  ],
+  "timeline": [
+    {"chapter": 254, "event": "驿站初见假扮恒远的许七安"},
+    {"chapter": 254, "event": "下套试探桑泊封印物机密"},
+    {"chapter": 255, "event": "识破冒名，以戒律擒真恒远"},
+    {"chapter": 256, "event": "与师叔定计摆擂挑衅京城"},
+    {"chapter": 265, "event": "观斗法被许新年怒骂着相"},
+    {"chapter": 266, "event": "闻大乘佛法之论如痴如醉"},
+    {"chapter": 273, "event": "点化病童，劝恒远西行修行"},
+    {"chapter": 767, "event": "辅佐度厄主持大乘教迁徙"}
+  ],
+  "relationships": [
+    {"name": "度厄", "relation": "师叔后为师尊"},
+    {"name": "净思", "relation": "师弟"},
+    {"name": "恒远", "relation": "同门后辈"},
+    {"name": "许七安", "relation": "斗法结缘"},
+    {"name": "许新年", "relation": "怒而被辱"}
+  ],
+  "stages": [
+    {"chapterStart": 254, "chapterEnd": 256, "title": "入京试探", "cultivationAt": "五品律者", "situation": "随西域使团入京，识破假恒远"},
+    {"chapterStart": 263, "chapterEnd": 268, "title": "京城斗法", "cultivationAt": "五品律者", "situation": "摆擂讲道，被骂着相后顿悟大乘"},
+    {"chapterStart": 273, "chapterEnd": 273, "title": "度化人间", "cultivationAt": "五品律者", "situation": "点化养生堂病童，劝恒远西行"},
+    {"chapterStart": 767, "chapterEnd": 815, "title": "大乘执事", "cultivationAt": "", "situation": "辅度厄规划大乘佛教迁居大奉"}
+  ],
+  "genderNote": "男：中年僧人，法号净尘"
+}

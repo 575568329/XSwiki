@@ -1,0 +1,41 @@
+{
+  "name": "张慎",
+  "persona": {
+    "appearance": "蓄须的儒雅老者，与同僚争执时常面红耳赤的兵法大家",
+    "personality": ["争强好胜", "爱才若渴", "重视虚名", "老成谋国"],
+    "motivation": "为云鹿书院育才扬名，重振书院官途",
+    "arc": "抢收许氏兄弟为徒，携弟子青州佐幕，京城守土立功"
+  },
+  "evidence": [
+    "【第19章】穿蓝袍的叫张慎，兵法大家，早年所著的《兵法六疏》至今还是大奉武官、将领的必读刊物。",
+    "【第20章】辞旧，倘若你与兄长一起拜在老夫座下，未尝不是一段佳话。",
+    "【第252章】许辞旧是我的弟子，我含辛茹苦教出来的。",
+    "【第314章】儒家四品叫“君子”，君子养浩然正气，百邪不侵。"
+  ],
+  "timeline": [
+    {"chapter": 19, "event": "绵羊亭送行，初闻许新年半首诗"},
+    {"chapter": 38, "event": "准许许家女眷入住书院避祸"},
+    {"chapter": 59, "event": "与同僚共赏咏梅绝唱而酸"},
+    {"chapter": 251, "event": "闻许新年中会元喜极而呼"},
+    {"chapter": 314, "event": "为许七安刻录法术魔法书"},
+    {"chapter": 564, "event": "赴青州佐杨恭筹划守城方略"},
+    {"chapter": 690, "event": "京城保卫战守北门言出法随力竭"},
+    {"chapter": 719, "event": "婚宴念错法术，险些殒命"}
+  ],
+  "relationships": [
+    {"name": "许新年", "relation": "授业恩师"},
+    {"name": "许七安", "relation": "欲收之徒"},
+    {"name": "李慕白", "relation": "斗嘴挚友"},
+    {"name": "陈泰", "relation": "同院大儒"},
+    {"name": "杨恭", "relation": "同窗挚友"},
+    {"name": "赵守", "relation": "院长"},
+    {"name": "戚广伯", "relation": "叛军主帅"}
+  ],
+  "stages": [
+    {"chapterStart": 19, "chapterEnd": 59, "title": "书院育徒", "cultivationAt": "四品君子境", "situation": "与同僚抢收许氏兄弟，庇护其家眷"},
+    {"chapterStart": 251, "chapterEnd": 363, "title": "会元风波", "cultivationAt": "四品君子境", "situation": "弟子中会元卷入舞弊案，借诗魁兄弟解围"},
+    {"chapterStart": 564, "chapterEnd": 678, "title": "青州佐幕", "cultivationAt": "四品君子境", "situation": "任杨恭幕僚筹划守土，浔州败后断后"},
+    {"chapterStart": 690, "chapterEnd": 719, "title": "京师守卫", "cultivationAt": "四品君子境", "situation": "守北城门力竭，婚宴念错咒险殒命"}
+  ],
+  "genderNote": "男：云鹿书院四大儒之一"
+}

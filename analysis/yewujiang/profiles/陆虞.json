@@ -1,0 +1,34 @@
+{
+  "name": "陆虞",
+  "persona": {
+    "appearance": "头戴金色珠冠冕旒，天光甲胄加身，帝王气象",
+    "personality": ["平日温和", "护短暴烈", "深不可测"],
+    "motivation": "撑起新生路，将六御劲推向七御劲",
+    "arc": "六御祖师坐镇新生路，迷雾海痛殴过去如来，疑似练成七御劲"
+  },
+  "evidence": [
+    "【第161章】“我的祖父是陆虞。”陆自在告知。",
+    "【第386章】陆虞平日很温和，但今夜非常强势，道：“让我一把攥死你亲孙儿，这件事便揭过。”",
+    "【第387章】此际，陆虞脚下的真龙战车都在跟着发光，他宛若一尊神话时代的帝王从死寂中复苏。"
+  ],
+  "timeline": [
+    {"chapter": 161, "event": "身世经孙儿陆自在之口揭晓"},
+    {"chapter": 244, "event": "新生路对仙路谈判，出手击曹千秋"},
+    {"chapter": 386, "event": "怒闯过去如来法场讨说法"},
+    {"chapter": 387, "event": "迷雾海分化六帝血战"},
+    {"chapter": 545, "event": "为血斗净化煞气之说正名"},
+    {"chapter": 593, "event": "疑似练成七御劲"}
+  ],
+  "relationships": [
+    {"name": "陆自在", "relation": "祖孙"},
+    {"name": "曹千秋", "relation": "宿敌"},
+    {"name": "擎天", "relation": "同道老友"},
+    {"name": "秦铭", "relation": "护道祖师"}
+  ],
+  "stages": [
+    {"chapterStart": 161, "chapterEnd": 244, "title": "六御祖师", "cultivationAt": "祖师", "situation": "新生路巨擘，震慑仙路诸强"},
+    {"chapterStart": 386, "chapterEnd": 388, "title": "迷雾海血战", "cultivationAt": "祖师", "situation": "痛殴过去如来，威震天下"},
+    {"chapterStart": 545, "chapterEnd": 593, "title": "七御进境", "cultivationAt": "祖师", "situation": "对外大战立功，劲法再进"}
+  ],
+  "genderNote": "男：祖师/他"
+}

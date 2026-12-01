@@ -1,0 +1,86 @@
+{
+ "name": "严浩",
+ "persona": {
+  "appearance": "内院魁梧汉子，惯使乌黑巨锤，斗气激发时皮肤灰白如岩石",
+  "personality": [
+   "豪爽",
+   "傲气",
+   "直率"
+  ],
+  "motivation": "在强榜之争中稳居前列，与林修崖等强榜老牌共进退",
+  "arc": "强榜老牌前十高手，大赛连战夺第三，屡与萧炎林修崖同观风云"
+ },
+ "evidence": [
+  "【第445章】那林绣涯与严浩都是名列强榜前十的高手，实力更是在斗灵巅峰",
+  "【第545章】严浩的斗气属于地系类别，并且还是较为稀少的岩斗气",
+  "【第552章】第三名，原本是柳擎，但如今他已退场，所以名次便是被严浩取代"
+ ],
+ "timeline": [
+  {
+   "chapter": 445,
+   "event": "强榜前十斗灵巅峰"
+  },
+  {
+   "chapter": 521,
+   "event": "触摸斗王阶别屏障"
+  },
+  {
+   "chapter": 544,
+   "event": "抽签对上钱陌"
+  },
+  {
+   "chapter": 545,
+   "event": "岩斗气克金环锯获胜"
+  },
+  {
+   "chapter": 552,
+   "event": "强榜大战名列第三"
+  },
+  {
+   "chapter": 570,
+   "event": "骇然萧炎隐藏实力"
+  }
+ ],
+ "relationships": [
+  {
+   "name": "林修崖",
+   "relation": "挚友同榜"
+  },
+  {
+   "name": "萧炎",
+   "relation": "观战敬佩"
+  },
+  {
+   "name": "韩月",
+   "relation": "同侪"
+  },
+  {
+   "name": "柳擎",
+   "relation": "强榜劲敌"
+  }
+ ],
+ "stages": [
+  {
+   "chapterStart": 445,
+   "chapterEnd": 521,
+   "title": "老牌前十",
+   "cultivationAt": "斗灵巅峰",
+   "situation": "内院强榜老牌高手，与林修崖齐名触摸斗王屏障"
+  },
+  {
+   "chapterStart": 544,
+   "chapterEnd": 552,
+   "title": "大赛夺季",
+   "cultivationAt": "斗灵巅峰",
+   "situation": "强榜决赛岩斗气压制钱陌，柳擎退场后名列第三"
+  },
+  {
+   "chapterStart": 553,
+   "chapterEnd": 570,
+   "title": "同观风云",
+   "cultivationAt": "斗灵巅峰",
+   "situation": "与林修崖交好同行，目睹萧炎底牌后深知差距"
+  }
+ ],
+ "genderNote": "男：文中魁梧汉子"
+}

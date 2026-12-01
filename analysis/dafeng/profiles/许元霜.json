@@ -1,0 +1,41 @@
+{
+  "name": "许元霜",
+  "persona": {
+    "appearance": "紫裙少女，明眸皓齿，柔美而清冷",
+    "personality": ["清冷", "生人勿进", "外冷内奇", "别扭口硬"],
+    "motivation": "走出潜龙城的畸形牢笼，看清父亲真面目",
+    "arc": "潜龙城六品术士，被同母兄长所擒，亲见父亲图谋倾覆"
+  },
+  "evidence": [
+    "【第403章】许元霜叹息一声：“父亲和舅舅要他死，我改变不了，但对我来说，他终究是一母同胞的兄长。",
+    "【第437章】明眸皓齿的许元霜；习惯性板着脸冷峻严肃的许元槐",
+    "【第469章】许元霜脸色一沉，果然丢弃法器火铳，第二件第三件法器随之出场",
+    "【第714章】许元霜脸色呆呆的看着还没桌子高的孩子，忽然有种自己白活了十九年的感觉。"
+  ],
+  "timeline": [
+    {"chapter": 403, "event": "潜龙城中与姬玄议论兄长许七安"},
+    {"chapter": 437, "event": "随姬玄团队外出搜寻龙气宿主"},
+    {"chapter": 469, "event": "湘州冲突力战不敌，遭许七安擒问"},
+    {"chapter": 515, "event": "见识许七安之力，评其强得可怕"},
+    {"chapter": 701, "event": "潜龙城破，与弟被扣为人质"},
+    {"chapter": 713, "event": "闻母亲修习蛊术，惊疑交加"},
+    {"chapter": 714, "event": "见许七安神异，自叹白活十九年"},
+    {"chapter": 747, "event": "父赎还后留京，见证新朝气象"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "同母兄长"},
+    {"name": "许元槐", "relation": "姐弟"},
+    {"name": "许平峰", "relation": "父女"},
+    {"name": "姬白晴", "relation": "母女"},
+    {"name": "姬玄", "relation": "表兄妹"},
+    {"name": "白虎", "relation": "同队同伴"},
+    {"name": "柳红棉", "relation": "临时同队"}
+  ],
+  "stages": [
+    {"chapterStart": 403, "chapterEnd": 437, "title": "潜龙城岁月", "cultivationAt": "六品炼金术师", "situation": "许平峰之女，随姬玄团队搜捕龙气"},
+    {"chapterStart": 469, "chapterEnd": 486, "title": "兵败被擒", "cultivationAt": "六品术士", "situation": "为许七安所擒，成龙气争夺的棋子"},
+    {"chapterStart": 515, "chapterEnd": 645, "title": "随行旁观", "cultivationAt": "六品术士", "situation": "随行见闻渐广，忧惧随大局而生"},
+    {"chapterStart": 701, "chapterEnd": 747, "title": "人质与新生", "cultivationAt": "六品术士", "situation": "城破被扣，父亲赎还后留观大局"}
+  ],
+  "genderNote": "女：紫裙少女，文中皆以她称"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "萧玉",
+  "persona": {
+    "appearance": "身姿高挑丰盈，玉腿修长，俏脸明艳，眉目间带着世家小姐的高傲与英气",
+    "personality": ["高傲", "刀子嘴", "重情", "坚韧", "护短"],
+    "motivation": "守护萧家血脉，执教学院之余守望说不清的牵挂",
+    "arc": "从讥讽废柴堂弟到亲见其崛起封帝，执教迦南学院多年，心底藏着无果情愫"
+  },
+  "evidence": [
+    "【第37章】呵，萧炎，没想到你还能有翻身的时候，真是让人惊讶。",
+    "【第47章】小混蛋，滚开！",
+    "【第516章】那挺拔娇躯以及代表性的修长圆润双腿，不是萧玉还能是何人？",
+    "【第1601章】若是没有血缘关系的话，那就好了"
+  ],
+  "timeline": [
+    {"chapter": 37, "event": "学院归乡讥讽落魄堂弟"},
+    {"chapter": 47, "event": "成人仪式期被萧炎制腕结怨"},
+    {"chapter": 84, "event": "乌坦城斥退柳席的调戏"},
+    {"chapter": 97, "event": "随招生队引萧炎入迦南学院"},
+    {"chapter": 306, "event": "内院苦等爽约两年的萧炎"},
+    {"chapter": 309, "event": "选拔赛重逢笑迎萧炎归来"},
+    {"chapter": 516, "event": "外院急见引出族中噩耗"},
+    {"chapter": 1601, "event": "战前吐露深藏心底情愫"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "亲缘"},
+    {"name": "萧薰儿", "relation": "同窗"},
+    {"name": "萧厉", "relation": "亲缘"},
+    {"name": "萧战", "relation": "亲缘"},
+    {"name": "若琳导师", "relation": "同僚"},
+    {"name": "柳席", "relation": "仇家"}
+  ],
+  "stages": [
+    {"chapterStart": 37, "chapterEnd": 103, "title": "乌坦城岁月", "cultivationAt": "", "situation": "以萧家小姐身份看衰废柴堂弟，后随招生队重返学院"},
+    {"chapterStart": 306, "chapterEnd": 330, "title": "内院望归", "cultivationAt": "", "situation": "学成内院，强榜选拔赛上苦守爽约两年的萧炎归来"},
+    {"chapterStart": 515, "chapterEnd": 520, "title": "家族惊变", "cultivationAt": "", "situation": "外院急召萧炎，道出萧厉重伤与萧家覆灭噩耗"},
+    {"chapterStart": 1594, "chapterEnd": 1603, "title": "执教守望", "cultivationAt": "", "situation": "留院执教多年，魂族大战将临，吐露无果情愫"}
+  ],
+  "genderNote": "女：萧炎表姐，迦南学院女教师"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "唐纳",
+  "persona": {
+    "appearance": "矮胖秃顶的波斯裔古董商，单片眼镜以细链挂脖，伤手后以左手捏铜钳干活。",
+    "personality": ["嘴硬心软", "精明守规", "念旧护街", "行话连篇"],
+    "motivation": "守祖辈传下的七号铺与后院圣火，把古董行的故事讲下去。",
+    "arc": "花月街老掌柜遭战时排外暴民砸铺伤手，火柱得保，带伤重张并调教李察。"
+  },
+  "evidence": [
+    "【第49章】“唐纳·古物与杂项，7号。”",
+    "【第446章】「先生，我祖父在一八四五年就在这条街上开了这间铺子。」",
+    "【第451章】做古董这一行，讲好故事能赢一半。",
+    "【第534章】「……喂，你有两个月零九天没来上班了。」"
+  ],
+  "timeline": [
+    {"chapter": 49, "event": "花月街七号售古铜币香炉予李察"},
+    {"chapter": 446, "event": "排外暴民上门盘问出身砸铺"},
+    {"chapter": 447, "event": "莫蒂默等出手护後院圣火立柱"},
+    {"chapter": 450, "event": "李察清净柱身，唐纳起疑称奇"},
+    {"chapter": 451, "event": "李察入铺帮工，听讲生意经"},
+    {"chapter": 492, "event": "双手裹布指挥搬箱，自嘲换行当验尸官"},
+    {"chapter": 534, "event": "重张营业，嗔李察两月旷工"}
+  ],
+  "relationships": [
+    {"name": "李察", "relation": "店中伙计"},
+    {"name": "赫卡忒", "relation": "庇护者"},
+    {"name": "麦克尼尔夫人", "relation": "救护者"},
+    {"name": "文森特", "relation": "街坊"}
+  ],
+  "stages": [
+    {"chapterStart": 49, "chapterEnd": 445, "title": "花月街掌柜", "cultivationAt": "从业者", "situation": "守七号古物铺与萨珊圣火立柱，行规老到，明码有档。"},
+    {"chapterStart": 446, "chapterEnd": 491, "title": "劫铺伤手", "cultivationAt": "从业者", "situation": "战时排外风潮中铺毁手伤，圣火柱赖众人护住。"},
+    {"chapterStart": 492, "chapterEnd": 558, "title": "带徒重张", "cultivationAt": "从业者", "situation": "带伤理铺重张，调教李察古董生意经，托收转寄之货。"}
+  ],
+  "genderNote": "男：矮胖男人，原文以他称"
+}

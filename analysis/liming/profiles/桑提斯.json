@@ -1,0 +1,39 @@
+{
+  "name": "桑提斯",
+  "persona": {
+    "appearance": "瘦高卷发乱蓬蓬的年轻奥术师，法袍陈旧，神情拘谨怯懦",
+    "personality": ["怯懦内向", "耐心温和", "笃信教育", "知足惜福"],
+    "motivation": "让平民孩子也能学魔法，报答塞西尔的知遇之恩。",
+    "arc": "王都失意的低阶法师，在塞西尔成为平民启蒙者与招才使者。"
+  },
+  "evidence": [
+    "【第110章】但实际上天生精神力羸弱，只能连续释放三四个二级的法术",
+    "【第191章】桑提斯·赛德拘谨不安地站在领主宅邸的大门前",
+    "【第254章】你们看不到魔力，但它就在那里",
+    "【第364章】他们为什么不能听懂，为什么不能接触呢？"
+  ],
+  "timeline": [
+    {"chapter": 110, "event": "落魄随王都援建团充数南下"},
+    {"chapter": 191, "event": "抵领地求职被小女仆当可疑人"},
+    {"chapter": 199, "event": "出任学院教师开平民魔法课"},
+    {"chapter": 254, "event": "开放旁听耐心授符文名声渐起"},
+    {"chapter": 297, "event": "受卡迈尔之邀领招才重任"},
+    {"chapter": 319, "event": "返王都探亲主持招募"},
+    {"chapter": 346, "event": "携百名工匠学者九法师回领"},
+    {"chapter": 364, "event": "领戈德温观课倡平民教育"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "知遇领主"},
+    {"name": "卡迈尔", "relation": "引路大师"},
+    {"name": "瑞贝卡·塞西尔", "relation": "协作同僚"},
+    {"name": "贝蒂", "relation": "旁听学生"},
+    {"name": "赫蒂·塞西尔", "relation": "上司"}
+  ],
+  "stages": [
+    {"chapterStart": 110, "chapterEnd": 191, "title": "失意来投", "cultivationAt": "二级奥术师", "situation": "王都受排挤的弱精神力法师随援建团南下"},
+    {"chapterStart": 199, "chapterEnd": 297, "title": "启蒙之师", "cultivationAt": "二级奥术师", "situation": "为贫民子弟自创教学，讲授符文魔法"},
+    {"chapterStart": 298, "chapterEnd": 346, "title": "王都招贤", "cultivationAt": "二级奥术师", "situation": "主持王都据点，为领地引来百名人才"},
+    {"chapterStart": 364, "chapterEnd": 1144, "title": "布道平民", "cultivationAt": "二级奥术师", "situation": "坚信知识无贵贱，执教师院薪火相传"}
+  ],
+  "genderNote": "男：年轻奥术师，文中以他相称"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "南妖",
+  "persona": {
+    "appearance": "黑发披散，古铜肤色，躯体强健如龙",
+    "personality": ["深沉神秘", "重情护妹", "坚忍狠决"],
+    "motivation": "大道争锋，护妹妹齐祸水周全",
+    "arc": "与叶凡亦敌亦友，被迫离北斗，另类成道入天庭"
+  },
+  "evidence": [
+    "【第652章】南妖深不可测，一缕神念开辟小世界，如屹立在古天庭中",
+    "【第653章】将来在大帝路上争雄，若是你战败，我任你离去，报你今日之恩。",
+    "【第876章】南妖终于斩道，在其道成之日，天显九大妖星",
+    "【第1787章】南妖极其强大，堪称这个世间的顶级战力，也是一位另类成道者了。"
+  ],
+  "timeline": [
+    {"chapter": 652, "event": "奇士府现神念，识破叶凡来历"},
+    {"chapter": 653, "event": "夜谈结谊，立约大帝路"},
+    {"chapter": 757, "event": "妖皇殿煮茶待叶凡论局势"},
+    {"chapter": 876, "event": "斩道之日天显九大妖星"},
+    {"chapter": 1165, "event": "弃化身脱身，被逼离北斗"},
+    {"chapter": 1341, "event": "布阵镇压霸王三日"},
+    {"chapter": 1787, "event": "古殿重逢叶凡，另类成道"},
+    {"chapter": 1803, "event": "携妹入天庭助战"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "亦敌亦友"},
+    {"name": "燕一夕", "relation": "茶会故交"},
+    {"name": "黑皇", "relation": "旧识"},
+    {"name": "王腾", "relation": "齐名"},
+    {"name": "厉天", "relation": "故交"}
+  ],
+  "stages": [
+    {"chapterStart": 652, "chapterEnd": 758, "title": "奇士府妖主", "cultivationAt": "", "situation": "一缕神念开辟小世界，与叶凡夜谈立约"},
+    {"chapterStart": 876, "chapterEnd": 876, "title": "斩道显圣", "cultivationAt": "大能", "situation": "斩道之日天显九大妖星，压盖太阳震惊当世"},
+    {"chapterStart": 1163, "chapterEnd": 1360, "title": "古路沉浮", "cultivationAt": "", "situation": "弃化身脱身兰托族，镇压霸王，古路会叶凡"},
+    {"chapterStart": 1787, "chapterEnd": 1803, "title": "另类成道", "cultivationAt": "另类成道", "situation": "困古殿六千年成道，重逢叶凡后自封"}
+  ],
+  "genderNote": "男：齐祸水之兄"}

@@ -1,0 +1,40 @@
+{
+  "name": "云棱",
+  "persona": {
+    "appearance": "苍老面庞，抚须老者，云岚宗白袍大长老，重伤后头裂腰破血染衣衫",
+    "personality": ["刚愎", "记仇", "狠戾", "重宗门名望"],
+    "motivation": "以宗门声望与私怨为由，追杀萧炎并报复萧家",
+    "arc": "主持三年之约后指认萧炎杀墨承，接连重创结死仇，私袭萧家致萧战失踪，终被萧炎佛怒火莲炸杀"
+  },
+  "evidence": [
+    "【第234章】我是云岚宗的大长老，云棱。",
+    "【第249章】萧炎，今天，你别想安然离开云岚宗！",
+    "【第243章】便是你，萧炎！！",
+    "【第264章】云棱已死。"
+  ],
+  "timeline": [
+    {"chapter": 234, "event": "代宗主主持三年之约比试"},
+    {"chapter": 243, "event": "当众指认萧炎杀害墨承"},
+    {"chapter": 248, "event": "迎战吞天蟒被焰分噬浪尺裂首"},
+    {"chapter": 249, "event": "结云烟覆日阵围杀萧炎"},
+    {"chapter": 252, "event": "被神秘斗皇凌影重创坠地"},
+    {"chapter": 261, "event": "私袭萧家致萧战失踪遭斥责"},
+    {"chapter": 262, "event": "萧炎再上云岚宗指名索命"},
+    {"chapter": 263, "event": "被佛怒火莲炸杀身亡"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "死敌"},
+    {"name": "云韵", "relation": "宗主"},
+    {"name": "云山", "relation": "同宗前辈"},
+    {"name": "萧战", "relation": "追杀对象"},
+    {"name": "纳兰嫣然", "relation": "同宗弟子"},
+    {"name": "葛叶", "relation": "证人"}
+  ],
+  "stages": [
+    {"chapterStart": 234, "chapterEnd": 243, "title": "三年之约", "cultivationAt": "斗王", "situation": "以大长老身份主持比试，事后指认萧炎为杀墨承凶手"},
+    {"chapterStart": 248, "chapterEnd": 252, "title": "宗门被辱", "cultivationAt": "斗王", "situation": "迎战吞天蟒与海波东，被萧炎重尺与凌影连番重创"},
+    {"chapterStart": 252, "chapterEnd": 261, "title": "私袭萧家", "cultivationAt": "斗王", "situation": "携长老赴乌坦城报复萧家，萧战引开追兵后失踪"},
+    {"chapterStart": 262, "chapterEnd": 263, "title": "索命身死", "cultivationAt": "斗王", "situation": "萧炎再上云岚宗索命，被佛怒火莲炸杀"}
+  ],
+  "genderNote": "男：抚须苍老男长老，自称老夫"
+}

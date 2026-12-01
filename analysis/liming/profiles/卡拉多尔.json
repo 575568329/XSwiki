@@ -1,0 +1,33 @@
+{
+  "name": "卡拉多尔",
+  "persona": {
+    "appearance": "学识渊博的老年红龙，人形时为身材高大的红发健壮老者",
+    "personality": ["渊博谦和", "谨慎持重", "念旧感慨"],
+    "motivation": "以百万年阅历助龙族与诸族共生，守护重建的世界。",
+    "arc": "从出走远航的营地总管到驻洛伦的起航者遗产技术顾问。"
+  },
+  "evidence": [
+    "【第1055章】三十分钟后，卡拉多尔完成了对整个营地的巡视",
+    "【第1433章】这位卡拉多尔先生已经以其渊博的学识和涵养赢得了卡迈尔的尊敬",
+    "【第1433章】虽然比不过三位太古巨龙领袖，但我也算经历了一些事情"
+  ],
+  "timeline": [
+    {"chapter": 879, "event": "与苍穹出任务查证苍穹碎片之谜"},
+    {"chapter": 1046, "event": "出走扎营后负责营地秩序"},
+    {"chapter": 1055, "event": "巡营查证无龙祷告复辟"},
+    {"chapter": 1146, "event": "于滨海郡执勤守望重建"},
+    {"chapter": 1433, "event": "赴洛伦任起航者遗产顾问"}
+  ],
+  "relationships": [
+    {"name": "安达尔", "relation": "领袖"},
+    {"name": "巴洛格尔", "relation": "领袖"},
+    {"name": "卡迈尔", "relation": "合作学者"},
+    {"name": "诺蕾塔", "relation": "同族战友"}
+  ],
+  "stages": [
+    {"chapterStart": 879, "chapterEnd": 1055, "title": "出走远航", "cultivationAt": "红龙", "situation": "随族出走，主持营地秩序并查防祷祝复辟"},
+    {"chapterStart": 1146, "chapterEnd": 1254, "title": "归乡重建", "cultivationAt": "红龙", "situation": "环守滨海郡，参与龙族家园重建"},
+    {"chapterStart": 1433, "chapterEnd": 1433, "title": "洛伦顾问", "cultivationAt": "红龙", "situation": "派驻人类阵营，协研起航者遗产与苍穹修复"}
+  ],
+  "genderNote": "男：文中以红龙先生与他相称"
+}

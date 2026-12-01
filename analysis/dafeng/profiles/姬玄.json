@@ -1,0 +1,42 @@
+{
+  "name": "姬玄",
+  "persona": {
+    "appearance": "皮相极佳的俊朗青年，惯穿崭新蓝袍，笑容温和亲切，锋芒尽敛藏于袖中。",
+    "personality": ["韬光养晦", "亲和敛锋", "狠辣务实", "机敏善谋", "野心暗藏"],
+    "motivation": "辅佐父业助姬氏复国，凭己力挣得储位与超凡之名。",
+    "arc": "潜龙城七公子，主持龙气之行的少主；云州称帝后立储挂帅青州扬名，京城之战断臂折腰死于表哥之手。"
+  },
+  "evidence": [
+    "【第402章】岂料这位少主比他更闲云野鹤，成日里在城中闲逛",
+    "【第545章】孩儿惭愧，许七安实在太可怕太强大",
+    "【第549章】读书人最怕晚节不保，倒也是一种成全。",
+    "【第690章】反正对国师来说，只要是皇室血脉，扶持谁都是一样。"
+  ],
+  "timeline": [
+    {"chapter": 402, "event": "潜龙城伐木韬晦，奉召观星阁"},
+    {"chapter": 437, "event": "率队赴青州，主持龙气之行"},
+    {"chapter": 469, "event": "雍州寻徐谦，布网公孙家"},
+    {"chapter": 481, "event": "雍州对峙徐谦，折损而退"},
+    {"chapter": 549, "event": "父登基立储，吞龙气晋超凡"},
+    {"chapter": 656, "event": "青州单骑临城，一战扬名"},
+    {"chapter": 690, "event": "传送入宫，欲屠皇室报弟仇"},
+    {"chapter": 691, "event": "遇一品许七安，断臂折腰殒命"}
+  ],
+  "relationships": [
+    {"name": "许平峰", "relation": "国师"},
+    {"name": "许元霜", "relation": "表妹"},
+    {"name": "许元槐", "relation": "表弟"},
+    {"name": "姬白晴", "relation": "姑姑"},
+    {"name": "姬远", "relation": "胞弟"},
+    {"name": "戚广伯", "relation": "恩师"},
+    {"name": "许七安", "relation": "死敌表哥"}
+  ],
+  "stages": [
+    {"chapterStart": 402, "chapterEnd": 436, "title": "潜龙少主", "cultivationAt": "四品", "situation": "城主第七子韬光养晦，深得城中人心"},
+    {"chapterStart": 437, "chapterEnd": 548, "title": "龙气江湖行", "cultivationAt": "四品", "situation": "率队收龙气，连番受挫于许七安折损而归"},
+    {"chapterStart": 549, "chapterEnd": 655, "title": "立储晋超凡", "cultivationAt": "三品", "situation": "吞龙气携血丹晋升超凡，立储云州整军经武"},
+    {"chapterStart": 656, "chapterEnd": 689, "title": "青州扬名", "cultivationAt": "三品", "situation": "破城拔寨一战成名，偷袭孙玄机血战超凡"},
+    {"chapterStart": 690, "chapterEnd": 693, "title": "京城殒命", "cultivationAt": "三品", "situation": "传送入宫复仇，遭一品许七安斩臂折腰身死"}
+  ],
+  "genderNote": "男：姬氏七公子"
+}

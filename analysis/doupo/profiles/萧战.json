@@ -1,0 +1,40 @@
+{
+  "name": "萧战",
+  "persona": {
+    "appearance": "面容刚毅的中年族长，笑时温醇，掌宽厚温暖，落难后白发苍然形容枯槁",
+    "personality": ["慈爱", "沉稳", "隐忍", "护短", "坚韧"],
+    "motivation": "撑起萧家门楣，护爱子与族人周全",
+    "arc": "隐忍护子的萧家族长，家破人失被魂殿囚禁多年，终以古玉换父于魂天帝面前获救"
+  },
+  "evidence": [
+    "【第25章】没事就不能来找你了？你这小家伙，可躲了我两个月了。",
+    "【第5章】呵呵，葛叶先生，有事请说便是，如果力所能及，萧家应该不会推辞。",
+    "【第452章】萧战是在那云岚宗大长老的追击中失踪的",
+    "【第1581章】炎儿，起来，快起来，都是父亲没用……"
+  ],
+  "timeline": [
+    {"chapter": 2, "event": "忧心废柴之子备受冷眼"},
+    {"chapter": 5, "event": "礼迎迦南学院来使葛叶"},
+    {"chapter": 25, "event": "温言宽慰躲藏两月的爱子"},
+    {"chapter": 61, "event": "三大家族宴间谈笑周旋"},
+    {"chapter": 452, "event": "云岚宗追击中离奇失踪"},
+    {"chapter": 518, "event": "魂殿掳人之秘为萧炎知"},
+    {"chapter": 1581, "event": "古玉换父魂殿前获救"},
+    {"chapter": 1621, "event": "随族见证萧炎双帝之战"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "亲缘"},
+    {"name": "萧薰儿", "relation": "亲缘"},
+    {"name": "萧厉", "relation": "亲缘"},
+    {"name": "雅妃", "relation": "盟友"},
+    {"name": "海波东", "relation": "盟友"},
+    {"name": "葛叶", "relation": "故交"}
+  ],
+  "stages": [
+    {"chapterStart": 1, "chapterEnd": 104, "title": "乌坦城族长", "cultivationAt": "大斗师", "situation": "执掌乌坦城萧家，护短爱子，礼遇迦南学院来使"},
+    {"chapterStart": 444, "chapterEnd": 518, "title": "家破人失", "cultivationAt": "大斗师", "situation": "萧家遭袭族人四散，他于云岚宗追击中被魂殿掳走"},
+    {"chapterStart": 519, "chapterEnd": 1580, "title": "魂殿囚禁", "cultivationAt": "", "situation": "为陀舍古帝玉钥匙被囚多年，生死唯凭古玉光点"},
+    {"chapterStart": 1581, "chapterEnd": 1621, "title": "父子重逢", "cultivationAt": "", "situation": "联盟大营获救团圆，随族见证萧炎双帝之战"}
+  ],
+  "genderNote": "男：萧炎之父，萧家族长"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "伊莱文",
+  "persona": {
+    "appearance": "褐色短发、身材略矮的西境公爵长子，常穿宝蓝外套或魔导系制服",
+    "personality": ["守礼端方", "好学严谨", "风趣念旧"],
+    "motivation": "不以贵族继承为限，愿以学识服务土地与民众。",
+    "arc": "从领学团南下求学的侯爵成长为魔导研究者，兼营魔影剧新业。"
+  },
+  "evidence": [
+    "【第723章】柏德文公爵转过身，对自己的长子露出温和的笑容",
+    "【第917章】身穿魔导系制服的伊莱文正专注地看着讲台的方向",
+    "【第1391章】伊莱文·法兰克林前不久以研究助理身份去了西线"
+  ],
+  "timeline": [
+    {"chapter": 723, "event": "奉父命领学团赴南方求学"},
+    {"chapter": 738, "event": "圣苏尼尔城结识芬迪尔与菲尔姆"},
+    {"chapter": 917, "event": "入帝国学院魔导系修习新课"},
+    {"chapter": 1036, "event": "协助芬迪尔撰写战争见闻"},
+    {"chapter": 1391, "event": "以研究助理身份奔赴西线"},
+    {"chapter": 1442, "event": "与友合拍神明题材魔影剧"}
+  ],
+  "relationships": [
+    {"name": "柏德文", "relation": "父亲"},
+    {"name": "芬迪尔", "relation": "挚友"},
+    {"name": "弥尔米娜", "relation": "合作演员"},
+    {"name": "马格南", "relation": "授课导师"}
+  ],
+  "stages": [
+    {"chapterStart": 723, "chapterEnd": 738, "title": "学团领队", "cultivationAt": "凡人", "situation": "奉父命率北方学团南下求学，见识帝国新貌"},
+    {"chapterStart": 917, "chapterEnd": 1036, "title": "帝国学院", "cultivationAt": "魔导学徒", "situation": "修习魔导与数理课业，助友撰写战争见闻"},
+    {"chapterStart": 1391, "chapterEnd": 1442, "title": "研究与影业", "cultivationAt": "魔导学徒", "situation": "赴西线任研究助理，归后与友合拍魔影剧"}
+  ],
+  "genderNote": "男：文中以他与侯爵相称"
+}

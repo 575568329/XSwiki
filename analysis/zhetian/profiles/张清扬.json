@@ -1,0 +1,38 @@
+{
+  "name": "张清扬",
+  "persona": {
+    "appearance": "道门装束的清雅道士，久经红尘苦行，天师气度沉稳荣辱不惊。",
+    "personality": ["稳重坚韧", "传道狂热", "慧黠务实", "荣辱不惊"],
+    "motivation": "让天庭道统开遍世界每一个角落，穷究信仰之力求长生真谛。",
+    "arc": "小天师拜叶凡门下，传道立天庭执掌圣物，苦行数百年悟念力轮回之秘。"
+  },
+  "evidence": [
+    "【第972章】号称道教的小真人，亦有小天师之称",
+    "【第985章】我要让天庭道统之花开遍世界每一个角落",
+    "【第992章】张清扬开始讲经，将上帝二字替换成了天帝",
+    "【第1674章】信仰之力可以让人活在众生的心头，真的是一种长生的方向"
+  ],
+  "timeline": [
+    {"chapter": 972, "event": "龙虎山掌教后人拜入叶凡门下"},
+    {"chapter": 985, "event": "随师西征，宣布天帝道号得度人经"},
+    {"chapter": 989, "event": "梵蒂冈前受命执掌鼎与菩提子"},
+    {"chapter": 992, "event": "立天庭于西方，传道花开世界"},
+    {"chapter": 993, "event": "引雷劫淬体，渡劫多达十余次"},
+    {"chapter": 1011, "event": "攻蓬莱讨说法，雪断骨之耻"},
+    {"chapter": 1020, "event": "随叶凡飞离地球远赴北斗"},
+    {"chapter": 1674, "event": "红尘苦行数百年，悟信仰长生秘"},
+    {"chapter": 1676, "event": "回归天庭，以念力退地府鬼将"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "师徒"},
+    {"name": "杨熙", "relation": "同门"},
+    {"name": "小松", "relation": "同门"}
+  ],
+  "stages": [
+    {"chapterStart": 972, "chapterEnd": 980, "title": "拜师入门", "cultivationAt": "", "situation": "龙虎山小天师随师西行昆仑，为叶凡门下记名弟子。"},
+    {"chapterStart": 985, "chapterEnd": 992, "title": "传道立教", "cultivationAt": "", "situation": "得度人经与传道圣物，宣布天帝号，立天庭于西方世界。"},
+    {"chapterStart": 993, "chapterEnd": 1022, "title": "苦修渡劫", "cultivationAt": "", "situation": "年年引雷淬体渡劫，被蓬莱小天尊所伤后复仇，随师赴北斗。"},
+    {"chapterStart": 1674, "chapterEnd": 1676, "title": "悟道归来", "cultivationAt": "", "situation": "红尘苦行数百年解析信仰之力，悟轮回往生之秘回归天庭。"}
+  ],
+  "genderNote": "男：道教小天师"
+}

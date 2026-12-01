@@ -1,0 +1,10 @@
+[
+ {
+  "source": "http://www.yunxs.la/",
+  "name": "夜无疆",
+  "bookUrl": "http://www.yunxs.la/yewujiang/",
+  "chapters": 882,
+  "menu": ".list_box ul li a",
+  "content": ".box_box"
+ }
+]

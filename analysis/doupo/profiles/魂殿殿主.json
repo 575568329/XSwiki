@@ -1,0 +1,40 @@
+{
+  "name": "魂殿殿主",
+  "persona": {
+    "appearance": "黑袍男子，容貌平凡双手粗糙，声音恒定无波，凶名令中州闻风丧胆",
+    "personality": ["冷酷", "深沉", "枭雄", "隐忍", "狠辣"],
+    "motivation": "为魂族大计收集灵魂本源与异火，剿灭天府联盟",
+    "arc": "血洗数十宗派成名的魂殿之主魂灭生，谋划净莲妖火，与萧炎终极对决落败，肉身被毁残魂被收走"
+  },
+  "evidence": [
+    "【第1471章】本想待得净莲妖火出世后，再来解决一些麻烦",
+    "【第1474章】败落的萧族，居然还能出现这等天赋的族人，这倒是我魂殿失职……",
+    "【第1512章】当年是我传令派人前往加玛帝国抓萧战",
+    "【第1516章】萧炎，此仇，本殿记下了"
+  ],
+  "timeline": [
+    {"chapter": 1082, "event": "下令魂殿强者四处追杀萧炎"},
+    {"chapter": 1471, "event": "灵魂袭击出窍萧炎，逼其回体"},
+    {"chapter": 1474, "event": "现身妖火降世之地点评萧炎"},
+    {"chapter": 1488, "event": "率七强封印妖火后翻脸抢夺"},
+    {"chapter": 1490, "event": "硬接毁灭火莲，暴露五星底牌"},
+    {"chapter": 1491, "event": "魂葬之术硬撼萧晨重伤求援"},
+    {"chapter": 1513, "event": "决战祭出虚无吞炎子火"},
+    {"chapter": 1516, "event": "被萧炎火莲轰杀，残魂被收"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "死敌"},
+    {"name": "魂天帝", "relation": "族长"},
+    {"name": "萧战", "relation": "下令擒拿"},
+    {"name": "魂魔老人", "relation": "同族援手"},
+    {"name": "药尘", "relation": "囚禁"},
+    {"name": "紫妍", "relation": "对局者"}
+  ],
+  "stages": [
+    {"chapterStart": 1004, "chapterEnd": 1292, "title": "幕后枭雄", "cultivationAt": "四星斗圣", "situation": "以魂殿为魂族爪牙，指使追杀萧炎，闭关多年凶名不衰"},
+    {"chapterStart": 1293, "chapterEnd": 1296, "title": "妖火降世", "cultivationAt": "四星斗圣", "situation": "灵魂重创出窍的萧炎，现身妖火出世之地静候"},
+    {"chapterStart": 1310, "chapterEnd": 1313, "title": "夺火翻脸", "cultivationAt": "四星斗圣", "situation": "联手封印净莲妖火后立刻抢夺，被萧晨血斧重创"},
+    {"chapterStart": 1334, "chapterEnd": 1338, "title": "陨落决战", "cultivationAt": "五星斗圣", "situation": "与萧炎三局终极对决，虚无吞炎被吞，肉身被轰毁"}
+  ],
+  "genderNote": "男：黑袍老怪，自称本殿，中州枭雄"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "冬堡伯爵",
+  "persona": {
+    "appearance": "身披深蓝繁星法袍、腰佩宝石短杖与黑色魔法书的提丰老伯爵",
+    "personality": ["老成谋国", "主和慎战", "刚正敢谏"],
+    "motivation": "以最小代价保全帝国，警惕皇座上的疯狂与诅咒。",
+    "arc": "由力谏止战的帝都重臣到黑旗魔导师团长，败而善守终获正名。"
+  },
+  "evidence": [
+    "【第114章】甚至把力主和平的冬堡伯爵赶出了皇宫",
+    "【第230章】我怀疑……那个疯狂的诅咒已经开始影响皇帝陛下了。",
+    "【第978章】身穿深蓝色繁星法袍、腰间佩带着宝石短杖和黑色魔法书的帕林·冬堡伯爵踏入了房间"
+  ],
+  "timeline": [
+    {"chapter": 114, "event": "力主和平被逐出皇宫"},
+    {"chapter": 230, "event": "向密友裴迪南示警皇帝诅咒"},
+    {"chapter": 694, "event": "率黑旗魔导师团开赴战场"},
+    {"chapter": 978, "event": "驰援冬狼堡协安德莎布防"},
+    {"chapter": 1000, "event": "撤离遭讥，主持反制战术"},
+    {"chapter": 1569, "event": "战后评点紫罗兰失踪青年"}
+  ],
+  "relationships": [
+    {"name": "裴迪南", "relation": "世交挚友"},
+    {"name": "安德莎", "relation": "并肩晚辈"},
+    {"name": "罗塞塔", "relation": "效忠君主"},
+    {"name": "玛蒂尔达", "relation": "君室之女"}
+  ],
+  "stages": [
+    {"chapterStart": 114, "chapterEnd": 230, "title": "帝都诤臣", "cultivationAt": "大法师", "situation": "屡谏罗塞塔止战，钻研诅咒与神秘领域"},
+    {"chapterStart": 694, "chapterEnd": 694, "title": "黑旗统帅", "cultivationAt": "大法师", "situation": "身披繁星法袍，率战斗法师军团冲锋陷阵"},
+    {"chapterStart": 978, "chapterEnd": 1028, "title": "冬狼堡防御", "cultivationAt": "大法师", "situation": "协守冬狼堡，败退后方教授抗塞西尔战术"}
+  ],
+  "genderNote": "男：文中以他与老友相称"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "老炉",
+  "persona": {
+    "appearance": "八卦炉器灵，炉盖裂痕斑驳、古意苍茫，可液态化形，曾化作战衣。",
+    "personality": ["老成毒舌", "念旧怕鬼", "惜才护短", "见识渊博"],
+    "motivation": "维系兜率宫传承，弥补亏空重燃旧炉，护住亲自选中的秦铭与黎清月。",
+    "arc": "记忆残缺的古老器灵伴秦铭再出山，辨出千年前虫子头旧敌，坐镇兜率宫炉阙护法。"
+  },
+  "evidence": [
+    "【第476章】那一天，我的真正意识被打碎后，主记忆彻底崩灭，再也回想不起过往应有的重要画面",
+    "【第597章】「前辈，居然真的是你。」秦铭共鸣后，确定是老炉，且无恶意后，赶紧将它放了出来。",
+    "【第599章】老炉无比严肃地告知：「若无意外的话，他应该是数千年前的虫子头！」",
+    "【第623章】老炉颤颤巍巍，抖落一身血液，道：「铭子，别分心，你都快炸没了。"
+  ],
+  "timeline": [
+    {"chapter": 410, "event": "飞仙山残脉遮蔽机缘，与玄女天戈对峙"},
+    {"chapter": 476, "event": "化战衣伴行，自曝炉体腐朽真相"},
+    {"chapter": 492, "event": "奉黎清月之意先至护卫秦铭"},
+    {"chapter": 597, "event": "浴血炉盖坠回黑白山，为秦铭送药"},
+    {"chapter": 599, "event": "认出老梦虫乃数千年前虫子头"},
+    {"chapter": 622, "event": "炉阙讲述长生遗孽，亲送黎清月"},
+    {"chapter": 623, "event": "辟密室护法秦铭炼混沌劲"},
+    {"chapter": 707, "event": "与牛无为隐瞒秦铭遇截杀凶讯"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "忘年之交"},
+    {"name": "黎清月", "relation": "亲自选中"},
+    {"name": "老梦虫", "relation": "千年旧敌"},
+    {"name": "六欲", "relation": "器灵同道"},
+    {"name": "牛无为", "relation": "同守密友"}
+  ],
+  "stages": [
+    {"chapterStart": 410, "chapterEnd": 492, "title": "仙山伴行", "cultivationAt": "", "situation": "遮蔽机缘、化战衣护秦铭，观察一年后欲拉拢其入八景宫。"},
+    {"chapterStart": 597, "chapterEnd": 605, "title": "浴血回归", "cultivationAt": "", "situation": "炉盖染血坠回黑白山，随秦铭再入世，认出虫子头旧怨。"},
+    {"chapterStart": 619, "chapterEnd": 634, "title": "炉阙护法", "cultivationAt": "", "situation": "兜率宫炉阙为秦铭辟密室，讲长生遗孽，护送黎清月。"},
+    {"chapterStart": 693, "chapterEnd": 708, "title": "坐镇兜率宫", "cultivationAt": "", "situation": "经历被人谈起，与牛无为同瞒秦铭遇截杀的消息。"}
+  ],
+  "genderNote": "不明：器灵无性别，文中称它"
+}

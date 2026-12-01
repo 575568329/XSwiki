@@ -1,0 +1,38 @@
+{
+  "name": "唐瑾",
+  "persona": {
+    "appearance": "一袭黑衣的高挑女子，身段婀娜，面孔精致无瑕，气质高冷如霜。",
+    "personality": ["高冷自恃", "眼光毒辣", "惜才护短", "口硬心软"],
+    "motivation": "为师寻最具禀赋的传人，扬仙路与新生路交融一脉之名。",
+    "arc": "曾看走眼放弃秦铭，亲传新法后追悔；多年后故人重聚，叹其终成气候。"
+  },
+  "evidence": [
+    "【第37章】身披黑色裘皮斗篷的女子催促，她站在一只硕大的黑鸟背上，高挑的身段在发光，挡住了风雪。",
+    "【第197章】唐瑾的眼眸像是清泉，澄澈动人，但是现在却有向寒潭转变的迹象。",
+    "【第200章】真正的对手，谁会和你同级比斗？",
+    "【第223章】这样的天纵奇才，当初的确该带到她老师的面前，天生适合新法。"
+  ],
+  "timeline": [
+    {"chapter": 37, "event": "骑紫眼乌鸦截青衣女子夺宝"},
+    {"chapter": 190, "event": "山河学府为师择徒"},
+    {"chapter": 197, "event": "代凌御开出对决彩头"},
+    {"chapter": 200, "event": "应秦铭挑战，控场险胜"},
+    {"chapter": 223, "event": "亲传天光种仙莲，悔弃才"},
+    {"chapter": 296, "event": "太阳精灵山城再遇秦铭"},
+    {"chapter": 504, "event": "乘船寻宝，采撷无获"},
+    {"chapter": 738, "event": "故人重逢，叹曾放弃秦铭"}
+  ],
+  "relationships": [
+    {"name": "凌御", "relation": "师弟"},
+    {"name": "秦铭", "relation": "错失之才"},
+    {"name": "紫眼乌鸦", "relation": "坐骑伙伴"},
+    {"name": "姜苒", "relation": "斗嘴对头"},
+    {"name": "乌耀祖", "relation": "讨价冤家"}
+  ],
+  "stages": [
+    {"chapterStart": 37, "chapterEnd": 190, "title": "流光夺宝", "cultivationAt": "", "situation": "骑紫眼乌鸦远行，截杀强敌争夺天赐之物。"},
+    {"chapterStart": 197, "chapterEnd": 223, "title": "择徒鉴才", "cultivationAt": "", "situation": "为师择徒曾弃秦铭，比斗立威后亲传新法追悔。"},
+    {"chapterStart": 296, "chapterEnd": 738, "title": "故交长路", "cultivationAt": "", "situation": "陪秦铭探仙坟寻宝，重逢时叹当年错失之才。"}
+  ],
+  "genderNote": "女：人称唐仙子"
+}

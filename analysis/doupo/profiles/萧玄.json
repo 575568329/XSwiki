@@ -1,0 +1,40 @@
+{
+  "name": "萧玄",
+  "persona": {
+    "appearance": "墓府中的苍老身影，换血后白发枯槁，眉目间犹存远古强者睥睨天地的气度",
+    "personality": ["决绝", "孤高", "深远", "悲悯", "无悔"],
+    "motivation": "以残魂守天墓千年，为萧族留存最后血脉与翻身的希望",
+    "arc": "陨落远古的萧族至强先祖，天墓传承血脉，自燃残魂馈帝境灵魂，遗愿终由萧炎达成"
+  },
+  "evidence": [
+    "【第1338章】这是传承的第一步,换血。",
+    "【第1343章】这应该便是以另外一种方式存活的代价",
+    "【第1576章】将它炼化吸收吧",
+    "【第1623章】先祖萧玄，您未完成的事，我替您做到了…"
+  ],
+  "timeline": [
+    {"chapter": 1041, "event": "焚炎谷忆萧族先祖之名"},
+    {"chapter": 1337, "event": "天墓墓府相见启传承"},
+    {"chapter": 1338, "event": "换血授萧族最后血脉"},
+    {"chapter": 1343, "event": "授最后的历练叹墓中孤独"},
+    {"chapter": 1572, "event": "萧炎再进天墓相访"},
+    {"chapter": 1575, "event": "自燃灵魂夺天墓之魂本源"},
+    {"chapter": 1576, "event": "馈帝境灵魂后彻底消散"},
+    {"chapter": 1623, "event": "未竟之愿由萧炎达成"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "亲缘"},
+    {"name": "萧战", "relation": "亲缘"},
+    {"name": "魂天帝", "relation": "宿敌"},
+    {"name": "唐震", "relation": "故交"},
+    {"name": "古元", "relation": "相识"},
+    {"name": "萧薰儿", "relation": "后辈"}
+  ],
+  "stages": [
+    {"chapterStart": 1041, "chapterEnd": 1300, "title": "先祖之名", "cultivationAt": "斗圣巅峰", "situation": "远古萧族的巅峰先祖，其陨落与未竟挑战成谜"},
+    {"chapterStart": 1336, "chapterEnd": 1343, "title": "血脉传承", "cultivationAt": "斗圣巅峰", "situation": "天墓残魂枯守墓府，为萧炎换血传承萧族血脉"},
+    {"chapterStart": 1572, "chapterEnd": 1576, "title": "残魂馈赠", "cultivationAt": "斗圣巅峰", "situation": "自燃残魂夺天墓之魂本源，化帝境灵魂赠萧炎"},
+    {"chapterStart": 1577, "chapterEnd": 1623, "title": "遗愿得偿", "cultivationAt": "斗圣巅峰", "situation": "残魂虽散，其未竟之愿终由萧炎于双帝之战达成"}
+  ],
+  "genderNote": "男：萧族男性先祖"
+}

@@ -1,4 +1,4 @@
-// 图标：Tabler Icons (MIT License, https://tabler.io/icons) — 仅内嵌本页用到的 8 枚 24px 线性图标。
+// 图标：Tabler Icons (MIT License, https://tabler.io/icons) — 仅内嵌本页用到的 13 枚 24px 线性图标。
 // 展示层统一由 Icon.vue 包壳（currentColor / stroke-width 由 CSS 控制为 1.5，配合衬线纸面调细）。
 export const ICONS = {
   "search": "<path d=\"M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0\" /><path d=\"M21 21l-6 -6\" />",
@@ -8,5 +8,11 @@ export const ICONS = {
   "x": "<path d=\"M18 6l-12 12\" /><path d=\"M6 6l12 12\" />",
   "chevron-down": "<path d=\"M6 9l6 6l6 -6\" />",
   "chevron-left": "<path d=\"M15 6l-6 6l6 6\" />",
-  "chevron-right": "<path d=\"M9 6l6 6l-6 6\" />"
+  "chevron-right": "<path d=\"M9 6l6 6l-6 6\" />",
+  // 立绘中心/社区（docs/立绘中心与社区方案.md）
+  "sparkles": "<path d=\"M16 18a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2zm0 -12a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2zm-7 12a6 6 0 0 1 6 -6a6 6 0 0 1 -6 -6a6 6 0 0 1 -6 6a6 6 0 0 1 6 6z\" />",
+  "heart": "<path d=\"M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572\" />",
+  "download": "<path d=\"M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2\" /><path d=\"M7 11l5 5l5 -5\" /><path d=\"M12 4l0 12\" />",
+  "flag": "<path d=\"M5 5a5 5 0 0 1 7 0a5 5 0 0 0 7 0v9a5 5 0 0 1 -7 0a5 5 0 0 0 -7 0v-9z\" /><path d=\"M5 21v-7\" />",
+  "copy": "<path d=\"M7 7m0 2.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667z\" /><path d=\"M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1\" />"
 };

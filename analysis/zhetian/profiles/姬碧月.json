@@ -1,0 +1,33 @@
+{
+  "name": "姬碧月",
+  "persona": {
+    "appearance": "绿裙高挑性感，头映碧月，足踏五色玉光",
+    "personality": ["妖娆狠辣", "笑里藏刀", "好胜"],
+    "motivation": "争荒古圣体与诸宝，谋姬家掌族之位",
+    "arc": "早年追杀叶凡欲收为奴，后成姬家长公主，晚年迁居古星"
+  },
+  "evidence": [
+    "【第159章】“呵呵呵……小叶子不要逃，姐姐不会伤害你。”姬碧月娇笑",
+    "【第296章】这是姬家年轻一代三大高手之一，仅次于姬皓月，这个女子虽然妖娆动人，但绝对是个狠角色",
+    "【第1038章】这可是一代神王的堂姐，而今有可能接掌姬家，谁人不惧？"
+  ],
+  "timeline": [
+    {"chapter": 159, "event": "随姬家追杀叶凡至火域"},
+    {"chapter": 296, "event": "妙欲庵与夏九幽争收叶凡为奴"},
+    {"chapter": 1038, "event": "以姬家长公主之身赴摇光"},
+    {"chapter": 1042, "event": "惊见圣体道身，疑故人归来"},
+    {"chapter": 1792, "event": "迁居古星，晚年见天帝叶凡"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "早年追杀"},
+    {"name": "姬皓月", "relation": "堂姐弟"},
+    {"name": "姬紫月", "relation": "同族相残"},
+    {"name": "夏九幽", "relation": "争奴之约"}
+  ],
+  "stages": [
+    {"chapterStart": 159, "chapterEnd": 298, "title": "姬家毒花", "cultivationAt": "四极", "situation": "南域年轻三大高手，追圣体夺鼎"},
+    {"chapterStart": 1037, "chapterEnd": 1042, "title": "姬家长公主", "cultivationAt": "大能", "situation": "或掌姬家，赴摇光盛会惊见故人"},
+    {"chapterStart": 1792, "chapterEnd": 1792, "title": "古星遗老", "cultivationAt": "大能", "situation": "族人迁离北斗，居异星颐养"}
+  ],
+  "genderNote": "女：称女子姐姐，用她"
+}

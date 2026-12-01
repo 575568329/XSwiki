@@ -1,0 +1,37 @@
+{
+  "name": "司夜璃",
+  "persona": {
+    "appearance": "红裙妩媚女子，怀抱琵琶异宝，后着凤冠霞帔",
+    "personality": ["跳脱大胆", "妩媚聪慧", "重情敢为"],
+    "motivation": "求道性复苏晋大圣，与倾心之人共进退",
+    "arc": "挑最末的六大圣求教反被折服，倾心相随，凤冠霞帔赴秦铭登基"
+  },
+  "evidence": [
+    "【第661章】一袭红裙，眸波流转，顾盼生辉，非常妩媚，她抱着琵琶，自我介绍，名为司夜璃。",
+    "【第687章】司夜璃是谁？万灵教贵女，高高在上，她怎能如此？",
+    "【第776章】当属司夜璃最跳脱活跃，不怎麽在乎世俗眼光，一向不受规矩约束。",
+    "【第813章】司夜璃不顾自身安危来投，他难道还要说对方冒失了吗？"
+  ],
+  "timeline": [
+    {"chapter": 661, "event": "易命之地挑战正光求教"},
+    {"chapter": 662, "event": "瑶光城续获琴音点拨"},
+    {"chapter": 687, "event": "万法宗宴上为秦铭斟茶"},
+    {"chapter": 753, "event": "酒馆认出未死的正光"},
+    {"chapter": 776, "event": "静室以四圣灵为其按摩"},
+    {"chapter": 804, "event": "恒国落日平原失踪"},
+    {"chapter": 813, "event": "凤冠霞帔赴登基大典"},
+    {"chapter": 815, "event": "撮合白狐与牛无为"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "倾心追随"},
+    {"name": "周天", "relation": "同伴"},
+    {"name": "牛无为", "relation": "冤家"},
+    {"name": "沐时年", "relation": "同伴"}
+  ],
+  "stages": [
+    {"chapterStart": 661, "chapterEnd": 662, "title": "求教正光", "cultivationAt": "圣徒", "situation": "万灵教顶级圣徒邀战，求道性蜕变"},
+    {"chapterStart": 687, "chapterEnd": 779, "title": "晋位大圣", "cultivationAt": "大圣", "situation": "练成四圣灵击天法，倾心追随秦铭"},
+    {"chapterStart": 804, "chapterEnd": 815, "title": "生死相随", "cultivationAt": "大圣", "situation": "失踪获寻，凤冠霞帔与秦铭共进退"}
+  ],
+  "genderNote": "女：妩媚女子/贵女/她"
+}

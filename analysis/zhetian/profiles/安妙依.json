@@ -1,0 +1,39 @@
+{
+  "name": "安妙依",
+  "persona": {
+    "appearance": "白衣胜雪的绝代佳人，青丝如瀑，明艳而冷冽，圣洁似月阙仙子。",
+    "personality": ["明艳冷冽", "慧心坚定", "温柔重情", "舍身求道"],
+    "motivation": "不甘妙欲庵宿命，远赴西漠以佛门修来世，证自己的道果。",
+    "arc": "妙欲庵未来庵主，坚信叶凡破咒，皈依佛门自封石塔，身陨堕地府，留千年红尘再相见之约。"
+  },
+  "evidence": [
+    "【第318章】安妙依独立在玉舟上，青丝飞舞，白衣飘动，不食人间烟火，似月阙中的仙子",
+    "【第772章】只有安妙依坚信，他能冲关成功。",
+    "【第773章】“你相信有来世吗？”也不知道过了多久，安妙依忽然问道。",
+    "【第1693章】“见到你，我已没有了执念，千百年后，我们在红尘中相见，希望你还能记得我，唤醒我，不要走开。”"
+  ],
+  "timeline": [
+    {"chapter": 318, "event": "圣城玉舟现身，艳名动东荒"},
+    {"chapter": 401, "event": "圣体破咒前雪中送炭下注"},
+    {"chapter": 500, "event": "瑶池盛会奏仙曲缓和争端"},
+    {"chapter": 773, "event": "立誓赴西漠修佛，问叶凡信否来世"},
+    {"chapter": 1077, "event": "菩萨界遇险，获叶凡驰援救治"},
+    {"chapter": 1500, "event": "自封九层石塔闭关证道"},
+    {"chapter": 1677, "event": "西漠民间立庙，尊为女菩萨"},
+    {"chapter": 1693, "event": "身陨堕地府，光雨消散留言来世"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "红颜知己"},
+    {"name": "颜如玉", "relation": "并称美人"},
+    {"name": "瑶池圣女", "relation": "并称丽人"},
+    {"name": "涂飞", "relation": "故交"},
+    {"name": "李黑水", "relation": "故交"}
+  ],
+  "stages": [
+    {"chapterStart": 318, "chapterEnd": 500, "title": "妙欲天女", "cultivationAt": "", "situation": "妙欲庵未来庵主，圣城艳名无双，倾力结好落难的圣体叶凡。"},
+    {"chapterStart": 616, "chapterEnd": 895, "title": "皈依佛门", "cultivationAt": "", "situation": "与叶凡情愫暗生却别道而行，入西漠修佛，一别经年难觅踪。"},
+    {"chapterStart": 1072, "chapterEnd": 1500, "title": "石塔闭关", "cultivationAt": "", "situation": "菩萨界遇险获救后自封九层石塔，苦修菩萨果位求道。"},
+    {"chapterStart": 1674, "chapterEnd": 1805, "title": "花落花开", "cultivationAt": "", "situation": "坐化堕地府留千年之约，转世相似之花寇晓晓终重逢天帝。"}
+  ],
+  "genderNote": "女：妙欲庵女弟子，未来的庵主"
+}

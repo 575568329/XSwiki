@@ -1,0 +1,35 @@
+{
+  "name": "净思",
+  "persona": {
+    "appearance": "眉目清秀的年轻僧人，常穿青色纳衣，斗法时浑身金光宛如金铸。",
+    "personality": ["沉静温和", "笃信佛法", "天真易信", "勤勉传道"],
+    "motivation": "以金刚之躯弘扬佛法，后虔信许银锣为万佛之主转世。",
+    "arc": "随西域使团入京摆擂无败，斗法败于许七安刻刀，后成大乘教头目，终率信众迁居雷州。"
+  },
+  "evidence": [
+    "【第255章】净思师弟并没有受伤，金刚经可不是一般人能打破的。",
+    "【第256章】净思，你以金刚之躯迎战京城武者。",
+    "【第264章】京城百姓以及外来的江湖人士，又回忆起了被净思的金刚之躯支配的恐惧。",
+    "【第791章】以后这座盘山便是你们栖息之地，山脚下，以及更南边的这些田地，是朝廷赠予你们的。"
+  ],
+  "timeline": [
+    {"chapter": 254, "event": "使团入京，初见许七安倍感亲近"},
+    {"chapter": 255, "event": "驿站硬撼恒远，金身不曾告破"},
+    {"chapter": 256, "event": "奉命摆擂，金刚之躯五日无败"},
+    {"chapter": 264, "event": "金钵斗法坐镇金刚阵被破"},
+    {"chapter": 758, "event": "地窖讲经，散发铜钱度化流民"},
+    {"chapter": 791, "event": "率两万信徒定居雷州盘山"}
+  ],
+  "relationships": [
+    {"name": "净尘", "relation": "同门师兄"},
+    {"name": "度厄", "relation": "师叔长辈"},
+    {"name": "恒远", "relation": "切磋对手"},
+    {"name": "许七安", "relation": "破阵之人"}
+  ],
+  "stages": [
+    {"chapterStart": 254, "chapterEnd": 273, "title": "进京斗法", "cultivationAt": "武僧（金刚不败）", "situation": "摆擂半月无敌手，终败于儒圣刻刀。"},
+    {"chapterStart": 601, "chapterEnd": 758, "title": "大乘传教", "cultivationAt": "武僧（金刚不败）", "situation": "信奉大乘佛法，聚流民讲经度人。"},
+    {"chapterStart": 759, "chapterEnd": 815, "title": "东迁立寺", "cultivationAt": "武僧（金刚不败）", "situation": "奉朝廷安排率众迁雷州建寺安身。"}
+  ],
+  "genderNote": "男：西域佛门年轻僧人"
+}

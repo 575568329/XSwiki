@@ -1,0 +1,41 @@
+{
+  "name": "姜逸飞",
+  "persona": {
+    "appearance": "白衣胜雪的姜家公子，丰神如玉、儒雅出尘，坐骑黄金神犼。",
+    "personality": ["儒雅沉稳", "心思缜密", "恩怨分明", "深藏不露"],
+    "motivation": "光大姜家护佑族人，暗承狠人不灭天功，与叶凡结善互援。",
+    "arc": "迎回婷婷祖孙的白衣少爷，战败家族神体登圣主位，暮年另类成道坦露传承。"
+  },
+  "evidence": [
+    "【第83章】名为姜逸飞，人如其名，丰神如玉，白衣胜雪，超尘脱俗",
+    "【第84章】我们姜家的人不是谁想杀就能杀的",
+    "【第839章】逸飞哥哥战败了家族的神体，不久后将会成为圣主",
+    "【第1793章】他血气充足，竟然已经另类成道",
+    "【第1793章】我的确也得到了狠人大帝部分传承"
+  ],
+  "timeline": [
+    {"chapter": 83, "event": "率队迎姜老伯祖孙回归姜家"},
+    {"chapter": 84, "event": "踏平李家烟霞洞天为婷婷家复仇"},
+    {"chapter": 320, "event": "圣城再会叶凡，被疑为姜家神体"},
+    {"chapter": 839, "event": "战败家族神体，将接任圣主"},
+    {"chapter": 841, "event": "以未来家主之礼亲迎叶凡"},
+    {"chapter": 1196, "event": "率姜家围剿人世间杀手神朝"},
+    {"chapter": 1517, "event": "天宫盛会与叶凡论道叙旧"},
+    {"chapter": 1789, "event": "受叶凡所托携修复恒宇炉寻神王"},
+    {"chapter": 1793, "event": "另类成道，坦言得狠人传承"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "旧识"},
+    {"name": "姜逸晨", "relation": "族兄弟"},
+    {"name": "姜太虚", "relation": "族中神王"},
+    {"name": "姬紫月", "relation": "故人"}
+  ],
+  "stages": [
+    {"chapterStart": 83, "chapterEnd": 91, "title": "白衣少爷", "cultivationAt": "", "situation": "姜家俊彦率骑士迎回姜老伯祖孙，为其家灭李家与烟霞洞天。"},
+    {"chapterStart": 320, "chapterEnd": 354, "title": "圣城际会", "cultivationAt": "四极", "situation": "圣城瑶池盛会现身，与诸圣子并论，被疑为姜家神体。"},
+    {"chapterStart": 839, "chapterEnd": 1196, "title": "执掌姜家", "cultivationAt": "", "situation": "战败家族神体上位圣主，亲迎叶凡并率族围剿杀手神朝。"},
+    {"chapterStart": 1509, "chapterEnd": 1517, "title": "天宫论道", "cultivationAt": "", "situation": "诸天盛会与叶凡等论道，被传言为恒宇大帝亲子。"},
+    {"chapterStart": 1789, "chapterEnd": 1793, "title": "另类成道", "cultivationAt": "另类成道", "situation": "携恒宇炉寻神王下落，六千五百岁故人重聚坦露狠人传承。"}
+  ],
+  "genderNote": "男：白衣男子后为圣主"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "古河",
+  "persona": {
+    "appearance": "青衫儒雅的中年炼药师，眉目间书卷气与骄矜并存，成名多年自带丹王威仪",
+    "personality": ["骄矜", "痴情", "守礼", "固执", "知恩"],
+    "motivation": "坐稳加玛丹王之位，求而不得地恋慕云韵",
+    "arc": "加玛丹王不可一世，婚事受云山所挟，大婚日十招败于萧炎，终入炎盟执掌丹堂"
+  },
+  "evidence": [
+    "【第195章】若是古河大师能够治疗的话，那我们又何必再费这般大地精力来四处求医。",
+    "【第672章】这事可真与我没什么关系，全都是云山的主意",
+    "【第672章】云山的提议，对我来说的确有着莫大的吸引力",
+    "【第680章】他也察觉到萧炎暗中收敛了一分劲气"
+  ],
+  "timeline": [
+    {"chapter": 166, "event": "情面庇护帝都炼药商贩"},
+    {"chapter": 195, "event": "烙毒无解丹王之名蒙尘"},
+    {"chapter": 238, "event": "携徒柳翎观三年之约"},
+    {"chapter": 672, "event": "大殿坦言婚事乃云山意"},
+    {"chapter": 677, "event": "大婚之日逢萧炎攻山"},
+    {"chapter": 678, "event": "十招之约全力迎战"},
+    {"chapter": 680, "event": "败北得萧炎留情一线"},
+    {"chapter": 762, "event": "受招揽执掌炎盟丹堂"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "亦敌亦友"},
+    {"name": "云韵", "relation": "倾慕"},
+    {"name": "柳翎", "relation": "师徒"},
+    {"name": "法犸", "relation": "故交"},
+    {"name": "加刑天", "relation": "故交"}
+  ],
+  "stages": [
+    {"chapterStart": 166, "chapterEnd": 240, "title": "丹王盛名", "cultivationAt": "", "situation": "加玛第一炼药师声望极隆，帝都权势皆礼让三分"},
+    {"chapterStart": 672, "chapterEnd": 681, "title": "大婚之劫", "cultivationAt": "", "situation": "云山强许婚事，大婚日萧炎攻山，十招败北留命"},
+    {"chapterStart": 707, "chapterEnd": 762, "title": "入盟丹堂", "cultivationAt": "", "situation": "云岚宗覆灭后受招揽，执掌炎盟丹堂统领炼药师"}
+  ],
+  "genderNote": "男：加玛丹王，男炼药师"
+}

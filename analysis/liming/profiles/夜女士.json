@@ -1,0 +1,37 @@
+{
+  "name": "夜女士",
+  "persona": {
+    "appearance": "潜藏于巍峨如山的空王座与夜幕星图之间的庞然存在，常以云端垂下的视线现声现形。",
+    "personality": ["超然淡漠", "守诺坚韧", "暗藏好奇", "言简意深"],
+    "motivation": "履行星图保管员之职，为起航者守护已知宇宙的图景。",
+    "arc": "逃离上古神战的疯狂女神，蛰守星图百万年，终向凡人托出真相并送别故人。"
+  },
+  "evidence": [
+    "【第1238章】夜女士已经离开祂的神位了，离开了很多年……神国也就不再是神国",
+    "【第1238章】她说：坠落是从梦中醒来的捷径。",
+    "【第1562章】看来我在扮演时确实有不少疏漏之处。",
+    "【第1563章】这就是起航者交给夜女士保管的星图，是那星图的完整形态！"
+  ],
+  "timeline": [
+    {"chapter": 22, "event": "琥珀自称暗夜神选信夜女士"},
+    {"chapter": 1233, "event": "莫迪尔被暗影神国之力缠上"},
+    {"chapter": 1238, "event": "琥珀误入灰白荒漠空王座神国"},
+    {"chapter": 1270, "event": "情报指向神国中与逆潮交战"},
+    {"chapter": 1467, "event": "被推断为苍穹站星图保管员"},
+    {"chapter": 1490, "event": "紫罗兰王国源于夜女士之梦"},
+    {"chapter": 1562, "event": "梦境锚定完成送别莫迪尔"},
+    {"chapter": 1563, "event": "向高文展示百万年星图全貌"}
+  ],
+  "relationships": [
+    {"name": "琥珀", "relation": "自封神选"},
+    {"name": "莫迪尔", "relation": "渡引故人"},
+    {"name": "高文·塞西尔", "relation": "盟友"},
+    {"name": "恩雅", "relation": "上古同侪"}
+  ],
+  "stages": [
+    {"chapterStart": 22, "chapterEnd": 1237, "title": "离位女神", "cultivationAt": "神代存在", "situation": "弃神位蛰伏边境，独守与现世隔绝的暗影神国。"},
+    {"chapterStart": 1238, "chapterEnd": 1466, "title": "神国守门", "cultivationAt": "神代存在", "situation": "在灰白荒漠接引误入者，暗中对抗逆潮余波。"},
+    {"chapterStart": 1467, "chapterEnd": 1563, "title": "星图揭示", "cultivationAt": "神代存在", "situation": "向凡人公开星图保管员身份，共谋文明出路。"}
+  ],
+  "genderNote": "女：尊称女士，神明以祂相称"
+}

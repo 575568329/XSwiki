@@ -1,0 +1,40 @@
+{
+  "name": "牛无为",
+  "persona": {
+    "appearance": "青色巨牛，可化牛头人身，青发披散，古板面瘫",
+    "personality": ["古板严肃", "性情耿直", "率性护短"],
+    "motivation": "走道尊之路，誓成道尊，不堕兜率宫隐门之名",
+    "arc": "出山与秦铭周天结拜排五，历经秦铭死讯与复活诸变，成怼弟护短的老兄长"
+  },
+  "evidence": [
+    "【第625章】而且，它自行介绍，出自隐门，名为：牛无为。",
+    "【第627章】牛生三十载，从未见过如此狂徒！",
+    "【第686章】这是兜率宫隐徒牛无为，天生面瘫脸，又称牛古板，牛严肃。",
+    "【第843章】对上了，一人一牛，一体两面，今日平账。"
+  ],
+  "timeline": [
+    {"chapter": 624, "event": "随李有德以隐徒一脉拜访炉阙"},
+    {"chapter": 625, "event": "自名牛无为，与李有德内讧交手"},
+    {"chapter": 626, "event": "与秦铭首战，被薅一把牛毛"},
+    {"chapter": 629, "event": "与秦铭周天定结拜序齿"},
+    {"chapter": 641, "event": "比斗梦知语落败交记忆水晶"},
+    {"chapter": 686, "event": "万法宗探弟，受托捎礼黎清月"},
+    {"chapter": 730, "event": "不信复活的秦铭，厉声喝止"},
+    {"chapter": 843, "event": "被广寒宫紫衣女子追债清算"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "结拜兄弟"},
+    {"name": "周天", "relation": "结拜兄弟"},
+    {"name": "黎清月", "relation": "同门"},
+    {"name": "梦知语", "relation": "同伴"},
+    {"name": "温灵溪", "relation": "同伴"}
+  ],
+  "stages": [
+    {"chapterStart": 624, "chapterEnd": 629, "title": "隐徒初现", "cultivationAt": "大圣", "situation": "兜率宫青牛下山，与秦铭周天结拜排五"},
+    {"chapterStart": 630, "chapterEnd": 662, "title": "随行历练", "cultivationAt": "大圣", "situation": "随秦铭游夜州瑶光城，穿易命之地救人"},
+    {"chapterStart": 686, "chapterEnd": 730, "title": "惊变疑弟", "cultivationAt": "大圣", "situation": "秦铭死讯后远渡寻真相，初不信其复活"},
+    {"chapterStart": 781, "chapterEnd": 858, "title": "重聚怼弟", "cultivationAt": "大圣", "situation": "盛会重聚，常怼秦铭，助其渡劫避险"}
+  ],
+  "genderNote": "男：牛兄/五哥/他",
+  "dupeNote": "同体：624章起青牛即牛无为；70/180章为另牛"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "奥菲莉亚",
+  "persona": {
+    "appearance": "金发披肩、面容精致如偶的刚铎公主姿态，本体是以王座线缆环绕的古老矩阵。",
+    "personality": ["平静恬淡", "理性缜密", "大胆求真", "深藏孤独"],
+    "motivation": "为铁人兵团与自身寻一处不被打扰的容身之所。",
+    "arc": "坚守废土七百年的公主从地堡走向群星，亲手筑起护佑尘世的行星护盾。"
+  },
+  "evidence": [
+    "【第1405章】自一个名叫维罗妮卡的女婴在白银堡中发出第一声啼哭，她那朦胧混沌的头脑中就是我了",
+    "【第1438章】她为自己制作了这具和历史上的奥菲莉亚·诺顿几乎一模一样的躯体",
+    "【第1549章】这个身影金发披肩，身穿着明显不属于这个时代的、在刚铎时期曾颇为流行的宫廷洋装",
+    "【第1550章】魔潮模拟装置，奥菲莉亚矩阵最大胆的造物"
+  ],
+  "timeline": [
+    {"chapter": 1404, "event": "向高文坦承七百年坚守与诸多载体秘辛"},
+    {"chapter": 1405, "event": "道明维罗妮卡自婴孩起便是自己的化身"},
+    {"chapter": 1406, "event": "与高文达成深蓝之井归属与联盟之约"},
+    {"chapter": 1420, "event": "亲手为铁人老兵戴安娜检修素体"},
+    {"chapter": 1430, "event": "收复深蓝之井浅层区，寻获旧日设施"},
+    {"chapter": 1460, "event": "联盟会议沉默演算，抛出工程坏消息"},
+    {"chapter": 1551, "event": "人工魔潮测试成功，直面毁灭化身"},
+    {"chapter": 1594, "event": "启动行星护盾，护罩合拢笼罩尘世"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "盟约之友"},
+    {"name": "维罗妮卡", "relation": "一体化身"},
+    {"name": "戴安娜", "relation": "亲修老兵"},
+    {"name": "琥珀", "relation": "同行访客"},
+    {"name": "贝尔塞提娅", "relation": "会议同席"}
+  ],
+  "stages": [
+    {"chapterStart": 1404, "chapterEnd": 1406, "title": "地堡之主", "cultivationAt": "", "situation": "废土中心坚守七百年的公主，与高文缔约"},
+    {"chapterStart": 1420, "chapterEnd": 1441, "title": "重掌旧域", "cultivationAt": "", "situation": "收复浅层区整备老兵，遣爱丽丝突入苍穹轨道"},
+    {"chapterStart": 1459, "chapterEnd": 1460, "title": "联盟谋士", "cultivationAt": "", "situation": "联盟会议沉默演算，率先警示魔潮工程风险"},
+    {"chapterStart": 1549, "chapterEnd": 1551, "title": "破土观潮", "cultivationAt": "", "situation": "首次以自身躯体踏上地表，人工魔潮测试成功"},
+    {"chapterStart": 1589, "chapterEnd": 1594, "title": "屏障之母", "cultivationAt": "", "situation": "导入诺依人数据，亲手启动并监督行星护盾"}
+  ],
+  "genderNote": "女：公主形象，人称'她'"
+}

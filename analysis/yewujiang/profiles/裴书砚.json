@@ -1,0 +1,40 @@
+{
+  "name": "裴书砚",
+  "persona": {
+    "appearance": "白衣儒雅，丰神如玉，二十五岁上下，气质出众而温润。",
+    "personality": ["温文健谈", "市侩精明", "豁达乐天", "重情念旧"],
+    "motivation": "在拓荒乱局中求存求名，广结善缘，多攒人情与好处。",
+    "arc": "仙路奇才由轻视到折服秦铭，天空之城做掮客历生死，天堑遭袭失“一段”成裴公。"
+  },
+  "evidence": [
+    "【第263章】裴书砚开口，他二十余岁，温文尔雅，气质出众。",
+    "【第562章】裴书砚身为仙路净土的奇才，对新生路体系有些看不上，且喜欢过黎清月",
+    "【第562章】在天空之城时，他曾经和裴书砚一起当掮客，主要是为大势力和秦铭牵线搭桥",
+    "【第568章】裴书砚还在开导程晟，道：「在这浩瀚无垠的夜雾世界"
+  ],
+  "timeline": [
+    {"chapter": 263, "event": "仙路净土亮相，帛书法惊四座"},
+    {"chapter": 293, "event": "提醒秦铭赫连昭宇之险"},
+    {"chapter": 337, "event": "与天妖种玉皇两败俱伤"},
+    {"chapter": 433, "event": "回昆崚竞逐新榜名次"},
+    {"chapter": 529, "event": "天空之城做中间人当掮客"},
+    {"chapter": 554, "event": "血战呼援，秦铭引一剑解围"},
+    {"chapter": 562, "event": "遭外来者袭杀碎体，秦铭拼尸救命"},
+    {"chapter": 576, "event": "伤重昏死，被白蒙背走"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "至交好友"},
+    {"name": "黎清月", "relation": "师妹旧慕"},
+    {"name": "白蒙", "relation": "掮客搭子"},
+    {"name": "程晟", "relation": "患难至交"},
+    {"name": "玉皇", "relation": "生死宿敌"},
+    {"name": "姜苒", "relation": "同门师妹"}
+  ],
+  "stages": [
+    {"chapterStart": 262, "chapterEnd": 301, "title": "净土仙种", "cultivationAt": "外显境", "situation": "以帛书法成名的仙路奇才，与秦铭初识而不甚相睦。"},
+    {"chapterStart": 313, "chapterEnd": 439, "title": "大拓荒闯世", "cultivationAt": "心灯境", "situation": "西境血战重伤，与玉皇两败俱伤，渐服秦铭之强。"},
+    {"chapterStart": 492, "chapterEnd": 558, "title": "天空之城掮客", "cultivationAt": "心灯境", "situation": "与白蒙当中间人牵线搭桥，大战中呼秦铭引一剑解围。"},
+    {"chapterStart": 561, "chapterEnd": 732, "title": "重伤余生", "cultivationAt": "心灯境", "situation": "遭袭碎体失“一段”成裴公，被救后随行历练，成秦铭挚友。"}
+  ],
+  "genderNote": "男：人称老裴的青年男子"
+}

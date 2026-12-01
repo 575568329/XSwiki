@@ -1,0 +1,32 @@
+{
+  "name": "云望舒",
+  "persona": {
+    "appearance": "肌体明净如皎月笼纱，如月宫仙子般高冷出尘",
+    "personality": ["高冷慕强", "果决进取"],
+    "motivation": "摆脱偏远出身，谋绝顶资粮，慕道尊之路",
+    "arc": "大赤天圣徒联手攻秦铭遭重创，反为其风采折服，转而倾慕追随"
+  },
+  "evidence": [
+    "【第613章】圣徒云望舒，来自较为偏远的地界，但早已摆脱散修身份，拜入大赤天道场，如今是一位赫赫有名的绝世奇才。",
+    "【第620章】云望舒气质出众，如披甲的广寒仙子，现在却有些狼狈，甲衣被拳光撕碎大半，秀发披散着，遮住半张仙颜。",
+    "【第628章】云望舒盯着前方，肌体明净，如笼罩着皎洁月光，其高冷气质渐渐消失，眼神有些拉丝。"
+  ],
+  "timeline": [
+    {"chapter": 613, "event": "大赤天道场闻昔日道侣传言"},
+    {"chapter": 616, "event": "为金焰花月神花谋秘境"},
+    {"chapter": 620, "event": "联手围攻秦铭，被重创失宝"},
+    {"chapter": 621, "event": "与黎清月互赠灵药结好"},
+    {"chapter": 628, "event": "慕强心起，目光黏上秦铭"},
+    {"chapter": 707, "event": "陪黎清月同候正光"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "败而倾慕"},
+    {"name": "黎清月", "relation": "姊妹之交"}
+  ],
+  "stages": [
+    {"chapterStart": 613, "chapterEnd": 616, "title": "崭露头角", "cultivationAt": "真形", "situation": "五境圣徒谋资源拓人脉"},
+    {"chapterStart": 620, "chapterEnd": 628, "title": "败而倾慕", "cultivationAt": "真形", "situation": "围攻秦铭惨败，转而慕强追随"},
+    {"chapterStart": 707, "chapterEnd": 707, "title": "同候故人", "cultivationAt": "真形", "situation": "与黎清月同候正光现身"}
+  ],
+  "genderNote": "女：仙子/她"
+}

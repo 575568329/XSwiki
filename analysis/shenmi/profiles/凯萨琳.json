@@ -1,0 +1,40 @@
+{
+  "name": "凯萨琳",
+  "persona": {
+    "appearance": "红发高地姑娘，下颌线硬朗骨相分明，站姿如待冲锋的步兵，锋利有记忆点。",
+    "personality": ["锋锐", "执拗", "外冷内热", "行动力强"],
+    "motivation": "以追问与审判立身，承布莱克伍德世代猎手之血脉，独自走到底。",
+    "arc": "西塞罗杯季军到地下界涅墨西斯，戴神格面具失声，试炼归来自愈，婚礼后即赴高地战地净化前线。"
+  },
+  "evidence": [
+    "【第63章】“我叫凯瑟琳，朋友都叫我凯特。”",
+    "【第245章】李察有七八成的把握，確认涅墨西斯就是凯萨琳·布莱克伍德。",
+    "【第254章】他说，小子你只管读，我只管杀。",
+    "【第532章】每一次，涅墨西斯面具都在凯萨琳喉咙里催她说出来、进行审判。"
+  ],
+  "timeline": [
+    {"chapter": 56, "event": "西塞罗杯以《反喀提林》夺第三"},
+    {"chapter": 63, "event": "茶会自报家门，人称凯特"},
+    {"chapter": 117, "event": "地下集会以涅墨西斯为代号"},
+    {"chapter": 254, "event": "听麦克菲伊讲曾祖猎手旧事"},
+    {"chapter": 293, "event": "正式戴上涅墨西斯神格面具"},
+    {"chapter": 466, "event": "巨石岛试炼得惩戒之鞭"},
+    {"chapter": 495, "event": "李察治好其叔邓肯"},
+    {"chapter": 543, "event": "申请高地战地净化外勤"}
+  ],
+  "relationships": [
+    {"name": "李察", "relation": "同窗战友"},
+    {"name": "麦克菲伊", "relation": "师长"},
+    {"name": "玛姬", "relation": "家族世仇"},
+    {"name": "蒙塔古", "relation": "同窗对手"},
+    {"name": "菲利普斯", "relation": "同窗"},
+    {"name": "赫卡忒", "relation": "授面具者"}
+  ],
+  "stages": [
+    {"chapterStart": 55, "chapterEnd": 117, "title": "锋芒初露", "cultivationAt": "", "situation": "切尔滕纳姆女子学院出身，西塞罗杯第三，孤身无援。"},
+    {"chapterStart": 243, "chapterEnd": 293, "title": "入帷幕", "cultivationAt": "从业者", "situation": "研修入榜，地下界代号涅墨西斯，正式戴神格面具。"},
+    {"chapterStart": 410, "chapterEnd": 495, "title": "面具代价", "cultivationAt": "从业者", "situation": "喉间催审而自禁言语，以本子笔谈，试炼得鞭。"},
+    {"chapterStart": 531, "chapterEnd": 543, "title": "康复赴前线", "cultivationAt": "从业者", "situation": "声带渐愈，出席菲利普斯婚礼后即申请前线外勤。"}
+  ],
+  "genderNote": "女：红发女孩/高地姑娘/凯特"
+}

@@ -1,0 +1,42 @@
+{
+  "name": "张巡抚",
+  "persona": {
+    "appearance": "蓄山羊须、表情严肃的绯袍御史，不苟言笑的老成封疆大吏。",
+    "personality": ["老成持重", "官场老辣", "爱才惜才", "惜身谨慎", "秉公办事"],
+    "motivation": "奉旨查云州谋逆大案，报效朝廷并保全使团上下。",
+    "arc": "御史出掌云州查案，倚重许七安屡破要案，归京后朝堂上仗义执言。"
+  },
+  "evidence": [
+    "【第181章】许大人断案如神，能力过人，本官深夜找你过来，是想谈一谈本次赴云州的任务。",
+    "【第186章】本官张行英，奉旨前往云州查案，这是内阁的文书。",
+    "【第197章】他是御史出身，破案真是太难为他了，还好有许宁宴啊....",
+    "【第356章】就如他当初在云州，为张巡抚独挡叛军。"
+  ],
+  "timeline": [
+    {"chapter": 180, "event": "钦差启程赴云州查暗子案"},
+    {"chapter": 185, "event": "禹州截船揪出铁矿谋逆线"},
+    {"chapter": 189, "event": "青州携许七安拜会杨恭"},
+    {"chapter": 194, "event": "受周旻遗孀鸣冤接半玉佩"},
+    {"chapter": 197, "event": "抢答字谜定搜查方向"},
+    {"chapter": 199, "event": "白帝城官宴周旋两司大员"},
+    {"chapter": 234, "event": "剿匪折中为李妙真请封"},
+    {"chapter": 267, "event": "率先为许七安仗义张目"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "倚重下属"},
+    {"name": "姜律中", "relation": "同行金锣"},
+    {"name": "魏渊", "relation": "朝中靠山"},
+    {"name": "杨恭", "relation": "借重之儒"},
+    {"name": "李妙真", "relation": "请封之人"},
+    {"name": "杨川南", "relation": "查办对象"},
+    {"name": "元景帝", "relation": "奉旨之君"},
+    {"name": "郑兴怀", "relation": "同殿直臣"}
+  ],
+  "stages": [
+    {"chapterStart": 180, "chapterEnd": 198, "title": "钦差查案", "cultivationAt": "", "situation": "率队南下查暗子案，途中破禹州铁矿谋逆线。"},
+    {"chapterStart": 199, "chapterEnd": 253, "title": "云州周旋", "cultivationAt": "", "situation": "周旋云州官场，历叛乱送许七安灵柩归京。"},
+    {"chapterStart": 262, "chapterEnd": 300, "title": "归京述职", "cultivationAt": "", "situation": "以魏党立场参与朝堂弹章攻防。"},
+    {"chapterStart": 313, "chapterEnd": 360, "title": "楚州风波", "cultivationAt": "", "situation": "楚州案后朝局震荡，渐淡出朝堂前台。"}
+  ],
+  "genderNote": "男：蓄须的男性文官巡抚"
+}

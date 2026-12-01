@@ -1,0 +1,39 @@
+{
+  "name": "妖月空",
+  "persona": {
+    "appearance": "紫衣男子，眸子深邃如妖神，英气逼人",
+    "personality": ["豪爽仗义", "交游广阔", "气度雍容"],
+    "motivation": "结交群雄壮天妖宫，与诸骄争锋",
+    "arc": "与化名叶凡结友，历诸变接掌天妖宫，助征西漠"
+  },
+  "evidence": [
+    "【第321章】他名为妖月空，是天妖宫的少主，来自东荒西部",
+    "【第328章】虽是男子，但却有一种妖异的美，不过并没有阴柔之气，他眸子深邃，如妖神一般",
+    "【第652章】我远方的表兄妖月空还是天妖体呢",
+    "【第1482章】来人正是妖月空，而今为天妖天宫的主人"
+  ],
+  "timeline": [
+    {"chapter": 321, "event": "神城露面，天妖宫少主"},
+    {"chapter": 328, "event": "助叶凡李黑水拍卖神药结交"},
+    {"chapter": 472, "event": "圣崖贺叶凡斩敌获胜"},
+    {"chapter": 659, "event": "借天妖宫古阵送叶凡赴东荒"},
+    {"chapter": 809, "event": "瑶池盛会与姬皓月论体质"},
+    {"chapter": 1025, "event": "护叶瞳对峙天皇子爪牙"},
+    {"chapter": 1482, "event": "继任天妖宫主，随征西漠"},
+    {"chapter": 1745, "event": "战后与叶凡痛饮叙旧"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "挚友"},
+    {"name": "李黑水", "relation": "赌石之友"},
+    {"name": "姬皓月", "relation": "论道之友"},
+    {"name": "南妖", "relation": "远房表亲"},
+    {"name": "东方野", "relation": "并肩战友"},
+    {"name": "安妙依", "relation": "旧识"}
+  ],
+  "stages": [
+    {"chapterStart": 321, "chapterEnd": 379, "title": "神城结友", "cultivationAt": "", "situation": "少主身份周旋神城，助赌石拍卖结叶凡"},
+    {"chapterStart": 460, "chapterEnd": 659, "title": "相伴故人", "cultivationAt": "", "situation": "圣崖相随贺叶凡，借古阵送其赴东荒"},
+    {"chapterStart": 809, "chapterEnd": 1025, "title": "天妖体翘楚", "cultivationAt": "", "situation": "瑶池与神王体论体质，护叶瞳对峙强敌"},
+    {"chapterStart": 1482, "chapterEnd": 1745, "title": "执掌天妖宫", "cultivationAt": "", "situation": "继任宫主随征西漠，战后与叶凡重聚"}
+  ],
+  "genderNote": "男：虽是男子，妖异之美"}

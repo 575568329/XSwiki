@@ -1,0 +1,42 @@
+{
+  "name": "安达尔",
+  "persona": {
+    "appearance": "半机械化的老迈太古巨龙，机械义眼与合金骨架遍布，坐镇心灵王座",
+    "personality": ["温和睿智", "沉稳审慎", "好奇包容"],
+    "motivation": "守护幸存同胞，引领龙族走出摇篮重返世界。",
+    "arc": "评议团最高议长，历经终极忤逆驾船离星，归乡重建塔尔隆德并开启对外交流。"
+  },
+  "evidence": [
+    "【第688章】我要见安达尔议长，我带回来一份特殊的‘秘银委托’。",
+    "【第1033章】我们能让这个大家伙飞起来已经很不可思议了，毕竟这东西设计之初可不是靠三个人就能操控的",
+    "【第1055章】枷锁是不可能短时间重建的，至少在一个种族记忆周期内它都不可能回来",
+    "【第1121章】这可真是个值得怀念的词汇了"
+  ],
+  "timeline": [
+    {"chapter": 688, "event": "梅丽塔携高文秘银委托求见议长"},
+    {"chapter": 690, "event": "召集评议团研判诸文明变数"},
+    {"chapter": 879, "event": "受理神秘信号交欧米伽解译"},
+    {"chapter": 949, "event": "亲自迎接高文使团访塔尔隆德"},
+    {"chapter": 1032, "event": "错乱之龙袭境，与赫拉戈尔突围"},
+    {"chapter": 1033, "event": "任导航员驾古船冲出星球"},
+    {"chapter": 1050, "event": "坠回废土，主导幸存者搜救"},
+    {"chapter": 1121, "event": "听取112会议汇报，谋划对外交流"}
+  ],
+  "relationships": [
+    {"name": "赫拉戈尔", "relation": "老友"},
+    {"name": "巴洛格尔", "relation": "战友"},
+    {"name": "梅丽塔", "relation": "部下"},
+    {"name": "诺蕾塔", "relation": "部下"},
+    {"name": "高文·塞西尔", "relation": "盟友"},
+    {"name": "莫迪尔", "relation": "关注对象"},
+    {"name": "卡拉多尔", "relation": "部下"},
+    {"name": "龙神", "relation": "所信之神"}
+  ],
+  "stages": [
+    {"chapterStart": 688, "chapterEnd": 949, "title": "评议长", "cultivationAt": "太古巨龙", "situation": "以机械永生之躯执掌评议团，与欧米伽共观文明变数"},
+    {"chapterStart": 1032, "chapterEnd": 1033, "title": "终极忤逆", "cultivationAt": "太古巨龙", "situation": "任导航员驾古船突围，摆脱错乱之龙追杀"},
+    {"chapterStart": 1050, "chapterEnd": 1121, "title": "归乡重建", "cultivationAt": "太古巨龙", "situation": "搜救幸存者与龙蛋，规划龙族重返世界"},
+    {"chapterStart": 1185, "chapterEnd": 1499, "title": "开放时代", "cultivationAt": "太古巨龙", "situation": "处置冒险者异象，推进龙族与洛伦诸族交流"}
+  ],
+  "genderNote": "男：文中以他相称的老龙议长"
+}

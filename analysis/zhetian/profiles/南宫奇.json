@@ -1,0 +1,31 @@
+{
+  "name": "南宫奇",
+  "persona": {
+    "appearance": "慈眉善目的老者，源术宗师气度，常负手而立",
+    "personality": ["老辣阴狠", "护短", "输不起"],
+    "motivation": "为源术古世家夺石园之利，觊觎源天书",
+    "arc": "设局与叶凡赌石大战惨败痛失神藏，旧事重提仍欲再赌寻仇"
+  },
+  "evidence": [
+    "【第367章】他来自南宫家族，十年前几已被尊为源术宗师，名为南宫奇。",
+    "【第367章】那个看着慈眉善目的南宫奇为他设了一个套。",
+    "【第378章】即便南宫奇经历了不少风浪，此刻还是脸色发白，有头晕目眩的感觉，他的心都在滴血。"
+  ],
+  "timeline": [
+    {"chapter": 367, "event": "天字号石园向叶凡下战书设局"},
+    {"chapter": 369, "event": "切石技惊四座，获惊世神源"},
+    {"chapter": 371, "event": "以势杀人秘法暗算叶凡未成"},
+    {"chapter": 375, "event": "赌果争议，咬定凶兵无价不认输"},
+    {"chapter": 378, "event": "惨败痛失神藏，心都在滴血"},
+    {"chapter": 538, "event": "瑶池旧怨重提，欲再赌雪耻"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "赌石宿敌"},
+    {"name": "李黑水", "relation": "讥讽结怨"}
+  ],
+  "stages": [
+    {"chapterStart": 367, "chapterEnd": 380, "title": "石园宗师", "cultivationAt": "仙台", "situation": "南宫家源术宗师，设局赌石反惨败"},
+    {"chapterStart": 538, "chapterEnd": 538, "title": "旧怨未消", "cultivationAt": "仙台", "situation": "瑶池盛会旧事重提，欲再对赌雪耻"}
+  ],
+  "genderNote": "男：自称老夫，称他"
+}

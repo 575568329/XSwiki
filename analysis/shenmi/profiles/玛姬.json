@@ -1,0 +1,37 @@
+{
+  "name": "玛姬",
+  "persona": {
+    "appearance": "红发雀斑的高地姑娘，初见缩在厚毛衣领里寡言，一年后紮粗辫子现身口岸。",
+    "personality": ["外冷内热", "冷笑话多", "胆大心细", "肯钻研"],
+    "motivation": "承盖尔旧法之传，以学者方向把家乡规矩学问做深。",
+    "arc": "高地任务上靠童谣找门的新人，一年后成行会外派搭档，直面家族世仇不退。"
+  },
+  "evidence": [
+    "【第146章】“玛姬·麦克菲，我是盖尔高地这里的本地人，学者方向。”",
+    "【第149章】“我找到门了。”玛姬睁开眼睛。",
+    "【第166章】「那是。」玛姬一本正经地回答：「咒文记不住会忘，笑话记不住会被族里嫌弃。」",
+    "【第348章】凯萨琳连看都没看那只盒子，目光还钉在玛姬身上。"
+  ],
+  "timeline": [
+    {"chapter": 146, "event": "高地封印任务报到，自报学者方向"},
+    {"chapter": 149, "event": "诵童谣试门，寻得封印之门"},
+    {"chapter": 164, "event": "引李察下磨坊地窖探边界石阵"},
+    {"chapter": 166, "event": "以高地冷笑话缓和气氛，受赫顿点拨"},
+    {"chapter": 347, "event": "高地行会外派，与西奥多结对赴口岸"},
+    {"chapter": 348, "event": "与凯萨琳世仇对峙，一动不动"},
+    {"chapter": 352, "event": "海峡任务毕，站台揉眼道别"}
+  ],
+  "relationships": [
+    {"name": "李察", "relation": "同批新人"},
+    {"name": "西奥多", "relation": "搭档"},
+    {"name": "麦克尼尔夫人", "relation": "老领队"},
+    {"name": "凯萨琳", "relation": "家族世仇"},
+    {"name": "赫顿先生", "relation": "授业"}
+  ],
+  "stages": [
+    {"chapterStart": 146, "chapterEnd": 168, "title": "高地新人", "cultivationAt": "新入者", "situation": "随队勘磨坊封印，以盖尔童谣寻门，受赫顿先生启蒙注疏之学。"},
+    {"chapterStart": 347, "chapterEnd": 352, "title": "行会外派", "cultivationAt": "从业者", "situation": "与西奥多一队赴海峡口岸，直面布莱克伍德家族世仇。"},
+    {"chapterStart": 353, "chapterEnd": 558, "title": "行会生涯", "cultivationAt": "从业者", "situation": "随高地行会行走任务，正文再无重场戏。"}
+  ],
+  "genderNote": "女：雀斑女孩，原文以她称"
+}

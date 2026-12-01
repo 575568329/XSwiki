@@ -1,0 +1,82 @@
+{
+ "name": "邙天尺",
+ "persona": {
+  "appearance": "邙姓怪老者，吹胡子瞪眼满口土话，似老土匪而非神秘院长",
+  "personality": [
+   "诙谐",
+   "护短",
+   "洒脱"
+  ],
+  "motivation": "照拂苏千传信嘱托的学生萧炎，护住迦南学院颜面",
+  "arc": "云游多年的内院院长，古界现身护短，后返学院直面魂殿之危"
+ },
+ "evidence": [
+  "【第860章】如今的邙天尺早就成为了斗尊强者，而他，却依旧还在斗宗层次徘徊",
+  "【第1311章】萧炎能逼得古妖施展天阶斗技，其实已算是赢了，即便此刻的他退下来，古族中人，也没有理由再说什么",
+  "【第1597章】这小子现在可都是能够跟族长平起平坐，这样说起来，在这里的话，我还要压他一头"
+ ],
+ "timeline": [
+  {
+   "chapter": 860,
+   "event": "威名慑退地魔老鬼"
+  },
+  {
+   "chapter": 1305,
+   "event": "古界现身怒斥欺凌者"
+  },
+  {
+   "chapter": 1306,
+   "event": "自报院长许诺罩萧炎"
+  },
+  {
+   "chapter": 1311,
+   "event": "断言逼出天阶技已赢"
+  },
+  {
+   "chapter": 1312,
+   "event": "拦薰儿待机欲出手"
+  },
+  {
+   "chapter": 1597,
+   "event": "返学院坐镇叙战局"
+  }
+ ],
+ "relationships": [
+  {
+   "name": "萧炎",
+   "relation": "师长护佑"
+  },
+  {
+   "name": "苏千",
+   "relation": "同院相托"
+  },
+  {
+   "name": "萧薰儿",
+   "relation": "照拂晚辈"
+  }
+ ],
+ "stages": [
+  {
+   "chapterStart": 859,
+   "chapterEnd": 869,
+   "title": "威名慑敌",
+   "cultivationAt": "斗尊",
+   "situation": "云游在外，其名令攻内院的地魔老鬼亦不敢轻举妄动"
+  },
+  {
+   "chapterStart": 1305,
+   "chapterEnd": 1315,
+   "title": "古界护短",
+   "cultivationAt": "斗尊",
+   "situation": "成人礼现身喝退强族，坐镇观萧炎挑战古妖全程"
+  },
+  {
+   "chapterStart": 1596,
+   "chapterEnd": 1597,
+   "title": "重返学院",
+   "cultivationAt": "斗尊",
+   "situation": "故人再见坐镇学院，直面魂殿血洗黑角域之危"
+  }
+ ],
+ "genderNote": "男：自称老夫的院长"
+}

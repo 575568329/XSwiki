@@ -1,0 +1,39 @@
+{
+  "name": "若琳导师",
+  "persona": {
+    "appearance": "温婉如水的成熟美人，身姿丰腴而不显胖，眉眼间总含笑意",
+    "personality": ["温柔", "惜才", "护短", "直率"],
+    "motivation": "为迦南学院招揽英才，盼学生成器，也为自己晋阶玄阶导师",
+    "arc": "乌坦城招生识得萧炎，批其一年假期；两年后力排众议为其报选拔赛之名，见证其崛起"
+  },
+  "evidence": [
+    "【第99章】若琳导师，嘻嘻，玉儿可想死你了！",
+    "【第102章】斗者与大斗师之间的差距，并不是光依靠天赋，便能拉近弥补的。",
+    "【第104章】希望一年后，我能得到某人冲上云岚宗的消息。",
+    "【第306章】去年那内院选拔赛便是有你的名字，这还是若琳导师力排众议给你报上去的"
+  ],
+  "timeline": [
+    {"chapter": 99, "event": "乌坦城招生，帐篷内登记新生"},
+    {"chapter": 100, "event": "盛赞薰儿为最杰出新生"},
+    {"chapter": 102, "event": "与萧炎立约，比试换假期"},
+    {"chapter": 103, "event": "认输放行，准萧炎一年假期"},
+    {"chapter": 104, "event": "送别萧炎，期盼云岚宗之约"},
+    {"chapter": 282, "event": "两年后寻薰儿，怨萧炎旷课"},
+    {"chapter": 306, "event": "力排众议为萧炎报选拔赛"},
+    {"chapter": 516, "event": "萧炎重返外院，登门相访"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "师生"},
+    {"name": "萧薰儿", "relation": "师生"},
+    {"name": "萧玉", "relation": "师生"},
+    {"name": "白山", "relation": "护短学生"},
+    {"name": "琥嘉", "relation": "师生"}
+  ],
+  "stages": [
+    {"chapterStart": 99, "chapterEnd": 104, "title": "乌坦招生", "cultivationAt": "大斗师", "situation": "主持迦南学院乌坦城招生，验测新生并准萧炎长假"},
+    {"chapterStart": 282, "chapterEnd": 282, "title": "两年守望", "cultivationAt": "", "situation": "于迦南学院再遇薰儿，为萧炎旷课两年而气恼"},
+    {"chapterStart": 306, "chapterEnd": 327, "title": "选拔护短", "cultivationAt": "", "situation": "冒着失去晋级玄阶导师的机会，为萧炎报上选拔赛之名"},
+    {"chapterStart": 516, "chapterEnd": 517, "title": "故人重访", "cultivationAt": "", "situation": "萧炎返回外院寻至其楼阁，遇萧家变故风云"}
+  ],
+  "genderNote": "女：温婉成熟的女导师"
+}

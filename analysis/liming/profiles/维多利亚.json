@@ -1,0 +1,38 @@
+{
+  "name": "维多利亚",
+  "persona": {
+    "appearance": "北境女大公，面容如霜雪般清冷僵直，常披银狐披风，出身正统派法师，气度沉稳威严。",
+    "personality": ["清冷寡言", "理智缜密", "恪守职责", "外冷内拙"],
+    "motivation": "守护北境与维尔德家族荣光，在新时代为国家重建尽力。",
+    "arc": "从冷眼审视复活先祖到倾力辅佐，主持北境重建与魔网铺设，并与先祖莫迪尔相认。"
+  },
+  "evidence": [
+    "【第37章】如北地的风一般清冷，如果是不了解她的人，恐怕甚至会觉得她难以接近",
+    "【第37章】容貌一模一样，开拓者之剑也一模一样，我大着胆子用了侦测谎言的魔法",
+    "【第521章】作为北方的女公爵，她可以把一切情绪都收敛在那霜雪般的面容下",
+    "【第1221章】请恕我失礼，我需要您的血。"
+  ],
+  "timeline": [
+    {"chapter": 33, "event": "白银堡国事会议首度登场"},
+    {"chapter": 37, "event": "王都会见高文，返凛冬堡研判真伪"},
+    {"chapter": 521, "event": "南境之行视察磐石要塞壁垒"},
+    {"chapter": 774, "event": "觐见高文汇报圣苏尼尔重建"},
+    {"chapter": 1165, "event": "讲述紫罗兰王国求学与失忆"},
+    {"chapter": 1221, "event": "赴约与先祖莫迪尔初次相认"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "君臣"},
+    {"name": "莫迪尔", "relation": "先祖"},
+    {"name": "玛姬", "relation": "挚友"},
+    {"name": "柏德文", "relation": "同僚"},
+    {"name": "罗伦", "relation": "同僚"},
+    {"name": "维罗妮卡", "relation": "同僚"},
+    {"name": "赫蒂·塞西尔", "relation": "同僚"}
+  ],
+  "stages": [
+    {"chapterStart": 33, "chapterEnd": 214, "title": "北境女大公", "cultivationAt": "", "situation": "镇守北境七百年的维尔德家主，冷眼审视先祖复活之谜。"},
+    {"chapterStart": 520, "chapterEnd": 774, "title": "南境重建主事", "cultivationAt": "", "situation": "战后主持旧王都整顿、流民安置与移民输送。"},
+    {"chapterStart": 1165, "chapterEnd": 1561, "title": "北境大执政官", "cultivationAt": "", "situation": "统筹北境魔网与重建，揭开紫罗兰求学记忆之谜。"}
+  ],
+  "genderNote": "女：正文称北境女大公、女公爵"
+}

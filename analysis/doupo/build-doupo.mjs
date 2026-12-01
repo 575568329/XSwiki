@@ -6,6 +6,20 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { pinyin } from 'pinyin-pro';
 
+// 性别定向覆盖（2026-11-02 全员档案轮 genderNote 差分回灌：男频代词统计错标/漏标）
+const GENDER_FIX = {
+  "夭夜": '女',
+  "欣蓝": '女',
+  "若琳导师": '女',
+  "萧玉": '女',
+  "韩雪": '女',
+  "琥嘉": '女',
+  "雅妃": '女',
+  "雪岚": '女',
+  "青鳞": '女',
+  "韩月": '女',
+};
+
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const TODAY = '2026-10-23';
 
@@ -224,7 +238,7 @@ chars.sort((a, b) => a.tier - b.tier || b.mentions - a.mentions);
         oneLiner: `${KIND_TXT[e.kind] || '原著角色'}：原文提及 ${e.mentions} 次`,
         persona: null, relationships: [], timeline: [], evidence: [],
         mentions: e.mentions, chapterCount: e.chapterCount || 0, firstChapter: e.firstChapter, lastChapter: e.lastChapter,
-        gender: e.gender || '', oneLinerSafe: '', seal: '',
+        gender: e.name in GENDER_FIX ? GENDER_FIX[e.name] : (e.gender || ''), oneLinerSafe: '', seal: '',
       });
     }
     chars.sort((a, b) => a.tier - b.tier || b.mentions - a.mentions);
@@ -319,6 +333,7 @@ fs.writeFileSync(path.join(__dirname, 'yihuo.json'), JSON.stringify(yihuoEntries
 
 // ============ 输出 ============
 const DST = path.join(__dirname, '..', '..', 'plugin', 'data', 'doupocangqiong.json');
+for (const c of book.characters) if (c.name in GENDER_FIX) c.gender = GENDER_FIX[c.name]; // 性别最终覆盖层（主路径+兜底全吃）
 fs.writeFileSync(DST, JSON.stringify(book));
 console.log(`✓ ${DST} (${(fs.statSync(DST).size / 1024).toFixed(0)}KB)`);
 console.log(`人物 ${chars.length}：tier1 ${tiers[1]} / tier2 ${tiers[2]} / tier3 ${tiers[3]}`);

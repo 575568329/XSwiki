@@ -1,0 +1,42 @@
+{
+  "name": "许元槐",
+  "persona": {
+    "appearance": "冷峻板脸的枪修少年，眉目俊朗气势凌人，惯握一杆蛟头长枪。",
+    "personality": ["冷峻自负", "天资卓绝", "护姐心切", "硬骨直言", "闷而不蠢"],
+    "motivation": "凭武道天赋出人头地，不愿活在那位大哥的阴影之下。",
+    "arc": "潜龙城天才随队夺龙气，败于兄长之手，被俘入京，终归家修行释怀。"
+  },
+  "evidence": [
+    "【第483章】他怎么可能是许七安，那人明明已经废了，而且徐谦是蛊师，不是武夫。",
+    "【第483章】许元槐是五品巅峰境，但全力爆发的状态，能堪比四品武者。",
+    "【第701章】要杀要剐，悉听尊便，我许元槐求你一句，就不是男儿。",
+    "【第713章】我早就不和他较劲了，这点自知之明还是有的，我只是不想显得自己太差。"
+  ],
+  "timeline": [
+    {"chapter": 403, "event": "潜龙城练枪，剑指四品"},
+    {"chapter": 437, "event": "随姬玄入青州集龙气"},
+    {"chapter": 469, "event": "雍州擂台，胞姐被徐谦掳走"},
+    {"chapter": 484, "event": "强攻许七安，蛟芒枪炸毁"},
+    {"chapter": 486, "event": "重伤离场，随队撤离雍州"},
+    {"chapter": 545, "event": "随姬玄归潜龙城复命"},
+    {"chapter": 645, "event": "随云州使团入京被囚断筋"},
+    {"chapter": 702, "event": "获释入许府与生母团聚"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "同父母兄长"},
+    {"name": "许元霜", "relation": "胞姐"},
+    {"name": "姬白晴", "relation": "生母"},
+    {"name": "姬玄", "relation": "表兄少主"},
+    {"name": "柳红棉", "relation": "同队客卿"},
+    {"name": "白虎", "relation": "随行护卫"},
+    {"name": "净心", "relation": "同行禅师"},
+    {"name": "姬远", "relation": "同囚使团"}
+  ],
+  "stages": [
+    {"chapterStart": 403, "chapterEnd": 468, "title": "潜龙少杰", "cultivationAt": "武夫 五品化劲", "situation": "许平峰次子，枪法天赋冠绝同辈。"},
+    {"chapterStart": 469, "chapterEnd": 486, "title": "江湖初败", "cultivationAt": "武夫 五品巅峰", "situation": "随队夺龙气，挑战兄长折枪受辱离场。"},
+    {"chapterStart": 634, "chapterEnd": 650, "title": "使团被囚", "cultivationAt": "武夫 五品巅峰", "situation": "随使团入京议和，兵败被囚挑断手脚筋。"},
+    {"chapterStart": 696, "chapterEnd": 796, "title": "归家修行", "cultivationAt": "武夫 冲击四品", "situation": "释放入许府侍母，投打更人衙门苦修。"}
+  ],
+  "genderNote": "男：许七安同父母胞弟"
+}

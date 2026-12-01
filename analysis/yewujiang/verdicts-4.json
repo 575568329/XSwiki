@@ -1,0 +1,30 @@
+{
+ "verdicts": [
+  {"name": "崔宏", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "崔家管事宏叔，具名个体"},
+  {"name": "雷霆王鸟", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "第四境", "note": "秦铭坐骑灵兽，具名个体"},
+  {"name": "苏墨婳", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "第二境", "note": "秦铭记名弟子，纯阳剑体"},
+  {"name": "崔冲霄", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "第四境", "note": "崔家大兄，密教弟子"},
+  {"name": "季星然", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "第四境", "note": "瑶光仙城季家继承人"},
+  {"name": "吴昭衍", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "恒国储君，独立角色"},
+  {"name": "一起", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "副词，无角色指代"},
+  {"name": "秦铭没有", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "主语加否定句碎片"},
+  {"name": "赶紧", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "副词，无角色指代"},
+  {"name": "一群人", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "泛称群体"},
+  {"name": "菩提圣者", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "尊号", "rank": null, "note": "老辈存在自报之号"},
+  {"name": "反而", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "转折副词"},
+  {"name": "谢沐泽", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "宗师", "note": "星辰山宗师，独立角色"},
+  {"name": "金袍男子", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "外貌泛称，指多个个体"},
+  {"name": "贾衡", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "大宗师", "note": "长庚村村长，独立角色"},
+  {"name": "准备", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "动词，无角色指代"},
+  {"name": "周韬", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "六御祖庭长老"},
+  {"name": "凌御", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "第二境", "note": "流光城少祖，试剑百城"},
+  {"name": "金祥", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "第四境", "note": "黄金羊异类，具名个体"},
+  {"name": "纷纷", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "副词，无角色指代"},
+  {"name": "陆虞", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "祖师", "note": "新生路六御祖师"},
+  {"name": "连着", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "副词，无角色指代"},
+  {"name": "霍地", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "副词，无角色指代"},
+  {"name": "冷漠", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "形容词，无角色指代"},
+  {"name": "圣贤", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "泛称多指，无单一角色"},
+  {"name": "再次", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "副词，无角色指代"}
+ ]
+}

@@ -1,0 +1,652 @@
+{
+ "files": 1812,
+ "known": [
+  {
+   "name": "叶凡",
+   "mentions": 38000,
+   "firstChapter": 2,
+   "lastChapter": 1812
+  },
+  {
+   "name": "黑皇",
+   "mentions": 3964,
+   "firstChapter": 233,
+   "lastChapter": 1812
+  },
+  {
+   "name": "庞博",
+   "mentions": 2439,
+   "firstChapter": 9,
+   "lastChapter": 1812
+  },
+  {
+   "name": "圣皇子",
+   "mentions": 1766,
+   "firstChapter": 96,
+   "lastChapter": 1812
+  },
+  {
+   "name": "李黑水",
+   "mentions": 1309,
+   "firstChapter": 209,
+   "lastChapter": 1812
+  },
+  {
+   "name": "段德",
+   "mentions": 1288,
+   "firstChapter": 63,
+   "lastChapter": 1812
+  },
+  {
+   "name": "姬紫月",
+   "mentions": 1286,
+   "firstChapter": 124,
+   "lastChapter": 1794
+  },
+  {
+   "name": "狠人大帝",
+   "mentions": 923,
+   "firstChapter": 423,
+   "lastChapter": 1812
+  },
+  {
+   "name": "无始大帝",
+   "mentions": 583,
+   "firstChapter": 193,
+   "lastChapter": 1812
+  },
+  {
+   "name": "姜太虚",
+   "mentions": 535,
+   "firstChapter": 188,
+   "lastChapter": 1812
+  },
+  {
+   "name": "龙马",
+   "mentions": 1352,
+   "firstChapter": 317,
+   "lastChapter": 1812
+  },
+  {
+   "name": "涂飞",
+   "mentions": 958,
+   "firstChapter": 178,
+   "lastChapter": 1812
+  },
+  {
+   "name": "天皇子",
+   "mentions": 778,
+   "firstChapter": 745,
+   "lastChapter": 1808
+  },
+  {
+   "name": "厉天",
+   "mentions": 748,
+   "firstChapter": 707,
+   "lastChapter": 1812
+  },
+  {
+   "name": "老疯子",
+   "mentions": 744,
+   "firstChapter": 101,
+   "lastChapter": 1792
+  },
+  {
+   "name": "叶瞳",
+   "mentions": 562,
+   "firstChapter": 1023,
+   "lastChapter": 1812
+  },
+  {
+   "name": "盖九幽",
+   "mentions": 432,
+   "firstChapter": 275,
+   "lastChapter": 1810
+  },
+  {
+   "name": "东方太一",
+   "mentions": 399,
+   "firstChapter": 671,
+   "lastChapter": 1785
+  },
+  {
+   "name": "杨熙",
+   "mentions": 260,
+   "firstChapter": 1320,
+   "lastChapter": 1811
+  },
+  {
+   "name": "斗战胜佛",
+   "mentions": 203,
+   "firstChapter": 608,
+   "lastChapter": 1806
+  },
+  {
+   "name": "夏九幽",
+   "mentions": 173,
+   "firstChapter": 296,
+   "lastChapter": 1812
+  },
+  {
+   "name": "姬成道",
+   "mentions": 77,
+   "firstChapter": 1544,
+   "lastChapter": 1812
+  },
+  {
+   "name": "华云飞",
+   "mentions": 620,
+   "firstChapter": 143,
+   "lastChapter": 1793
+  },
+  {
+   "name": "姬皓月",
+   "mentions": 551,
+   "firstChapter": 121,
+   "lastChapter": 1812
+  },
+  {
+   "name": "小松",
+   "mentions": 498,
+   "firstChapter": 723,
+   "lastChapter": 1812
+  },
+  {
+   "name": "姚曦",
+   "mentions": 491,
+   "firstChapter": 143,
+   "lastChapter": 1794
+  },
+  {
+   "name": "王腾",
+   "mentions": 451,
+   "firstChapter": 594,
+   "lastChapter": 1793
+  },
+  {
+   "name": "李小曼",
+   "mentions": 443,
+   "firstChapter": 5,
+   "lastChapter": 1791
+  },
+  {
+   "name": "齐罗",
+   "mentions": 416,
+   "firstChapter": 830,
+   "lastChapter": 1785
+  },
+  {
+   "name": "安妙依",
+   "mentions": 415,
+   "firstChapter": 318,
+   "lastChapter": 1805
+  },
+  {
+   "name": "燕一夕",
+   "mentions": 412,
+   "firstChapter": 705,
+   "lastChapter": 1812
+  },
+  {
+   "name": "摇光圣子",
+   "mentions": 380,
+   "firstChapter": 199,
+   "lastChapter": 1359
+  },
+  {
+   "name": "东方野",
+   "mentions": 347,
+   "firstChapter": 565,
+   "lastChapter": 1812
+  },
+  {
+   "name": "孔雀王",
+   "mentions": 347,
+   "firstChapter": 146,
+   "lastChapter": 1792
+  },
+  {
+   "name": "花花",
+   "mentions": 342,
+   "firstChapter": 32,
+   "lastChapter": 1812
+  },
+  {
+   "name": "元古",
+   "mentions": 313,
+   "firstChapter": 750,
+   "lastChapter": 1558
+  },
+  {
+   "name": "浑拓",
+   "mentions": 310,
+   "firstChapter": 824,
+   "lastChapter": 1805
+  },
+  {
+   "name": "姬子",
+   "mentions": 305,
+   "firstChapter": 1037,
+   "lastChapter": 1812
+  },
+  {
+   "name": "瑶池圣女",
+   "mentions": 294,
+   "firstChapter": 186,
+   "lastChapter": 1794
+  },
+  {
+   "name": "老瞎子",
+   "mentions": 268,
+   "firstChapter": 573,
+   "lastChapter": 1557
+  },
+  {
+   "name": "梵仙",
+   "mentions": 261,
+   "firstChapter": 1127,
+   "lastChapter": 1695
+  },
+  {
+   "name": "秦瑶",
+   "mentions": 239,
+   "firstChapter": 117,
+   "lastChapter": 1793
+  },
+  {
+   "name": "夏一鸣",
+   "mentions": 239,
+   "firstChapter": 210,
+   "lastChapter": 1793
+  },
+  {
+   "name": "张五爷",
+   "mentions": 226,
+   "firstChapter": 181,
+   "lastChapter": 1785
+  },
+  {
+   "name": "神蚕公主",
+   "mentions": 216,
+   "firstChapter": 808,
+   "lastChapter": 1795
+  },
+  {
+   "name": "王冲",
+   "mentions": 207,
+   "firstChapter": 253,
+   "lastChapter": 1353
+  },
+  {
+   "name": "老刀把子",
+   "mentions": 206,
+   "firstChapter": 219,
+   "lastChapter": 1785
+  },
+  {
+   "name": "火麒子",
+   "mentions": 202,
+   "firstChapter": 750,
+   "lastChapter": 1812
+  },
+  {
+   "name": "李若愚",
+   "mentions": 200,
+   "firstChapter": 131,
+   "lastChapter": 1812
+  },
+  {
+   "name": "石皇",
+   "mentions": 199,
+   "firstChapter": 1567,
+   "lastChapter": 1766
+  },
+  {
+   "name": "颜如玉",
+   "mentions": 192,
+   "firstChapter": 34,
+   "lastChapter": 1793
+  },
+  {
+   "name": "乾仑",
+   "mentions": 187,
+   "firstChapter": 1095,
+   "lastChapter": 1645
+  },
+  {
+   "name": "王子文",
+   "mentions": 177,
+   "firstChapter": 3,
+   "lastChapter": 1791
+  },
+  {
+   "name": "姬惠",
+   "mentions": 176,
+   "firstChapter": 151,
+   "lastChapter": 1473
+  },
+  {
+   "name": "南妖",
+   "mentions": 170,
+   "firstChapter": 580,
+   "lastChapter": 1804
+  },
+  {
+   "name": "妖月空",
+   "mentions": 169,
+   "firstChapter": 321,
+   "lastChapter": 1793
+  },
+  {
+   "name": "姜怀仁",
+   "mentions": 167,
+   "firstChapter": 209,
+   "lastChapter": 1785
+  },
+  {
+   "name": "姜逸晨",
+   "mentions": 156,
+   "firstChapter": 83,
+   "lastChapter": 1559
+  },
+  {
+   "name": "九尾鳄龙",
+   "mentions": 155,
+   "firstChapter": 1285,
+   "lastChapter": 1794
+  },
+  {
+   "name": "姜逸飞",
+   "mentions": 153,
+   "firstChapter": 83,
+   "lastChapter": 1794
+  },
+  {
+   "name": "王枢",
+   "mentions": 147,
+   "firstChapter": 182,
+   "lastChapter": 1812
+  },
+  {
+   "name": "吴中天",
+   "mentions": 144,
+   "firstChapter": 208,
+   "lastChapter": 1785
+  },
+  {
+   "name": "张清扬",
+   "mentions": 138,
+   "firstChapter": 969,
+   "lastChapter": 1812
+  },
+  {
+   "name": "火麟儿",
+   "mentions": 135,
+   "firstChapter": 830,
+   "lastChapter": 1812
+  },
+  {
+   "name": "轮回之主",
+   "mentions": 127,
+   "firstChapter": 1575,
+   "lastChapter": 1739
+  },
+  {
+   "name": "吴子明",
+   "mentions": 114,
+   "firstChapter": 324,
+   "lastChapter": 417
+  },
+  {
+   "name": "黄金王",
+   "mentions": 109,
+   "firstChapter": 321,
+   "lastChapter": 1216
+  },
+  {
+   "name": "君威山主",
+   "mentions": 109,
+   "firstChapter": 1240,
+   "lastChapter": 1268
+  },
+  {
+   "name": "柳寇",
+   "mentions": 109,
+   "firstChapter": 209,
+   "lastChapter": 1785
+  },
+  {
+   "name": "雨蝶公主",
+   "mentions": 99,
+   "firstChapter": 548,
+   "lastChapter": 1793
+  },
+  {
+   "name": "炎麒",
+   "mentions": 95,
+   "firstChapter": 1230,
+   "lastChapter": 1566
+  },
+  {
+   "name": "砍柴老人",
+   "mentions": 94,
+   "firstChapter": 1671,
+   "lastChapter": 1790
+  },
+  {
+   "name": "龙女",
+   "mentions": 91,
+   "firstChapter": 1115,
+   "lastChapter": 1757
+  },
+  {
+   "name": "青诗仙子",
+   "mentions": 86,
+   "firstChapter": 1261,
+   "lastChapter": 1794
+  },
+  {
+   "name": "昀亘",
+   "mentions": 86,
+   "firstChapter": 1739,
+   "lastChapter": 1744
+  },
+  {
+   "name": "梵宙",
+   "mentions": 85,
+   "firstChapter": 1127,
+   "lastChapter": 1159
+  },
+  {
+   "name": "南宫正",
+   "mentions": 84,
+   "firstChapter": 146,
+   "lastChapter": 1792
+  },
+  {
+   "name": "姜义",
+   "mentions": 82,
+   "firstChapter": 174,
+   "lastChapter": 532
+  },
+  {
+   "name": "姜云",
+   "mentions": 82,
+   "firstChapter": 380,
+   "lastChapter": 413
+  },
+  {
+   "name": "三谷主",
+   "mentions": 76,
+   "firstChapter": 958,
+   "lastChapter": 968
+  },
+  {
+   "name": "芮玮",
+   "mentions": 75,
+   "firstChapter": 1240,
+   "lastChapter": 1794
+  },
+  {
+   "name": "李重天",
+   "mentions": 74,
+   "firstChapter": 325,
+   "lastChapter": 417
+  },
+  {
+   "name": "南宫奇",
+   "mentions": 74,
+   "firstChapter": 367,
+   "lastChapter": 538
+  },
+  {
+   "name": "梵天",
+   "mentions": 72,
+   "firstChapter": 1126,
+   "lastChapter": 1785
+  },
+  {
+   "name": "老鹤",
+   "mentions": 72,
+   "firstChapter": 876,
+   "lastChapter": 1793
+  },
+  {
+   "name": "王冲霄",
+   "mentions": 66,
+   "firstChapter": 419,
+   "lastChapter": 511
+  },
+  {
+   "name": "姬碧月",
+   "mentions": 66,
+   "firstChapter": 129,
+   "lastChapter": 1792
+  },
+  {
+   "name": "羽仙",
+   "mentions": 65,
+   "firstChapter": 1242,
+   "lastChapter": 1794
+  },
+  {
+   "name": "弃天至尊",
+   "mentions": 59,
+   "firstChapter": 1578,
+   "lastChapter": 1630
+  },
+  {
+   "name": "王神医",
+   "mentions": 59,
+   "firstChapter": 472,
+   "lastChapter": 880
+  },
+  {
+   "name": "燕赤峰",
+   "mentions": 59,
+   "firstChapter": 1263,
+   "lastChapter": 1282
+  },
+  {
+   "name": "叶慧灵",
+   "mentions": 59,
+   "firstChapter": 419,
+   "lastChapter": 1793
+  },
+  {
+   "name": "张百忍",
+   "mentions": 59,
+   "firstChapter": 1471,
+   "lastChapter": 1812
+  },
+  {
+   "name": "苦慈",
+   "mentions": 49,
+   "firstChapter": 1073,
+   "lastChapter": 1086
+  },
+  {
+   "name": "齐耀光",
+   "mentions": 49,
+   "firstChapter": 1158,
+   "lastChapter": 1165
+  },
+  {
+   "name": "白凤",
+   "mentions": 48,
+   "firstChapter": 268,
+   "lastChapter": 1502
+  },
+  {
+   "name": "杨云腾",
+   "mentions": 48,
+   "firstChapter": 1320,
+   "lastChapter": 1352
+  },
+  {
+   "name": "齐云",
+   "mentions": 47,
+   "firstChapter": 1151,
+   "lastChapter": 1162
+  },
+  {
+   "name": "伯逸",
+   "mentions": 45,
+   "firstChapter": 954,
+   "lastChapter": 957
+  },
+  {
+   "name": "石中轩",
+   "mentions": 45,
+   "firstChapter": 1510,
+   "lastChapter": 1517
+  },
+  {
+   "name": "姬云腾",
+   "mentions": 39,
+   "firstChapter": 292,
+   "lastChapter": 295
+  },
+  {
+   "name": "兽神",
+   "mentions": 34,
+   "firstChapter": 864,
+   "lastChapter": 1766
+  },
+  {
+   "name": "大鹏皇",
+   "mentions": 33,
+   "firstChapter": 1765,
+   "lastChapter": 1770
+  },
+  {
+   "name": "柳云",
+   "mentions": 33,
+   "firstChapter": 776,
+   "lastChapter": 1340
+  },
+  {
+   "name": "灵皇",
+   "mentions": 33,
+   "firstChapter": 1710,
+   "lastChapter": 1810
+  },
+  {
+   "name": "白虎道人",
+   "mentions": 30,
+   "firstChapter": 1749,
+   "lastChapter": 1762
+  },
+  {
+   "name": "姜婷婷",
+   "mentions": 14,
+   "firstChapter": 497,
+   "lastChapter": 1811
+  }
+ ],
+ "aliasMap": {
+  "叶凡": [
+   "叶天帝"
+  ]
+ }
+}

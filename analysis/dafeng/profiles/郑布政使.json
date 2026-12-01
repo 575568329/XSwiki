@@ -1,0 +1,34 @@
+{
+ "name": "郑布政使",
+ "persona": {
+  "appearance": "绯袍长须、面容清癯的边塞大员，不苟言笑而儒雅。",
+  "personality": ["清廉刚正", "克己隐忍", "重家国仇", "刻板端方"],
+  "motivation": "为楚州三十八万亡魂讨还公道，告倒镇北王与淮王一系。",
+  "arc": "全家罹难亡命申冤，借使团昭雪屠城真相，回京后遭曹国公奉旨构陷对质。"
+ },
+ "evidence": [
+  "【第331章】为首者是一位身穿绯袍，长须及胸，面容清癯，透着一股读书人的儒雅，以及边塞官员的锐气。",
+  "【第331章】我与他有些交情，此人为官清廉，名声极佳。",
+  "【第352章】从楚州到京城，短短一旬，郑兴怀的背影竟已经有些佝偻"
+ ],
+ "timeline": [
+  {"chapter": 331, "event": "驿馆迎使团，公事公办设限"},
+  {"chapter": 337, "event": "布政使身份借赵晋传密"},
+  {"chapter": 340, "event": "谷中现身，引许七安避密探"},
+  {"chapter": 348, "event": "闻镇北王死讯，洞中恸哭"},
+  {"chapter": 348, "event": "返楚州城头，酹酒祭亡魂"},
+  {"chapter": 356, "event": "驿站遭曹国公奉旨捉拿"}
+ ],
+ "relationships": [
+  {"name": "许七安", "relation": "昭雪之友"},
+  {"name": "李妙真", "relation": "告状求告"},
+  {"name": "赵晋", "relation": "患难护卫"},
+  {"name": "刘御史", "relation": "旧识同僚"}
+ ],
+ "stages": [
+  {"chapterStart": 331, "chapterEnd": 336, "title": "幻身迎使", "cultivationAt": "凡吏 未入品", "situation": "朝廷所见皆巫师幻象，真身藏匿山谷。"},
+  {"chapterStart": 337, "chapterEnd": 348, "title": "亡命申冤", "cultivationAt": "凡吏 未入品", "situation": "托赵晋李瀚递信，引使团揭屠城真相。"},
+  {"chapterStart": 348, "chapterEnd": 358, "title": "吊亡对质", "cultivationAt": "凡吏 未入品", "situation": "回城酹酒祭亡魂，随团回京遭构陷。"}
+ ],
+ "genderNote": "男：楚州布政使郑兴怀"
+}

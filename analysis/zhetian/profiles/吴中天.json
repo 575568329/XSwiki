@@ -1,0 +1,41 @@
+{
+  "name": "吴中天",
+  "persona": {
+    "appearance": "豹头环眼、满脸络腮胡的魁伟青年，形如雄狮，气势慑人。",
+    "personality": ["豪迈耿直", "稳重顾全", "重情重义", "铁血果决"],
+    "motivation": "与众寇后人结义闯荡，护兄弟周全，向杀手神朝讨还血债。",
+    "arc": "昆云与叶凡结义，历姜家秦岭诸险，柳寇惨死后驾母船血洗地狱复仇。"
+  },
+  "evidence": [
+    "【第208章】络腮胡子青年豹头环眼，魁伟高大",
+    "【第208章】烧了你的骨头，我认得你的灰",
+    "【第213章】我不是他的对手，圣光术一出，同代中恐怕真的已经无敌",
+    "【第1193章】还柳寇的命来，还柳爷爷的命来"
+  ],
+  "timeline": [
+    {"chapter": 208, "event": "昆云古城识段德，怒欲寻其祖坟之仇"},
+    {"chapter": 209, "event": "与叶凡结识，五寇小团体成形"},
+    {"chapter": 213, "event": "观摇光圣子战，自认非其对手"},
+    {"chapter": 501, "event": "随队赴姜家探望婷婷"},
+    {"chapter": 507, "event": "烟云古城血战远古杀手神朝"},
+    {"chapter": 643, "event": "秦岭绝地合力突围，身负重创"},
+    {"chapter": 682, "event": "荒古禁地送别远行的叶凡"},
+    {"chapter": 751, "event": "乱世遭追杀，被杀落坠鹰崖而不死"},
+    {"chapter": 1193, "event": "驾母船血洗地狱，为柳寇复仇"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "挚友"},
+    {"name": "涂飞", "relation": "结义"},
+    {"name": "李黑水", "relation": "结义"},
+    {"name": "姜怀仁", "relation": "结义"},
+    {"name": "柳寇", "relation": "结义"},
+    {"name": "段德", "relation": "仇家"}
+  ],
+  "stages": [
+    {"chapterStart": 208, "chapterEnd": 214, "title": "昆云结义", "cultivationAt": "", "situation": "第五大寇吴道之孙，识破段德旧怨反与叶凡结为莫逆。"},
+    {"chapterStart": 501, "chapterEnd": 519, "title": "伴行历险", "cultivationAt": "", "situation": "随叶凡赴姜家夺鼎、血战杀手神朝、共赴瑶池圣地。"},
+    {"chapterStart": 625, "chapterEnd": 682, "title": "秦岭生死", "cultivationAt": "", "situation": "化仙池之战重伤假死，复原出关后送别远赴星空的叶凡。"},
+    {"chapterStart": 751, "chapterEnd": 1193, "title": "乱世复仇", "cultivationAt": "", "situation": "遭追杀坠鹰崖大难不死，柳寇死后驾母船血洗地狱报血仇。"}
+  ],
+  "genderNote": "男：络腮胡魁伟大汉"
+}

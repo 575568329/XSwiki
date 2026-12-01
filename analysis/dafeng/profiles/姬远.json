@@ -1,0 +1,40 @@
+{
+  "name": "姬远",
+  "persona": {
+    "appearance": "月白华服环佩叮当，手摇银骨折扇，五官俊朗皮相极好",
+    "personality": ["博学善辩", "锋芒毕露", "养尊处优", "色厉内荏"],
+    "motivation": "以三寸之舌为大奉朝廷施压，扬云州威风",
+    "arc": "趾高气昂的和谈使者，京城政变后沦为囚徒，被许七安处斩"
+  },
+  "evidence": [
+    "【第641章】云州使姬远，见过陛下。",
+    "【第634章】这位九公子不爱修行，嗜好读书，是潜龙城主子嗣里，学问最好的。",
+    "【第645章】姬远见过表兄。",
+    "【第662章】姓许的杀了姬远公子，他怎么敢"
+  ],
+  "timeline": [
+    {"chapter": 634, "event": "受葛文宣举荐出任和谈使者"},
+    {"chapter": 641, "event": "金銮殿上巧辩扣帽立威"},
+    {"chapter": 643, "event": "提岁币割地四项和谈条件"},
+    {"chapter": 643, "event": "交换文书日京城骤生政变"},
+    {"chapter": 645, "event": "沦为囚徒，被许七安掌掴"},
+    {"chapter": 648, "event": "被囚车押着游街示众"},
+    {"chapter": 650, "event": "云州军联络不上和谈使者"},
+    {"chapter": 662, "event": "首级装盒送抵青州军营"}
+  ],
+  "relationships": [
+    {"name": "姬玄", "relation": "一母同胞"},
+    {"name": "葛文宣", "relation": "举荐联络"},
+    {"name": "许七安", "relation": "处斩之仇"},
+    {"name": "许元霜", "relation": "同团表妹"},
+    {"name": "许元槐", "relation": "同团表弟"},
+    {"name": "宋廷风", "relation": "驿站结怨"},
+    {"name": "陈贵妃", "relation": "暗通款曲"}
+  ],
+  "stages": [
+    {"chapterStart": 634, "chapterEnd": 641, "title": "出使京城", "cultivationAt": "", "situation": "锋芒毕露的金殿谈判使者"},
+    {"chapterStart": 643, "chapterEnd": 648, "title": "沦为阶下囚", "cultivationAt": "", "situation": "政变中被囚，受辱游街示众"},
+    {"chapterStart": 650, "chapterEnd": 662, "title": "棋子弃子", "cultivationAt": "", "situation": "失去价值，被许七安处斩传首"}
+  ],
+  "genderNote": "男：姬玄胞弟，通篇他称"
+}

@@ -1,0 +1,42 @@
+{
+  "name": "东方野",
+  "persona": {
+    "appearance": "披头散发野蛮人，兽皮衣，古铜色皮肤，精壮魁梧，拎石质狼牙大棒。",
+    "personality": ["憨厚藏奸", "野性粗犷", "重情护友", "好打闷棍"],
+    "motivation": "以蛮古战血修炼成战神，护住蛮族与叶凡一班故友。",
+    "arc": "南岭蛮族妖孽与叶凡结义，太古出世被逼喋血坠鹰崖，获救后封蛮神王，终成战神级猛将。"
+  },
+  "evidence": [
+    "【第565章】东方野，人如其名，多少有一种野性的气质，很是原始，兽皮衣下皮肤呈古铜色",
+    "【第565章】如果是别人，我不赞成，但他总是打俺祖传狼牙棒的主意，有一次差点偷走……",
+    "【第846章】他的体内流淌有蛮古战血，如果没有意外将来会成为战神，肉身仅次于人族圣体。",
+    "【第1025章】敢动我大侄子，你们都活腻歪了吧！"
+  ],
+  "timeline": [
+    {"chapter": 565, "event": "仙府世界登场，与叶凡伏击段德"},
+    {"chapter": 751, "event": "传其喋血坠鹰崖，蛮族被围"},
+    {"chapter": 753, "event": "叶凡赶到古村护其族人"},
+    {"chapter": 845, "event": "被叶凡以吞天魔罐救出太古英灵困局"},
+    {"chapter": 846, "event": "归南岭蛮族，闻元古斩道"},
+    {"chapter": 1025, "event": "已封蛮神王，出手护叶瞳"},
+    {"chapter": 1192, "event": "渡劫破关，战力提升"},
+    {"chapter": 1647, "event": "随蛮族老祖淬体备战新纪元"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "生死故友"},
+    {"name": "段德", "relation": "打劫冤家"},
+    {"name": "雨蝶公主", "relation": "同伴"},
+    {"name": "庞博", "relation": "故友"},
+    {"name": "叶瞳", "relation": "护佑大侄"},
+    {"name": "厉天", "relation": "同伴"},
+    {"name": "李黑水", "relation": "同伴"}
+  ],
+  "stages": [
+    {"chapterStart": 565, "chapterEnd": 667, "title": "仙府野蛮人", "cultivationAt": "", "situation": "南岭蛮族妖孽，与叶凡雨蝶搭伙洗劫段德，分得太阳真骨等机缘。"},
+    {"chapterStart": 751, "chapterEnd": 757, "title": "坠鹰喋血", "cultivationAt": "", "situation": "太古出世，被神灵谷少主逼上坠鹰崖血染石壁，下落不明。"},
+    {"chapterStart": 845, "chapterEnd": 921, "title": "获救归族", "cultivationAt": "", "situation": "叶凡以吞天魔罐救其脱困，归南岭蛮族，历练越磨越锋锐。"},
+    {"chapterStart": 1023, "chapterEnd": 1210, "title": "蛮神王", "cultivationAt": "仙台", "situation": "成一方王者蛮神王，护叶瞳战斩道者，随叶凡进太阳星古殿。"},
+    {"chapterStart": 1470, "chapterEnd": 1812, "title": "战神征战", "cultivationAt": "大能", "situation": "随叶凡征战星空，蛮族举族迁徙，淬体修行迎接准帝时代。"}
+  ],
+  "genderNote": "男：称叶瞳大侄子的野蛮人"
+}

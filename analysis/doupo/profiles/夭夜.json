@@ -1,0 +1,41 @@
+{
+  "name": "夭夜",
+  "persona": {
+    "appearance": "身材高挑的紫锦袍女子，头戴紫金凤冠，凤目含威，容色冷艳成熟",
+    "personality": ["冷艳", "干练", "有城府", "识时务", "善结纳"],
+    "motivation": "稳固加玛皇室权位，借力强者平衡帝国格局，为皇室谋长久出路",
+    "arc": "由统军大公主登位加玛女皇，借萧炎之力除云岚宗，以怀柔结盟保皇室周全"
+  },
+  "evidence": [
+    "【第204章】这是月儿的姐姐，夭夜",
+    "【第204章】这次大会的安全秩序，里里外外五万军队，可全是她一手在操控哦",
+    "【第653章】这位头戴紫金凤冠的高挑清丽女子，赫然是当年与萧炎有过几面之缘的皇室大公主",
+    "【第669章】若是日后真的清除了云岚宗，那你...是否会成为加玛帝国另外一头猛虎？"
+  ],
+  "timeline": [
+    {"chapter": 204, "event": "统五万军维序炼药大会"},
+    {"chapter": 653, "event": "劝加刑天抗云岚宗未果"},
+    {"chapter": 656, "event": "献策即刻调军压云岚宗"},
+    {"chapter": 658, "event": "率军拘押帝都云岚宗众"},
+    {"chapter": 669, "event": "当面质问萧炎之志向"},
+    {"chapter": 680, "event": "亲统十万大军云岚山"},
+    {"chapter": 701, "event": "定怀柔策交好萧炎"},
+    {"chapter": 736, "event": "出席炎盟成立盛典"}
+  ],
+  "relationships": [
+    {"name": "加刑天", "relation": "曾孙女"},
+    {"name": "萧炎", "relation": "结好倚仗"},
+    {"name": "海波东", "relation": "盟约互助"},
+    {"name": "法犸", "relation": "联盟同僚"},
+    {"name": "雅妃", "relation": "姐妹相契"},
+    {"name": "云韵", "relation": "监视解散"},
+    {"name": "彩鳞", "relation": "忌惮其威"}
+  ],
+  "stages": [
+    {"chapterStart": 204, "chapterEnd": 225, "title": "大公主之职", "cultivationAt": "", "situation": "统军维序帝都炼药师大会，初识化名岩枭的萧炎，结交手段老练"},
+    {"chapterStart": 653, "chapterEnd": 658, "title": "女皇当政", "cultivationAt": "", "situation": "云岚宗围攻米特尔，萧炎解围后即刻出兵收局，拘押云岚宗众"},
+    {"chapterStart": 668, "chapterEnd": 680, "title": "会盟决战", "cultivationAt": "", "situation": "质询萧炎志向，供药材疗幽海蛟兽，亲统十万大军参与决战"},
+    {"chapterStart": 697, "chapterEnd": 736, "title": "怀柔结盟", "cultivationAt": "", "situation": "依令撤军，定怀柔之策，支持萧炎组建炎盟保皇室周全"}
+  ],
+  "genderNote": "女：皇室大公主出身"
+}

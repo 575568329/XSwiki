@@ -1,0 +1,35 @@
+{
+  "name": "马修",
+  "persona": {
+    "appearance": "枯草色乱发、脸晒得发红的男人，躯壳是自己搭的人形，落座时椅子常发出不体面的响。",
+    "personality": ["理直气壮", "爱找乐子", "不守规矩", "护短小气", "随性直白"],
+    "motivation": "治新大陆冥河口边的无聊，顺带办成晋升后一直没办成的那件事。",
+    "arc": "远征军统帅烧血引部下走出深界成迷宫达人，为乐子替李察下场，讨走一篇番外与诗集。"
+  },
+  "evidence": [
+    "【第451章】马修·凯里克，我门下第九个学生。",
+    "【第474章】席位之争，达人不得直接下场。",
+    "【第474章】我晋升以後就一直在办这件事，没办成。",
+    "【第542章】马修是路，走到头本来就是一双脚"
+  ],
+  "timeline": [
+    {"chapter": 451, "event": "玛丽夫人宅初见李察，自报迷宫传统"},
+    {"chapter": 474, "event": "应叶召入帝都，允下场助阵索酬"},
+    {"chapter": 488, "event": "七丘城拦老匠人达人读探李察"},
+    {"chapter": 536, "event": "深界婚宴携李察并肩上座"},
+    {"chapter": 537, "event": "灯巷听李察唱自身远征史诗"},
+    {"chapter": 542, "event": "访烈风达人，遥察李察落阅览区而安坐"},
+    {"chapter": 545, "event": "自衣柜现身，连听四首诗"}
+  ],
+  "relationships": [
+    {"name": "李察", "relation": "忘年交"},
+    {"name": "赫卡忒", "relation": "老师"},
+    {"name": "唐纳", "relation": "读者"}
+  ],
+  "stages": [
+    {"chapterStart": 451, "chapterEnd": 473, "title": "归国达人", "cultivationAt": "达人", "situation": "玛丽夫人门下第九徒，长居新大陆冥河口，因故回旧大陆走动。"},
+    {"chapterStart": 474, "chapterEnd": 535, "title": "下场护道", "cultivationAt": "达人", "situation": "根扎新大陆不受旧规矩辖制，替李察挡达人读探、出主意讨乐子。"},
+    {"chapterStart": 536, "chapterEnd": 558, "title": "论诗之交", "cultivationAt": "达人", "situation": "赴深界宴、听李察咏其远征史诗，收番外与诗集为酬。"}
+  ],
+  "genderNote": "男：原文称男人/先生"
+}

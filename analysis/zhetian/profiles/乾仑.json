@@ -1,0 +1,38 @@
+{
+  "name": "乾仑",
+  "persona": {
+    "appearance": "紫色发丝的太古大圣，躯体强健，与万龙铃合一",
+    "personality": ["强横傲慢", "护短纵亲", "阴冷记仇"],
+    "motivation": "夺绿鼎除人魔，保万龙巢万古基业",
+    "arc": "太古巨头不可一世，纵孙作恶树敌，被人魔击杀巢毁"
+  },
+  "evidence": [
+    "【第1121章】黄金王出自黄金窟，乾仑出自万龙巢，都是赫赫有名的太古皇族",
+    "【第1121章】盖道兄，我错了，不该听黄金王蛊惑……",
+    "【第1216章】“放开战儿！”乾仑大圣脸色铁青，眼睛煞气逼人",
+    "【第1218章】人死如灯灭，乾仑元神被杀，肌体冰冷，没有了生机"
+  ],
+  "timeline": [
+    {"chapter": 1095, "event": "天坑铜殿前与诸巨头相聚"},
+    {"chapter": 1119, "event": "联手黄金王围攻盖九幽"},
+    {"chapter": 1121, "event": "被恒宇炉重创，谢罪遁走"},
+    {"chapter": 1200, "event": "胁杀圣皇子一行，与卫易对峙"},
+    {"chapter": 1207, "event": "嘱孙镭战谋夺绿鼎擒叶凡"},
+    {"chapter": 1215, "event": "人魔东方太一攻万龙巢清算"},
+    {"chapter": 1216, "event": "救孙不得，燃烧本源拼杀"},
+    {"chapter": 1218, "event": "被人魔击杀，尸体被夺"}
+  ],
+  "relationships": [
+    {"name": "盖九幽", "relation": "曾败于其"},
+    {"name": "黄金王", "relation": "联手盟友"},
+    {"name": "圣皇子", "relation": "欲杀之敌"},
+    {"name": "叶凡", "relation": "夺鼎之敌"},
+    {"name": "浑拓大圣", "relation": "同代巨头"}
+  ],
+  "stages": [
+    {"chapterStart": 1095, "chapterEnd": 1101, "title": "铜殿聚会", "cultivationAt": "大圣", "situation": "万龙巢大圣现身天坑，与诸族巨头周旋"},
+    {"chapterStart": 1119, "chapterEnd": 1121, "title": "围攻盖九幽", "cultivationAt": "大圣", "situation": "随黄金王以皇兵围攻，败北谢罪遁走"},
+    {"chapterStart": 1200, "chapterEnd": 1207, "title": "卷土重来", "cultivationAt": "大圣", "situation": "胁圣皇子一行，觊觎绿鼎欲擒叶凡"},
+    {"chapterStart": 1214, "chapterEnd": 1218, "title": "巢毁人亡", "cultivationAt": "大圣", "situation": "人魔清算旧怨，救孙不得被击杀"}
+  ],
+  "genderNote": "男：称大圣/祖父"}

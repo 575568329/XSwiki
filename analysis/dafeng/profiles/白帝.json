@@ -1,0 +1,41 @@
+{
+  "name": "白帝",
+  "persona": {
+    "appearance": "似鹿覆雪白鳞片，头生双犄角，马蹄蛇尾，蔚蓝竖瞳的神骏异兽。",
+    "personality": ["执念求真", "古老孤高", "疯狂嗜战", "一诺千金"],
+    "motivation": "追索道尊殒落与守门人真相，为神魔血裔夺回九州席位。",
+    "arc": "千年前解云州大旱受封白帝，重返九州追查守门人，助叛军噬监正心脏，兵败退回海外蛰伏。"
+  },
+  "evidence": [
+    "【第195章】有一奇兽自海外而来，其身似鹿，覆满雪白鳞片，头生一对犄角，马蹄，蛇尾。",
+    "【第613章】你可以称我为白帝，云州的百姓是这样称呼我的。",
+    "【第627章】你果然是守门人！",
+    "【第693章】白帝只是傀儡，它的真身另有其人。"
+  ],
+  "timeline": [
+    {"chapter": 195, "event": "云州大旱瑞兽受封典故"},
+    {"chapter": 584, "event": "极渊现世问询留鳞片"},
+    {"chapter": 613, "event": "造访天宗断道尊殒落"},
+    {"chapter": 627, "event": "围攻监正噬其心脏"},
+    {"chapter": 674, "event": "渡劫战围杀许七安"},
+    {"chapter": 688, "event": "放言尝一品武夫精血"},
+    {"chapter": 693, "event": "北境兵败退回海外"},
+    {"chapter": 694, "event": "本体荒蛰伏深海裂谷"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "死敌"},
+    {"name": "监正", "relation": "死敌"},
+    {"name": "许平峰", "relation": "盟友"},
+    {"name": "伽罗树", "relation": "盟友"},
+    {"name": "蛊神", "relation": "问询对象"},
+    {"name": "洛玉衡", "relation": "交战"}
+  ],
+  "stages": [
+    {"chapterStart": 156, "chapterEnd": 583, "title": "云州传说", "cultivationAt": "", "situation": "千年前降甘霖受封白帝，此后销声匿迹。"},
+    {"chapterStart": 584, "chapterEnd": 612, "title": "极渊问询", "cultivationAt": "神魔后裔 一品", "situation": "重现九州，向极渊守门之物发出三问。"},
+    {"chapterStart": 613, "chapterEnd": 626, "title": "天宗问道", "cultivationAt": "神魔后裔 一品", "situation": "读三宗心法，断定道尊已殒落。"},
+    {"chapterStart": 627, "chapterEnd": 673, "title": "入局噬心", "cultivationAt": "神魔后裔 一品", "situation": "联手许平峰佛门围杀监正，一角封印之。"},
+    {"chapterStart": 674, "chapterEnd": 815, "title": "兵败蛰伏", "cultivationAt": "神魔后裔 一品", "situation": "渡劫战不敌新晋一品武夫，退回海外依附荒。"}
+  ],
+  "genderNote": "不明：神兽形体无性别"
+}

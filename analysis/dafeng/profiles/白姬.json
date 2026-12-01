@@ -1,0 +1,38 @@
+{
+  "name": "白姬",
+  "persona": {
+    "appearance": "巴掌大的雪白小狐狸，娇憨灵动",
+    "personality": ["娇憨", "黏人", "忠诚", "爱撒娇"],
+    "motivation": "替娘娘盯紧许七安，盼着自己快快长大",
+    "arc": "九尾天狐最幼的分魂，随许七安历劫成长，系九尾齐聚的希望"
+  },
+  "evidence": [
+    "【第610章】我们一共有九个姐妹，白姬是最小的，的确不是单纯的狐族，却比狐族更加高贵。",
+    "【第669章】可你们诞生不过数百年，白姬还未成长，九尾齐聚遥遥无期，这便是命。",
+    "【第542章】白姬睁开双眼，它的一只眼睛溢出清光，另一只眼睛乌溜溜的清澈纯真。",
+    "【第610章】“你和白姬，还有清姬，与娘娘是什么关系。"
+  ],
+  "timeline": [
+    {"chapter": 423, "event": "化作小狐狸，受命监视辅佐许七安"},
+    {"chapter": 542, "event": "佛门赌斗中娘娘意志借体苏醒"},
+    {"chapter": 610, "event": "身世揭明：娘娘第九分魂"},
+    {"chapter": 669, "event": "娘娘叹其未成长，九尾齐聚无期"},
+    {"chapter": 730, "event": "与许铃音结为玩伴挚友"},
+    {"chapter": 815, "event": "大战余波中香甜沉睡"}
+  ],
+  "relationships": [
+    {"name": "九尾天狐", "relation": "娘娘分魂"},
+    {"name": "许七安", "relation": "受命辅佐"},
+    {"name": "浮香", "relation": "姐妹"},
+    {"name": "慕南栀", "relation": "相伴"},
+    {"name": "许铃音", "relation": "玩伴"},
+    {"name": "神殊", "relation": "任务所系"}
+  ],
+  "stages": [
+    {"chapterStart": 423, "chapterEnd": 438, "title": "受命出宫", "cultivationAt": "", "situation": "奉娘娘之命监视辅佐许七安寻神殊残躯"},
+    {"chapterStart": 502, "chapterEnd": 553, "title": "随行观战", "cultivationAt": "", "situation": "随许七安经历佛门赌斗等大事"},
+    {"chapterStart": 585, "chapterEnd": 619, "title": "身世显明", "cultivationAt": "", "situation": "身份公开：娘娘第九条尾巴的分魂"},
+    {"chapterStart": 715, "chapterEnd": 815, "title": "成长相伴", "cultivationAt": "", "situation": "留在许七安身边，与众人相伴成长"}
+  ],
+  "genderNote": "女：娇声小狐，姐妹行九"
+}

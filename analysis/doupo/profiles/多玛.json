@@ -1,0 +1,63 @@
+{
+ "name": "多玛",
+ "persona": {
+  "appearance": "黑角域肥胖商人，笑眯眯一脸精明，谈吐间尽是保命门道",
+  "personality": [
+   "精明",
+   "圆滑",
+   "惜命"
+  ],
+  "motivation": "押货穿行黑角域谋生，雇强者护队以求人货两全",
+  "arc": "雇萧炎护送穿黑域平原，历黑风暴抵黑印城，赠金酬地图结善缘"
+ },
+ "evidence": [
+  "【第285章】这里便是我们的目标地，黑印城，按照我们的速度，应该能在明天下午到达",
+  "【第286章】我想，对于初进黑角域的新人来说，这个东西才是最珍贵的",
+  "【第287章】在黑角，千万不要以貌或者表面实力取人"
+ ],
+ "timeline": [
+  {
+   "chapter": 285,
+   "event": "雇萧炎护送赴黑印城"
+  },
+  {
+   "chapter": 285,
+   "event": "闲谈泄出药皇韩枫名"
+  },
+  {
+   "chapter": 286,
+   "event": "酬金币并赠黑域地图"
+  },
+  {
+   "chapter": 287,
+   "event": "城门塞钱告戒新人"
+  },
+  {
+   "chapter": 304,
+   "event": "所赠地图引萧炎北行"
+  }
+ ],
+ "relationships": [
+  {
+   "name": "萧炎",
+   "relation": "雇佣之谊"
+  }
+ ],
+ "stages": [
+  {
+   "chapterStart": 285,
+   "chapterEnd": 286,
+   "title": "护货穿行",
+   "cultivationAt": "",
+   "situation": "率商队横穿黑域大平原，历黑风暴而人货无损"
+  },
+  {
+   "chapterStart": 287,
+   "chapterEnd": 304,
+   "title": "抵城道别",
+   "cultivationAt": "",
+   "situation": "抵黑印城与萧炎别过，所赠地图成其此后行路凭依"
+  }
+ ],
+ "genderNote": "男：商队主事肥胖商人"
+}

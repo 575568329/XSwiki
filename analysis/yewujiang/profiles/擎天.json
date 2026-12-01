@@ -1,0 +1,37 @@
+{
+  "name": "擎天",
+  "persona": {
+    "appearance": "长发披散的虬筋壮汉，雄姿挺拔如山，眼神似雷霆划空。",
+    "personality": ["刚猛毒舌", "护短护道", "老而弥狂", "直来直去"],
+    "motivation": "为新生路争命撑腰，以战磨砺求拓路，不容仙路欺压后辈。",
+    "arc": "双手托天的新生路祖师，血战老妖寻破关，迎子放权后隐于祖庭，疑再做突破。"
+  },
+  "evidence": [
+    "【第195章】擎天祖师号称双手能托天，神力盖世!",
+    "【第244章】擎天祖师立身耀眼的光幕中，雄姿挺拔，宛若一座大山矗立。",
+    "【第329章】新生路的祖师擎天归来，杀入战场后，近乎癫狂。",
+    "【第372章】“从蒲贡回来一个儿子，又从土城归来一位祖宗，我能怎样，放权！”"
+  ],
+  "timeline": [
+    {"chapter": 195, "event": "龙蛇经九次新生旧事，被秦铭承袭"},
+    {"chapter": 244, "event": "昆崚现身怒斥仙路针对新生路"},
+    {"chapter": 329, "event": "血战老妖魔，寻大敌助破关"},
+    {"chapter": 335, "event": "重伤拎巨斧入场再战"},
+    {"chapter": 352, "event": "消失五百余年的次子归来"},
+    {"chapter": 372, "event": "感慨放权，退居幕后"},
+    {"chapter": 578, "event": "秦铭访擎天教得读擎天经"},
+    {"chapter": 623, "event": "秦铭揣测其或再做突破"}
+  ],
+  "relationships": [
+    {"name": "曹千秋", "relation": "斗嘴死敌"},
+    {"name": "秦铭", "relation": "承道后辈"},
+    {"name": "蒲恒", "relation": "口角旧怨"},
+    {"name": "陆虞", "relation": "并肩老友"}
+  ],
+  "stages": [
+    {"chapterStart": 134, "chapterEnd": 248, "title": "祖师威名", "cultivationAt": "混元（祖师）", "situation": "新生路硕果仅存的祖师之一，双手托天神力盖世，常怼曹千秋。"},
+    {"chapterStart": 329, "chapterEnd": 372, "title": "拓路血战", "cultivationAt": "混元（祖师）", "situation": "以战磨砺寻拓路之机，重伤不退，迎回次子后自言放权。"},
+    {"chapterStart": 403, "chapterEnd": 634, "title": "隐世拓路", "cultivationAt": "混元（祖师）", "situation": "坐镇擎天教祖庭，秦铭承其经义走擎天真形之路，疑其再突破。"}
+  ],
+  "genderNote": "男：自称老夫的祖师"
+}

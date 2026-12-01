@@ -1,0 +1,41 @@
+{
+  "name": "天机",
+  "persona": {
+    "appearance": "黑袍兜帽覆身，金色面具后嗓音刻意嘶哑",
+    "personality": ["阴鸷", "谨慎", "务实", "咄咄逼人"],
+    "motivation": "为天机宫搜捕龙气宿主，织就天下谍网",
+    "arc": "金面具密探压武林盟结怨许七安，组织背后之主终是许平峰"
+  },
+  "evidence": [
+    "【第379章】曹青阳的左边，坐着戴金色面具的天机。",
+    "【第379章】天机从怀里取出御赐金牌，轻轻放在桌上，声音冷冽",
+    "【第383章】天机和天枢两位天字号密探，脑海里不由的闪过许七安的资料。",
+    "【第462章】天机宫是那位二品术士的？”度难金刚问道。"
+  ],
+  "timeline": [
+    {"chapter": 373, "event": "率密探道士入剑州督战夺莲子"},
+    {"chapter": 379, "event": "持御赐金牌施压，被曹青阳挥掌逐出"},
+    {"chapter": 383, "event": "与天枢迎战许七安，折戟剑州"},
+    {"chapter": 400, "event": "回朝复命后于京城布网查探"},
+    {"chapter": 459, "event": "暗子柴杏儿在湘州案中败露"},
+    {"chapter": 516, "event": "与东方婉蓉结盟，敌之敌为友"},
+    {"chapter": 630, "event": "组织来路大白：许平峰一手创立"}
+  ],
+  "relationships": [
+    {"name": "许平峰", "relation": "幕后之主"},
+    {"name": "柴杏儿", "relation": "麾下暗子"},
+    {"name": "许元霜", "relation": "效忠对象"},
+    {"name": "许元槐", "relation": "效忠对象"},
+    {"name": "元景帝", "relation": "借势朝廷"},
+    {"name": "曹青阳", "relation": "施压对象"},
+    {"name": "许七安", "relation": "剑州结怨"},
+    {"name": "东方婉蓉", "relation": "临时结盟"}
+  ],
+  "stages": [
+    {"chapterStart": 373, "chapterEnd": 380, "title": "督战剑州", "cultivationAt": "", "situation": "持金牌压武林盟，指挥密探夺莲子"},
+    {"chapterStart": 383, "chapterEnd": 390, "title": "折戟复命", "cultivationAt": "", "situation": "败于许七安之手，回朝禀报御前"},
+    {"chapterStart": 400, "chapterEnd": 469, "title": "布网搜龙", "cultivationAt": "", "situation": "暗子遍中原，搜捕龙气宿主与徐谦"},
+    {"chapterStart": 516, "chapterEnd": 630, "title": "浮出水面", "cultivationAt": "", "situation": "结盟地方势力，组织归属渐被查明"}
+  ],
+  "genderNote": "男：兜帽中刻意嘶哑的男声"
+}

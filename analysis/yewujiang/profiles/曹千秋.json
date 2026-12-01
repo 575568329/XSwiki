@@ -1,0 +1,36 @@
+{
+  "name": "曹千秋",
+  "persona": {
+    "appearance": "须发皆白老者，提紫气缭绕之钟，灵光如赤日",
+    "personality": ["凶狂霸道", "恣意护短", "强势睥睨"],
+    "motivation": "镇压诸路保净土权威，护门徒周全",
+    "arc": "凶名盖世到被五祖师围殴爆体，终被揭为他人斩出的心猿"
+  },
+  "evidence": [
+    "【第164章】他是李清虚的师傅——曹千秋，方外净土赫赫有名的大人物!",
+    "【第166章】他说在你的身上看到一丝霸王的影子。",
+    "【第216章】曹千秋护犊子成性，谁能挡得住？",
+    "【第855章】夜州的部分人已经认定，曹千秋是一头心猿，其背后还有一个正主。"
+  ],
+  "timeline": [
+    {"chapter": 164, "event": "代净土出手猎神虫，显凶威"},
+    {"chapter": 166, "event": "曾隔空欲一指戳死秦铭"},
+    {"chapter": 216, "event": "纯阳灵光代徒锤战秦铭"},
+    {"chapter": 221, "event": "化血色大日横行赴昆崚"},
+    {"chapter": 245, "event": "祖师混战中被擎天扇头"},
+    {"chapter": 246, "event": "被五祖师共击爆体重组"},
+    {"chapter": 728, "event": "阻击秦铭，反被其压制"},
+    {"chapter": 855, "event": "心猿真身之说揭晓"}
+  ],
+  "relationships": [
+    {"name": "李清虚", "relation": "师徒"},
+    {"name": "秦铭", "relation": "宿敌"},
+    {"name": "擎天", "relation": "宿敌"}
+  ],
+  "stages": [
+    {"chapterStart": 164, "chapterEnd": 167, "title": "净土凶老", "cultivationAt": "祖师", "situation": "护短凶名盖世，黑日山负伤震动各方"},
+    {"chapterStart": 216, "chapterEnd": 246, "title": "护徒大战", "cultivationAt": "祖师", "situation": "灵光锤战秦铭，卷入祖师群战被爆体"},
+    {"chapterStart": 728, "chapterEnd": 855, "title": "心猿余音", "cultivationAt": "", "situation": "道行被斩后阻击秦铭，心猿身份渐显"}
+  ],
+  "genderNote": "男：老者/老夫/他"
+}

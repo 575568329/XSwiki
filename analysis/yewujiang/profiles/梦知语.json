@@ -1,0 +1,42 @@
+{
+  "name": "梦知语",
+  "persona": {
+    "appearance": "齐腰紫发流转星辉，紫瞳冷艳绝俗，骨相分明不媚不妖，自带无形威严；虎身化身则生毛茸茸白虎耳。",
+    "personality": ["冷艳威严", "沉静坚韧", "大度不纠", "执拗苦修", "深不可测"],
+    "motivation": "蜕变脱困后追求虫族极致大道，以大姐身份凝聚弟辈共赴大世。",
+    "arc": "遭金针锁身大劫蜕变脱困，居四大圣之首；瑶光城结义后同境惜败秦铭，苦修晋祖师，率众共赴道尊之路。"
+  },
+  "evidence": [
+    "【第604章】根脚非凡，其本体为天下排名第五的奇虫。",
+    "【第638章】身段修长，紫发顺滑如缎，一张倾世容颜上，眉如远山含黛，眸光一动，似有星河暗转。",
+    "【第604章】她是个异数，最终靠自身蜕变，打破金针锁身之困局。",
+    "【第730章】秦铭已经确定，当年的白虎女宗师必然就是梦知语。"
+  ],
+  "timeline": [
+    {"chapter": 604, "event": "结拜名义上的大姐，彼时尚未谋面"},
+    {"chapter": 638, "event": "瑶光城初次露面，收记忆水晶立威"},
+    {"chapter": 641, "event": "连场切磋，同境惜败于秦铭"},
+    {"chapter": 662, "event": "闭关参悟长生劲，强练致重伤"},
+    {"chapter": 730, "event": "晋升祖师境，确认白虎女旧身份"},
+    {"chapter": 781, "event": "大圣会以虎女化身现身"},
+    {"chapter": 843, "event": "联手众兄弟阻击持古册神秘女子"},
+    {"chapter": 858, "event": "随众共赴道尊之路试炼"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "结拜六弟"},
+    {"name": "钱诚", "relation": "结拜二弟"},
+    {"name": "沐时年", "relation": "结拜三弟"},
+    {"name": "周天", "relation": "结拜四弟"},
+    {"name": "牛无为", "relation": "结拜五弟"},
+    {"name": "司夜璃", "relation": "同伴"},
+    {"name": "温灵溪", "relation": "同伴"},
+    {"name": "老梦虫", "relation": "族中长辈"}
+  ],
+  "stages": [
+    {"chapterStart": 604, "chapterEnd": 637, "title": "结义虚席", "cultivationAt": "宗师境·大圣", "situation": "遭金针锁身大劫后蜕变脱困，被推为四大圣之首，尚未与弟辈谋面。"},
+    {"chapterStart": 638, "chapterEnd": 655, "title": "瑶光城聚首", "cultivationAt": "宗师境·大圣", "situation": "初次露面收水晶立威，连场切磋，同境惜败于秦铭。"},
+    {"chapterStart": 656, "chapterEnd": 728, "title": "苦参长生劲", "cultivationAt": "宗师境大圆满", "situation": "闭关强参长生劲屡受重创，脱胎换骨晋升祖师境。"},
+    {"chapterStart": 729, "chapterEnd": 786, "title": "祖师入世", "cultivationAt": "祖师境·大圣", "situation": "白虎身赴会再逢秦铭，大圣会上以虎女化身现身。"},
+    {"chapterStart": 787, "chapterEnd": 858, "title": "大秦与道尊路", "cultivationAt": "祖师境·大圣", "situation": "助秦铭袭北斗圣地，力阻持古册神秘女子，共赴道尊之路。"}
+  ]
+}

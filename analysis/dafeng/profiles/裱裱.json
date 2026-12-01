@@ -1,0 +1,41 @@
+{
+  "name": "裱裱",
+  "persona": {
+    "appearance": "圆润鹅蛋脸，桃花眸妩媚多情，惯穿红裙华服的娇憨公主",
+    "personality": ["刁蛮任性", "天真无城府", "爱撒娇", "外傲内孤"],
+    "motivation": "留住许七安的陪伴，暗暗与他较劲的姐姐怀庆",
+    "arc": "从抢夺怀庆之人到真心倾慕许七安，帝位更迭仍相伴左右"
+  },
+  "evidence": [
+    "【第120章】二公主确实有点裱....以后就叫你裱裱吧！",
+    "【第177章】元景帝宠爱裱裱，除了她会闹会撒娇，再一个就是她天真可爱，没有心机。",
+    "【第243章】圆润的鹅蛋脸，妩媚多情的桃花眸，面无表情的坐在哪里，宛如一个出自大师之手的东方版洛丽塔娃娃。",
+    "【第273章】一个外表妩媚的、骄傲的公主，心里却住着寂寞孤独的女孩。"
+  ],
+  "timeline": [
+    {"chapter": 120, "event": "酒宴上被许七安戏赠诨名裱裱"},
+    {"chapter": 177, "event": "与太子争鸡精，听劝移居临安府"},
+    {"chapter": 178, "event": "学五子棋，夜泛乌篷船赏星"},
+    {"chapter": 207, "event": "陪许七安入冰窖查福妃案"},
+    {"chapter": 243, "event": "被怀庆藤条抽打，拉许七安讨说法"},
+    {"chapter": 273, "event": "学制象棋，被陪伴之言打动"},
+    {"chapter": 302, "event": "随怀庆赴渭水观天人之争"},
+    {"chapter": 496, "event": "为永兴帝募捐求助于许七安"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "倾慕对象"},
+    {"name": "怀庆", "relation": "宿敌姐姐"},
+    {"name": "临安", "relation": "本尊"},
+    {"name": "陈贵妃", "relation": "生母"},
+    {"name": "太子", "relation": "胞兄"},
+    {"name": "元景帝", "relation": "父皇"},
+    {"name": "王思慕", "relation": "闺中好友"}
+  ],
+  "stages": [
+    {"chapterStart": 120, "chapterEnd": 176, "title": "宫中恃宠", "cultivationAt": "", "situation": "元景帝宫城内撒娇争宠，与怀庆暗中较劲"},
+    {"chapterStart": 177, "chapterEnd": 243, "title": "移宫立府", "cultivationAt": "", "situation": "迁居临安府，借棋局与查案贴近许七安"},
+    {"chapterStart": 244, "chapterEnd": 396, "title": "风波与守望", "cultivationAt": "", "situation": "观天人之争，历经太子绯闻与朝堂起伏"},
+    {"chapterStart": 490, "chapterEnd": 505, "title": "永兴朝相助", "cultivationAt": "", "situation": "兄长登基后为募捐赈灾求许七安威慑"}
+  ],
+  "genderNote": "女：即临安公主本尊"
+}

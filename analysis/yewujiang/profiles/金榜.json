@@ -1,0 +1,35 @@
+{
+  "name": "金榜",
+  "persona": {
+    "appearance": "金色巨榜，复苏化形锦绣山海图，霞光如日悬天",
+    "personality": ["古板严苛", "只讲规矩", "沉重护众"],
+    "motivation": "聚合玉京余部渡劫，为诸生灵谋退路",
+    "arc": "从放榜收人的规则之器，复苏为统军血战诸至高文明的战争之灵"
+  },
+  "evidence": [
+    "【第528章】它十分古板、严肃，甚至称得上严苛，只讲规矩，不留情面，天上的部分人已经吃过它的苦头。",
+    "【第535章】这是金榜全面复苏后的战争状态，山海呈现，大阵交融，法链交织。",
+    "【第560章】今天，此役，我们是为了渡劫！",
+    "【第826章】这是在至高血斗中，金榜为他铸造的异金刀。"
+  ],
+  "timeline": [
+    {"chapter": 425, "event": "玉京雏形现，三榜之讯传出"},
+    {"chapter": 431, "event": "曹千秋诫门徒适应榜规"},
+    {"chapter": 528, "event": "复苏征召高手聚天空之城"},
+    {"chapter": 535, "event": "化山海图携大军远征"},
+    {"chapter": 541, "event": "与图腾圣山至高对轰"},
+    {"chapter": 560, "event": "宣渡劫，直面天族深渊"},
+    {"chapter": 826, "event": "至高血斗中为秦铭铸刀"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "盟友"},
+    {"name": "唐羽裳", "relation": "扶持"}
+  ],
+  "stages": [
+    {"chapterStart": 425, "chapterEnd": 432, "title": "三榜显化", "cultivationAt": "", "situation": "随玉京雏形现世，放榜收人赐造化"},
+    {"chapterStart": 528, "chapterEnd": 536, "title": "复苏征召", "cultivationAt": "", "situation": "征调天上地下高手，备战至高大战"},
+    {"chapterStart": 541, "chapterEnd": 560, "title": "至高大战", "cultivationAt": "", "situation": "化山海图统军对轰图腾，揭渡劫真言"},
+    {"chapterStart": 826, "chapterEnd": 826, "title": "铸兵助战", "cultivationAt": "", "situation": "至高血斗中为秦铭铸异金刀"}
+  ],
+  "genderNote": "不明：榜灵非人形，文中称它"
+}

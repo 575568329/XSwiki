@@ -1,0 +1,37 @@
+{
+  "name": "莱特",
+  "persona": {
+    "appearance": "赤着上身的壮硕汉子，布衣牧师打扮，双手粗糙有力，眉目憨厚虔诚。",
+    "personality": ["朴实虔诚", "善良固执", "说干就干", "愈挫愈坚"],
+    "motivation": "让圣光之道真正庇佑穷苦人，而非服务于权贵。",
+    "arc": "因庇护弱者被夺圣光的牧师，在塞西尔重建信仰，终成改革后圣光教会领袖。"
+  },
+  "evidence": [
+    "【第155章】兹委派主忠诚的仆人、圣光的牧师莱特艾维肯前往南境，宣扬主之教诲，传扬圣光之道。",
+    "【第374章】这两道小小的伤口到现在还没有完全愈合，这只能说明圣光真的已经离开了他。",
+    "【第408章】也算是尽一尽他作为牧师的责任。",
+    "【第1526章】经过莱特和维罗妮卡亲自培养的修士和修女们更是神权理事会的重要人才来源"
+  ],
+  "timeline": [
+    {"chapter": 155, "event": "持教会文书南下塞西尔领传教"},
+    {"chapter": 156, "event": "边干活边布道发展信徒"},
+    {"chapter": 355, "event": "面见高文拒逐异神难民"},
+    {"chapter": 374, "event": "为救少女与教会士兵冲突失圣光"},
+    {"chapter": 408, "event": "以随军牧师为死难村庄行净化礼"},
+    {"chapter": 494, "event": "率白骑士突入大教堂地宫"},
+    {"chapter": 1117, "event": "主持神学知识库建设"},
+    {"chapter": 1526, "event": "与维罗妮卡共掌帝国第一教派"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "君主"},
+    {"name": "维罗妮卡", "relation": "同僚"},
+    {"name": "菲利普", "relation": "同僚"},
+    {"name": "琥珀", "relation": "同伴"}
+  ],
+  "stages": [
+    {"chapterStart": 153, "chapterEnd": 354, "title": "乡野牧师", "cultivationAt": "", "situation": "圣光教会派驻南境的传教士，布道行医两不误。"},
+    {"chapterStart": 355, "chapterEnd": 1116, "title": "失光牧师", "cultivationAt": "", "situation": "因抗命失圣光仍践行善道，随军建立新信仰。"},
+    {"chapterStart": 1117, "chapterEnd": 1526, "title": "改革领袖", "cultivationAt": "", "situation": "领导改革后圣光教会，为神权理事会育才。"}
+  ],
+  "genderNote": "男：壮汉牧师，正文以男性代词相称"
+}

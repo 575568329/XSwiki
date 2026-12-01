@@ -1,0 +1,40 @@
+{
+  "name": "罗伦",
+  "persona": {
+    "appearance": "面容冷峻难近的东境老公爵，戎马一生，周身武人威严",
+    "personality": ["沉毅守土", "审慎固执", "忠而近执", "老成谋国"],
+    "motivation": "守住东境国门，助摩恩血脉重掌真正的王权。",
+    "arc": "三代守国门的东境大公，为拥立真王弑君焚塞，败亡后遗档护国。"
+  },
+  "evidence": [
+    "【第282章】作为东境的总守护，塞拉斯·罗伦公爵常年亲自驻守着这座要塞",
+    "【第282章】当年罗伦公爵的这份谨慎和尽责守护了整个王国",
+    "【第385章】罗伦家族永远忠诚于摩恩王室",
+    "【第701章】罗伦公爵的功绩不应该被埋没"
+  ],
+  "timeline": [
+    {"chapter": 33, "event": "以东境大公身份赴白银堡议事"},
+    {"chapter": 34, "event": "质疑魔潮预警坚称提丰为先"},
+    {"chapter": 282, "event": "三代筑长风要塞扼守国门"},
+    {"chapter": 376, "event": "缔约堡和谈与狼将军对峙"},
+    {"chapter": 385, "event": "配合埃德蒙弑君焚长风要塞"},
+    {"chapter": 528, "event": "长子贝尔克密赴塞西尔购军备"},
+    {"chapter": 597, "event": "索林堡共商应对万物终亡"},
+    {"chapter": 701, "event": "身后档案护国功过后人评"}
+  ],
+  "relationships": [
+    {"name": "埃德蒙", "relation": "效忠对象"},
+    {"name": "贝尔克", "relation": "父子"},
+    {"name": "安德莎", "relation": "宿敌"},
+    {"name": "高文·塞西尔", "relation": "对手"},
+    {"name": "威尔士", "relation": "敌对王子"},
+    {"name": "维多利亚", "relation": "政敌"}
+  ],
+  "stages": [
+    {"chapterStart": 33, "chapterEnd": 282, "title": "东境柱石", "cultivationAt": "", "situation": "数十年驻守东境，三代经营长风要塞"},
+    {"chapterStart": 376, "chapterEnd": 385, "title": "和谈见证", "cultivationAt": "", "situation": "主持两国和谈警备，旋即卷入弑君密谋"},
+    {"chapterStart": 385, "chapterEnd": 597, "title": "从龙之谋", "cultivationAt": "", "situation": "效忠埃德蒙掀内战，与邪教势力虚与委蛇"},
+    {"chapterStart": 701, "chapterEnd": 918, "title": "身后评说", "cultivationAt": "", "situation": "兵败身死，遗档护国，功过留待历史评说"}
+  ],
+  "genderNote": "男：东境公爵塞拉斯·罗伦，以他相称"
+}

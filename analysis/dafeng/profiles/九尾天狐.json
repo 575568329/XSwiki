@@ -1,0 +1,40 @@
+{
+  "name": "九尾天狐",
+  "persona": {
+    "appearance": "银发妖姬，兽耳九尾，眉目含媚魅倾九州；寄身白姬时是一团雪白小狐狸。",
+    "personality": ["妖媚慵懒", "智慧从容", "护短重情", "矢志复国", "亦正亦邪"],
+    "motivation": "唤醒族魂率万妖复国雪恨，救回父亲神殊，重登万妖之主。",
+    "arc": "佛妖之战后九魂分体蛰伏，主身苏醒即谋复国；与许七安结盟并肩，终得青丘狐灵蕴窥见一品之机。"
+  },
+  "evidence": [
+    "【第511章】万妖国公主，九尾天狐，世间巅峰强者之一。",
+    "【第602章】放眼九州，论魅惑之力，无人能及九尾天狐。",
+    "【第605章】阿苏罗当年被我娘杀死，便是广贤助他转世重修，保下一命。",
+    "【第764章】我记得九尾天狐的灵蕴是可以继承的，同族之间可以相互掠夺灵蕴"
+  ],
+  "timeline": [
+    {"chapter": 511, "event": "借白姬之身苏醒，初会许七安"},
+    {"chapter": 555, "event": "允诺双修助拔封魔钉"},
+    {"chapter": 563, "event": "定计救神殊、活捉阿苏罗"},
+    {"chapter": 605, "event": "大战广贤分身，轮回法相现世"},
+    {"chapter": 609, "event": "佛陀身世之谜震动联军"},
+    {"chapter": 722, "event": "赴大婚贺喜，定奇袭阿兰陀策"},
+    {"chapter": 762, "event": "探神魔岛，半身没入乱空间"},
+    {"chapter": 764, "event": "获青丘狐灵蕴，一品之机"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "情郎盟友"},
+    {"name": "白姬", "relation": "一魂所寄"},
+    {"name": "神殊", "relation": "生父"},
+    {"name": "阿苏罗", "relation": "兄妹"},
+    {"name": "浮香", "relation": "分魂宿主"}
+  ],
+  "stages": [
+    {"chapterStart": 85, "chapterEnd": 550, "title": "九魂蛰伏", "cultivationAt": "", "situation": "万妖国倾覆后分魂流散，白姬夜姬各自流落人间"},
+    {"chapterStart": 551, "chapterEnd": 596, "title": "娘娘归位", "cultivationAt": "", "situation": "借夜姬传讯聚妖族旧部，谋救神殊复仇佛门"},
+    {"chapterStart": 597, "chapterEnd": 620, "title": "复国之战", "cultivationAt": "", "situation": "与许七安联军攻十万大山，直面广贤菩萨"},
+    {"chapterStart": 700, "chapterEnd": 770, "title": "跨海谋神殊", "cultivationAt": "", "situation": "赴中原定奇袭阿兰陀之策，探神魔岛寻灵蕴"},
+    {"chapterStart": 771, "chapterEnd": 815, "title": "一品契机", "cultivationAt": "", "situation": "得青丘狐灵蕴可继承之诺，静待晋品时机"}
+  ],
+  "genderNote": "女：万妖国公主，娘娘"
+}

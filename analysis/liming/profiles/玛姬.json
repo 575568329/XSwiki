@@ -1,0 +1,43 @@
+{
+  "name": "玛姬",
+  "persona": {
+    "appearance": "黑发黑瞳的侍女装束龙裔，真身为黑色巨龙，双翼先天残缺，佩双剑。",
+    "personality": ["沉稳恭谨", "克制守礼", "心向长空", "内藏锋芒"],
+    "motivation": "以人类之邦为家，为畸形龙裔赢回翱翔天空的权利。",
+    "arc": "触犯禁飞禁忌出走的黑龙侍女，借钢铁之翼圆梦，终成两族纽带。"
+  },
+  "evidence": [
+    "【第37章】只是些无聊的传说罢了。",
+    "【第624章】我是玛姬，您曾见过。",
+    "【第830章】龙裔试飞员玛姬驾驭钢铁之翼完成一小时飞行，后因机械故障迫降白水河。",
+    "【第849章】父亲，我当年的行为是冲动的。"
+  ],
+  "timeline": [
+    {"chapter": 37, "event": "以侍女之身辅佐维多利亚"},
+    {"chapter": 454, "event": "陪女主人入先祖陵寝"},
+    {"chapter": 624, "event": "龙形求援获救，向高文亮明身份"},
+    {"chapter": 687, "event": "与瑞贝卡合作研究飞行"},
+    {"chapter": 830, "event": "钢铁之翼首飞成功"},
+    {"chapter": 849, "event": "与父戈洛什重逢谈合作"},
+    {"chapter": 1224, "event": "访塔尔隆德取废土经验"},
+    {"chapter": 1531, "event": "紫罗兰岛识破虚假星空"}
+  ],
+  "relationships": [
+    {"name": "维多利亚", "relation": "情同主仆"},
+    {"name": "高文·塞西尔", "relation": "效忠君主"},
+    {"name": "瑞贝卡·塞西尔", "relation": "造翼之友"},
+    {"name": "戈洛什", "relation": "父女"},
+    {"name": "莫迪尔", "relation": "探索队友"},
+    {"name": "戴安娜", "relation": "并肩探索"},
+    {"name": "阿莎蕾娜", "relation": "偶像前辈"},
+    {"name": "提尔", "relation": "误伤之交"}
+  ],
+  "stages": [
+    {"chapterStart": 37, "chapterEnd": 600, "title": "维尔德侍女", "cultivationAt": "", "situation": "潜伏人类社会多年，以贴身侍女守护北境女公爵。"},
+    {"chapterStart": 600, "chapterEnd": 660, "title": "龙形求援", "cultivationAt": "", "situation": "北境遇袭，孤身穿越战区向塞西尔求援，身份曝光。"},
+    {"chapterStart": 680, "chapterEnd": 860, "title": "钢铁之翼", "cultivationAt": "", "situation": "与瑞贝卡研发飞行装甲，为畸形龙裔圆飞天梦。"},
+    {"chapterStart": 860, "chapterEnd": 1250, "title": "两族纽带", "cultivationAt": "", "situation": "奔走塞西尔与圣龙公国、塔尔隆德之间牵线搭桥。"},
+    {"chapterStart": 1500, "chapterEnd": 1570, "title": "秘境探索", "cultivationAt": "", "situation": "随队探紫罗兰岛与千塔之城，屡建奇功。"}
+  ],
+  "genderNote": "女：女性代词，黑龙小姐"
+}

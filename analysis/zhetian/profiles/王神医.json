@@ -1,0 +1,31 @@
+{
+  "name": "王神医",
+  "persona": {
+    "appearance": "须发皆白，宛若老神仙，隐居茅屋药田之畔",
+    "personality": ["仁和守信", "谨慎", "重恩义"],
+    "motivation": "报姜神王祖上大恩，救治叶凡道伤",
+    "arc": "识破叶凡假自斩而守密圆谎，传医道后鉴不死神药"
+  },
+  "evidence": [
+    "【第472章】中部地域赫赫有名的王神医来了，此人医术通神，且本身是一位大能，声望极大。",
+    "【第477章】这是叶凡与王神医早已商量好的，不想说的太不堪",
+    "【第880章】“真是仙药，王神医也来了，他的医术冠绝东荒，已经确定为不死神药之芳。”"
+  ],
+  "timeline": [
+    {"chapter": 472, "event": "受神王之恩为叶凡诊道伤"},
+    {"chapter": 473, "event": "隐居地接待叶凡一行"},
+    {"chapter": 475, "event": "示警天璇遗址千年之秘"},
+    {"chapter": 477, "event": "公开证实叶凡自斩之说"},
+    {"chapter": 880, "event": "鉴定不死神药，震动各方"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "医患盟友"},
+    {"name": "姜太虚", "relation": "报恩对象"},
+    {"name": "黑皇", "relation": "药田惩戒"}
+  ],
+  "stages": [
+    {"chapterStart": 472, "chapterEnd": 479, "title": "隐居神医", "cultivationAt": "大能", "situation": "毗邻天璇遗址，为叶凡诊伤圆谎"},
+    {"chapterStart": 880, "chapterEnd": 880, "title": "鉴药圣手", "cultivationAt": "大能", "situation": "医术冠绝东荒，鉴定不死神药"}
+  ],
+  "genderNote": "男：老神仙人物，称他"
+}

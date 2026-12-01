@@ -1,0 +1,35 @@
+{
+  "name": "柴贤",
+  "persona": {
+    "appearance": "温厚朴讷的青年武者，眉宇间透着沧桑与茫然",
+    "personality": ["性情温厚", "资质绝佳", "心智坚韧", "内藏戾气"],
+    "motivation": "守住清白与心中善念，不被第二人格吞噬",
+    "arc": "离魂症发作弑父酿祸，真相大白后自尽赎罪，龙气归于地书碎片"
+  },
+  "evidence": [
+    "【第439章】柴贤，此人杀死对他恩重如山的义父后，又发狂连杀府上数十人，一路杀了出去，从此音信全无。",
+    "【第455章】柴贤是九道龙气宿主之一，绝对不能落入佛门之手。",
+    "【第455章】柴贤，他并非杀死柴建元的真凶，亦非这段时间以来，在湘州兴风作乱之人。",
+    "【第459章】基于这样复杂的心理，许七安没有阻拦柴贤自尽。"
+  ],
+  "timeline": [
+    {"chapter": 439, "event": "义父柴建元被杀，柴府数十口丧命"},
+    {"chapter": 440, "event": "李灵素许七安入柴府查案生疑"},
+    {"chapter": 447, "event": "被指操纵行尸屠戮江湖人士"},
+    {"chapter": 455, "event": "查明非作乱真凶，实为龙气宿主"},
+    {"chapter": 458, "event": "柴杏儿利用离魂症的阴谋揭穿"},
+    {"chapter": 459, "event": "认清罪责后自尽，龙气入地书碎片"}
+  ],
+  "relationships": [
+    {"name": "柴杏儿", "relation": "姑姑"},
+    {"name": "许七安", "relation": "审案之人"},
+    {"name": "净心", "relation": "戒律审问"},
+    {"name": "李灵素", "relation": "旧识"}
+  ],
+  "stages": [
+    {"chapterStart": 439, "chapterEnd": 447, "title": "弑父案发", "cultivationAt": "五品化劲", "situation": "身负弑父罪名遭各方追缉"},
+    {"chapterStart": 448, "chapterEnd": 456, "title": "龙气宿主", "cultivationAt": "五品化劲", "situation": "被证实为九道龙气宿主之一"},
+    {"chapterStart": 457, "chapterEnd": 459, "title": "真相自尽", "cultivationAt": "五品化劲", "situation": "离魂症真相揭破，自尽而终"}
+  ],
+  "genderNote": "男：柴家义子，青年武者"
+}

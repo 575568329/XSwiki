@@ -1,0 +1,35 @@
+{
+  "name": "四皇子",
+  "persona": {
+    "appearance": "俊朗内敛的年轻皇子，五官酷似元景帝，气度沉稳。",
+    "personality": ["隐有野心", "重母子情", "克己守礼", "心事深沉"],
+    "motivation": "以皇后嫡子之身问鼎大位，暗中积蓄势力。",
+    "arc": "元景朝福妃案险毁其母，永兴朝改封炎亲王暗蓄班底，政变夜本拟被立，终眼睁睁看胞妹称帝。"
+  },
+  "evidence": [
+    "【第207章】四皇子是怀庆的胞兄，都是皇后所出。虽然四皇子不是嫡长子，但他是嫡子。",
+    "【第221章】作为怀庆的胞兄，四皇子的五官与妹妹并不相似，倒有几分酷似元景帝。",
+    "【第600章】许新年已经生出异心，暗中投靠了昔日的四皇子，如今的炎亲王。",
+    "【第645章】四皇子伸出的手僵在半空，怔怔的望着眼前的胞妹，忽然觉得她好陌生。"
+  ],
+  "timeline": [
+    {"chapter": 150, "event": "奉召入宫听平阳郡主案详情"},
+    {"chapter": 221, "event": "母后认罪福妃案，求许七安复查"},
+    {"chapter": 229, "event": "党派力挺魏渊，皇后冤案得雪"},
+    {"chapter": 540, "event": "向怀庆抱怨永兴帝当众敲打"},
+    {"chapter": 600, "event": "许新年暗中投靠，永兴帝生忌惮"},
+    {"chapter": 645, "event": "政变之夜惊见胞妹自立为帝"}
+  ],
+  "relationships": [
+    {"name": "怀庆", "relation": "一母同胞"},
+    {"name": "元景帝", "relation": "父皇"},
+    {"name": "太子", "relation": "储位之争"},
+    {"name": "许新年", "relation": "暗中投靠"}
+  ],
+  "stages": [
+    {"chapterStart": 150, "chapterEnd": 229, "title": "福妃案劫", "cultivationAt": "不涉品第", "situation": "母后蒙冤认罪，联手查案洗雪冤屈。"},
+    {"chapterStart": 538, "chapterEnd": 600, "title": "炎亲王蓄势", "cultivationAt": "不涉品第", "situation": "受封炎亲王，暗纳许新年等班底待机。"},
+    {"chapterStart": 644, "chapterEnd": 645, "title": "帝梦成空", "cultivationAt": "不涉品第", "situation": "本被拟立为帝，怀庆却自立登基。"}
+  ],
+  "genderNote": "男：元景帝嫡出皇子"
+}

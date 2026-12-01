@@ -1,0 +1,40 @@
+{
+  "name": "曹国公",
+  "persona": {
+    "appearance": "公爵冠服在身的勋贵之首，出手拿人时一身戎装",
+    "personality": ["老于权谋", "贪鄙聚敛", "欺软怕硬", "见风使舵"],
+    "motivation": "攀附皇权保住爵位，趁乱攫取金刚神功等好处",
+    "arc": "助帝洗白楚州屠城案、逼死郑兴怀，终被许七安斩于菜市口"
+  },
+  "evidence": [
+    "【第290章】王思慕提供的纸条上还提到，曹国公宋善长也在其中推波助澜。",
+    "【第356章】奉陛下旨意，捉拿郑兴怀回大理寺问话，如有违抗者，格杀勿论。",
+    "【第358章】元景37年，初夏，银锣许七安斩曹国公、护国公于菜市口"
+  ],
+  "timeline": [
+    {"chapter": 290, "event": "卷入科举舞弊案，谋夺金刚神功"},
+    {"chapter": 291, "event": "朝堂倒戈，助许新年从轻发落"},
+    {"chapter": 294, "event": "收下刻录神功奥义的佛像"},
+    {"chapter": 355, "event": "与元景帝唱双簧洗白屠城案"},
+    {"chapter": 356, "event": "大理寺地牢逼死布政使郑兴怀"},
+    {"chapter": 358, "event": "菜市口被许七安当众斩首"},
+    {"chapter": 361, "event": "魂魄被召唤问案，供出隐产"},
+    {"chapter": 364, "event": "私宅地窖贪腐密信曝光"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "斩于菜市口"},
+    {"name": "元景帝", "relation": "助帝遮丑"},
+    {"name": "郑兴怀", "relation": "逼死"},
+    {"name": "褚相龙", "relation": "共谋神功"},
+    {"name": "许新年", "relation": "借案打压"},
+    {"name": "孙尚书", "relation": "朝堂同谋"},
+    {"name": "魏渊", "relation": "政敌"}
+  ],
+  "stages": [
+    {"chapterStart": 290, "chapterEnd": 294, "title": "科举舞弊案", "cultivationAt": "", "situation": "与褚相龙联手借案胁迫许七安交金刚神功"},
+    {"chapterStart": 297, "chapterEnd": 354, "title": "勋贵首领", "cultivationAt": "", "situation": "力保镇北王粮饷，朝堂位望如日中天"},
+    {"chapterStart": 355, "chapterEnd": 357, "title": "洗白屠城案", "cultivationAt": "", "situation": "与元景帝演双簧，地牢逼死郑兴怀"},
+    {"chapterStart": 358, "chapterEnd": 358, "title": "菜市口伏诛", "cultivationAt": "", "situation": "被许七安劫走当众处斩，临刑吐实"}
+  ],
+  "genderNote": "男：勋贵武夫，通篇他称"
+}

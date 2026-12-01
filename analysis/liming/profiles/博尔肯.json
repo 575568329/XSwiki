@@ -1,0 +1,37 @@
+{
+  "name": "博尔肯",
+  "persona": {
+    "appearance": "藤蔓构成的苍老面孔嵌于斑驳树皮，生着黄褐色眼珠，枝丫枯萎的植物巨怪。",
+    "personality": ["阴沉多疑", "意志顽固", "野心浩大", "临危仓惶"],
+    "motivation": "驯化星球成永恒安乐襁褓，使凡人永绝魔潮与神明之患。",
+    "arc": "教团大教长献祭全团融合构造体，终沦为双子手中破盾的傀儡神躯。"
+  },
+  "evidence": [
+    "【第987章】博尔肯的枝丫发出一阵哗啦哗啦的声音，他那张皱纹纵横的面孔从树皮中凸显出来",
+    "【第1377章】博尔肯枯萎扭曲的枝丫在风中微微颤抖着，黑暗大教长在风中聆听着从远方传来的声音",
+    "【第1391章】当精灵双子提出这个方案时，他本来是想要拒绝的，然而当他环视废土，却发现已经没了别的选择",
+    "【第1395章】当同化完成之后，它真的再也听不到那些恼人的声音了"
+  ],
+  "timeline": [
+    {"chapter": 987, "event": "废土催化工事被双子炸断叫停"},
+    {"chapter": 1252, "event": "获双子炸出的新网道门"},
+    {"chapter": 1304, "event": "遭深海水浪冲击，首次慌乱"},
+    {"chapter": 1377, "event": "醒悟消耗战失策，决意孤注一掷"},
+    {"chapter": 1391, "event": "献祭教团融合血肉构造体称神"},
+    {"chapter": 1395, "event": "沉入梦境，沦为破盾傀儡"}
+  ],
+  "relationships": [
+    {"name": "贝尔提拉", "relation": "意志代言人"},
+    {"name": "菲尔娜", "relation": "共谋蒙蔽者"},
+    {"name": "蕾尔娜", "relation": "共谋蒙蔽者"},
+    {"name": "伯特莱姆", "relation": "北线教长"},
+    {"name": "奥菲莉亚", "relation": "强攻宿敌"}
+  ],
+  "stages": [
+    {"chapterStart": 987, "chapterEnd": 1253, "title": "废土经营", "cultivationAt": "传奇", "situation": "遥控根须网络，培育催化与符文石工程"},
+    {"chapterStart": 1303, "chapterEnd": 1377, "title": "战局倾颓", "cultivationAt": "传奇", "situation": "符文石受挫，联军反攻步步紧逼"},
+    {"chapterStart": 1377, "chapterEnd": 1395, "title": "融合称神", "cultivationAt": "准神", "situation": "弃团献祭己身，融合血肉构造体"},
+    {"chapterStart": 1395, "chapterEnd": 1443, "title": "傀儡沉眠", "cultivationAt": "准神", "situation": "被双子夺志，于梦中耗尽自身"}
+  ],
+  "genderNote": "男：曾经身为人类的男性"
+}

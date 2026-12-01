@@ -1,0 +1,42 @@
+{
+  "name": "许玲月",
+  "persona": {
+    "appearance": "清丽脱俗的大家闺秀，白瓷肌肤杏眼桃腮，通身小家碧玉般的温婉柔美。",
+    "personality": ["温婉聪慧", "绵里藏针", "善解人意", "护短心细"],
+    "motivation": "操持许府内务，替兄长们遮风挡雨，躲避催婚觅一门好亲。",
+    "arc": "从许府温婉堂妹到人宗记名弟子，以柔克刚周旋王府与国师修罗场，婚宴读心风波藏私心。"
+  },
+  "evidence": [
+    "【第7章】察觉到兄长火辣辣的目光，许玲月怯生生喊了一句“大哥”，有点小羞怯的低下头。",
+    "【第36章】许玲月白瓷般绝美的脸庞上，小刷子似的睫毛颤了颤",
+    "【第683章】我要没猜错，她要么是皇室宗亲,要么是后宫妃嫔。",
+    "【第721章】这妮子剖开是黑的，你永远不知道她会有什么操作"
+  ],
+  "timeline": [
+    {"chapter": 7, "event": "重生归家初见清丽堂妹"},
+    {"chapter": 36, "event": "许府晨景见武将家底"},
+    {"chapter": 272, "event": "随二郎赴王府文会斗智"},
+    {"chapter": 460, "event": "王府女眷交锋护家门"},
+    {"chapter": 497, "event": "拜入人宗躲婶婶催婚"},
+    {"chapter": 683, "event": "识破慕姨身份疑云"},
+    {"chapter": 721, "event": "婚宴问卦被读心揭底"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "堂兄"},
+    {"name": "许新年", "relation": "胞兄"},
+    {"name": "许平志", "relation": "严父"},
+    {"name": "许铃音", "relation": "幼妹"},
+    {"name": "慕南栀", "relation": "怀疑对象"},
+    {"name": "洛玉衡", "relation": "师门道首"},
+    {"name": "王思慕", "relation": "未来嫂嫂"},
+    {"name": "临安", "relation": "嫂嫂"}
+  ],
+  "stages": [
+    {"chapterStart": 1, "chapterEnd": 271, "title": "许府明珠", "cultivationAt": "", "situation": "长乐县许府当家女儿，操持家务，温婉可人。"},
+    {"chapterStart": 272, "chapterEnd": 459, "title": "京城社交", "cultivationAt": "", "situation": "王府文会与女眷博弈，绵里藏针为家门铺路。"},
+    {"chapterStart": 460, "chapterEnd": 496, "title": "府斗嫂嫂", "cultivationAt": "", "situation": "王府立规矩之争，机敏周旋不落下风。"},
+    {"chapterStart": 497, "chapterEnd": 720, "title": "避婚入人宗", "cultivationAt": "", "situation": "借大哥名头拜入灵宝观，随坤道修行避催婚。"},
+    {"chapterStart": 721, "chapterEnd": 815, "title": "婚宴亮相", "cultivationAt": "", "situation": "婚宴问卦锋芒毕露，被读心猴揭破心思。"}
+  ],
+  "genderNote": "女：许家女儿身"
+}

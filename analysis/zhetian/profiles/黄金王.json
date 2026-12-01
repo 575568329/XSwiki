@@ -1,0 +1,86 @@
+{
+  "name": "黄金王",
+  "persona": {
+    "appearance": "枯瘦老者，黄金长发，瞳孔金色，持古皇兵黄金锏",
+    "personality": [
+      "勇悍",
+      "狡诈",
+      "识时务"
+    ],
+    "motivation": "为古族谋成仙资粮，还谛缺一脉人情",
+    "arc": "先败于斗战圣王献神髓赎命，终被盖九幽镇杀形神俱灭"
+  },
+  "evidence": [
+    "【第1067章】黄金族的古王很恐怖，是万族硕果仅存的几位大圣之一，被称作黄金王",
+    "【第1068章】昔年，谛缺与我父是莫逆之交，两次救我父性命，这一次出手是为还人情",
+    "【第1121章】可叹，一代黄金王，威震太古，在那个年代谁敢撄锋"
+  ],
+  "timeline": [
+    {
+      "chapter": 1067,
+      "event": "助昆宙大圣围斗战圣王，两皇兵压制"
+    },
+    {
+      "chapter": 1068,
+      "event": "圣王三道身逆转，败北献神髓赎命"
+    },
+    {
+      "chapter": 1095,
+      "event": "携黄金锏赴摇光故地争青铜仙殿"
+    },
+    {
+      "chapter": 1101,
+      "event": "天坑中遇神秘“荒”，惊惧不敢撄锋"
+    },
+    {
+      "chapter": 1120,
+      "event": "与盖九幽域外决战，皇兵合一仍被擒"
+    },
+    {
+      "chapter": 1121,
+      "event": "被盖九幽镇杀，形神俱灭"
+    }
+  ],
+  "relationships": [
+    {
+      "name": "盖九幽",
+      "relation": "镇杀之仇"
+    },
+    {
+      "name": "斗战胜佛",
+      "relation": "被其击败"
+    },
+    {
+      "name": "乾仑大圣",
+      "relation": "战场盟友"
+    },
+    {
+      "name": "浑拓大圣",
+      "relation": "古族同僚"
+    }
+  ],
+  "stages": [
+    {
+      "chapterStart": 1067,
+      "chapterEnd": 1068,
+      "title": "助战昆宙",
+      "cultivationAt": "大圣",
+      "situation": "持黄金锏围攻斗战圣王，败献神髓赎命"
+    },
+    {
+      "chapterStart": 1095,
+      "chapterEnd": 1101,
+      "title": "争青铜仙殿",
+      "cultivationAt": "大圣",
+      "situation": "入天坑夺仙殿，遭遇神秘“荒”心惊"
+    },
+    {
+      "chapterStart": 1117,
+      "chapterEnd": 1121,
+      "title": "对决盖九幽",
+      "cultivationAt": "大圣",
+      "situation": "联乾仑战人族至尊，被镇杀形神俱灭"
+    }
+  ],
+  "genderNote": "男：古族大圣，文中称他"
+}

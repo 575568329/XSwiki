@@ -1,0 +1,34 @@
+{
+  "name": "雀蜂",
+  "persona": {
+    "appearance": "黑色披肩发、脸颊下方带一道隐约伤疤的年轻女子，以外国商人身份作潜伏打扮。",
+    "personality": ["冷静缜密", "尽忠职守", "胆识过人", "好学善析"],
+    "motivation": "为军情局潜入紫罗兰王国，查明超凡异象真相并传回情报。",
+    "arc": "孤城异变中死里逃生，以幸存者身份为帝国揭开紫罗兰迷雾的序幕。"
+  },
+  "evidence": [
+    "【第1469章】一名留着黑色披肩发、脸颊下方有着一道隐约伤疤的年轻女子",
+    "【第1471章】尽管她在成为军情局干员之前只是个不入流的法师学徒",
+    "【第1472章】数个高高瘦瘦的身影已经悄无声息地从附近的街巷、建筑物的夹缝甚至是空气中走了出来",
+    "【第1479章】我和夜枭就是他的遗物"
+  ],
+  "timeline": [
+    {"chapter": 1469, "event": "化名芙罗拉，识破城市记忆篡改"},
+    {"chapter": 1471, "event": "灰雾吞城，循刻字警示弃据点出逃"},
+    {"chapter": 1472, "event": "遭复数信差围杀，结晶手雷断后"},
+    {"chapter": 1479, "event": "海岸获救，向玛姬与莫迪尔供述"}
+  ],
+  "relationships": [
+    {"name": "琥珀", "relation": "局长授业"},
+    {"name": "夜枭", "relation": "生死搭档"},
+    {"name": "玛姬", "relation": "接洽军官"},
+    {"name": "莫迪尔", "relation": "驰援法师"},
+    {"name": "维多利亚", "relation": "舰队统帅"}
+  ],
+  "stages": [
+    {"chapterStart": 1469, "chapterEnd": 1470, "title": "潜伏孤城", "cultivationAt": "不入流法师学徒", "situation": "化名商人潜伏紫罗兰边境城近两年"},
+    {"chapterStart": 1471, "chapterEnd": 1473, "title": "雾夜逃生", "cultivationAt": "", "situation": "异象吞城，循店长警示穿越死城抵海岸"},
+    {"chapterStart": 1479, "chapterEnd": 1480, "title": "归建陈述", "cultivationAt": "", "situation": "获帝国舰队救援，成为雾灾首批证人"}
+  ],
+  "genderNote": "女：黑发女干员，文中以她相称"
+}

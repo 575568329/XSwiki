@@ -1,0 +1,38 @@
+{
+  "name": "张五爷",
+  "persona": {
+    "appearance": "头发花白、满脸皱纹的北域老者，常拄拐杖，乡野寻源师打扮。",
+    "personality": ["朴实厚道", "守秘重诺", "谨慎敬畏", "知恩图报"],
+    "motivation": "守源天师祖训与紫山不祥之秘，护石寨乡邻活命。",
+    "arc": "北域石寨最后的寻源师，托《源天书》于叶凡，揭源天师消失之谜，暮年得药延寿。"
+  },
+  "evidence": [
+    "【第181章】张五爷可是我们这片地区最出名的寻源师。",
+    "【第194章】我年纪大了，没有精力研悟此书了，儿孙辈惫懒",
+    "【第353章】这是我的祖先源天师消失的那个夜晚，留下的唯一的东西。",
+    "【第838章】叶凡取出一滴真龙不死药，为张五爷这样的凡人延寿并不觉得可惜"
+  ],
+  "timeline": [
+    {"chapter": 181, "event": "跪求叶凡救石寨于流寇勒索"},
+    {"chapter": 182, "event": "每日叩拜紫山，守不祥祖训"},
+    {"chapter": 194, "event": "将祖传《源天书》托付叶凡"},
+    {"chapter": 200, "event": "吐露王枢二愣子血脉隐秘"},
+    {"chapter": 233, "event": "领回通灵黑皇养于石寨"},
+    {"chapter": 288, "event": "圣地欲探紫山，忧守祖之责"},
+    {"chapter": 353, "event": "出示源天师消失夜红毛遗物"},
+    {"chapter": 838, "event": "石寨迁绿洲，获赠不死药延寿"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "恩人忘年"},
+    {"name": "王枢", "relation": "乡邻后辈"},
+    {"name": "黑皇", "relation": "领养旧主"},
+    {"name": "李黑水", "relation": "忘年酒友"},
+    {"name": "段德", "relation": "碾子买主"}
+  ],
+  "stages": [
+    {"chapterStart": 181, "chapterEnd": 194, "title": "跪求与托书", "cultivationAt": "凡人", "situation": "石寨遭流寇勒索，跪求叶凡相救，后献出祖传《源天书》。"},
+    {"chapterStart": 200, "chapterEnd": 354, "title": "守秘遗族", "cultivationAt": "凡人", "situation": "吐露王枢血脉之秘，领养黑皇，出示红毛警示源天师厄难宿命。"},
+    {"chapterStart": 838, "chapterEnd": 838, "title": "暮年延寿", "cultivationAt": "凡人", "situation": "石寨迁居绿洲，苍老不少，获叶凡赠真龙不死药延寿。"}
+  ],
+  "genderNote": "男：自称老朽，乡老称爷"
+}

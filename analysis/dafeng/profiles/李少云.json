@@ -1,0 +1,33 @@
+{
+  "name": "李少云",
+  "persona": {
+    "appearance": "皮肤黝黑、双眸明亮的年轻将军，背长枪腰悬军刀，叼草桀骜。",
+    "personality": ["桀骜狂放", "胆大心直", "敬慕强者", "耍赖调皮"],
+    "motivation": "悍然离营抢夺血丹，盼一步登天晋升三品。",
+    "arc": "擅离方州军营赴三花寺夺宝，塔中历梦境社死连连，哄塔灵不成反被算数拆穿，终得徐谦指点。"
+  },
+  "evidence": [
+    "【第424章】他背着一杆长枪，腰胯制式军刀，眼神桀骜凶狠，透着军人的肃杀之气，嘴里叼着一根草。",
+    "【第424章】你少拿官衔压人，老子就是来抢血丹的，要是能晋升三品，您屁股底下的位置就得拱手让我。",
+    "【第429章】李少云嘴角抽搐：“成，成亲那会儿，我才十七岁。”",
+    "【第434章】当然是血丹了，我们就是为血丹来的。"
+  ],
+  "timeline": [
+    {"chapter": 424, "event": "擅离军营赴三花寺扬言抢丹"},
+    {"chapter": 425, "event": "随众踏入浮屠宝塔寻宝"},
+    {"chapter": 429, "event": "洞房梦境当众社死红了脸"},
+    {"chapter": 431, "event": "塔中激战，与净缘武僧交锋"},
+    {"chapter": 432, "event": "跪求塔灵送行，被算数拆穿"},
+    {"chapter": 434, "event": "得徐谦赠银指点，离塔归州"}
+  ],
+  "relationships": [
+    {"name": "袁义", "relation": "顶头上司"},
+    {"name": "许七安", "relation": "受恩前辈"}
+  ],
+  "stages": [
+    {"chapterStart": 424, "chapterEnd": 426, "title": "赴寺夺宝", "cultivationAt": "武者 四品", "situation": "悍然离营，随雷州各方齐聚三花寺。"},
+    {"chapterStart": 427, "chapterEnd": 432, "title": "塔中社死", "cultivationAt": "武者 四品", "situation": "梦境隐私尽泄，哄塔灵反遭算数戏弄。"},
+    {"chapterStart": 433, "chapterEnd": 435, "title": "脱困归州", "cultivationAt": "武者 四品", "situation": "随众出塔，得徐谦赠银指教。"}
+  ],
+  "genderNote": "男：方州男性镇抚将军"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "韩雪",
+  "persona": {
+    "appearance": "冷艳清丽的少女，一头柔顺青丝，惯穿利落装束，眉眼间透着拒人千里的冷意",
+    "personality": ["外冷内热", "严厉", "细心", "重情"],
+    "motivation": "统领车队护送家族商货，报答恩人萧炎，护韩家周全",
+    "arc": "大漠中救回垂死萧炎并招入车队，引其入韩家解洪家之围，自此情根深种却难再相见"
+  },
+  "evidence": [
+    "【第919章】我叫韩雪，现在是车队的管理者",
+    "【第926章】没想到当初随便在大漠里面捡来的一个垂死之人，居然也是一位隐藏得极深的强者",
+    "【第949章】姐姐，你说…他会来么？",
+    "【第1420章】当年初到中州，如果不是韩雪相救”他说不定便是葬身在了那沙漠之中"
+  ],
+  "timeline": [
+    {"chapter": 919, "event": "大漠拾回垂死萧炎，招入车队"},
+    {"chapter": 921, "event": "万蛇峡遭妖蛇夏莽拦截"},
+    {"chapter": 925, "event": "识破暗中出手者正是萧炎"},
+    {"chapter": 932, "event": "携萧炎归韩家，引见家主"},
+    {"chapter": 933, "event": "洪家逼婚比斗，她悬心观战"},
+    {"chapter": 938, "event": "沈云发难，自责累萧炎涉险"},
+    {"chapter": 949, "event": "苦等七日，盼萧炎来援"},
+    {"chapter": 1420, "event": "星陨阁护韩家，确认恩人身份"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "救命恩人"},
+    {"name": "韩月", "relation": "姐妹"},
+    {"name": "韩池", "relation": "父女"},
+    {"name": "沈云", "relation": "灭家仇敌"},
+    {"name": "洪辰", "relation": "逼婚之敌"}
+  ],
+  "stages": [
+    {"chapterStart": 919, "chapterEnd": 925, "title": "大漠相救", "cultivationAt": "斗王", "situation": "拾回重伤垂死的萧炎，携其随车队穿越大漠归天北城"},
+    {"chapterStart": 926, "chapterEnd": 936, "title": "引狼入家", "cultivationAt": "斗王", "situation": "引萧炎入韩家，洪家逼婚比斗，她力邀萧炎出手"},
+    {"chapterStart": 938, "chapterEnd": 957, "title": "劫后离别", "cultivationAt": "斗王", "situation": "沈云之乱平息，萧炎辞行，她情愫深种难再相见"},
+    {"chapterStart": 1420, "chapterEnd": 1420, "title": "星陨庇护", "cultivationAt": "", "situation": "星陨阁强者护韩家周全，她方知当年恩人已是北域之主"}
+  ],
+  "genderNote": "女：韩家大小姐"
+}

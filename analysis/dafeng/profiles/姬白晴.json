@@ -1,0 +1,34 @@
+{
+ "name": "姬白晴",
+ "persona": {
+  "appearance": "温婉秀美的帘后妇人，眉目含泪，气质如沐春风。",
+  "personality": ["温婉隐忍", "舐犊情深", "自持分寸", "怨憎前夫"],
+  "motivation": "弥补二十一年缺席的母爱，护住元霜元槐一双儿女。",
+  "arc": "幽禁二十一载后与子相认，随入许府客居，默默调和弟妹与许家的关系。"
+ },
+ "evidence": [
+  "【第696章】生母叫姬白晴，潜龙城主的胞妹，武道双修，分别是八品练气和七品食气",
+  "【第696章】二十一年来，我无时无刻不挂念着你，却又害怕见到你，害怕你会恨我。",
+  "【第702章】她始终把自己当成“客人”，把婶婶视作许家主母，分寸拿捏的极好"
+ ],
+ "timeline": [
+  {"chapter": 696, "event": "潜龙城母子相认，泣诉幽禁因由"},
+  {"chapter": 696, "event": "获知许平峰已死，百感交集"},
+  {"chapter": 702, "event": "携元霜元槐入许府认亲"},
+  {"chapter": 714, "event": "家宴夸铃音，荐元霜启蒙"},
+  {"chapter": 721, "event": "婚宴传音，教临安应对刁难"},
+  {"chapter": 790, "event": "许府饮茶看书，融入日常"}
+ ],
+ "relationships": [
+  {"name": "许七安", "relation": "嫡长子"},
+  {"name": "许平峰", "relation": "怨恨之夫"},
+  {"name": "许元霜", "relation": "女儿"},
+  {"name": "慕南栀", "relation": "结义姐妹"}
+ ],
+ "stages": [
+  {"chapterStart": 696, "chapterEnd": 696, "title": "母子相认", "cultivationAt": "八品练气·七品食气", "situation": "脱离幽禁见子，泣诉当年回城缘由。"},
+  {"chapterStart": 702, "chapterEnd": 747, "title": "客居许府", "cultivationAt": "八品练气·七品食气", "situation": "以客自居融入许家，照拂一双儿女。"},
+  {"chapterStart": 790, "chapterEnd": 790, "title": "许府日常", "cultivationAt": "八品练气·七品食气", "situation": "与女眷饮茶共处，成许府一员。"}
+ ],
+ "genderNote": "女：许七安生母"
+}

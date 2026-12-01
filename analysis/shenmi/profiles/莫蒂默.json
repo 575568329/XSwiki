@@ -26,5 +26,34 @@
     {"name": "赫卡忒", "relation": "同僚"},
     {"name": "赫顿先生", "relation": "同门"}
   ],
-  "stages": []
+  "stages": [
+    {
+      "chapterStart": 221,
+      "chapterEnd": 234,
+      "title": "引荐登场",
+      "cultivationAt": "大精通",
+      "situation": "赫顿引荐认徒孙李察，圆桌留话后松口写推荐信。"
+    },
+    {
+      "chapterStart": 235,
+      "chapterEnd": 453,
+      "title": "沙龙泰斗",
+      "cultivationAt": "大精通",
+      "situation": "以神谱沙龙人脉为李察背书，猎主局中献策把关。"
+    },
+    {
+      "chapterStart": 454,
+      "chapterEnd": 528,
+      "title": "晋升筹备",
+      "cultivationAt": "大精通",
+      "situation": "李察为其做晋升可行性报告，清点达人脉铺路。"
+    },
+    {
+      "chapterStart": 529,
+      "chapterEnd": 554,
+      "title": "琉森终旅",
+      "cultivationAt": "大精通",
+      "situation": "携李察游历陷异睡之劫，晋升获批未竟身故遗赠。"
+    }
+  ]
 }

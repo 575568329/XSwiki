@@ -1,0 +1,30 @@
+{
+  "verdicts": [
+    {"name": "他大", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "主语加副词碎片"},
+    {"name": "一位少年", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "泛称，指代多名少年"},
+    {"name": "唐瑾", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "裘衣女师，多章稳定同人"},
+    {"name": "老梦虫", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "梦虫族老祖，稳定同一存在"},
+    {"name": "玄土", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "大圣", "note": "先天宗大圣，玄黄十二宗"},
+    {"name": "阴九虚", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "八境", "note": "阴阳道场上古余生者"},
+    {"name": "他再次", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "副词碎片"},
+    {"name": "他微", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "副词碎片"},
+    {"name": "唐须弥", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "核心门徒，多章同人"},
+    {"name": "李清虚", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "羽衣少年，核心门徒"},
+    {"name": "老妪", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "泛称，指代多名老妇"},
+    {"name": "白衣女子", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "泛称，指代多名女子"},
+    {"name": "秦铭暗自", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "人名加副词碎片"},
+    {"name": "不断", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "高频副词"},
+    {"name": "一些人", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "泛指数量短语"},
+    {"name": "侧首", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "动词碎片"},
+    {"name": "哈哈", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "拟声词"},
+    {"name": "钱诚", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "雷法少年，通篇同一人"},
+    {"name": "温灵溪", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "瑶光仙城温崇光之女"},
+    {"name": "孔渊行", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "大圣", "note": "旅者文明大圣"},
+    {"name": "段因", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "大圣", "note": "昔日最年轻大圣"},
+    {"name": "冯易安", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "巡山组成员，早期人物"},
+    {"name": "他转头", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "动词短语碎片"},
+    {"name": "银发老者", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "泛称，指代多名老者"},
+    {"name": "不少人", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "泛指数量短语"},
+    {"name": "他霍", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "副词碎片"}
+  ]
+}

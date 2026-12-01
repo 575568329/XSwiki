@@ -1,0 +1,37 @@
+{
+  "name": "妖瞑",
+  "persona": {
+    "appearance": "脱困后高大黝黑，双目阴煞慑人；被封时干枯如骷髅",
+    "personality": ["隐忍", "恩怨分明", "果狠", "有魄力", "重诺"],
+    "motivation": "向胞弟妖啸天复仇夺位，振兴九幽地冥蟒一族",
+    "arc": "九幽地冥蟒族前任族长，遭胞弟毒计封印黄泉数百年，借萧炎之力脱困复仇，重掌族权并结盟太虚古龙"
+  },
+  "evidence": [
+    "【第1437章】我是九幽地冥蟒族的族长，妖瞑",
+    "【第1437章】我是妖啸天的亲生大哥。",
+    "【第1441章】我的好兄弟，今天，我便将你让我所受的这数百年之苦，全部的归还给你",
+    "【第1446章】我向你保证，九幽地冥蟒族不会帮助三龙岛。"
+  ],
+  "timeline": [
+    {"chapter": 1437, "event": "封于黄泉底数百年，遇萧炎求救"},
+    {"chapter": 1438, "event": "萧炎破黄泉阴石救其脱困"},
+    {"chapter": 1440, "event": "持九幽冥杖揭穿妖啸天罪行"},
+    {"chapter": 1441, "event": "露二星斗圣实力，萧炎独战双圣"},
+    {"chapter": 1442, "event": "手刃妖啸天重登族长之位"},
+    {"chapter": 1443, "event": "献黄泉石碑之秘报恩萧炎"},
+    {"chapter": 1446, "event": "分妖圣精血，允诺反三大龙岛"},
+    {"chapter": 1452, "event": "助萧炎擒二凰为质退天妖凰族"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "救命恩人"},
+    {"name": "紫妍", "relation": "结盟对象"},
+    {"name": "彩鳞", "relation": "照拂修炼"}
+  ],
+  "stages": [
+    {"chapterStart": 1258, "chapterEnd": 1259, "title": "黄泉脱困", "cultivationAt": "二星斗圣", "situation": "被胞弟毒计封印黄泉数百年，萧炎破封救出"},
+    {"chapterStart": 1261, "chapterEnd": 1263, "title": "夺位雪恨", "cultivationAt": "二星斗圣", "situation": "持冥杖揭仇，手刃妖啸天重掌九幽地冥蟒族"},
+    {"chapterStart": 1264, "chapterEnd": 1267, "title": "报恩结盟", "cultivationAt": "二星斗圣", "situation": "献黄泉石碑，助萧炎得天怒斗技与妖圣精血"},
+    {"chapterStart": 1269, "chapterEnd": 1347, "title": "截凰助龙", "cultivationAt": "二星斗圣后期", "situation": "助擒天妖二凰断援手，兽域迎战凰天待援"}
+  ],
+  "genderNote": "男：蛇族前族长，妖啸天胞兄"
+}

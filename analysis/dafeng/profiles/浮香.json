@@ -2,7 +2,13 @@
   "name": "浮香",
   "persona": {
     "appearance": "青丝高挽，肌肤莹白，脖颈修长身段高挑，惯着华美裙衫，眉眼含情，一派琴诗双绝的花魁气韵。",
-    "personality": ["八面玲珑", "温婉柔媚", "重情重义", "聪慧隐忍", "身世成谜"],
+    "personality": [
+      "八面玲珑",
+      "温婉柔媚",
+      "重情重义",
+      "聪慧隐忍",
+      "身世成谜"
+    ],
     "motivation": "摆脱风尘换取真心相待，为心上人倾尽真情。",
     "arc": "教坊司花魁，与许七安相知情深；病逝前获赎身盛装诀别，死后方知其身早已是夜姬鸠占鹊巢。"
   },
@@ -13,18 +19,77 @@
     "【第400章】浮香是罪臣之女，早已在六年前病死，夜姬不过是鸠占鹊巢"
   ],
   "timeline": [
-    {"chapter": 15, "event": "花魁之名入税银案查证线索"},
-    {"chapter": 52, "event": "许七安赴教坊司宴，初识周旋"},
-    {"chapter": 53, "event": "得赠新诗结缘，声名渐起"},
-    {"chapter": 143, "event": "力压教坊司众花魁，风头无两"},
-    {"chapter": 398, "event": "久病咳血，花魁容色憔悴"},
-    {"chapter": 399, "event": "获赎身契，盛装献最后一舞"},
-    {"chapter": 400, "event": "香消玉殒，夜姬鸠占鹊巢曝光"},
-    {"chapter": 787, "event": "夜姬续用其名，入主许府"}
+    {
+      "chapter": 15,
+      "event": "花魁之名入税银案查证线索"
+    },
+    {
+      "chapter": 52,
+      "event": "许七安赴教坊司宴，初识周旋"
+    },
+    {
+      "chapter": 53,
+      "event": "得赠新诗结缘，声名渐起"
+    },
+    {
+      "chapter": 143,
+      "event": "力压教坊司众花魁，风头无两"
+    },
+    {
+      "chapter": 398,
+      "event": "久病咳血，花魁容色憔悴"
+    },
+    {
+      "chapter": 399,
+      "event": "获赎身契，盛装献最后一舞"
+    },
+    {
+      "chapter": 400,
+      "event": "香消玉殒，夜姬鸠占鹊巢曝光"
+    },
+    {
+      "chapter": 787,
+      "event": "夜姬续用其名，入主许府"
+    }
   ],
   "relationships": [
-    {"name": "许七安", "relation": "红颜"},
-    {"name": "九尾天狐", "relation": "姐妹"}
+    {
+      "name": "许七安",
+      "relation": "红颜"
+    },
+    {
+      "name": "九尾天狐",
+      "relation": "姐妹"
+    }
   ],
-  "stages": []
+  "stages": [
+    {
+      "chapterStart": 15,
+      "chapterEnd": 99,
+      "title": "花魁初结缘",
+      "cultivationAt": "",
+      "situation": "教坊花魁之名入查案线索，与许七安相识"
+    },
+    {
+      "chapterStart": 100,
+      "chapterEnd": 235,
+      "title": "名动京师",
+      "cultivationAt": "",
+      "situation": "得赠新诗声名渐起，力压众花魁风头无两"
+    },
+    {
+      "chapterStart": 398,
+      "chapterEnd": 400,
+      "title": "盛装诀别香殒",
+      "cultivationAt": "",
+      "situation": "久病获赎身契，献最后一舞后香消玉殒"
+    },
+    {
+      "chapterStart": 401,
+      "chapterEnd": 787,
+      "title": "夜姬鸠占借名",
+      "cultivationAt": "",
+      "situation": "死后曝光其身早被夜姬鸠占，续名入许府"
+    }
+  ]
 }

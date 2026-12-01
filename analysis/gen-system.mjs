@@ -249,6 +249,41 @@ const SHENMI_LADDER = [ // 低 → 高
 ];
 const SHENMI_GEN_KEY = { 新入者: 'rv-sm1', 从业者: 'rv-sm2', 小精通: 'rv-sm3', 大精通: 'rv-sm4', 达人: 'rv-sm5', 大师: 'rv-sm6', 隐席: 'rv-sm7' };
 
+// —————————— 夜无疆（纯兜底范式，build-yewujiang.mjs 产出）——————————
+// 通用编号阶梯 1-9 × 新生路命名（build 已把各路境界词/通称归一）；大圣是跨境天骄称号独立成组
+const YEWUJIANG_LADDER = [ // 低 → 高
+  { key: 'rv-yw1', name: '新生境（一）' },
+  { key: 'rv-yw2', name: '外显境（二）' },
+  { key: 'rv-yw3', name: '灵场境（三）' },
+  { key: 'rv-yw4', name: '心灯境（四）' },
+  { key: 'rv-yw5', name: '真形境（五）' },
+  { key: 'rv-yw6', name: '混元境（六）' },
+  { key: 'rv-yw7', name: '真仙（七）' },
+  { key: 'rv-yw8', name: '天仙（八）' },
+  { key: 'rv-yw9', name: '至强者（九）' },
+  { key: 'rv-ywds', name: '大圣路（跨境天骄）' },
+];
+const YEWUJIANG_GEN_KEY = Object.fromEntries(YEWUJIANG_LADDER.map(l => [l.name, l.key]));
+
+// —————————— 遮天（百科骨架+兜底范式，build-zhetian.mjs 产出）——————————
+// 五大秘境 → 大能/圣人/圣人王/大圣 → 准帝 → 大帝 → 红尘仙（ladder.json 原文实证）
+const ZHETIAN_LADDER = [ // 低 → 高
+  { key: 'rv-mortal', name: '凡人' },
+  { key: 'rv-zt1', name: '轮海' },
+  { key: 'rv-zt2', name: '道宫' },
+  { key: 'rv-zt3', name: '四极' },
+  { key: 'rv-zt4', name: '化龙' },
+  { key: 'rv-zt5', name: '仙台' },
+  { key: 'rv-zt6', name: '大能' },
+  { key: 'rv-zt7', name: '圣人' },
+  { key: 'rv-zt8', name: '圣人王' },
+  { key: 'rv-zt9', name: '大圣' },
+  { key: 'rv-zt10', name: '准帝' },
+  { key: 'rv-zt11', name: '大帝' },
+  { key: 'rv-zt12', name: '红尘仙' },
+];
+const ZHETIAN_GEN_KEY = Object.fromEntries(ZHETIAN_LADDER.map(l => [l.name, l.key]));
+
 function cutGeneric(text, max) {
   if (!text) return '';
   if (text.length <= max) return text;
@@ -308,6 +343,20 @@ const WIKI_BOOKS = {
     genKey: g => SHENMI_GEN_KEY[g],
     codex: { title: '神秘学图鉴', sub: '帷幕后世界的概念与术式', from: 'file', file: 'shenmi/concepts.json', limit: 16 },
   },
+  yewujiang: {
+    theme: 'yewu',
+    ladder: { title: '境界阶梯', sub: '编号九境 × 新生路命名 · 由低到高 · 点击人名查看档案' },
+    realms: YEWUJIANG_LADDER,
+    genKey: g => YEWUJIANG_GEN_KEY[g],
+    codex: { title: '体系图鉴', sub: '永夜世界的路径、位阶与具灵存在', from: 'file', file: 'yewujiang/codex.json', limit: 16 },
+  },
+  zhetian: {
+    theme: 'zhetian',
+    ladder: { title: '境界阶梯', sub: '五大秘境 × 圣人以上位阶 · 由低到高 · 点击人名查看档案' },
+    realms: ZHETIAN_LADDER,
+    genKey: g => ZHETIAN_GEN_KEY[g],
+    codex: { title: '荒古图鉴', sub: '秘境、位阶与荒古传说', from: 'file', file: 'zhetian/codex.json', limit: 16 },
+  },
 };
 
 function buildWikiBook(cfg, data) {
@@ -353,6 +402,8 @@ const BOOK_META = {
   dafengdagengren: { sigil: '奉', familyLabel: '品第' },
   limingzhijian: { sigil: '黎', familyLabel: '位阶' },
   wojiazaileshenmixuemianban: { sigil: '神', familyLabel: '位阶' },
+  yewujiang: { sigil: '夜', familyLabel: '境界' },
+  zhetian: { sigil: '遮', familyLabel: '境界' },
 };
 const BUILDERS = {
   xuanjianxianzu: buildXuanjian,

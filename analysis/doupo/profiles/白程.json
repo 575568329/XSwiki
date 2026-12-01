@@ -1,0 +1,40 @@
+{
+  "name": "白程",
+  "persona": {
+    "appearance": "面貌与白山几分相似的成熟男子，神色阴冷，惯持一杆深黄长枪",
+    "personality": ["阴沉", "好名", "狠辣", "不择手段", "骄横"],
+    "motivation": "维系白帮声望与强榜排名，打压萧炎的磐门",
+    "arc": "内院白帮首领，收药帮重金欺压磐门，两度与萧炎竞技场对决皆败北重伤，声望扫地"
+  },
+  "evidence": [
+    "【第443章】白帮的首领叫白程，是白山的堂哥。",
+    "【第468章】只要有了这些药帮支付的火能，他白程便是能够在斗技阁之中换取到一本威力强横的斗技",
+    "【第532章】别以为就你懂得提升实力的秘法！",
+    "【第535章】受了这般重击，就算这次白程能侥幸捡条小命。"
+  ],
+  "timeline": [
+    {"chapter": 443, "event": "白帮首领，强榜三十四名"},
+    {"chapter": 444, "event": "定下半年不犯磐门之约"},
+    {"chapter": 445, "event": "借握手暗算震伤萧炎手臂"},
+    {"chapter": 468, "event": "收药帮重金打压磐门"},
+    {"chapter": 495, "event": "竞技场力压磐门吴昊"},
+    {"chapter": 498, "event": "服兽力丹仍败于晋阶萧炎"},
+    {"chapter": 532, "event": "强榜大赛突破一级再战萧炎"},
+    {"chapter": 535, "event": "被八极崩重创抬离赛场"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "死敌"},
+    {"name": "白山", "relation": "表弟"},
+    {"name": "吴昊", "relation": "击败对手"},
+    {"name": "韩月", "relation": "讥讽对头"},
+    {"name": "苏千", "relation": "执法长老"},
+    {"name": "柳擎", "relation": "暗中往来"}
+  ],
+  "stages": [
+    {"chapterStart": 371, "chapterEnd": 373, "title": "内院立威", "cultivationAt": "六星斗灵", "situation": "以白帮首领震慑新生磐门，借握手暗算萧炎占便宜"},
+    {"chapterStart": 396, "chapterEnd": 421, "title": "收钱欺人", "cultivationAt": "六星斗灵", "situation": "接药帮重金整治磐门，反被萧炎率众杀上门讨伐"},
+    {"chapterStart": 422, "chapterEnd": 426, "title": "竞技场首败", "cultivationAt": "六星斗灵", "situation": "力压吴昊后迎战晋阶斗灵的萧炎，服丹仍落败"},
+    {"chapterStart": 459, "chapterEnd": 462, "title": "强榜复仇战", "cultivationAt": "七星斗灵", "situation": "秘法血地八裂耗尽仍不敌，被八极崩重创抬出"}
+  ],
+  "genderNote": "男：内院白帮首领，白山堂兄"
+}

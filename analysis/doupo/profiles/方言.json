@@ -1,0 +1,84 @@
+{
+ "persona": {
+  "appearance": "魔炎谷大长老，一头红发的老者，苍老脸庞带狠戾",
+  "personality": [
+   "阴鸷贪狠",
+   "媚强凌弱",
+   "野心勃勃",
+   "薄情弃伴"
+  ],
+  "motivation": "借魂殿之力夺菩提化体涎，助魔炎谷称霸黑角域",
+  "arc": "魔炎谷大长老，勾结魂殿谋菩提化体涎；化生火被萧炎生生吞夺，弃伴遁逃仍被一掌穿胸"
+ },
+ "evidence": [
+  "【第809章】殿主说过。必须将菩提化体涎弄到手，不惜一切代价",
+  "【第824章】老夫魔炎谷大长老方言",
+  "【第841章】方言三人，毕生之愿望便是将这所谓的“化生火”提升到异火的程度",
+  "【第842章】一只被碧绿火焰覆盖的白皙手掌，从其胸膛处，穿透而出"
+ ],
+ "timeline": [
+  {
+   "chapter": 809,
+   "event": "黑皇城暗结魂殿图化体涎"
+  },
+  {
+   "chapter": 824,
+   "event": "拉拢萧炎共谋被拒"
+  },
+  {
+   "chapter": 839,
+   "event": "偕长老以化生火战萧炎"
+  },
+  {
+   "chapter": 841,
+   "event": "星空火凰遭青莲地心火所制"
+  },
+  {
+   "chapter": 842,
+   "event": "化生火被吞，遁逃被杀"
+  },
+  {
+   "chapter": 899,
+   "event": "遗留弄焰决被识为旧本"
+  }
+ ],
+ "relationships": [
+  {
+   "name": "萧炎",
+   "relation": "死敌"
+  },
+  {
+   "name": "魂殿殿主",
+   "relation": "奉其命行事"
+  },
+  {
+   "name": "地魔老鬼",
+   "relation": "谷主与长老"
+  }
+ ],
+ "stages": [
+  {
+   "chapterStart": 805,
+   "chapterEnd": 824,
+   "title": "黑皇城谋宝",
+   "cultivationAt": "斗皇巅峰",
+   "situation": "奉魂殿之命夺菩提化体涎，拉拢萧炎被拒"
+  },
+  {
+   "chapterStart": 839,
+   "chapterEnd": 842,
+   "title": "化生火之战",
+   "cultivationAt": "斗皇巅峰",
+   "situation": "三人合击遭异火压制，化生火被夺，遁逃被杀"
+  },
+  {
+   "chapterStart": 899,
+   "chapterEnd": 899,
+   "title": "身后余波",
+   "cultivationAt": "",
+   "situation": "其弄焰决旧本被识破，价值尽失"
+  }
+ ],
+ "genderNote": "男：一头红发的老者",
+ "name": "方言"
+}

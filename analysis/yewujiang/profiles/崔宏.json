@@ -1,0 +1,32 @@
+{
+  "name": "崔宏",
+  "persona": {
+    "appearance": "三十几岁模样，双臂因练通天功而显得奇长",
+    "personality": ["忠仆守命", "外恭内拘"],
+    "motivation": "奉崔家之命圈养公子，保其富足平安不出变数",
+    "arc": "奉命将崔冲和禁于偏远之地，荒漠对峙失利后，终在黑白山反身相救"
+  },
+  "evidence": [
+    "【第63章】“公子，不要喊我宏叔，担不起啊。”崔宏赶紧阻止，他看起来三十几岁的样子，双臂因为练通天功而显得很长。",
+    "【第65章】“冲和，对不住了，我难以违背命令，你不能离开这片地域，你需要做一个普通人，富足、平安即可",
+    "【第90章】若非崔七回归，知道真相后和族人翻脸，后面根本就不会有崔宏和那名女子去救秦铭，一切都已了无痕迹。"
+  ],
+  "timeline": [
+    {"chapter": 63, "event": "护送崔冲逸至银藤镇寻崔冲和"},
+    {"chapter": 65, "event": "荒漠奉命拦人，言明圈养"},
+    {"chapter": 67, "event": "对峙山主与黎清月，被猪踹退"},
+    {"chapter": 68, "event": "寻秦铭不得，护崔冲逸周旋"},
+    {"chapter": 90, "event": "黑白山与女子出手救秦铭"},
+    {"chapter": 129, "event": "被秦铭忆及圈养旧命"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "奉命看守后救"},
+    {"name": "黎清月", "relation": "荒漠对峙"},
+    {"name": "孟星海", "relation": "解围干涉"}
+  ],
+  "stages": [
+    {"chapterStart": 63, "chapterEnd": 68, "title": "奉命圈养", "cultivationAt": "", "situation": "崔家管事禁公子于偏远之地"},
+    {"chapterStart": 90, "chapterEnd": 129, "title": "反身相救", "cultivationAt": "", "situation": "崔七翻脸后出手救下秦铭"}
+  ],
+  "genderNote": "男：宏叔/他"
+}

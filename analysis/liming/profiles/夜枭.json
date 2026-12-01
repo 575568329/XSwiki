@@ -1,0 +1,34 @@
+{
+  "name": "夜枭",
+  "persona": {
+    "appearance": "军情局年轻男干员，以夜枭为代号，常服便装潜伏外邦",
+    "personality": ["冷静善析", "谨慎多疑", "忠于使命"],
+    "motivation": "在异象与阴谋前沿探明真相，把情报带回本土。",
+    "arc": "紫罗兰浓雾异象中循刻痕突围，幸存后成事件亲历证人。"
+  },
+  "evidence": [
+    "【第1471章】被称作“夜枭”的年轻男人无声地点了点头",
+    "【第1471章】这些城市是从紫罗兰岛中心向外分布的……",
+    "【第1474章】我从没想到一位法师可以如此擅长奔跑……"
+  ],
+  "timeline": [
+    {"chapter": 1471, "event": "察觉普兰德尔浓雾与通讯中断"},
+    {"chapter": 1471, "event": "分析浓雾自岛心向外吞噬城市"},
+    {"chapter": 1471, "event": "循店长刻痕指引弃点突围"},
+    {"chapter": 1474, "event": "与莫迪尔同避暗影住民追猎"},
+    {"chapter": 1479, "event": "获舰队接应，惊闻店长殉职"},
+    {"chapter": 1480, "event": "汇报异象，随队日落撤离海岸"}
+  ],
+  "relationships": [
+    {"name": "雀蜂", "relation": "搭档"},
+    {"name": "琥珀", "relation": "局长导师"},
+    {"name": "莫迪尔", "relation": "同行传奇"},
+    {"name": "玛姬", "relation": "接应军官"}
+  ],
+  "stages": [
+    {"chapterStart": 1471, "chapterEnd": 1474, "title": "雾城脱困", "cultivationAt": "凡人", "situation": "潜伏据点遭异象吞没，循线索穿越死城"},
+    {"chapterStart": 1474, "chapterEnd": 1478, "title": "结伴传奇", "cultivationAt": "凡人", "situation": "与莫迪尔同行，避信差与暗影住民"},
+    {"chapterStart": 1479, "chapterEnd": 1480, "title": "获救归队", "cultivationAt": "凡人", "situation": "帝国舰队接应脱险，汇报核心情报"}
+  ],
+  "genderNote": "男：文中以他与年轻男人相称"
+}

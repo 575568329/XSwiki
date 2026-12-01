@@ -1,0 +1,78 @@
+{
+ "name": "火炫",
+ "persona": {
+  "appearance": "炎族白袍男子，额上火焰印记栩栩如生，笑容自然而健谈",
+  "personality": [
+   "开朗",
+   "结善缘",
+   "审时"
+  ],
+  "motivation": "奉族长之意结交萧炎这等潜力新贵，为炎族留善缘",
+  "arc": "古界主动示好授天墓秘辛，天墓同行结谊，妖火出世并肩观局"
+ },
+ "evidence": [
+  "【第1301章】这天墓，从远古便是遗留而下，其中有着不少强者的墓穴，而这之中，便是包括了你的先祖，萧玄之墓",
+  "【第1302章】这火炫的实力，应该在七星斗尊甚至更强的层次",
+  "【第1487章】八荒破灭焱，乃是霸道之火，在异火榜上排名第六"
+ ],
+ "timeline": [
+  {
+   "chapter": 1301,
+   "event": "古界主动结交授天墓秘辛"
+  },
+  {
+   "chapter": 1327,
+   "event": "天墓结伴共避能量风暴"
+  },
+  {
+   "chapter": 1331,
+   "event": "入第三层道别约三年"
+  },
+  {
+   "chapter": 1346,
+   "event": "出天墓惊叹萧炎进度"
+  },
+  {
+   "chapter": 1487,
+   "event": "借八荒破灭焱战火奴"
+  },
+  {
+   "chapter": 1564,
+   "event": "古界观礼再言结交萧炎"
+  }
+ ],
+ "relationships": [
+  {
+   "name": "萧炎",
+   "relation": "知交盟友"
+  },
+  {
+   "name": "萧薰儿",
+   "relation": "天墓同行"
+  }
+ ],
+ "stages": [
+  {
+   "chapterStart": 1301,
+   "chapterEnd": 1302,
+   "title": "古界示好",
+   "cultivationAt": "七星斗尊",
+   "situation": "古界战船上主动结识萧炎，密语天墓与各族底细"
+  },
+  {
+   "chapterStart": 1327,
+   "chapterEnd": 1346,
+   "title": "天墓三载",
+   "cultivationAt": "八星斗尊",
+   "situation": "结伴萧炎薰儿闯天墓猎能量印记，出墓时已近巅峰"
+  },
+  {
+   "chapterStart": 1476,
+   "chapterEnd": 1564,
+   "title": "妖火观局",
+   "cultivationAt": "斗尊",
+   "situation": "随族中长老赴妖火空间，凭八荒破灭焱力战火奴"
+  }
+ ],
+ "genderNote": "男：文中白袍男子"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "恩雅",
+  "persona": {
+    "appearance": "金发泄地、容貌极美的典雅女子；重生后自龙蛋中孵化，言谈温和带悦耳震颤。",
+    "personality": ["温和从容", "通透达观", "重情念旧", "坦率直白"],
+    "motivation": "以凡人之姿体验世界，守护龙族后裔的新生。",
+    "arc": "自切割神性重生的昔日龙神，孵化降世后隐居塞西尔，照看雏龙静观文明远航。"
+  },
+  "evidence": [
+    "【第905章】她说她叫恩雅，就住在附近的大陆上。",
+    "【第1109章】我已经不是神明了——而且我记得自己从一开始就说过，神明既不全知也不全能。",
+    "【第1109章】后面的发展完全没有计划",
+    "【第1500章】而且出生在一个不存在心灵钢印的时代，他们生来不必受到任何神明的束缚"
+  ],
+  "timeline": [
+    {"chapter": 905, "event": "莫迪尔笔记忆其当年救命之恩"},
+    {"chapter": 1080, "event": "龙蛋中与女仆贝蒂交谈"},
+    {"chapter": 1109, "event": "孵化现身坦承已非神明"},
+    {"chapter": 1181, "event": "与阿莫恩弥尔米娜议神明回归"},
+    {"chapter": 1233, "event": "受托辨认夜女士之力样本"},
+    {"chapter": 1500, "event": "向赫拉戈尔巴洛格尔问龙族近况"}
+  ],
+  "relationships": [
+    {"name": "赫拉戈尔", "relation": "旧部"},
+    {"name": "巴洛格尔", "relation": "旧部"},
+    {"name": "贝蒂", "relation": "忘年友"},
+    {"name": "高文·塞西尔", "relation": "盟友"},
+    {"name": "莫迪尔", "relation": "故识"},
+    {"name": "夜女士", "relation": "上古同侪"}
+  ],
+  "stages": [
+    {"chapterStart": 905, "chapterEnd": 1078, "title": "龙神旧影", "cultivationAt": "神代存在", "situation": "昔日龙族众神，曾在莫迪尔遇险时施以援手。"},
+    {"chapterStart": 1079, "chapterEnd": 1108, "title": "切割神格", "cultivationAt": "", "situation": "剥离神性仅留人性，于龙蛋中静待重生。"},
+    {"chapterStart": 1109, "chapterEnd": 1587, "title": "凡间新生", "cultivationAt": "", "situation": "以非神之身入住塞西尔，照料雏龙关注龙裔。"}
+  ],
+  "genderNote": "女：龙蛋重生之身，正文以女性代词相称"
+}

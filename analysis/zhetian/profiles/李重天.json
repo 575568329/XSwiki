@@ -1,0 +1,31 @@
+{
+  "name": "李重天",
+  "persona": {
+    "appearance": "大教子弟打扮，年少气盛，常随吴子明左右",
+    "personality": ["傲慢", "刻薄", "记仇"],
+    "motivation": "借幻灭宫之势在神城赌石压过叶凡李黑水",
+    "arc": "神城赌石惨败仍屡屡寻衅，挑衅废体叶凡时险些丧命"
+  },
+  "evidence": [
+    "【第325章】“黑小子你真是找虐，不欺负你不舒服。”李重天等人有些恼火。",
+    "【第326章】吴子明、李重天难受无比，内心要多憋屈有多憋屈",
+    "【第416章】唯有吴子明与李重天逃了出来，吓得亡魂皆冒，一边飞逃一边大喊。"
+  ],
+  "timeline": [
+    {"chapter": 325, "event": "随大夏皇子赌石，讥讽叶凡"},
+    {"chapter": 326, "event": "首赌惨败，负债数万斤源"},
+    {"chapter": 342, "event": "筹三万斤源携拓跋昌再赌再败"},
+    {"chapter": 364, "event": "姬家石坊寻机报复"},
+    {"chapter": 416, "event": "挑衅叶凡，遭金色大手险杀"}
+  ],
+  "relationships": [
+    {"name": "吴子明", "relation": "同党损友"},
+    {"name": "叶凡", "relation": "屡屡结怨"},
+    {"name": "李黑水", "relation": "斗嘴冤家"}
+  ],
+  "stages": [
+    {"chapterStart": 325, "chapterEnd": 343, "title": "神城赌徒", "cultivationAt": "四极", "situation": "幻灭宫掌教之子，赌石连败结怨叶凡"},
+    {"chapterStart": 416, "chapterEnd": 416, "title": "挑衅遭殃", "cultivationAt": "四极", "situation": "讥废体叶凡，被金色大手险些拍杀"}
+  ],
+  "genderNote": "男：大教子弟，称他"
+}

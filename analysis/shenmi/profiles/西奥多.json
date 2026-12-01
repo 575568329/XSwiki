@@ -1,0 +1,34 @@
+{
+  "name": "西奥多",
+  "persona": {
+    "appearance": "带约克郡矿区口音的壮实少年，门牙微黄爱咧嘴笑，一年后壮了一圈少了毛躁。",
+    "personality": ["心直口快", "好奇多问", "勤快肯干", "毛躁渐稳"],
+    "motivation": "从马场被彭布鲁克挑中的隐秘苗子，想在行会体系里走出名号。",
+    "arc": "马场少年经高地封印任务入行，与玛姬搭档受高地行会外派，从毛躁新人磨成可靠队友。"
+  },
+  "evidence": [
+    "【第146章】“西奥多·哈格雷夫。”少年的尾音带着矿区口音：“约克郡西区，隐秘方向。”",
+    "【第146章】家族里出过两个小精通，他自己是资深从业者，隐秘方向。",
+    "【第347章】马场少年比去年壮了一圈，少了去年那股毛毛躁躁的劲。"
+  ],
+  "timeline": [
+    {"chapter": 146, "event": "高地封印任务报到，自报隐秘方向"},
+    {"chapter": 149, "event": "观玛姬试门，伸手摸空啧啧称奇"},
+    {"chapter": 154, "event": "挖封印裂缝，清运浸染碎屑入铁盒"},
+    {"chapter": 347, "event": "一年后与玛姬结伴赴海峡口岸"},
+    {"chapter": 348, "event": "亲历麦克菲与布莱克伍德世仇对峙"},
+    {"chapter": 352, "event": "任务毕站台送别，替玛姬拎箱"}
+  ],
+  "relationships": [
+    {"name": "玛姬", "relation": "搭档"},
+    {"name": "李察", "relation": "同批新人"},
+    {"name": "麦克尼尔夫人", "relation": "老领队"},
+    {"name": "爱德蒙", "relation": "同批新人"}
+  ],
+  "stages": [
+    {"chapterStart": 146, "chapterEnd": 168, "title": "新入试炼", "cultivationAt": "新入者", "situation": "随队参与高地磨坊封印维护，做勘测清运杂务。"},
+    {"chapterStart": 347, "chapterEnd": 352, "title": "行会搭档", "cultivationAt": "从业者", "situation": "与玛姬一队受高地行会调派，赴海峡口岸处置古铭文危机。"},
+    {"chapterStart": 353, "chapterEnd": 558, "title": "行会生涯", "cultivationAt": "从业者", "situation": "随高地行会行走任务，正文再无重场戏。"}
+  ],
+  "genderNote": "男：马场少年，原文以他称"
+}

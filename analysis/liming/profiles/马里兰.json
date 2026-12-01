@@ -1,0 +1,38 @@
+{
+  "name": "马里兰",
+  "persona": {
+    "appearance": "高大健壮、一头黑色卷发的老派骑士将军，甲胄齐整，神情沉稳。",
+    "personality": ["沉稳务实", "恪守职责", "头脑清醒", "坚毅正直"],
+    "motivation": "守住磐石要塞与身后之人，败而不堕骑士本分。",
+    "arc": "王室守将兵败被俘，经改造考核后效忠塞西尔，终成装甲列车指挥官。"
+  },
+  "evidence": [
+    "【第418章】磐石要塞的指挥官，直接效忠于王室的马里兰爵士站在高高的城墙上",
+    "【第419章】高大健壮、一头黑色卷发的马里兰爵士领着骑士团出城迎接这些落难的先生和女士",
+    "【第444章】被解除武装、一脸灰败之色的马里兰爵士在几名塞西尔士兵的押送下走在高文身旁",
+    "【第619章】曾经的磐石要塞司令，如今的塞西尔军官马里兰骑士发出了轻声赞叹"
+  ],
+  "timeline": [
+    {"chapter": 418, "event": "忧心南境变局，戒备要塞四周动静"},
+    {"chapter": 419, "event": "开启要塞大门，迎接南境落难贵族"},
+    {"chapter": 430, "event": "迎来庞贝伯爵援军，已是最后一批援助"},
+    {"chapter": 439, "event": "主塔遇袭屏障法阵被毁，震骇无言"},
+    {"chapter": 440, "event": "率骑士团向塞西尔军发起最后的冲锋"},
+    {"chapter": 444, "event": "要塞陷落被俘，闻高文令善待俘虏"},
+    {"chapter": 619, "event": "改造考核后效忠塞西尔，任铁王座指挥官"},
+    {"chapter": 833, "event": "护送玛蒂尔达赴缔约堡，见证两国和谈"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "旧敌新主"},
+    {"name": "菲利普", "relation": "同僚"},
+    {"name": "罗佩妮", "relation": "南境同僚"},
+    {"name": "玛蒂尔达", "relation": "护送对象"}
+  ],
+  "stages": [
+    {"chapterStart": 418, "chapterEnd": 431, "title": "磐石守将", "cultivationAt": "高阶骑士", "situation": "王室直辖要塞指挥官，收拢南境溃贵忧心战局"},
+    {"chapterStart": 438, "chapterEnd": 444, "title": "要塞陷落", "cultivationAt": "高阶骑士", "situation": "率骑士团冲锋对抗魔能军，兵败城破被俘"},
+    {"chapterStart": 619, "chapterEnd": 700, "title": "改造效忠", "cultivationAt": "高阶骑士", "situation": "经劳动改造与考核宣誓后效忠，执掌铁王座列车"},
+    {"chapterStart": 779, "chapterEnd": 1010, "title": "东境大将", "cultivationAt": "高阶骑士", "situation": "坐镇长风要塞，指挥装甲列车抵御提丰大军"}
+  ],
+  "genderNote": "男：爵士/将军，人称'他'"
+}

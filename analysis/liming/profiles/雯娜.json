@@ -1,0 +1,40 @@
+{
+  "name": "雯娜",
+  "persona": {
+    "appearance": "孩童般娇小的灰精灵女性，灰发浅瞳尖耳，嗓音沙哑而气度沉稳",
+    "personality": ["精明善贾", "开明务实", "重情护犊", "大局为重"],
+    "motivation": "引灰精灵与奥古雷跟上时代，为族群谋和平未来。",
+    "arc": "精明族长从西境商约起家缔结联盟，战后献出圣山秘辛共抗魔潮。"
+  },
+  "evidence": [
+    "【第722章】灰白的肤色，颜色极浅的瞳仁，精灵特征的双耳——这是一位灰精灵",
+    "【第1013章】我们可以不指望用那些买来的军火去攻打什么人，但至少我们要起步去跟上世界的变化",
+    "【第1320章】靠买，买不来国防与民生——可惜这个道理的代价实在是沉重的可怕",
+    "【第1461章】而那道深蓝裂隙在千百万年的自主运行中已经深刻改变了整个先祖之峰地区的时空结构"
+  ],
+  "timeline": [
+    {"chapter": 722, "event": "与柏德文洽谈开西境商路"},
+    {"chapter": 907, "event": "坐镇风歌城治族读女儿家书"},
+    {"chapter": 916, "event": "白羽港迎好奇号通西部海路"},
+    {"chapter": 1013, "event": "决意购军火追平世界变化"},
+    {"chapter": 1044, "event": "五王议决加入新联盟"},
+    {"chapter": 1089, "event": "主代表身份出席112峰会"},
+    {"chapter": 1320, "event": "畸变体入侵重组奥古雷防线"},
+    {"chapter": 1461, "event": "公开圣山裂隙献部族底牌"}
+  ],
+  "relationships": [
+    {"name": "柏德文", "relation": "贸易伙伴"},
+    {"name": "卡米拉", "relation": "总角之交"},
+    {"name": "威克里夫", "relation": "五王同僚"},
+    {"name": "高文·塞西尔", "relation": "联盟盟主"},
+    {"name": "白银女皇", "relation": "峰会东道"},
+    {"name": "拜伦", "relation": "盟军将领"}
+  ],
+  "stages": [
+    {"chapterStart": 722, "chapterEnd": 756, "title": "西境商约", "cultivationAt": "", "situation": "与法兰克林家族建立贸易，初识魔导技术"},
+    {"chapterStart": 907, "chapterEnd": 1013, "title": "革新族政", "cultivationAt": "", "situation": "通商路办广播购军备，推动部族革新"},
+    {"chapterStart": 1044, "chapterEnd": 1089, "title": "五王入盟", "cultivationAt": "", "situation": "促成部族国入盟，主代表赴112峰会"},
+    {"chapterStart": 1320, "chapterEnd": 1461, "title": "劫后抉择", "cultivationAt": "", "situation": "战时撑起防线，战后献圣山秘辛抗魔潮"}
+  ],
+  "genderNote": "女：灰精灵族长，奥古雷五王之一"
+}

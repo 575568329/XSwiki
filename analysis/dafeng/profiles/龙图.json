@@ -1,0 +1,42 @@
+{
+  "name": "龙图",
+  "persona": {
+    "appearance": "身高九尺的力蛊部族长，方脸粗犷蔚蓝眼，肌肉比佛门金刚更魁梧。",
+    "personality": ["嗜战如命", "头脑直憨", "重诺护短", "贪吃实诚", "父爱深沉"],
+    "motivation": "带族吃饱变强，把女儿与弟子培养成扛起部族的强者。",
+    "arc": "拒盟保徒力抗六部围杀之议，坐观围杀而不助，大劫中血祭搏杀一品菩萨。"
+  },
+  "evidence": [
+    "【第232章】丽娜的父亲龙图，那才是真正的搬山，当年与大奉打战时，他扛着一座山投掷大军，砸死数千人。",
+    "【第574章】蛊族七部之间，互不干涉，你们要出兵大奉，是你们的事。",
+    "【第574章】她的天赋，比我更好，甚至比丽娜要强。",
+    "【第796章】哪天混不下去了，记得回来种田打猎。"
+  ],
+  "timeline": [
+    {"chapter": 134, "event": "南疆集会初闻女儿中原友人"},
+    {"chapter": 232, "event": "造坝展现扛山怪力"},
+    {"chapter": 570, "event": "丽娜携许七安等归族"},
+    {"chapter": 573, "event": "天蛊部议事受葛文宣游说"},
+    {"chapter": 574, "event": "力蛊部拒盟，收铃音为徒"},
+    {"chapter": 577, "event": "率部插入战团居中观战"},
+    {"chapter": 580, "event": "许诺粮食换各部罢兵"},
+    {"chapter": 796, "event": "族议北迁，探望禁军之子"}
+  ],
+  "relationships": [
+    {"name": "丽娜", "relation": "女儿"},
+    {"name": "许七安", "relation": "爱徒之兄"},
+    {"name": "许铃音", "relation": "爱徒"},
+    {"name": "天蛊婆婆", "relation": "敬重长辈"},
+    {"name": "葛文宣", "relation": "拒盟说客"},
+    {"name": "鸾钰", "relation": "同族首领"},
+    {"name": "尤尸", "relation": "同族首领"},
+    {"name": "洛玉衡", "relation": "借力盟友"}
+  ],
+  "stages": [
+    {"chapterStart": 134, "chapterEnd": 569, "title": "南疆深耕", "cultivationAt": "蛊师 三品巅峰", "situation": "镇守力蛊部，二十年扛山战功威震南疆。"},
+    {"chapterStart": 570, "chapterEnd": 589, "title": "拒盟收徒", "cultivationAt": "蛊师 三品巅峰", "situation": "拒绝攻奉之盟，收许铃音为徒，坐观围杀。"},
+    {"chapterStart": 590, "chapterEnd": 720, "title": "半步二品", "cultivationAt": "蛊师 半步二品", "situation": "厚积薄发触及二品，查极渊之变督造水坝。"},
+    {"chapterStart": 721, "chapterEnd": 815, "title": "大劫血战", "cultivationAt": "蛊师 半步二品", "situation": "部族北迁雍州，血祭术搏杀一品菩萨。"}
+  ],
+  "genderNote": "男：丽娜之父、力蛊族长"
+}

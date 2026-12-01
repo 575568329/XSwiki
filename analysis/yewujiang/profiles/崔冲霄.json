@@ -1,0 +1,40 @@
+{
+  "name": "崔冲霄",
+  "persona": {
+    "appearance": "身材高大，双目如闪电，英武青年，温文其表而阴鸷其里。",
+    "personality": ["隐忍阴鸷", "倨傲记仇", "护短恋权", "色厉内荏"],
+    "motivation": "为弟复仇杀秦铭，重振崔家颜面，守住大龙体面。",
+    "arc": "崔家大龙恨秦铭废弟夺名，屡谋报复反中算计结婴产子，终被秦铭打残揭耻。"
+  },
+  "evidence": [
+    "【第75章】崔冲霄拜在一位高人的门下，但具体在哪里，崔父不准人议论",
+    "【第509章】“他废了冲和，踩着我崔家的脸上位，谱写他的传说，我若不斩他，心中郁火难熄，师兄我真的做不到啊。”",
+    "【第573章】我想告诉他，出大事了，崔冲霄结婴了。",
+    "【第727章】你止步第四境後期，三十六岁的人了，还在为难一个孩子。"
+  ],
+  "timeline": [
+    {"chapter": 75, "event": "岁月之书显旧影，长兄拜高人"},
+    {"chapter": 350, "event": "密教潜修，陪师行走绝地"},
+    {"chapter": 413, "event": "土城露敌意，与秦铭激战"},
+    {"chapter": 415, "event": "黎清月以八卦炉拦其发难"},
+    {"chapter": 493, "event": "大虞皇都角斗场为弟施压"},
+    {"chapter": 496, "event": "弟被废，誓杀秦铭报仇"},
+    {"chapter": 509, "event": "请命杀秦铭，被师兄劝止"},
+    {"chapter": 568, "event": "中秦铭算计误食神药"},
+    {"chapter": 573, "event": "结婴产子，奇耻大辱"},
+    {"chapter": 727, "event": "欺凌文睿，被秦铭打残揭耻"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "废弟宿仇"},
+    {"name": "黎清月", "relation": "拦路结怨"},
+    {"name": "程晟", "relation": "密教同门"},
+    {"name": "姚若仙", "relation": "皇都对头"}
+  ],
+  "stages": [
+    {"chapterStart": 75, "chapterEnd": 404, "title": "密教潜修", "cultivationAt": "", "situation": "崔家长子自幼拜密教高人，练镇教级真经，数年难得一归。"},
+    {"chapterStart": 413, "chapterEnd": 496, "title": "兄弟阋墙", "cultivationAt": "心灯境", "situation": "与秦铭两度交手，弟在角斗场被废后当众誓杀秦铭。"},
+    {"chapterStart": 509, "chapterEnd": 594, "title": "隐忍觊觎", "cultivationAt": "心灯境", "situation": "请战被师兄劝止，紧盯秦铭突破，误食神药结婴产子。"},
+    {"chapterStart": 716, "chapterEnd": 728, "title": "恶人末路", "cultivationAt": "心灯境", "situation": "欺凌文睿被秦铭打残，产子旧耻被当众揭破。"}
+  ],
+  "genderNote": "男：秦铭长兄，崔家大龙"
+}

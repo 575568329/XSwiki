@@ -1,0 +1,31 @@
+{
+  "name": "羽仙",
+  "persona": {
+    "appearance": "雪衣少女，甜美倾城，身段婀娜，灵动如精灵",
+    "personality": ["灵动俏皮", "胆大泼辣", "心思缜密"],
+    "motivation": "行走星空古路悟道修行，结强者同进退",
+    "arc": "羽化古星域种子强者与叶凡芮玮结伴，后被族兄带往另一条古路"
+  },
+  "evidence": [
+    "【第1242章】她名为羽仙，来自羽化古星域，实力不详，还未见到她出过手。",
+    "【第1265章】羽仙轻灵而来，踏尘而行，雪衣飘飘，她长相甜美，姿容倾城。",
+    "【第1459章】羽仙被一个族兄带走，可能去了另一条路。"
+  ],
+  "timeline": [
+    {"chapter": 1242, "event": "试炼场亮相，来历成谜"},
+    {"chapter": 1251, "event": "小酒馆与叶凡芮玮论魔人行踪"},
+    {"chapter": 1265, "event": "寻叶凡议联手除谪仙子"},
+    {"chapter": 1279, "event": "当众质问燕宇包庇异族"},
+    {"chapter": 1459, "event": "传被族兄带离古路"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "古路盟友"},
+    {"name": "芮玮", "relation": "同行挚友"},
+    {"name": "青诗仙子", "relation": "欲除之敌"}
+  ],
+  "stages": [
+    {"chapterStart": 1242, "chapterEnd": 1249, "title": "古路种子", "cultivationAt": "大能", "situation": "羽化古星域天才，位列种子级强者"},
+    {"chapterStart": 1265, "chapterEnd": 1281, "title": "结伴叶凡", "cultivationAt": "大能", "situation": "同行太古道场，直面燕族与执法者"}
+  ],
+  "genderNote": "女：文中称少女与她"
+}

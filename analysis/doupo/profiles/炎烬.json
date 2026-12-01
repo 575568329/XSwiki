@@ -1,0 +1,87 @@
+{
+  "name": "炎烬",
+  "persona": {
+    "appearance": "赤红袍服的粗犷中年男子，双眉赤红如焰，双瞳似火焰宝石",
+    "personality": [
+      "沉稳谨慎",
+      "眼力毒辣",
+      "族利为重",
+      "深藏不露"
+    ],
+    "motivation": "保炎族血脉不被魂族豢养，夺回古玉阻魂族称帝",
+    "arc": "炎族族长，赴会盟识萧炎之能，失玉后决意联盟，葬天山血战御魂族"
+  },
+  "evidence": [
+    "【第1563章】那左首位的，便是炎族的族长，炎烬……",
+    "【第1566章】仅仅是融合两种异火，便是费尽了他所有的精力",
+    "【第1582章】炎族，焚天大法！"
+  ],
+  "timeline": [
+    {
+      "chapter": 1563,
+      "event": "炎族族长赴古界会盟"
+    },
+    {
+      "chapter": 1566,
+      "event": "一眼辨出萧炎六种异火"
+    },
+    {
+      "chapter": 1570,
+      "event": "联雷赢轰伤虚无吞炎未拦古玉"
+    },
+    {
+      "chapter": 1571,
+      "event": "惊闻炎族古玉被盗"
+    },
+    {
+      "chapter": 1582,
+      "event": "引焚天大法参战魂族"
+    },
+    {
+      "chapter": 1615,
+      "event": "古帝威压下跪伏失颜"
+    }
+  ],
+  "relationships": [
+    {
+      "name": "雷赢",
+      "relation": "并肩族长"
+    },
+    {
+      "name": "萧炎",
+      "relation": "会盟盟友"
+    },
+    {
+      "name": "古元",
+      "relation": "联盟共主"
+    },
+    {
+      "name": "魂天帝",
+      "relation": "灭族大敌"
+    }
+  ],
+  "stages": [
+    {
+      "chapterStart": 1563,
+      "chapterEnd": 1571,
+      "title": "会盟失玉",
+      "cultivationAt": "八星斗圣",
+      "situation": "赴古界会盟，识萧炎之异，古玉被夺决意联军抗魂"
+    },
+    {
+      "chapterStart": 1582,
+      "chapterEnd": 1586,
+      "title": "葬天山血战",
+      "cultivationAt": "八星斗圣",
+      "situation": "焚天大法助阵，联手雷赢力抗虚无吞炎"
+    },
+    {
+      "chapterStart": 1615,
+      "chapterEnd": 1615,
+      "title": "帝威之下",
+      "cultivationAt": "八星斗圣",
+      "situation": "古帝洞府柔和光芒威压下跪伏"
+    }
+  ],
+  "genderNote": "男：族长，中年男子"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "冰夷元君",
+  "persona": {
+    "appearance": "羽衣莲花冠的冷艳女冠，淡琉璃色眸子，气质冷若冰霜",
+    "personality": ["太上忘情", "冷若冰霜", "外冷内热", "恪守门规"],
+    "motivation": "替天尊掌刑度徒，了却凡心求证二品",
+    "arc": "追徒下山屡遭算计，雷鞭刑暗救爱徒，终继位天尊"
+  },
+  "evidence": [
+    "【第436章】气质冷艳的美人，身披羽衣，头戴莲花冠，眉毛长直，眸子是罕见的淡琉璃色",
+    "【第436章】奉天尊法旨，捉拿李妙真回宗门，重新研读天宗宝典。",
+    "【第677章】天尊预见了她的死劫，没想到应验的这么快。",
+    "【第813章】即日起，冰夷元君便是天尊。"
+  ],
+  "timeline": [
+    {"chapter": 409, "event": "天尊殿领法旨，下山拿李妙真"},
+    {"chapter": 451, "event": "会同玄诚道长追查圣子行踪"},
+    {"chapter": 480, "event": "中许七安之计，结识假徐谦"},
+    {"chapter": 675, "event": "领命赴雍州接回圣女圣子"},
+    {"chapter": 677, "event": "战场摄魂，紫金丹救爱徒"},
+    {"chapter": 710, "event": "亲执雷鞭刑，暗化丹药之力"},
+    {"chapter": 711, "event": "师徒缘尽，奉命晋升二品"},
+    {"chapter": 813, "event": "天尊化道传位，继任新尊"}
+  ],
+  "relationships": [
+    {"name": "李妙真", "relation": "爱徒凡心"},
+    {"name": "玄诚道长", "relation": "同门师兄"},
+    {"name": "李灵素", "relation": "师侄缉拿"},
+    {"name": "许七安", "relation": "斗智结怨"},
+    {"name": "洛玉衡", "relation": "上门夺人"}
+  ],
+  "stages": [
+    {"chapterStart": 409, "chapterEnd": 497, "title": "下山缉徒", "cultivationAt": "三品阳神", "situation": "奉天尊法旨缉拿圣女圣子"},
+    {"chapterStart": 675, "chapterEnd": 678, "title": "救徒回山", "cultivationAt": "三品阳神", "situation": "预见死劫赴浔州，紫金丹救徒"},
+    {"chapterStart": 705, "chapterEnd": 711, "title": "天宗刑典", "cultivationAt": "三品巅峰", "situation": "执雷鞭暗救徒，师徒缘尽"},
+    {"chapterStart": 711, "chapterEnd": 813, "title": "晋阶继尊", "cultivationAt": "二品阳神", "situation": "了却凡心突破，天尊化道传位"}
+  ],
+  "genderNote": "女：天宗女冠，李妙真之师"
+}

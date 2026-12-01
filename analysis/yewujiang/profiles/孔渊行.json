@@ -1,0 +1,37 @@
+{
+  "name": "孔渊行",
+  "persona": {
+    "appearance": "青衣高大的旅者文明大圣，双目宛若深渊，气场慑人，严肃沉静。",
+    "personality": ["护短念仇", "隐忍克制", "睚眦必报", "谨守规矩"],
+    "motivation": "为师妹讨回颜面，捍卫自身大圣威名，再伺机找回场子。",
+    "arc": "寻衅反被年轻秦铭全程压制，忍辱多日后趁乱下黑脚泄愤，终惧正光而远避。"
+  },
+  "evidence": [
+    "【第681章】一袭青衣，身材高大，双目宛若深渊，话语有力，严肃沉静",
+    "【第681章】以半杯残茶羞辱我师妹，你惹错人了。",
+    "【第685章】孔渊行乃是宗师七重天的强者，踏上大圣路很多年了",
+    "【第701章】忍他，让他，避他，克制多日，今天终于有机会下黑脚。"
+  ],
+  "timeline": [
+    {"chapter": 681, "event": "师妹受辱，赴万法宗寻衅"},
+    {"chapter": 682, "event": "以本源道花组化身下场"},
+    {"chapter": 684, "event": "化身遭姜苒青莲连番掀翻"},
+    {"chapter": 685, "event": "被年轻秦铭全程压制"},
+    {"chapter": 688, "event": "忍怒参与钓腐朽天仙之谋"},
+    {"chapter": 701, "event": "混战中趁乱下黑脚报复"},
+    {"chapter": 702, "event": "遭正光追打连败"},
+    {"chapter": 781, "event": "惧怕正光，避而远之"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "忍辱宿敌"},
+    {"name": "玄土", "relation": "莫逆贵友"},
+    {"name": "姜苒", "relation": "化身之仇"},
+    {"name": "沐时年", "relation": "联手同道"}
+  ],
+  "stages": [
+    {"chapterStart": 681, "chapterEnd": 685, "title": "寻衅受挫", "cultivationAt": "大圣", "situation": "为师妹寻衅万法宗，化身遭姜苒青莲掀翻，本尊被压制。"},
+    {"chapterStart": 687, "chapterEnd": 694, "title": "忍辱谋事", "cultivationAt": "大圣", "situation": "强忍正光之威，随玄土等参与钓腐朽天仙之谋。"},
+    {"chapterStart": 700, "chapterEnd": 781, "title": "惧而避之", "cultivationAt": "大圣", "situation": "混战下黑脚遭追打连败，此后避正光唯恐不及。"}
+  ],
+  "genderNote": "男：宁枕雪的师兄"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "罗莎莉亚",
+  "persona": {
+    "appearance": "摆动蛇尾的深海侍女，常随侍佩提亚身侧漂浮听政",
+    "personality": ["沉稳恭谨", "细腻敏思", "率真小性"],
+    "motivation": "侍奉女王左右，为深海文明打理内外事务。",
+    "arc": "从王庭贴身侍女成长为掌超光通讯的星际时代副手。"
+  },
+  "evidence": [
+    "【第656章】以人类之力制造‘神明’，又尝试以人类之力猎杀‘神明’",
+    "【第748章】他们现在都过于亢奋，根本找不到能冷静交流的",
+    "【第1433章】虽然听不懂，但我会把您的话原封不动转告女王陛下。"
+  ],
+  "timeline": [
+    {"chapter": 656, "event": "陪佩提亚观陆上文明猎神之举"},
+    {"chapter": 748, "event": "沙滩查问亢奋娜迦的来历"},
+    {"chapter": 873, "event": "汇报娜迦与信仰研究结论"},
+    {"chapter": 1229, "event": "监听超光阵列与异星信号"},
+    {"chapter": 1433, "event": "协调海瑟薇修复主天线对接盟友"}
+  ],
+  "relationships": [
+    {"name": "佩提亚", "relation": "侍奉的女王"},
+    {"name": "提尔", "relation": "同僚大师"}
+  ],
+  "stages": [
+    {"chapterStart": 656, "chapterEnd": 873, "title": "贴身侍女", "cultivationAt": "超凡者", "situation": "侍奉佩提亚左右，协理王庭与外族交涉"},
+    {"chapterStart": 1229, "chapterEnd": 1433, "title": "星际通讯副手", "cultivationAt": "超凡者", "situation": "监听超光阵列，回应异星信号，联络盟友"}
+  ],
+  "genderNote": "女：文中以她与侍女相称"
+}

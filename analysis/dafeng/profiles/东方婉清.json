@@ -1,0 +1,35 @@
+{
+  "name": "东方婉清",
+  "persona": {
+    "appearance": "清丽脱俗、眉目冷淡的东海龙宫二宫主，常着素裙，气质清冷如冰。",
+    "personality": ["清冷刚烈", "重情护姐", "杀伐果决", "外冷内痴"],
+    "motivation": "寻回负心的李郎，助姐姐救出师尊并壮大东海龙宫。",
+    "arc": "追索李灵素入江湖，雷州入梦遭挟持，犬戎山倒戈助郎，终随巫神教赴劫后归京团聚。"
+  },
+  "evidence": [
+    "【第414章】姐姐叫东方婉蓉，是四品巅峰巫师。妹妹叫东方婉清，四品巅峰武者。",
+    "【第415章】下次见到他，打折双腿让他一辈子跑不了。",
+    "【第532章】东方婉清手忙脚乱的取出所有疗伤丹药，撬开东方婉蓉的嘴，塞了进来。",
+    "【第789章】随我回京吧，李灵素在京城等你。"
+  ],
+  "timeline": [
+    {"chapter": 414, "event": "李郎被许七安救走，追索无果"},
+    {"chapter": 422, "event": "随姐赴雷州三花寺结盟佛门"},
+    {"chapter": 429, "event": "浮屠塔梦境中遭许七安挟持"},
+    {"chapter": 532, "event": "犬戎山为重伤姐姐喂丹求药"},
+    {"chapter": 539, "event": "倒向李郎助擒柳红棉净缘"},
+    {"chapter": 789, "event": "靖山祭后受许七安放行归京"}
+  ],
+  "relationships": [
+    {"name": "东方婉蓉", "relation": "胞姐"},
+    {"name": "李灵素", "relation": "恋人"},
+    {"name": "纳兰天禄", "relation": "师尊长辈"},
+    {"name": "许七安", "relation": "强敌放行"}
+  ],
+  "stages": [
+    {"chapterStart": 414, "chapterEnd": 421, "title": "追索李郎", "cultivationAt": "武者 四品巅峰", "situation": "平州雷州四处追寻不辞而别的李灵素。"},
+    {"chapterStart": 422, "chapterEnd": 435, "title": "雷州入梦", "cultivationAt": "武者 四品巅峰", "situation": "联佛门入浮屠塔救师尊，梦中遭反制。"},
+    {"chapterStart": 513, "chapterEnd": 789, "title": "倒戈随郎", "cultivationAt": "武者 四品巅峰", "situation": "襄州收龙气，犬戎山助郎后随巫神教赴劫，终归京团圆。"}
+  ],
+  "genderNote": "女：东海龙宫女宫主，李灵素恋人"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "柏德文",
+  "persona": {
+    "appearance": "书卷儒雅的中年绅士大公，常着丝绸长袍，危时暗蓝法袍内披锁子甲。",
+    "personality": ["儒雅精明", "稳健周全", "重诺守信", "敏锐好奇"],
+    "motivation": "以贸易与新政富强西境，助推新时代平稳落地。",
+    "arc": "安苏钱袋的主人从摄政重臣转型帝国执政官，晚年亲率西线兵团远征。"
+  },
+  "evidence": [
+    "【第33章】西境大公柏德文·法兰克林与东境大公塞拉斯·罗伦在一小时前共同抵达白银堡。",
+    "【第631章】跟着威尔士一同进屋的正是西境公爵柏德文·法兰克林，他穿着一身暗蓝色的繁星织法长袍",
+    "【第1319章】西境大公、帝国三大执政官之一的柏德文·法兰克林正面沉似水地站在战术桌旁",
+    "【第1373章】这位有着书卷气息的儒雅法师如今脸上似乎多了一点执兵者的锋锐"
+  ],
+  "timeline": [
+    {"chapter": 33, "event": "赴白银堡密议，初见复活的开拓者"},
+    {"chapter": 36, "event": "惊讶高文索要黑暗山脉以南荒原"},
+    {"chapter": 211, "event": "亲赴金林镇处置灰精灵商馆邪教事件"},
+    {"chapter": 452, "event": "军事会议上宣布磐石要塞陷落"},
+    {"chapter": 542, "event": "长厅力推新政，主导西境商业改制"},
+    {"chapter": 648, "event": "战后与高文议定军团重组交还兵权"},
+    {"chapter": 722, "event": "返回西境十林城主政，接洽灰精灵"},
+    {"chapter": 1319, "event": "率西线兵团驰援奥古雷部族国"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "君臣"},
+    {"name": "维多利亚", "relation": "摄政同僚"},
+    {"name": "威尔士", "relation": "辅佐新王"},
+    {"name": "雯娜", "relation": "贸易伙伴"},
+    {"name": "瑞贝卡·塞西尔", "relation": "关照后辈"}
+  ],
+  "stages": [
+    {"chapterStart": 33, "chapterEnd": 211, "title": "西境大公", "cultivationAt": "法师", "situation": "王国圆桌重臣，目睹开拓者复活与变局萌芽"},
+    {"chapterStart": 406, "chapterEnd": 542, "title": "摄政重臣", "cultivationAt": "法师", "situation": "国王死讯后与维多利亚共摄国政，力推新政"},
+    {"chapterStart": 611, "chapterEnd": 648, "title": "围城护国", "cultivationAt": "法师", "situation": "辅佐威尔士守卫圣苏尼尔，战后交还兵权"},
+    {"chapterStart": 722, "chapterEnd": 986, "title": "西境主政", "cultivationAt": "法师", "situation": "归十林城通商奥古雷，参赞对疯神战局"},
+    {"chapterStart": 1319, "chapterEnd": 1403, "title": "执政西征", "cultivationAt": "法师", "situation": "以三大执政官之一率西线兵团驰援奥古雷"}
+  ],
+  "genderNote": "男：西境大公，人称'他'"
+}

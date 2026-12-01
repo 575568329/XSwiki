@@ -1,0 +1,31 @@
+{
+  "name": "金垣",
+  "persona": {
+    "appearance": "五行宫长老宗师，重伤残躯拼合亦能再战，老而弥辣",
+    "personality": ["悍勇担当", "豁达诙谐", "倾囊相授"],
+    "motivation": "护住新生路好苗子秦铭，为夜州血战到底",
+    "arc": "护送秦铭归途血战断后成名，沿途指点其刀法，终战死神殇平原"
+  },
+  "evidence": [
+    "【第317章】金垣和钱源两位第五境中期的宗师，面色都跟着变了。",
+    "【第318章】金垣起身，站在雷霆王鸟上，背对着秦铭，道：“小秦，你准备远遁吧，不要回头",
+    "【第319章】金垣感觉，这少年比那些祖师年少时还要猛！"
+  ],
+  "timeline": [
+    {"chapter": 316, "event": "归途讲龙吸水与东隅格局"},
+    {"chapter": 318, "event": "遭游猎者围攻，舍身断后碎躯"},
+    {"chapter": 319, "event": "拼躯再战，沿途指点秦铭"},
+    {"chapter": 325, "event": "与余根生联手斩妖魔宗师"},
+    {"chapter": 335, "event": "战死神殇平原，仅余半掌血肉"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "忘年护持"},
+    {"name": "余根生", "relation": "老友搭档"},
+    {"name": "雷霆王鸟", "relation": "同乘战友"}
+  ],
+  "stages": [
+    {"chapterStart": 316, "chapterEnd": 319, "title": "归途血战", "cultivationAt": "真形", "situation": "五境中期宗师护送秦铭，碎躯断后"},
+    {"chapterStart": 325, "chapterEnd": 335, "title": "血战殒落", "cultivationAt": "真形", "situation": "联手余根生复仇，殒于神殇平原"}
+  ],
+  "genderNote": "男：老宗师/他"
+}

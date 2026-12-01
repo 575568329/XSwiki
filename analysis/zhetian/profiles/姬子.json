@@ -1,0 +1,43 @@
+{
+  "name": "姬子",
+  "persona": {
+    "appearance": "相貌平平，身材不高大，气质普通，混在人海绝不会被注意。",
+    "personality": ["沉默寡言", "低调内敛", "孤勇血性", "重情念父"],
+    "motivation": "承虚空一脉不弱于人之志，护人族抗太古诸敌，寻父帝踪迹。",
+    "arc": "被封印的虚空帝子出世横击天皇子，随叶凡征战半生，黑暗动乱中喋血，终被天帝自残镜中救活。"
+  },
+  "evidence": [
+    "【第1058章】姬子，源自姬家，是……虚空大帝之子？！",
+    "【第1058章】虚空一脉从不弱于人，岂惧你威胁，南域不是你撒野的地方。",
+    "【第1071章】我很早就被封印了，对父亲的去向怎会知晓。",
+    "【第1071章】平凡的相貌，普通的气质，很难将他与虚空之子联系到一起。",
+    "【第1788章】当年一战，他曾眼睁睁的看着半面残镜伴这具破碎的躯体而去"
+  ],
+  "timeline": [
+    {"chapter": 1037, "event": "南域聚会登场，深藏不露"},
+    {"chapter": 1058, "event": "身份揭晓，压着天皇子打"},
+    {"chapter": 1059, "event": "以虚空秘术放逐凰虚道等"},
+    {"chapter": 1071, "event": "广寒阙与叶凡圣皇子对饮"},
+    {"chapter": 1199, "event": "神城大战，围杀两大杀圣"},
+    {"chapter": 1558, "event": "紫山探狠人之秘，动用虚空法则"},
+    {"chapter": 1603, "event": "黑暗动乱喋血，残躯伴残镜远去"},
+    {"chapter": 1788, "event": "自残镜获救，叶凡逆天夺命"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "生死之交"},
+    {"name": "圣皇子", "relation": "并肩兄弟"},
+    {"name": "姬紫月", "relation": "同族"},
+    {"name": "姬皓月", "relation": "同族神王"},
+    {"name": "天皇子", "relation": "生死大敌"},
+    {"name": "黑皇", "relation": "同伴"},
+    {"name": "姬成道", "relation": "族中后人"}
+  ],
+  "stages": [
+    {"chapterStart": 1037, "chapterEnd": 1041, "title": "深藏出世", "cultivationAt": "", "situation": "以南域后起之秀身份现身聚会，平淡无奇，无人看重。"},
+    {"chapterStart": 1058, "chapterEnd": 1071, "title": "帝子扬威", "cultivationAt": "", "situation": "身份揭晓为虚空大帝之子，独战天皇子，放逐凰虚道等重伤力撑。"},
+    {"chapterStart": 1169, "chapterEnd": 1212, "title": "神城血战", "cultivationAt": "圣人", "situation": "与叶凡圣皇子合力围杀人间地狱杀圣，渡劫印证天地。"},
+    {"chapterStart": 1539, "chapterEnd": 1603, "title": "征战殉道", "cultivationAt": "圣人", "situation": "随叶凡探紫山狠人秘，黑暗动乱血战中与盖九幽姜太虚一同喋血。"},
+    {"chapterStart": 1788, "chapterEnd": 1812, "title": "残镜复活", "cultivationAt": "", "situation": "至尊之伤被封残镜神祇虚界，叶凡以天帝法力逆天夺命救活。"}
+  ],
+  "genderNote": "男：虚空大帝之子，兄弟相称"
+}

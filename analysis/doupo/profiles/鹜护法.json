@@ -1,0 +1,42 @@
+{
+  "name": "鹜护法",
+  "persona": {
+    "appearance": "黑雾裹身的黑袍怪人，宽大斗篷下隐露一对殷红眼瞳，身形虚幻飘忽",
+    "personality": ["阴冷", "残忍", "嗜收灵魂", "色厉内荏"],
+    "motivation": "为魂殿四处猎捕强者灵魂，擒药尘、献云山之魂以邀殿主之赏",
+    "arc": "云岚宗大战中掳走药尘灵魂扬长而去，数年后叶城再战萧炎，被三色火莲击溃生擒"
+  },
+  "evidence": [
+    "【第684章】当年你们助韩枫那畜生对我出手，这般债，我们今日也好好算算！",
+    "【第695章】终于是将这个逃脱了这么多年的老家伙给抓住了",
+    "【第1074章】凭借着本身二星斗宗的实力，却是将达到八星斗宗实力的鹜护法击溃",
+    "【第1078章】这个当年在加玛帝国云岚山大展凶威，并且当着他的面将药老抓捕而走的魂殿护法"
+  ],
+  "timeline": [
+    {"chapter": 676, "event": "与云山暗约，觊觎古河灵魂"},
+    {"chapter": 684, "event": "应召现身云岚宗，大战药老"},
+    {"chapter": 685, "event": "黑色锁链锁魂，识破药老异火"},
+    {"chapter": 719, "event": "毙云山，强扯其灵魂离体"},
+    {"chapter": 720, "event": "吞噬云山与众长老灵魂暴涨"},
+    {"chapter": 694, "event": "黑幕落下，药老被捕"},
+    {"chapter": 1072, "event": "叶城重现，直面暴怒萧炎"},
+    {"chapter": 1078, "event": "兵败落入萧炎之手"}
+  ],
+  "relationships": [
+    {"name": "药尘", "relation": "猎捕对象"},
+    {"name": "萧炎", "relation": "死敌"},
+    {"name": "云山", "relation": "勾结吞噬"},
+    {"name": "韩枫", "relation": "旧日同谋"},
+    {"name": "天蛇", "relation": "叶城同盟"},
+    {"name": "彩鳞", "relation": "交手受挫"},
+    {"name": "紫妍", "relation": "受其所阻"}
+  ],
+  "stages": [
+    {"chapterStart": 684, "chapterEnd": 685, "title": "黑雾斗药老", "cultivationAt": "斗宗", "situation": "受云山之召现身云岚宗，以锁链魂技与药老鏖战"},
+    {"chapterStart": 716, "chapterEnd": 722, "title": "火莲之劫", "cultivationAt": "斗宗", "situation": "与药老两败俱伤，扯吞云山及众长老灵魂，实力暴涨"},
+    {"chapterStart": 694, "chapterEnd": 695, "title": "掳魂归殿", "cultivationAt": "斗宗", "situation": "黑幕捕走药老，将其灵魂囚于纳戒，欲回殿请赏"},
+    {"chapterStart": 1071, "chapterEnd": 1074, "title": "叶城再战", "cultivationAt": "八星斗宗", "situation": "随冰河谷围杀萧炎，被三色火莲重击，黑雾散现灵魂体"},
+    {"chapterStart": 1074, "chapterEnd": 1078, "title": "兵败被擒", "cultivationAt": "八星斗宗", "situation": "魂殿威吓失效，被二星斗宗的萧炎越级击溃生擒"}
+  ],
+  "genderNote": "男：自称本护法与老夫"
+}

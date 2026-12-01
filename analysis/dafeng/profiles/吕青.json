@@ -1,0 +1,39 @@
+{
+  "name": "吕青",
+  "persona": {
+    "appearance": "面容姣好的女捕头，浓眉英气，身段矫健如雌豹",
+    "personality": ["英姿飒爽", "干练严谨", "外冷内热", "重情守义"],
+    "motivation": "缉凶破案，与许七安并肩查案是平生快事",
+    "arc": "府衙女捕头因功升六扇门总捕头，对许七安情愫暗生而止于知己"
+  },
+  "evidence": [
+    "【第67章】这位女捕头面容姣好，大概三十出头，眉毛比一般女子浓，英姿飒爽。",
+    "【第69章】吕青仿佛一只矫健的雌豹，两条有力的大长腿疾奔，娇斥一声，终于将高频率震颤的刀尖捅入妖物腹部。",
+    "【第113章】府衙捕快吕青，提拔为六扇门总捕头。",
+    "【第796章】吕青现在是六扇门总捕头，官位越来越高，修为也越来越强，只是依旧没有嫁人。"
+  ],
+  "timeline": [
+    {"chapter": 67, "event": "联手打更人赴大黄山查妖物案"},
+    {"chapter": 69, "event": "与许七安等血战炼神境妖物"},
+    {"chapter": 95, "event": "查金吾卫小旗官被灭口案"},
+    {"chapter": 111, "event": "桑泊案会上共推硝石矿真相"},
+    {"chapter": 113, "event": "因功提拔为六扇门总捕头"},
+    {"chapter": 215, "event": "重逢许七安，亲手送还金牌"},
+    {"chapter": 232, "event": "封爵宴上闻议亲心生黯然"},
+    {"chapter": 287, "event": "科举舞弊案冒险通风报信"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "敬慕知己"},
+    {"name": "陈府尹", "relation": "府尹上官"},
+    {"name": "宋廷风", "relation": "办案同僚"},
+    {"name": "朱广孝", "relation": "办案同僚"},
+    {"name": "王捕头", "relation": "府衙同僚"}
+  ],
+  "stages": [
+    {"chapterStart": 67, "chapterEnd": 93, "title": "府衙捕头", "cultivationAt": "练气境", "situation": "联手打更人剿大黄山妖物，崭露头角"},
+    {"chapterStart": 94, "chapterEnd": 130, "title": "桑泊查案", "cultivationAt": "练气境", "situation": "协破硝石矿串联案，跃升总捕头"},
+    {"chapterStart": 215, "chapterEnd": 287, "title": "总捕头岁月", "cultivationAt": "", "situation": "修为精进，故友重逢情愫暗生"},
+    {"chapterStart": 796, "chapterEnd": 815, "title": "大劫前夕", "cultivationAt": "", "situation": "仍执掌六扇门，未婚守职至终章"}
+  ],
+  "genderNote": "女：三十出头的女捕头，通篇她称"
+}

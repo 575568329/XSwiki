@@ -1,0 +1,38 @@
+{
+  "name": "柳翎",
+  "persona": {
+    "appearance": "身形挺拔的英俊青年，面容含阴柔笑意，举止绅士做派，袍服光鲜",
+    "personality": ["高傲", "善妒", "重师门", "输得起"],
+    "motivation": "夺大会冠军证明己身，追求纳兰嫣然，不负丹王师门栽培",
+    "arc": "炼药师大会三度不敌岩枭，性子收敛心服，随师古河隐居后再遇萧炎自叹弗如"
+  },
+  "evidence": [
+    "【第199章】他天赋不弱，这么多年，古河的本事，他也是学了将近三四层",
+    "【第204章】我要让你在嫣然面前输得一败涂地！",
+    "【第225章】这次的确输得不冤，等此次回去之后，我会跟着老师安心修炼",
+    "【第762章】他还只是一个正在为五品之阶努力奋斗的四品炼药师"
+  ],
+  "timeline": [
+    {"chapter": 199, "event": "大会内测率先交卷"},
+    {"chapter": 204, "event": "唇语向岩枭下战书"},
+    {"chapter": 217, "event": "祭出火山焰鼎兽火"},
+    {"chapter": 219, "event": "四品丹香一度压群"},
+    {"chapter": 223, "event": "败于萧炎三纹青灵丹"},
+    {"chapter": 225, "event": "拱手认输，傲气收敛"},
+    {"chapter": 239, "event": "惊悉岩枭即萧炎本尊"},
+    {"chapter": 762, "event": "陪师隐居，自叹差距"}
+  ],
+  "relationships": [
+    {"name": "古河", "relation": "师徒"},
+    {"name": "纳兰嫣然", "relation": "求慕"},
+    {"name": "萧炎", "relation": "由妒转服"},
+    {"name": "炎利", "relation": "大会争锋"}
+  ],
+  "stages": [
+    {"chapterStart": 199, "chapterEnd": 208, "title": "大会锋芒", "cultivationAt": "", "situation": "帝都炼药师大会内测夺先，视岩枭为争冠与情场双重对手"},
+    {"chapterStart": 210, "chapterEnd": 225, "title": "三轮折戟", "cultivationAt": "", "situation": "凭四品丹药一度领先全场，终不敌三纹青灵丹，败后心服收敛"},
+    {"chapterStart": 238, "chapterEnd": 261, "title": "随师观战", "cultivationAt": "", "situation": "伴古河赴三年之约观战，惊悉岩枭真身，自认差距悬殊"},
+    {"chapterStart": 762, "chapterEnd": 762, "title": "隐居迎故", "cultivationAt": "", "situation": "四品炼药师随师隐居，奉茶间惊闻萧炎已具六品之能"}
+  ],
+  "genderNote": "男：文中青年男子"
+}

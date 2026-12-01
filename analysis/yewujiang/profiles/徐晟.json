@@ -1,0 +1,35 @@
+{
+  "name": "徐晟",
+  "persona": {
+    "appearance": "赤霞城一带的年轻游商，行事干练，常年带队穿越荒漠夜路。",
+    "personality": ["稳重仗义", "谨慎敬畏", "健谈爽朗"],
+    "motivation": "行商糊口之余广结善缘，把带出大山的少年视作平生骄傲。",
+    "arc": "从游商转做灵性猎人受挫，后成家立业，以引秦铭出山为最大成就。"
+  },
+  "evidence": [
+    "【第63章】在本地颇有口碑，经常往来赤霞城与这片偏远之地",
+    "【第71章】说是百死一生都不足以描述那里的危险，你还年少，不要因为一时冲动而赌上自己的性命。",
+    "【第79章】他是新生五次的高手，可也不过可以扛鼎三千多斤，远比不上现在的秦铭。",
+    "【第457章】最大的成就便是将小秦带出大山，让他名动天下。"
+  ],
+  "timeline": [
+    {"chapter": 63, "event": "有偿带队，引秦铭出大山"},
+    {"chapter": 65, "event": "夜渡荒漠遇诡雾，稳众引路"},
+    {"chapter": 70, "event": "结伴猎白猿，同寻雪莲"},
+    {"chapter": 71, "event": "力劝秦铭莫赴春雷踏青"},
+    {"chapter": 74, "event": "带秦铭测体质，惊其生机"},
+    {"chapter": 79, "event": "做灵性猎人遭偷袭受伤"},
+    {"chapter": 167, "event": "随秦铭端掉郑茂泽据点"},
+    {"chapter": 457, "event": "与周琳成家，生子聚饮"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "引路挚友"},
+    {"name": "吴峥", "relation": "友人"}
+  ],
+  "stages": [
+    {"chapterStart": 63, "chapterEnd": 74, "title": "荒漠引路", "cultivationAt": "新生", "situation": "有偿带队往返赤霞城，与秦铭结下情谊。"},
+    {"chapterStart": 79, "chapterEnd": 167, "title": "城中猎人", "cultivationAt": "新生（五次）", "situation": "转做灵性猎人受挫，助力秦铭端掉截胡据点。"},
+    {"chapterStart": 273, "chapterEnd": 735, "title": "安居故人", "cultivationAt": "新生（五次）", "situation": "娶周琳生子，人到中年仍与秦铭小聚不断。"}
+  ],
+  "genderNote": "男：游商，人称徐哥"
+}

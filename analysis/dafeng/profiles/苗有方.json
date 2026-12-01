@@ -1,0 +1,43 @@
+{
+  "name": "苗有方",
+  "persona": {
+    "appearance": "皮肤黝黑五官平凡的青年游侠，精瘦精明，一双眼睛灿灿生辉。",
+    "personality": ["侠气正义", "蔫坏促狭", "自恋嘴硬", "滑头惜命"],
+    "motivation": "行侠仗义扬名江湖，抱紧许七安大腿出人头地。",
+    "arc": "龙气宿主出身市井，被许七安收编后南疆历练、青州从军，终入天地会，战后跻身禁军四品。"
+  },
+  "evidence": [
+    "【第472章】他相貌平平，皮肤黝黑，双眼炯炯有神，给人一种精瘦、精明的感觉。",
+    "【第489章】苗有方，男，今年二十有三。",
+    "【第662章】苗有方这厮蔫儿坏，他故意这么说，是在引导天宗圣子回忆自己内心最难以启齿的事",
+    "【第796章】苗有方在禁军里混的不错，已经踏入四品，就等着熬资历或立军功升职成统领。"
+  ],
+  "timeline": [
+    {"chapter": 472, "event": "雍州赌坊十赌九赢"},
+    {"chapter": 479, "event": "遭龙气猎捕春意浓被擒"},
+    {"chapter": 489, "event": "许七安验品性抽龙气收编"},
+    {"chapter": 510, "event": "庙神拘魂移星换斗得救"},
+    {"chapter": 592, "event": "松山县任副将协守孤城"},
+    {"chapter": 662, "event": "引荐袁护法引火烧身"},
+    {"chapter": 726, "event": "天地会护法衣柜社死"},
+    {"chapter": 796, "event": "入禁军四品待升统领"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "伯乐主公"},
+    {"name": "许新年", "relation": "主将"},
+    {"name": "李灵素", "relation": "损友"},
+    {"name": "袁护法", "relation": "旧识"},
+    {"name": "金莲道长", "relation": "天地会主"},
+    {"name": "楚元缜", "relation": "会中同侪"},
+    {"name": "姬玄", "relation": "追杀仇家"},
+    {"name": "净缘", "relation": "夺气仇家"}
+  ],
+  "stages": [
+    {"chapterStart": 472, "chapterEnd": 488, "title": "龙气游侠", "cultivationAt": "", "situation": "气运骤增赌坊横财，遭各路人马围猎。"},
+    {"chapterStart": 489, "chapterEnd": 591, "title": "随行历练", "cultivationAt": "", "situation": "被许七安收编，随行南疆历险开眼界。"},
+    {"chapterStart": 592, "chapterEnd": 660, "title": "青州从军", "cultivationAt": "", "situation": "任许新年副将，松山守城血战叛军。"},
+    {"chapterStart": 661, "chapterEnd": 795, "title": "天地会岁月", "cultivationAt": "", "situation": "随会护法渡劫，读心闹剧频出洋相。"},
+    {"chapterStart": 796, "chapterEnd": 815, "title": "禁军武官", "cultivationAt": "武夫 四品", "situation": "战后在禁军任职，四品静待升统领。"}
+  ],
+  "genderNote": "男：自称本大侠"
+}

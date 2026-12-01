@@ -1,0 +1,40 @@
+{
+  "name": "元古",
+  "persona": {
+    "appearance": "雄伟高挑如魔岳，古铜肌肤黑发，左眼黑日右眼血月，魔雾缠身。",
+    "personality": ["残酷冷酷", "高傲自负", "执着证道", "重己尊严"],
+    "motivation": "舍弃亲族一切只为证道，压境与人族圣体公平一战，赢取大帝之路。",
+    "arc": "太古元皇第八代孙出世，斩道后与叶凡约战栖霞原，压境力战落败，证道成空化作光雨。"
+  },
+  "evidence": [
+    "【第805章】元古左眼是一轮黑日，右眼是一轮血月，雄伟高挑",
+    "【第856章】元古体内流淌有元皇的血，古族皆知，他的肉身代表了不朽",
+    "【第860章】舍弃一切，遗忘所有亲人与朋友，在这一世复生，只为证道",
+    "【第861章】每一个人都是自己人生唯一主角，都有自己的故事，元古不可谓不强",
+    "【第862章】元古被斩，人族圣体胜出，传到了这颗古星的每一个角落"
+  ],
+  "timeline": [
+    {"chapter": 751, "event": "太古出世，位列王族传奇"},
+    {"chapter": 795, "event": "与圣体相互追杀于诸城间"},
+    {"chapter": 805, "event": "遭段德叫阵，与圣体结怨更深"},
+    {"chapter": 848, "event": "斩道入仙三，再遇圣皇子对峙"},
+    {"chapter": 853, "event": "栖霞原约战人族圣体"},
+    {"chapter": 856, "event": "遭立劈两半，宝轮复生鏖战"},
+    {"chapter": 861, "event": "压境公平一战，落败身死"},
+    {"chapter": 862, "event": "死讯传遍五域，圣体威名大震"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "生死大敌"},
+    {"name": "圣皇子", "relation": "宿敌"},
+    {"name": "庞博", "relation": "追杀过他"},
+    {"name": "天皇子", "relation": "同盟"},
+    {"name": "段德", "relation": "叫阵冤家"}
+  ],
+  "stages": [
+    {"chapterStart": 750, "chapterEnd": 795, "title": "太古出世", "cultivationAt": "仙台", "situation": "元皇第八代孙随太古出世，列王族传奇，曾追杀庞博夺妖帝九斩。"},
+    {"chapterStart": 795, "chapterEnd": 848, "title": "猎杀圣体", "cultivationAt": "仙台", "situation": "与叶凡天皇子相互追杀于神城天魔山间，处处针锋相对。"},
+    {"chapterStart": 849, "chapterEnd": 861, "title": "栖霞决战", "cultivationAt": "仙台", "situation": "斩道入仙三，约战栖霞原，压境公平对决，鏖战落败身死。"},
+    {"chapterStart": 862, "chapterEnd": 862, "title": "身后威名", "cultivationAt": "", "situation": "被斩之讯震动五域，成为圣体成帝路上最著名的一战。"}
+  ],
+  "genderNote": "男：原文以他相称"
+}

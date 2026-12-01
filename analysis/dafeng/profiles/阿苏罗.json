@@ -1,0 +1,40 @@
+{
+  "name": "阿苏罗",
+  "persona": {
+    "appearance": "身高九尺，皮肤漆黑，眉骨凸起，虬结肌肉一块块纹起；常披红黄袈裟，脑后燃火环。",
+    "personality": ["倨傲淡泊", "隐忍深沉", "重族复仇", "外冷内烈", "桀骜自负"],
+    "motivation": "为被佛门镇杀的父族复仇，救修罗族挣脱四大皆空之奴役。",
+    "arc": "修罗王幼子，皈佛证罗汉果位；诈死潜伏佛门，归位后暗结许七安反戈一击，终成大奉阵营巅峰战力。"
+  },
+  "evidence": [
+    "【第551章】阿苏罗是阿修罗的另一种叫法，它是一个称号，只有修罗族中最强大的战士才能拥有。",
+    "【第553章】阿苏罗是修罗王幼子，既是得证杀贼果位的罗汉，也是具备金刚体魄的三品武者。",
+    "【第637章】佛门镇杀你父亲，杀你族人，把你洗脑成最虔诚的佛徒。",
+    "【第737章】第一个愿望，大奉银锣许七安在我身边。"
+  ],
+  "timeline": [
+    {"chapter": 551, "event": "夜姬遇袭，修罗王幼子归位之秘"},
+    {"chapter": 559, "event": "南法寺夜战，被假佛子诓问"},
+    {"chapter": 560, "event": "应供果位召分身，识破术士炮台"},
+    {"chapter": 608, "event": "神殊出世，天眼通避杀局"},
+    {"chapter": 637, "event": "亮明天地会八号身份，道复仇之志"},
+    {"chapter": 661, "event": "拳贯伽罗树，头骨碎而不退"},
+    {"chapter": 737, "event": "应供许愿救许七安，中封魔钉"},
+    {"chapter": 776, "event": "与度厄败走，逃过行者法相"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "盟友"},
+    {"name": "神殊", "relation": "生父"},
+    {"name": "九尾天狐", "relation": "兄妹"},
+    {"name": "度厄", "relation": "同门"},
+    {"name": "赵守", "relation": "渡劫并肩"}
+  ],
+  "stages": [
+    {"chapterStart": 551, "chapterEnd": 596, "title": "归位守塔", "cultivationAt": "二品罗汉", "situation": "镇守南法寺封印之塔，被许七安夺走神殊残肢"},
+    {"chapterStart": 597, "chapterEnd": 640, "title": "暗结天地会", "cultivationAt": "二品罗汉", "situation": "亮明八号身份，与许七安定反佛同盟暗交易"},
+    {"chapterStart": 655, "chapterEnd": 700, "title": "反戈伐佛", "cultivationAt": "二品", "situation": "拔除封魔钉晋二品，力战伽罗树菩萨头骨碎裂"},
+    {"chapterStart": 720, "chapterEnd": 780, "title": "渡劫与北境", "cultivationAt": "二品巅峰", "situation": "联赵守金莲战菩萨，随度厄探西域险境逃生"},
+    {"chapterStart": 800, "chapterEnd": 815, "title": "大劫同袍", "cultivationAt": "二品巅峰", "situation": "雷州血战佛陀法相，与中原超凡共御超品"}
+  ],
+  "genderNote": "男：修罗王幼子"
+}

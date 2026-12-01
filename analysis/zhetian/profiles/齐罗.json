@@ -1,0 +1,39 @@
+{
+  "name": "齐罗",
+  "persona": {
+    "appearance": "拄杖老迈的老者，一目浑浊一目黑窟窿，杀气内敛的可怖老杀手。",
+    "personality": ["老辣狠绝", "外谐内正", "执着复仇", "忠义护主"],
+    "motivation": "为古天庭复仇，倾覆地狱与人世间两大杀手神朝，以杀证道。",
+    "arc": "古天庭遗老隐世杀手，助叶凡重建天庭，血洗杀手神朝了却万古夙仇，终坐化离世。"
+  },
+  "evidence": [
+    "【第830章】齐罗很老迈，拄着一条拐杖，一只眼睛很浑浊，另一只则是一个黑窟窿，像是连接着一个宇宙黑洞，非常可怖。",
+    "【第836章】遥想当年，天庭之主一手持无上的权杖，一手持时间之书，所向披靡",
+    "【第1202章】齐罗的头上，一座晶莹的古塔浮现，以圣骨铸成，防御住了攻击，手中化血刀剖开了乾坤",
+    "【第1785章】从最早的姜老伯、张五爷，到后来的胜佛、古天舒、齐罗，再到人魔、老疯子"
+  ],
+  "timeline": [
+    {"chapter": 830, "event": "悬空古阙现身，与叶凡初识结盟"},
+    {"chapter": 835, "event": "入天璇旧地，赠资扶立天庭"},
+    {"chapter": 914, "event": "重创华云飞背后的护道半圣"},
+    {"chapter": 915, "event": "半圣之身，被誉将成杀圣"},
+    {"chapter": 1191, "event": "与地狱杀圣生死血战"},
+    {"chapter": 1202, "event": "攻破白骨殿堂，覆灭杀手神朝"},
+    {"chapter": 1204, "event": "炼化世界石，重开天之村小界"},
+    {"chapter": 1785, "event": "坐化离世，天帝送行"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "誓死辅佐"},
+    {"name": "老刀把子", "relation": "祖孙"},
+    {"name": "叶瞳", "relation": "师承调教"},
+    {"name": "花花", "relation": "调教后辈"},
+    {"name": "黑皇", "relation": "斗嘴同伴"}
+  ],
+  "stages": [
+    {"chapterStart": 830, "chapterEnd": 877, "title": "遗老结盟", "cultivationAt": "", "situation": "古天庭遗老蛰伏天之村，认主叶凡倾囊相助，护村育才。"},
+    {"chapterStart": 901, "chapterEnd": 916, "title": "半圣护道", "cultivationAt": "", "situation": "以杀证道重创华云飞背后的护道半圣，被公认将成杀圣。"},
+    {"chapterStart": 1182, "chapterEnd": 1204, "title": "杀圣雪仇", "cultivationAt": "圣人", "situation": "跃升杀圣，随叶凡攻破地狱与人世间，了却万古夙仇。"},
+    {"chapterStart": 1473, "chapterEnd": 1785, "title": "天庭柱石", "cultivationAt": "圣人", "situation": "镇守天庭天之村，育叶瞳花花等才，终老坐化，天帝送行。"}
+  ],
+  "genderNote": "男：老刀把子之祖父，老者称老朽"
+}

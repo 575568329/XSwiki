@@ -1,0 +1,40 @@
+{
+  "name": "唐羽裳",
+  "persona": {
+    "appearance": "红裙女子，不施粉黛，肤白如玉，天仙之姿",
+    "personality": ["高冷矜傲", "记仇好胜", "外冷内热"],
+    "motivation": "以玉京之主后裔之身争锋群星时代，赢回颜面",
+    "arc": "高傲神女败于秦铭后随其闯异界野化，渐生情愫，双树村坦然话别"
+  },
+  "evidence": [
+    "【第389章】正在接近昆崚城的红衣女子唐羽裳，还有白衣少年白蒙，在地平线上看到了这抹横过大地的流光。",
+    "【第532章】记仇的大唐不领情，此时她全身都在发光，信心爆棚，睥睨着对手",
+    "【第557章】如果能拿下玉京之主的血脉后裔，可做的文章就太多了。",
+    "【第570章】唐羽裳羞愤，道：「喵的，渣铭，跟着你出来，我绝代风华————半毁！」"
+  ],
+  "timeline": [
+    {"chapter": 389, "event": "与白蒙同赴昆崚城"},
+    {"chapter": 390, "event": "昆崚城外与高禅切磋"},
+    {"chapter": 532, "event": "入金榜意识空间邀战秦铭"},
+    {"chapter": 533, "event": "切磋落败，险挨最后一脚"},
+    {"chapter": 557, "event": "蟾宫渡血战天族闪电兽"},
+    {"chapter": 569, "event": "随秦铭远赴异界历练"},
+    {"chapter": 585, "event": "困于蛮仙界，疑已野化"},
+    {"chapter": 737, "event": "双树村与将行的秦铭叙别"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "欢喜冤家"},
+    {"name": "白蒙", "relation": "亲缘"},
+    {"name": "高禅", "relation": "切磋对手"},
+    {"name": "姚若仙", "relation": "不和"},
+    {"name": "金榜", "relation": "盟友"}
+  ],
+  "stages": [
+    {"chapterStart": 389, "chapterEnd": 393, "title": "昆崚初现", "cultivationAt": "", "situation": "泰墟红衣神女入昆崚，被地仙穆青禾看重"},
+    {"chapterStart": 532, "chapterEnd": 533, "title": "邀战受挫", "cultivationAt": "", "situation": "金榜空间与秦铭切磋落败，誓要翻盘"},
+    {"chapterStart": 557, "chapterEnd": 558, "title": "蟾宫渡血战", "cultivationAt": "", "situation": "金榜开枷锁后镇守渡口，血裔身份泄露"},
+    {"chapterStart": 569, "chapterEnd": 586, "title": "异界野化", "cultivationAt": "", "situation": "随秦铭闯异界化形妖狐，后困蛮仙界"},
+    {"chapterStart": 737, "chapterEnd": 738, "title": "双树话别", "cultivationAt": "", "situation": "于双树村与远行的秦铭坦然话别"}
+  ],
+  "genderNote": "女：红衣女子/仙子/她"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "纳兰桀",
+  "persona": {
+    "appearance": "气度威严的苍老强者，抚须而立，眉宇间带着军人世家的高傲",
+    "personality": ["桀骜", "重诺好面子", "护家族", "识时务"],
+    "motivation": "守住婚约颜面与纳兰家基业，在帝国权势更迭中为家族择路",
+    "arc": "狮心元帅，受萧炎驱毒之恩却怯于云岚宗未援，目睹其崛起悔恨交加，终率家族归附炎盟"
+  },
+  "evidence": [
+    "【第4章】纳兰桀这老头不仅性子桀骜，而且为人又极其在乎承喏",
+    "【第463章】连纳兰桀斗王级别的实力，都是被这东西差点搞得丧命",
+    "【第656章】虽然不知道萧炎如今还会不会理会我们，不过，为了家族着想，你还是尽力与他接触一下吧。",
+    "【第696章】萧炎先生，请先不要出手，让老夫好好劝劝这个丫头！"
+  ],
+  "timeline": [
+    {"chapter": 4, "event": "与萧炎祖父定指腹为婚之约"},
+    {"chapter": 195, "event": "化名岩枭的萧炎登门驱毒"},
+    {"chapter": 200, "event": "大会厅中关切岩枭安危"},
+    {"chapter": 218, "event": "提醒嫣然三年之约将至"},
+    {"chapter": 239, "event": "惊悉岩枭即是萧炎"},
+    {"chapter": 656, "event": "云岚宗将倾，嘱咐纳兰肃结好萧炎"},
+    {"chapter": 669, "event": "表态共伐云岚宗"},
+    {"chapter": 698, "event": "劝嫣然随其归家避战"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "恩怨交织"},
+    {"name": "纳兰嫣然", "relation": "祖孙"},
+    {"name": "纳兰肃", "relation": "父子"},
+    {"name": "加刑天", "relation": "同朝老臣"},
+    {"name": "腾山", "relation": "同朝武将"}
+  ],
+  "stages": [
+    {"chapterStart": 4, "chapterEnd": 105, "title": "婚约风波", "cultivationAt": "斗王", "situation": "亲口定下指腹为婚，孙女退婚令其在家暴跳如雷"},
+    {"chapterStart": 195, "chapterEnd": 227, "title": "岩枭驱毒", "cultivationAt": "斗王", "situation": "身中奇毒命悬一线，以七幻青灵涎为酬请岩枭数次驱毒"},
+    {"chapterStart": 239, "chapterEnd": 251, "title": "三年之约", "cultivationAt": "斗王", "situation": "目睹岩枭即萧炎又见其大放异彩，悔愧交加却未敢援手"},
+    {"chapterStart": 653, "chapterEnd": 670, "title": "云岚宗之战", "cultivationAt": "斗王", "situation": "闭门观望后权衡利害，率纳兰家表态共伐云岚宗"},
+    {"chapterStart": 696, "chapterEnd": 708, "title": "归附炎盟", "cultivationAt": "斗王", "situation": "苦劝嫣然勿与萧炎为敌，携家族加入萧炎主导的联盟"}
+  ],
+  "genderNote": "男：狮心元帅，嫣然祖父"
+}

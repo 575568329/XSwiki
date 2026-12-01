@@ -1,0 +1,40 @@
+{
+  "name": "赫拉戈尔",
+  "persona": {
+    "appearance": "淡金长袍金法冠的中年人形，金色竖瞳，真身为百米金色巨龙。",
+    "personality": ["恭谨隐忍", "审慎周密", "旧情深藏", "任事担当"],
+    "motivation": "护住龙族最后的血脉与文明，终结百万年神明阴影。",
+    "arc": "侍神百万年的龙祭司，于国破之际倒戈领航，引龙族迈入凡人纪元。"
+  },
+  "evidence": [
+    "【第949章】塔尔隆德社会中“神权”部分的最高代言人",
+    "【第1032章】龙族等了一百八十七万年才等来这一次机会",
+    "【第1055章】将这一切交予高文·塞西尔——这是第三个故事的必要元素。",
+    "【第1195章】曾经侍奉龙神，又悍然掀起反抗之旗的太古巨龙"
+  ],
+  "timeline": [
+    {"chapter": 688, "event": "侍立龙神身侧百万年如一日"},
+    {"chapter": 880, "event": "向龙神禀报塞西尔帝国动向"},
+    {"chapter": 949, "event": "接引高文一行入上层圣殿"},
+    {"chapter": 1032, "event": "塔尔隆德陷落，驾古舰突围"},
+    {"chapter": 1055, "event": "主持成年礼，拾获龙蛋与神谕"},
+    {"chapter": 1195, "event": "亲寻失忆冒险家莫迪尔"},
+    {"chapter": 1499, "event": "与重生恩雅圆桌重逢"},
+    {"chapter": 1593, "event": "深海布设文明备份后手"}
+  ],
+  "relationships": [
+    {"name": "龙神", "relation": "旧主"},
+    {"name": "恩雅", "relation": "旧主新身"},
+    {"name": "安达尔", "relation": "千年战友"},
+    {"name": "巴洛格尔", "relation": "老友同僚"},
+    {"name": "莫迪尔", "relation": "照拂之人"},
+    {"name": "高文·塞西尔", "relation": "盟友"}
+  ],
+  "stages": [
+    {"chapterStart": 688, "chapterEnd": 950, "title": "龙神祭司", "cultivationAt": "高阶龙祭司", "situation": "侍奉龙神百万年，为神权最高代言人。"},
+    {"chapterStart": 1030, "chapterEnd": 1060, "title": "国破领航", "cultivationAt": "太古巨龙", "situation": "驾太古古舰冲出末日，主持成年礼斩断神系。"},
+    {"chapterStart": 1190, "chapterEnd": 1230, "title": "重建当国", "cultivationAt": "太古巨龙", "situation": "以三领袖之姿治理废土上的塔尔隆德残邦。"},
+    {"chapterStart": 1490, "chapterEnd": 1593, "title": "联盟栋梁", "cultivationAt": "太古巨龙", "situation": "代表龙族参与联盟决策，布设文明备份。"}
+  ],
+  "genderNote": "男：男性代词，中年人形"
+}

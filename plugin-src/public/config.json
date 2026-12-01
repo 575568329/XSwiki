@@ -1,4 +1,8 @@
 {
   "dataServer": "http://101.201.107.139:8300",
+  "communityServer": "http://127.0.0.1:8400",
+  "statsServer": "",
+  "statsToken": "",
+  "statsProject": "novel-wiki",
   "checkTtlMin": 30
 }

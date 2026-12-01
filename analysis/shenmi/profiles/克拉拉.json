@@ -26,5 +26,34 @@
     {"name": "伊莎贝拉", "relation": "师父"},
     {"name": "李察", "relation": "挚友"}
   ],
-  "stages": []
+  "stages": [
+    {
+      "chapterStart": 155,
+      "chapterEnd": 175,
+      "title": "学姐初现",
+      "cultivationAt": "从业者",
+      "situation": "研一学姐因事缺席灯会，随导师登门结识李察。"
+    },
+    {
+      "chapterStart": 176,
+      "chapterEnd": 392,
+      "title": "研修历练",
+      "cultivationAt": "从业者",
+      "situation": "随伊莎贝拉读研，参与学界事务渐获倚重。"
+    },
+    {
+      "chapterStart": 393,
+      "chapterEnd": 502,
+      "title": "重伤疗愈",
+      "cultivationAt": "从业者",
+      "situation": "海难左脸重创证词封存，疗养所受李察诊治。"
+    },
+    {
+      "chapterStart": 503,
+      "chapterEnd": 545,
+      "title": "晋升成名",
+      "cultivationAt": "小精通",
+      "situation": "过答辩融灵音叉晋升，24岁新秀获伯爵点名。"
+    }
+  ]
 }

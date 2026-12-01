@@ -1,0 +1,42 @@
+{
+  "name": "余根生",
+  "persona": {
+    "appearance": "头发稀疏的老者，平日笑眯眯，郑重时自有威严，后成断臂残躯。",
+    "personality": ["笑面热忱", "护短果决", "舍命护犊", "谦冲知命"],
+    "motivation": "为新生路寻扛起大梁的传人，护秦铭这颗希望之星走得更远。",
+    "arc": "识出秦铭祖师之资后倾力护道，天堑断臂血战异域大宗师，暮年受秦铭以改命经续命冲祖师境。"
+  },
+  "evidence": [
+    "【第201章】余根生、赵梓渊两人年岁都很大了，头发稀疏，平日笑眯眯",
+    "【第297章】大袖飘飘，余根生进入茶室，灵场扭曲虚空",
+    "【第561章】“小秦，你在天堑中吗？”余根生呼唤",
+    "【第562章】余根生开口：「无妨，他也不好受，我就是死，也要拉上他。」"
+  ],
+  "timeline": [
+    {"chapter": 200, "event": "与赵梓渊在山河学府考察秦铭禀赋"},
+    {"chapter": 230, "event": "秘界外寻回秦铭乌耀祖，随行护道"},
+    {"chapter": 259, "event": "大袖横扫诛杀心怀不轨的跟踪者"},
+    {"chapter": 261, "event": "通融仙路为秦铭换八景神照经机缘"},
+    {"chapter": 297, "event": "仙坟现身震慑赫连家族护住秦铭"},
+    {"chapter": 492, "event": "拖着病体赶来暗中守护秦铭"},
+    {"chapter": 561, "event": "不顾劝阻冒死闯天堑寻秦铭"},
+    {"chapter": 562, "event": "血战白发大宗师双臂俱失"},
+    {"chapter": 725, "event": "秦铭以改命经助其冲击祖师境"},
+    {"chapter": 737, "event": "踹秦铭屁股，戏称没有一顿打白挨"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "护道恩师"},
+    {"name": "赵梓渊", "relation": "学府老友"},
+    {"name": "孟星海", "relation": "新生路同道"},
+    {"name": "黎青云", "relation": "新生路同道"},
+    {"name": "唐羽裳", "relation": "护佑后辈"},
+    {"name": "乌耀祖", "relation": "看顾后辈"}
+  ],
+  "stages": [
+    {"chapterStart": 200, "chapterEnd": 264, "title": "学府长老", "cultivationAt": "", "situation": "执掌山河学府新生路教务，慧眼识出秦铭祖师级禀赋。"},
+    {"chapterStart": 265, "chapterEnd": 414, "title": "随行护道", "cultivationAt": "灵场境", "situation": "秘界、仙坟一路随行护道，硬撼赫连家族庞然大物。"},
+    {"chapterStart": 492, "chapterEnd": 564, "title": "拼死守护", "cultivationAt": "大宗师", "situation": "病体赴援，闯天堑寻人，断臂血战异域白发大宗师。"},
+    {"chapterStart": 576, "chapterEnd": 738, "title": "暮年余晖", "cultivationAt": "大宗师", "situation": "山河学府养伤，双树村静养，秦铭助其练改命经冲祖师境。"}
+  ],
+  "genderNote": "男：自称糟老头子"
+}

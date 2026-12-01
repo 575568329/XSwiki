@@ -1,0 +1,35 @@
+{
+  "name": "伊莲",
+  "persona": {
+    "appearance": "金发的白银精灵侍女，纤瘦敏捷，双剑近战身法快如闪电。",
+    "personality": ["沉静忠诚", "外冷内护", "敏锐干练", "直言敢谏"],
+    "motivation": "守护一同长大的女皇，替白银帝国看清人间剧变。",
+    "arc": "从捣乱小丫头到女皇剑侍，七百年后随主君征战神灾、议定大陆新局。"
+  },
+  "evidence": [
+    "【第1077章】当年那个整天和你一起到处捣乱的小丫头",
+    "【第1315章】金发精灵手中的双剑如花朵般绽放，以近乎音速斩向第二个敌人",
+    "【第1315章】我说过的，这片污浊的土地还不配吞噬您的生命",
+    "【第1419章】在以粮食危机、医疗援助、战后利益划分这种沉重严肃话题为主基调的塔拉什会议上"
+  ],
+  "timeline": [
+    {"chapter": 1077, "event": "引见故人，见证白银帝国结盟"},
+    {"chapter": 1087, "event": "刺探环大陆航线情报归禀女皇"},
+    {"chapter": 1315, "event": "圣殿废墟中连战七波畸变体"},
+    {"chapter": 1342, "event": "迎阿莫恩与贝尔娜驰援高岭防线"},
+    {"chapter": 1419, "event": "塔拉什会议后忧谈粮荒与星海"}
+  ],
+  "relationships": [
+    {"name": "贝尔塞提娅", "relation": "主君"},
+    {"name": "高文·塞西尔", "relation": "故人长辈"},
+    {"name": "阿莫恩", "relation": "盟友信使"},
+    {"name": "贝尔提拉", "relation": "旧识姐姐"}
+  ],
+  "stages": [
+    {"chapterStart": 1077, "chapterEnd": 1297, "title": "宫廷侍女", "cultivationAt": "", "situation": "兼掌情报传递与贴身护卫"},
+    {"chapterStart": 1298, "chapterEnd": 1341, "title": "圣殿血战", "cultivationAt": "", "situation": "随女皇巡视坠毁圣殿，力战畸变体"},
+    {"chapterStart": 1342, "chapterEnd": 1431, "title": "驰援高岭", "cultivationAt": "", "situation": "接应树人军团，稳固高岭防线"},
+    {"chapterStart": 1419, "chapterEnd": 1443, "title": "战后议政", "cultivationAt": "", "situation": "参赞塔拉什会议善后诸务"}
+  ],
+  "genderNote": "女：女皇贴身侍女"
+}

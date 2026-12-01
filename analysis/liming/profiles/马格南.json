@@ -1,0 +1,40 @@
+{
+  "name": "马格南",
+  "persona": {
+    "appearance": "红色短发炸毛、身材矮小的中年男人，网络中的自我形象却高大威猛。",
+    "personality": ["暴躁粗声", "心直口快", "勇猛可靠", "荤素不忌"],
+    "motivation": "对抗上层叙事者，死后也要把毕生知识传承下去。",
+    "arc": "永眠者大主教沙箱之战中肉身殒落，以意识投影存续执教帝国学院。"
+  },
+  "evidence": [
+    "【第779章】这是永眠者中资历较老的一位大主教，据说脾气颇为暴躁，在意识领域有着独到的见解",
+    "【第809章】这个红色短发、身材矮小的永眠者大主教一边坐在了长桌旁",
+    "【第820章】这位气质阴沉严肃的大主教看着明显是以幻象形态出现在大厅中的马格南",
+    "【第1004章】我已经在这儿等你一个世纪了！"
+  ],
+  "timeline": [
+    {"chapter": 779, "event": "网络会议首度亮相，随队再探幻影小镇"},
+    {"chapter": 783, "event": "自述曾为战神教会牧师，后成噩梦导师"},
+    {"chapter": 806, "event": "入选一号沙箱探索队，拒写遗书"},
+    {"chapter": 811, "event": "沙箱夜变，杜瓦尔特与娜瑞提尔失踪"},
+    {"chapter": 817, "event": "回援现实地宫恶战，分拣精神污染者"},
+    {"chapter": 820, "event": "肉身殒落，以心理学投影形态存活"},
+    {"chapter": 855, "event": "意识入驻帝国心智枢纽"},
+    {"chapter": 917, "event": "在帝国学院执教，学生畏其大嗓门"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "新主陛下"},
+    {"name": "尤里", "relation": "老搭档"},
+    {"name": "赛琳娜", "relation": "同僚"},
+    {"name": "丹尼尔", "relation": "同僚"},
+    {"name": "塞姆勒", "relation": "同僚"}
+  ],
+  "stages": [
+    {"chapterStart": 779, "chapterEnd": 795, "title": "永眠大主教", "cultivationAt": "超凡者·高阶巅峰", "situation": "永眠者元老，随队探索幻影小镇直面叙事侵蚀"},
+    {"chapterStart": 806, "chapterEnd": 817, "title": "沙箱之战", "cultivationAt": "超凡者·高阶巅峰", "situation": "随域外游荡者入一号沙箱，回援现实地宫恶战"},
+    {"chapterStart": 820, "chapterEnd": 844, "title": "意识存续", "cultivationAt": "高阶巅峰", "situation": "肉身殒落，以心理学投影随永眠者残部归塞"},
+    {"chapterStart": 855, "chapterEnd": 917, "title": "枢纽执教", "cultivationAt": "意识投影", "situation": "入驻帝国心智枢纽，在学院以大嗓门执教"},
+    {"chapterStart": 1004, "chapterEnd": 1163, "title": "数字余生", "cultivationAt": "意识投影", "situation": "于沙箱与学院间往返，自嘲已死之人的悠闲"}
+  ],
+  "genderNote": "男：红发大主教，文称'男人'"
+}

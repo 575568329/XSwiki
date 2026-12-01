@@ -1,0 +1,40 @@
+{
+  "name": "孙尚书",
+  "persona": {
+    "appearance": "穿绯袍的方正国字脸老尚书，皱眉凝神时威严慑人",
+    "personality": ["老辣善谋", "护犊情深", "睚眦必报", "识时务实"],
+    "motivation": "固权位保家族，为王党谋取利益",
+    "arc": "屡遭许七安折辱，恨极转敬，王党浮沉中终拥立女帝"
+  },
+  "evidence": [
+    "【第26章】刑部管理刑狱之权，不会无缘无故抓人。请两位说清楚。",
+    "【第159章】来人，给我拿下此獠，拿下！！！",
+    "【第288章】我儿若有任何闪失，整个京城都没你立锥之地。不，你全家都得死。",
+    "【第647章】再说，论才华、魄力、能力，长公主都是佼佼者，她当皇帝，远比永兴和其他亲王要强。"
+  ],
+  "timeline": [
+    {"chapter": 26, "event": "过问刑部误抓许七安一案"},
+    {"chapter": 110, "event": "桑泊案对打更人端茶下逐客令"},
+    {"chapter": 159, "event": "被许七安诗讥，当众气昏"},
+    {"chapter": 288, "event": "科举案缉许新年，嫡子遭绑要挟"},
+    {"chapter": 291, "event": "金殿主审泄题案，被诗才翻盘"},
+    {"chapter": 350, "event": "惊闻楚州屠城，疾告王首辅"},
+    {"chapter": 395, "event": "收曹国公密信，王党转危为安"},
+    {"chapter": 647, "event": "政变后首肯拥立怀庆称帝"}
+  ],
+  "relationships": [
+    {"name": "许七安", "relation": "由恨转敬"},
+    {"name": "王贞文", "relation": "王党骨干"},
+    {"name": "许新年", "relation": "构陷对象"},
+    {"name": "钱青书", "relation": "同党"},
+    {"name": "元景帝", "relation": "君臣"},
+    {"name": "魏渊", "relation": "政敌"}
+  ],
+  "stages": [
+    {"chapterStart": 26, "chapterEnd": 159, "title": "结怨诗魁", "cultivationAt": "", "situation": "桑泊案与许七安结怨，被诗讥气昏受辱"},
+    {"chapterStart": 288, "chapterEnd": 291, "title": "构陷败北", "cultivationAt": "", "situation": "主审科举舞弊案，遭绑架嫡子反制落败"},
+    {"chapterStart": 350, "chapterEnd": 395, "title": "楚州案风波", "cultivationAt": "", "situation": "随王党与帝博弈，收密信渡过危机"},
+    {"chapterStart": 395, "chapterEnd": 647, "title": "王党浮沉", "cultivationAt": "", "situation": "王党起落中周旋，政变夜拥立怀庆"}
+  ],
+  "genderNote": "男：刑部尚书孙敏，王党骨干"
+}

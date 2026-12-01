@@ -27,5 +27,34 @@
     {"name": "沃伦", "relation": "弟子"},
     {"name": "莫蒂默", "relation": "同僚"}
   ],
-  "stages": []
+  "stages": [
+    {
+      "chapterStart": 2,
+      "chapterEnd": 36,
+      "title": "首课启蒙",
+      "cultivationAt": "从业者",
+      "situation": "格林伍德首课实证点拨，银币讲解封印副产物。"
+    },
+    {
+      "chapterStart": 37,
+      "chapterEnd": 209,
+      "title": "倾囊授业",
+      "cultivationAt": "从业者",
+      "situation": "鉴定奇物授物证回溯，协同演练仪式。"
+    },
+    {
+      "chapterStart": 221,
+      "chapterEnd": 281,
+      "title": "重返奔走",
+      "cultivationAt": "从业者",
+      "situation": "公务归来重返讲台，磨数日求来推荐信。"
+    },
+    {
+      "chapterStart": 282,
+      "chapterEnd": 555,
+      "title": "伤退仍护",
+      "cultivationAt": "从业者",
+      "situation": "重役中灼伤喉与回路，疗养后仍为李察前程筹划。"
+    }
+  ]
 }

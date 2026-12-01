@@ -1,0 +1,38 @@
+{
+  "name": "魂虚子",
+  "persona": {
+    "appearance": "一身黑衣的中年男子，笑容平淡貌似涵养极佳，双眼却森冷漠然藏杀意",
+    "personality": ["跋扈", "阴鸷", "弑师叛主", "贪婪", "睚眦必报"],
+    "motivation": "助魂族收割血脉灵魂，捧族长登帝位，夺大陆第一炼药师之名",
+    "arc": "药典争锋折戟萧炎，索帝玉引来吞炎灭药族，尽杀万火长老扬魂族凶焰"
+  },
+  "evidence": [
+    "【第1541章】魂族魂虚子,不清自来，还望药丹族长勿要见怪",
+    "【第1542章】这个家伙在魂族之中地位极高，就算是魂灭生都比不上他",
+    "【第1548章】我想暂借药族手中的陀舍古帝玉！",
+    "【第1549章】以这个家伙那六品斗圣的实力"
+  ],
+  "timeline": [
+    {"chapter": 1541, "event": "不请自来药族药典"},
+    {"chapter": 1542, "event": "小丹塔叛师旧事被揭"},
+    {"chapter": 1543, "event": "叫阵索第一炼药师衔"},
+    {"chapter": 1546, "event": "黑洞吞夺诸家鼎中能"},
+    {"chapter": 1548, "event": "索借药族陀舍古帝玉"},
+    {"chapter": 1550, "event": "恭迎虚无吞炎现身"},
+    {"chapter": 1553, "event": "召魂族强者围杀药族"},
+    {"chapter": 1556, "event": "杀万火长老谋截萧炎"}
+  ],
+  "relationships": [
+    {"name": "萧炎", "relation": "死敌"},
+    {"name": "药尘", "relation": "旧怨深恶"},
+    {"name": "魂殿殿主", "relation": "位凌其上"},
+    {"name": "魂天帝", "relation": "效命族长"}
+  ],
+  "stages": [
+    {"chapterStart": 1541, "chapterEnd": 1543, "title": "药典叫阵", "cultivationAt": "六品斗圣", "situation": "不请自来药族药典，以顶尖炼药师身份索战大陆第一之名"},
+    {"chapterStart": 1544, "chapterEnd": 1547, "title": "丹鼎较量", "cultivationAt": "六品斗圣", "situation": "虚无吞炎火鼎炼九品玄丹，抢能反受挫，雏丹被小伊抱走"},
+    {"chapterStart": 1548, "chapterEnd": 1552, "title": "图穷匕见", "cultivationAt": "六品斗圣", "situation": "索借古帝玉震骇药族，引来虚无吞炎本体协力破护族大阵"},
+    {"chapterStart": 1553, "chapterEnd": 1556, "title": "灭族收官", "cultivationAt": "六品斗圣", "situation": "召魂族强援尽杀万火长老等，夺药族古玉，谋截杀萧炎"}
+  ],
+  "genderNote": "男：黑衣中年男子"
+}

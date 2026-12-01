@@ -1,0 +1,38 @@
+{
+  "name": "涅墨西斯",
+  "persona": {
+    "appearance": "代号持有者为红发高地姑娘，神名投射为长鞭与刻意失衡的天平，坐姿常备随时起身。",
+    "personality": ["锋锐敢问", "干净利落", "寡言自持", "重诺尽职"],
+    "motivation": "承猎手之女血脉，以报应之名在圆桌立足并自警不为名吞。",
+    "arc": "圆桌新人以一问成名，戴神格面具后被催审冲动反噬，前线崩溃失语，疗养渐愈。"
+  },
+  "evidence": [
+    "【第88章】报应之女神，天平执持者，鞭与缰的执掌者，过度者必受其惩。",
+    "【第88章】我父亲生前从来不用代号。",
+    "【第245章】李察有七八成的把握，確认涅墨西斯就是凯萨琳·布莱克伍德。",
+    "【第532章】每一次，涅墨西斯面具都在凯萨琳喉咙里催她说出来、进行审判。"
+  ],
+  "timeline": [
+    {"chapter": 88, "event": "圆桌首会得涅墨西斯神名，问名吞人"},
+    {"chapter": 133, "event": "以月钉术式换李察石之覆甲"},
+    {"chapter": 245, "event": "李察七八成确认其为凯萨琳"},
+    {"chapter": 293, "event": "正式戴涅墨西斯神格面具"},
+    {"chapter": 335, "event": "封禁偏转面具催审冲动"},
+    {"chapter": 363, "event": "以天平文字报厄丹村殁声之讯"},
+    {"chapter": 466, "event": "巨石岛试炼得惩戒之鞭"},
+    {"chapter": 532, "event": "前线面具催审崩溃，入疗养所"}
+  ],
+  "relationships": [
+    {"name": "凯萨琳", "relation": "本体"},
+    {"name": "赫卡忒", "relation": "主座"},
+    {"name": "李察", "relation": "同桌"},
+    {"name": "麦克菲伊", "relation": "师长"}
+  ],
+  "stages": [
+    {"chapterStart": 88, "chapterEnd": 292, "title": "圆桌新人", "cultivationAt": "从业者", "situation": "以神名入沙龙，交易术式与情报，身份被李察识破。"},
+    {"chapterStart": 293, "chapterEnd": 465, "title": "面具持有", "cultivationAt": "从业者", "situation": "戴报应女神面具，自封催审冲动，兼营情报与铭文委托。"},
+    {"chapterStart": 466, "chapterEnd": 531, "title": "得鞭之行", "cultivationAt": "从业者", "situation": "巨石岛试炼获惩戒之鞭，行迹转赴战地地带。"},
+    {"chapterStart": 532, "chapterEnd": 558, "title": "崩解疗养", "cultivationAt": "从业者", "situation": "面具催审压垮神志，失语失写，疗养所静养渐愈。"}
+  ],
+  "genderNote": "女：本体红发姑娘凯萨琳"
+}

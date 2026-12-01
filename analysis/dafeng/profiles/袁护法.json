@@ -1,0 +1,38 @@
+{
+  "name": "袁护法",
+  "persona": {
+    "appearance": "白猿所化高瘦男人，蔚蓝眼眸澄澈如镜",
+    "personality": ["耿直", "口无遮拦", "憨直", "不通世故"],
+    "motivation": "护佑主家夜姬，探究人心善恶",
+    "arc": "读心失控的佛寺奴猿，随许七安征战，成众人又怕又用的活宝"
+  },
+  "evidence": [
+    "【第557章】袁护法，拥有看穿人心的天赋神通，并修行佛门他心通，极为了得。",
+    "【第557章】袁护法自幼在佛寺里为奴，后来，随着年龄的增长，天赋神通渐渐觉醒，又无意中偷学了佛门他心通。",
+    "【第553章】袁护法什么都好，就是在佛寺里待了太多年，染上了耿直的毛病。",
+    "【第726章】袁护法似乎无法控制自己的天赋神通"
+  ],
+  "timeline": [
+    {"chapter": 551, "event": "白猿真身驰援妖谷，一眼道破人心"},
+    {"chapter": 553, "event": "误信许七安三品伪装，随其离谷"},
+    {"chapter": 557, "event": "身世揭明：佛寺为奴偷学他心通"},
+    {"chapter": 721, "event": "遭阿苏罗审视，读心窥破真相"},
+    {"chapter": 726, "event": "神通失控读心，被许七安一掌拍翻"},
+    {"chapter": 813, "event": "终局之战仍随行在侧"}
+  ],
+  "relationships": [
+    {"name": "浮香", "relation": "主上"},
+    {"name": "青木护法", "relation": "同僚护法"},
+    {"name": "许七安", "relation": "追随"},
+    {"name": "孙玄机", "relation": "同行"},
+    {"name": "楚元缜", "relation": "同行"},
+    {"name": "李灵素", "relation": "读心遭殃"},
+    {"name": "阿苏罗", "relation": "遭其审视"}
+  ],
+  "stages": [
+    {"chapterStart": 551, "chapterEnd": 557, "title": "护法离谷", "cultivationAt": "", "situation": "夜姬麾下三大护法，随许七安一行离开"},
+    {"chapterStart": 623, "chapterEnd": 728, "title": "随行大战", "cultivationAt": "", "situation": "以读心辅战，神通频频失控闹场"},
+    {"chapterStart": 793, "chapterEnd": 813, "title": "终局随征", "cultivationAt": "", "situation": "大决战中仍在许七安阵营随行"}
+  ],
+  "genderNote": "男：白猿化形，高瘦男人"
+}

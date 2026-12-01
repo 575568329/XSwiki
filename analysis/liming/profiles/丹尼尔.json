@@ -1,0 +1,36 @@
+{
+  "name": "丹尼尔",
+  "persona": {
+    "appearance": "褪去繁星法袍的伪装后是个干瘪瘦弱的黑袍老头，神情刻板，眼神精明。",
+    "personality": ["老成持重", "谨慎多谋", "外冷内热", "刻板毒舌"],
+    "motivation": "在永眠者教团内部蛰伏，为高文掌控心灵网络布局。",
+    "arc": "提丰法师被高文识破策反，潜伏永眠者多年，终成帝国魔导工业奠基大师。"
+  },
+  "evidence": [
+    "【第301章】他的思维被入侵了，而且这个入侵者的强大已经达到匪夷所思的程度",
+    "【第301章】他只是个穿着黑色法师袍的、干瘪瘦弱的老头而已",
+    "【第473章】吾主，这方面的研究有很大进展。",
+    "【第988章】您几乎凭一己之力建起了帝国的魔导工业基础体系"
+  ],
+  "timeline": [
+    {"chapter": 301, "event": "心灵网络中被高文捕获策反"},
+    {"chapter": 329, "event": "渗透主教团主持漏洞排查"},
+    {"chapter": 473, "event": "研发民用神经连接装置"},
+    {"chapter": 759, "event": "心灵世界周旋于大主教之间"},
+    {"chapter": 781, "event": "被困梦境之雾靠高文接应"},
+    {"chapter": 988, "event": "获温莎举荐入选贤者长廊"},
+    {"chapter": 1198, "event": "携学徒玛丽赴缔约堡会议"}
+  ],
+  "relationships": [
+    {"name": "高文·塞西尔", "relation": "主上"},
+    {"name": "温莎", "relation": "旧日学生"},
+    {"name": "玛丽", "relation": "学生"},
+    {"name": "卡迈尔", "relation": "牌友"}
+  ],
+  "stages": [
+    {"chapterStart": 301, "chapterEnd": 330, "title": "被俘策反", "cultivationAt": "", "situation": "提丰法师兼永眠者教徒，被高文折服转为暗桩。"},
+    {"chapterStart": 470, "chapterEnd": 790, "title": "教团卧底", "cultivationAt": "", "situation": "渗透主教团主导心灵网络重构，暗度陈仓。"},
+    {"chapterStart": 980, "chapterEnd": 1198, "title": "帝国大师", "cultivationAt": "", "situation": "功成身退钻研魔导工业，位列贤者长廊。"}
+  ],
+  "genderNote": "男：干瘪老头，正文以男性代词相称"
+}

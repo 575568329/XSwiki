@@ -1,0 +1,36 @@
+{
+  "name": "阿莫恩",
+  "persona": {
+    "appearance": "通体散发白光的庞然巨鹿，神尸上穿刺着锁链与金属残骸；意识化身后言谈平和温厚。",
+    "personality": ["温厚坦然", "睿智洞明", "豁达从容", "乐于自嘲"],
+    "motivation": "看清神明循环的真相，寻找打破诸神宿命轮回的路径。",
+    "arc": "三千年前自我坠落的自然之神，残识苏醒后与凡人结盟，接入神经网络重行人间。"
+  },
+  "evidence": [
+    "【第241章】这就是陨落的白星，德鲁伊曾经崇拜的自然神灵——巨鹿阿莫恩！",
+    "【第891章】这个神……是自杀的。",
+    "【第924章】把那些一度被认为是神迹的雷霆闪电和风霜雨雪变成了凡人手中掌控的力量",
+    "【第1040章】魔网终端用于接入魔网，而魔网是神经网络的载体"
+  ],
+  "timeline": [
+    {"chapter": 241, "event": "忤逆堡垒初见巨鹿神尸"},
+    {"chapter": 891, "event": "推断自然之神系自我坠落"},
+    {"chapter": 924, "event": "神尸残识与高文论魔法本源"},
+    {"chapter": 1040, "event": "幽影界与弥尔米娜密谈索要终端"},
+    {"chapter": 1160, "event": "接驳网络化身老精灵德鲁伊"},
+    {"chapter": 1161, "event": "网络中为凡人女孩诊伤"},
+    {"chapter": 1181, "event": "与恩雅共议神明再生命题"}
+  ],
+  "relationships": [
+    {"name": "弥尔米娜", "relation": "挚友"},
+    {"name": "高文·塞西尔", "relation": "盟友"},
+    {"name": "恩雅", "relation": "旧神同侪"},
+    {"name": "卡迈尔", "relation": "相识"}
+  ],
+  "stages": [
+    {"chapterStart": 241, "chapterEnd": 890, "title": "陨落白星", "cultivationAt": "神代存在", "situation": "神尸横陈忤逆堡垒庭院，被古代设施与锁链封存。"},
+    {"chapterStart": 891, "chapterEnd": 1159, "title": "残识苏醒", "cultivationAt": "神代存在", "situation": "以残存意识与凡人对话，谋求打破神明宿命。"},
+    {"chapterStart": 1160, "chapterEnd": 1578, "title": "重行人间", "cultivationAt": "神代存在", "situation": "接入神经网络化身凡人行走，关注众生疾苦。"}
+  ],
+  "genderNote": "男：正文通篇以男性代词相称的巨鹿神"
+}

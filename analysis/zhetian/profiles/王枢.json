@@ -1,0 +1,38 @@
+{
+  "name": "王枢",
+  "persona": {
+    "appearance": "北域石寨的机灵少年，觉醒后额骨放光、双瞳异彩、血液泛银。",
+    "personality": ["机灵伶俐", "嘴贫胆大", "心思灵活", "念旧本分"],
+    "motivation": "想走出石寨见识赌石圣城，觉醒后守护乡寨并追随叶凡。",
+    "arc": "采源少年随叶凡初闯赌石坊，血脉觉醒成银血人皇，执掌矿教终入天庭。"
+  },
+  "evidence": [
+    "【第182章】十几人中那个很机灵、名为王枢的少年变色",
+    "【第183章】石寨中的少年王枢，给人很机灵的感觉",
+    "【第199章】王枢与二愣子的祖上的血脉很不一般",
+    "【第206章】这两位是矿教的正负掌教",
+    "【第838章】他们生有双瞳，额骨发光，血液化成了纯银色"
+  ],
+  "timeline": [
+    {"chapter": 182, "event": "石寨遇流寇，初识叶凡"},
+    {"chapter": 183, "event": "为叶凡细说赌石与源天师旧事"},
+    {"chapter": 194, "event": "随叶凡赴平岩城初闯赌石坊"},
+    {"chapter": 199, "event": "触瑶池九块石料灵觉觉醒"},
+    {"chapter": 202, "event": "血脉觉醒，额骨放光力大无穷"},
+    {"chapter": 206, "event": "被立为矿教掌教，坐镇青霞"},
+    {"chapter": 234, "event": "得黑皇传授修行法门"},
+    {"chapter": 838, "event": "银血纯化，无师自通入化龙"}
+  ],
+  "relationships": [
+    {"name": "叶凡", "relation": "恩主"},
+    {"name": "张五爷", "relation": "寨中尊长"},
+    {"name": "黑皇", "relation": "授业"}
+  ],
+  "stages": [
+    {"chapterStart": 182, "chapterEnd": 198, "title": "石寨少年", "cultivationAt": "凡人", "situation": "采源人少年，为叶凡讲解赌石与源天师传说，结下善缘。"},
+    {"chapterStart": 199, "chapterEnd": 201, "title": "灵觉觉醒", "cultivationAt": "", "situation": "触瑶池九块石料血脉感应，被叶凡警觉护住不使外泄。"},
+    {"chapterStart": 202, "chapterEnd": 354, "title": "矿教掌教", "cultivationAt": "", "situation": "额骨放光力大无穷，随叶凡灭青霞门，被立为矿教正掌教。"},
+    {"chapterStart": 838, "chapterEnd": 839, "title": "银血人皇", "cultivationAt": "化龙", "situation": "血液化纯银、无师自通入化龙秘境，被识为太古无冕皇族血裔。"}
+  ],
+  "genderNote": "男：石寨采源少年"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "天蛊婆婆",
+  "persona": {
+    "appearance": "佝偻苍老的南疆老妪，白发拄杖，沟壑皱纹里藏清明神光",
+    "personality": ["洞悉天机", "慈祥藏锋", "谋定后动", "以族为先"],
+    "motivation": "永封蛊神护蛊族，借七绝蛊觅有缘人承因果",
+    "arc": "窥天机布局二十年，结盟许七安，泄陨落之秘后安然坐化"
+  },
+  "evidence": [
+    "【第134章】不可能，不应该的，在哪里都不可能在大奉京城....这没道理....",
+    "【第232章】不是给你的，是交给你保管，你将来要把它赠予有缘人。",
+    "【第573章】二十年前，为了窃取大奉国运，修补儒圣雕塑，那死老头子和监正的大弟子合谋，推动了山海关战役。",
+    "【第803章】我窥探了未来，看到了你的陨落，看到超品分食九州气运，九州生灵灰飞烟灭，十不存一。"
+  ],
+  "timeline": [
+    {"chapter": 133, "event": "初闻捡银子异动，急切追问丽娜"},
+    {"chapter": 232, "event": "托丽娜携七绝蛊入京赠有缘人"},
+    {"chapter": 573, "event": "牵头召集蛊族诸部，议攻大奉"},
+    {"chapter": 580, "event": "五首领败于许七安，转与其结盟"},
+    {"chapter": 586, "event": "极渊夜谈，泄白帝问道蛊神之谜"},
+    {"chapter": 704, "event": "主持祭祀，遣长老舍命冲超凡"},
+    {"chapter": 799, "event": "蛊神出世，屏蔽化蛊首领气息"},
+    {"chapter": 803, "event": "入宫泄天机预警，事毕安然坐化"}
+  ],
+  "relationships": [
+    {"name": "丽娜", "relation": "托付之人"},
+    {"name": "龙图", "relation": "共谋首领"},
+    {"name": "许七安", "relation": "结盟对象"},
+    {"name": "鸾钰", "relation": "蛊族首领"},
+    {"name": "葛文宣", "relation": "云州说客"},
+    {"name": "蛊神", "relation": "封印目标"}
+  ],
+  "stages": [
+    {"chapterStart": 133, "chapterEnd": 232, "title": "南疆窥天机", "cultivationAt": "", "situation": "推演蛊神复苏末日，布下七绝蛊之局"},
+    {"chapterStart": 573, "chapterEnd": 580, "title": "召部议伐奉", "cultivationAt": "", "situation": "牵头会盟诸部，兵败后转与许七安结盟"},
+    {"chapterStart": 586, "chapterEnd": 704, "title": "苏醒前夜", "cultivationAt": "", "situation": "泄白帝之秘，主持祭祀遣长老冲境"},
+    {"chapterStart": 799, "chapterEnd": 803, "title": "天机已尽", "cultivationAt": "", "situation": "蛊神出世坐镇部族，入宫泄秘后坐化"}
+  ],
+  "genderNote": "女：蛊族天蛊部首领老妪"
+}

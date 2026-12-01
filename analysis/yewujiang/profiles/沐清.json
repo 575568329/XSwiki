@@ -1,0 +1,30 @@
+{
+  "name": "沐清",
+  "persona": {
+    "appearance": "黑斗篷裹身金尾外露，嗓音中性的神秘领队",
+    "personality": ["强势霸道", "爽朗直率"],
+    "motivation": "为沐家与赤霞城招揽新生路好苗子",
+    "arc": "扫山领队选中秦铭并赠兵器，走异化路金尾渐多，多年后盛会重见"
+  },
+  "evidence": [
+    "【第18章】“我叫沐清。”三名领队中最后一人开口，全身都被黑色斗篷包裹，连面孔都被遮挡着，显得颇为神秘",
+    "【第19章】“我选秦铭。”沐清开口。",
+    "【第362章】沐清一身黑袍，身后已经有了两条蓬松的金色尾巴，她走的是异化路，看着秦铭，也久久说不出话来。"
+  ],
+  "timeline": [
+    {"chapter": 18, "event": "黑斗篷金尾形象领队扫山选才"},
+    {"chapter": 19, "event": "选定秦铭，赠锤与短剑"},
+    {"chapter": 31, "event": "率队进山扫山"},
+    {"chapter": 42, "event": "劝秦铭来年赴赤霞城报名"},
+    {"chapter": 362, "event": "冬日重逢，已生两条金尾"},
+    {"chapter": 735, "event": "与曹龙魏芷柔同现盛会"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "选中之才"}
+  ],
+  "stages": [
+    {"chapterStart": 18, "chapterEnd": 42, "title": "赤霞领队", "cultivationAt": "", "situation": "扫山选才，一眼相中秦铭"},
+    {"chapterStart": 362, "chapterEnd": 735, "title": "异化之路", "cultivationAt": "", "situation": "金尾倍增，盛会与旧识重见"}
+  ],
+  "genderNote": "女：第362章以她相称"
+}

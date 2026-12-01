@@ -1,0 +1,38 @@
+{
+  "name": "凌御",
+  "persona": {
+    "appearance": "青衣黑发过肩的少年，双目深邃，内敛英气，沉静中自带自信。",
+    "personality": ["骄傲坚忍", "大道至简", "愈挫愈勇", "坦荡认输"],
+    "motivation": "试剑天下，争同代最强，验证师门双路交融体系的上限。",
+    "arc": "同境惨败于秦铭后解开心结，入秘界磨砺，坦然承认其祖师级禀赋。"
+  },
+  "evidence": [
+    "【第190章】一身青衣，黑发垂过肩头，双目深邃，沉稳中也有一股内敛的英气",
+    "【第193章】凌御信奉大道至简，且他在试剑天下，也不需要别的理由。",
+    "【第198章】谁没有睥睨天下之志？然而，此时他在同境界惨败，宛若在面对一座大山",
+    "【第221章】很强，实力逆天，应该具有祖师级禀赋！"
+  ],
+  "timeline": [
+    {"chapter": 190, "event": "学府现身，将战辛有道"},
+    {"chapter": 193, "event": "决斗前夜遭秦铭偷袭撂倒"},
+    {"chapter": 198, "event": "同境对决秦铭，五连败"},
+    {"chapter": 199, "event": "纯阳灵光钓魂亦告失灵"},
+    {"chapter": 201, "event": "随唐瑾赴昆崚，获入秘界资格"},
+    {"chapter": 221, "event": "秘界归来，盛赞秦铭禀赋"},
+    {"chapter": 297, "event": "陪唐瑾随秦铭探仙坟"}
+  ],
+  "relationships": [
+    {"name": "秦铭", "relation": "心服对手"},
+    {"name": "唐瑾", "relation": "师姐"},
+    {"name": "赵梓渊", "relation": "提携前辈"},
+    {"name": "余根生", "relation": "学府前辈"},
+    {"name": "乌耀祖", "relation": "讨价冤家"},
+    {"name": "紫眼乌鸦", "relation": "同行"}
+  ],
+  "stages": [
+    {"chapterStart": 190, "chapterEnd": 199, "title": "试剑少祖", "cultivationAt": "新生", "situation": "试剑百城声名鹊起，遭秦铭偷袭与同境碾压，屡败屡战。"},
+    {"chapterStart": 201, "chapterEnd": 221, "title": "秘界磨砺", "cultivationAt": "外显", "situation": "挂名山河学府入秘界，夺瑞兽之血机缘后眼界更阔。"},
+    {"chapterStart": 222, "chapterEnd": 534, "title": "随姐行走", "cultivationAt": "", "situation": "随唐瑾观礼历练，陪探仙坟，坦言妖魔少年为大敌。"}
+  ],
+  "genderNote": "男：唐瑾之师弟"
+}

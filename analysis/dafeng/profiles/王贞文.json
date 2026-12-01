@@ -1,0 +1,43 @@
+{
+  "name": "王贞文",
+  "persona": {
+    "appearance": "头发花白的绯袍老首辅，威严沉稳目光如炬，宦海数十年的老狐狸。",
+    "personality": ["老谋深算", "大节不亏", "坚韧擎国", "知人善任", "威严冷峻"],
+    "motivation": "维系朝局支撑摇摇欲坠的大奉，为王党与子孙谋万全。",
+    "arc": "首辅十年制衡魏渊，楚州案遭君忌，病榻合谋兵变，力挺女帝至大劫。"
+  },
+  "evidence": [
+    "【第263章】此阵是佛门高僧磨砺佛心所用，武者陷入其中，若无法破阵，心境破碎形同废人。",
+    "【第635章】人一上了年纪，便是病来如山倒，神仙也难救。",
+    "【第642章】永兴是守成之君，扛不起这摇摇欲坠的江山",
+    "【第647章】女子称帝，即使有史可依，亦非主流常态，说服力有限。"
+  ],
+  "timeline": [
+    {"chapter": 262, "event": "斗法观礼点评八苦阵"},
+    {"chapter": 286, "event": "内阁批红维系朝局"},
+    {"chapter": 350, "event": "楚州案后遭帝忌与弹劾"},
+    {"chapter": 394, "event": "收密信化解问罪之危"},
+    {"chapter": 635, "event": "忧思成疾卧床不起"},
+    {"chapter": 642, "event": "病榻应许七安共谋易主"},
+    {"chapter": 647, "event": "兵变后接受怀庆称帝"},
+    {"chapter": 784, "event": "大劫将至彻夜筹策"}
+  ],
+  "relationships": [
+    {"name": "王思慕", "relation": "嫡女"},
+    {"name": "许新年", "relation": "准女婿"},
+    {"name": "魏渊", "relation": "亦敌亦友"},
+    {"name": "元景帝", "relation": "君臣相忌"},
+    {"name": "钱青书", "relation": "心腹同窗"},
+    {"name": "怀庆", "relation": "拥立之君"},
+    {"name": "孙尚书", "relation": "党羽"},
+    {"name": "许七安", "relation": "姻亲盟友"}
+  ],
+  "stages": [
+    {"chapterStart": 262, "chapterEnd": 349, "title": "首辅当国", "cultivationAt": "", "situation": "皇帝沉迷修道，他以首辅之尊主持朝政。"},
+    {"chapterStart": 350, "chapterEnd": 395, "title": "帝党相逼", "cultivationAt": "", "situation": "楚州案开罪元景帝，遭弹劾几近倾覆。"},
+    {"chapterStart": 635, "chapterEnd": 642, "title": "病榻谋国", "cultivationAt": "", "situation": "忧思成疾间与许七安合谋拥立新君。"},
+    {"chapterStart": 643, "chapterEnd": 660, "title": "兵变受惊", "cultivationAt": "", "situation": "闻女子称帝大惊，终顺应大势献策。"},
+    {"chapterStart": 684, "chapterEnd": 815, "title": "大劫擎柱", "cultivationAt": "", "situation": "病愈复出，与魏赵并称女帝三支柱。"}
+  ],
+  "genderNote": "男：老年男性首辅重臣"
+}

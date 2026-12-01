@@ -1,0 +1,36 @@
+{
+  "name": "穆力",
+  "persona": {
+    "appearance": "青山镇狼头佣兵团少团长，容貌英俊，笑容温和而目光贪婪阴冷",
+    "personality": ["贪婪", "阴鸷", "自傲", "睚眦必报"],
+    "motivation": "夺宝壮团吞并青山镇，强占小医仙，剿杀萧炎雪恨",
+    "arc": "宝洞封门逼走萧炎种祸根，数月后对方杀回总部，偷袭失手被玄重尺击昏"
+  },
+  "evidence": [
+    "【第116章】正是那狼头佣兵团的少团长，穆力！",
+    "【第116章】没关系。我会把你强行留在身边地。",
+    "【第122章】三个月前，那家伙就算拿出隐藏的实力，也的确只是和我不相上下",
+    "【第145章】他这整整半年时间，也不过才从六星，提升到了七星啊"
+  ],
+  "timeline": [
+    {"chapter": 112, "event": "采药队拉拢萧炎遭拒"},
+    {"chapter": 115, "event": "收买莉菲窃宝洞情报"},
+    {"chapter": 116, "event": "封石室夺宝逼小医仙"},
+    {"chapter": 119, "event": "狼头团悬赏缉萧炎"},
+    {"chapter": 122, "event": "属下连遭猎杀心骇然"},
+    {"chapter": 124, "event": "赫蒙授首杀意陡涨"},
+    {"chapter": 145, "event": "甘穆阵亡惊萧炎九星"},
+    {"chapter": 146, "event": "偷袭被破遭重尺击昏"}
+  ],
+  "relationships": [
+    {"name": "穆蛇", "relation": "父子"},
+    {"name": "萧炎", "relation": "死敌"},
+    {"name": "小医仙", "relation": "觊觎胁迫"}
+  ],
+  "stages": [
+    {"chapterStart": 112, "chapterEnd": 116, "title": "宝洞夺宝", "cultivationAt": "斗者", "situation": "拉拢萧炎未遂，收买内奸封堵宝洞，逼小医仙相随结下死仇"},
+    {"chapterStart": 119, "chapterEnd": 126, "title": "悬赏追杀", "cultivationAt": "斗者", "situation": "放悬赏缉拿萧炎，骨干连遭猎杀，随父率众山大搜捕未果"},
+    {"chapterStart": 145, "chapterEnd": 147, "title": "总部之战", "cultivationAt": "七星斗者", "situation": "萧炎独闯总部踢场，伪装中毒偷袭被识破，胸口中尺昏死"}
+  ],
+  "genderNote": "男：穆蛇之子"
+}

@@ -1,0 +1,30 @@
+{
+  "verdicts": [
+    {"name": "姚若仙", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "超越第二境", "note": "大虞四公主，具名角色"},
+    {"name": "金垣", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "第五境中期", "note": "五行宫长老，具名角色"},
+    {"name": "黎青云", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "宗师", "note": "黎家长辈，黎爷即其尊称"},
+    {"name": "一位老者", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "泛指称谓，无固定指代"},
+    {"name": "许多人", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "泛指人群"},
+    {"name": "裴书砚", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "第二境", "note": "方外裴家子弟，具名角色"},
+    {"name": "太一", "verdict": "aliasOf", "aliasOf": "秦铭", "corrected": null, "kind": null, "rank": null, "note": "秦铭稻草人新榜化名"},
+    {"name": "曹千秋", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": "第一境", "note": "方外净土大人物，李清虚之师"},
+    {"name": "唐羽裳", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "泰墟圣族红衣女子"},
+    {"name": "徐晟", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "游商，具名角色"},
+    {"name": "洛川", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "落霞宗客卿长老之首"},
+    {"name": "不禁", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "副词，非指代"},
+    {"name": "赵梓渊", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "山河学府老辈，具名角色"},
+    {"name": "金榜", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "尊号", "rank": null, "note": "具灵之榜，能化形言语行事"},
+    {"name": "老炉", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "尊号", "rank": null, "note": "八卦炉器灵自称，具名存在"},
+    {"name": "平静", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "形容词，非指代"},
+    {"name": "他平静", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "代词加形容词碎片"},
+    {"name": "他摇", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "代词加动词碎片"},
+    {"name": "语雀", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "会人言灵禽物种，泛称"},
+    {"name": "全力", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "副词性泛用词"},
+    {"name": "秦铭暗中", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "秦铭加副词，检索碎片"},
+    {"name": "六欲", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "神秘器灵受纳的名号"},
+    {"name": "吴峥", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "吴家少年，秦铭同伴"},
+    {"name": "她微", "verdict": "not", "aliasOf": null, "corrected": null, "kind": null, "rank": null, "note": "代词加副词碎片"},
+    {"name": "崔冲和", "verdict": "aliasOf", "aliasOf": "秦铭", "corrected": null, "kind": null, "rank": null, "note": "秦铭公开身份化名"},
+    {"name": "陆泽", "verdict": "character", "aliasOf": null, "corrected": null, "kind": "人名", "rank": null, "note": "秦铭邻家前辈，具名角色"}
+  ]
+}

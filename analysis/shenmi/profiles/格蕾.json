@@ -1,0 +1,37 @@
+{
+  "name": "格蕾",
+  "persona": {
+    "appearance": "蓝眼睛白净少女，oldmoney大小姐气度，校服裙一丝不苟，常系围裙持烘焙器具。",
+    "personality": ["敏锐", "直率", "细致", "外冷内软"],
+    "motivation": "守住家业与心上人，以精确的味觉和观察护住自己在乎的人。",
+    "arc": "从看破李察异状的的同窗到帝都女校学生、烘焙知己，战时融入阿什福德家，与克拉拉争席后守在病榻之侧。"
+  },
+  "evidence": [
+    "【第19章】格蕾知道李察的母亲出身阿什福德家族。",
+    "【第19章】“从小就感兴趣。”她和说自己从小喜欢吃草莓一样：",
+    "【第242章】「我们家这门生意能做到今天这个规模，靠的是几代人的经营，也靠的是一些寻常人帮不上忙的关系。」",
+    "【第537章】「拿出来。」格蕾又说了一遍，声音不算高。"
+  ],
+  "timeline": [
+    {"chapter": 7, "event": "格林伍德餐厅静观李察崛起"},
+    {"chapter": 19, "event": "车内点破李察捂袋异状"},
+    {"chapter": 242, "event": "帝都宅设茶会，母亲相看李察"},
+    {"chapter": 289, "event": "入圣布里奇女子学院"},
+    {"chapter": 494, "event": "与伊芙琳结为烘焙密友"},
+    {"chapter": 531, "event": "与克拉拉争李察邻座"},
+    {"chapter": 537, "event": "质问会哼歌的铅笔来历"},
+    {"chapter": 543, "event": "李察昏迷时守其家送餐"}
+  ],
+  "relationships": [
+    {"name": "李察", "relation": "爱慕"},
+    {"name": "伊芙琳", "relation": "闺蜜"},
+    {"name": "克拉拉", "relation": "情敌"},
+    {"name": "杰拉德", "relation": "世伯"}
+  ],
+  "stages": [
+    {"chapterStart": 3, "chapterEnd": 99, "title": "格林伍德同窗", "cultivationAt": "", "situation": "香料富商之女，敏锐识破李察异状，以烘焙相赠。"},
+    {"chapterStart": 242, "chapterEnd": 315, "title": "帝都岁月", "cultivationAt": "", "situation": "家中船运靠神秘侧关系护持，入女校，与李察渐近。"},
+    {"chapterStart": 494, "chapterEnd": 546, "title": "融入其家", "cultivationAt": "", "situation": "与伊芙琳形影不离，周六常驻阿什福德宅，战时相伴守候。"}
+  ],
+  "genderNote": "女：少女/小姐/女校裙装"
+}
