@@ -8,8 +8,10 @@ plugin-src/dist/
 plugin-src/public/data/
 server/data/
 
-# 版权与体量：原文全本/抓取原始件/第三方克隆不入库
+# 临时区：在途工作区 / 试验现场 / 归档都只住这里，整目录可删（规则见 _tmp/README.md、skills/dbst/SKILL.md 规则 35）
 _tmp/
+
+# 版权与体量：原文全本/抓取原始件/第三方克隆不入库
 analysis/raw/
 analysis/*/text/
 analysis/*/生图/
@@ -24,3 +26,21 @@ analysis/guimi/repo/
 *.log
 .DS_Store
 Thumbs.db
+.playwright-mcp/
+
+# 立绘工作区的生成母版与测试图：体积大（583MB），产品图是 plugin/data 里的 WebP；要进库时再单独加
+analysis/立绘成品/books/**/candidate.jpg
+analysis/立绘成品/books/**/candidates/
+analysis/立绘成品/books/**/compare/
+# vite 构建产物回填（analysis/sync-plugin.mjs 生成，供 uTools 开发者工具直接加载；源在 plugin-src/src）
+plugin/index.html
+# 抓取的百科原始 JSON（第三方内容；liming 早期已跟踪的文件不受影响）
+analysis/*/raw-baike/
+# 本地测试夹具（analysis/test-persist.mjs 用的 plugin/ 副本）
+analysis/.test-plugin/
+
+# 社区服务运行时产物（数据库/图片/审计日志，部署机本地生成）
+server-community/community.db
+server-community/media/
+server-community/audits.log
+tools/ai-pose-gallery-zh/
