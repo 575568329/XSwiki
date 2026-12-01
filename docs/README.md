@@ -12,6 +12,7 @@
 | [百科核对报告.md](百科核对报告.md) | 百度百科三方向核对结果与 25+ 处修正明细 | 怀疑数据有错、做下一轮核对 |
 | [发版清单.md](发版清单.md) | uTools 上架总方案：拦路项、文件清理、目录纪律、数据存储、合规风险、13 项拍板清单（五角色审阅版） | 准备发版、动 plugin.json/preload/config、清理文件 |
 | [埋点设计.md](埋点设计.md) | 匿名使用统计方案：复用同机 tracker-server:9420 + ObjectConsole 看板，插件端 ~100 行 | 要看用户操作数据、接埋点 |
+| [透纱专项实测-20261201.md](透纱专项实测-20261201.md) | 立绘透纱专项 20 稿实测：结论速览、试验矩阵、FE-013 的结构性限制、有效提示词原文（L 腿部／H2 手臂／L2 编辑指令）、盲审判据、操作坑 | 给纱衣类角色出图、做局部改绘或多图组合（配套 skills/dbst/POSES.md §九.7–9.9、SKILL 规则 44–45） |
 
 ## 一分钟上手（加新书）
 
@@ -19,7 +20,7 @@
 2. 跑管线：`analysis/`（通道 C）或 `analysis/guimi/`（通道 A）参考实现；skill `novel-characters-db` 有完整步骤
 3. 构建纪律：`build-data` → `baike-fix` → `merge-v2` → `gen-system` → `gen-seals` → `hygiene-fix` → `sync-data`（数据三副本+manifest）→ `sync-plugin`（插件资产四件 → dist+public）
    - **图片不归这两个脚本管**：`plugin/data/images/` 手动同步 `plugin-src/public/data/images/` 后 vite build（立绘不参与热更新，server/data 无 images）
-   - 一次性中间产物进 `analysis/_archive/`（2026-10-29 起的归档纪律），管线脚本输入（book_source.txt/book_*.html/candidates.json 等）**不是**垃圾，勿归档
+   - 一切临时产物（在途工作区 / 试验现场 / 归档）只进仓库根 `_tmp/`（2026-12-01 起的统一纪律，规则见 `_tmp/README.md`；此前三处 `_archive` 已并入 `_tmp/archive/`），管线脚本输入（book_source.txt/book_*.html/candidates.json 等）**不是**垃圾，勿归档
 4. 验证：`node --test "tests/*.test.mjs"` 全绿 → `plugin-src && npm run build` → 浏览器过一遍四 Tab（`node plugin-src/preview-dist.js` → 5177）
 
 ## 相关位置

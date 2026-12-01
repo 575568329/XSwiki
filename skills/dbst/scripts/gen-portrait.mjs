@@ -7,9 +7,13 @@
 //   node gen-portrait.mjs health
 //   node gen-portrait.mjs t2i --prompt "写实古装人像，全身立绘：…" --out output/某人-定妆
 //   node gen-portrait.mjs i2i --ref output/某人-定妆_nowm.jpg --prompt "参考图中的人物，严格保持…" --out output/某人-场景
+//   node gen-portrait.mjs i2i --ref 图一.jpg --ref 图二.jpg --prompt "让图一的人物穿上图二的服装，其余保持不变…" --out output/某人-改绘
+//     （--ref 可重复＝多图输入，Seedream 4.0 支持「图一人物穿图二服装」这类组合指令；局部改绘做法见 POSES.md §九.9）
 // 产物：<out>.raw.png（带水印原图） + <out>_nowm.jpg（去水印成品）
+// 操作提醒：别把本命令的输出管到 head 之类会提前关管道的程序——去水印脚本的输出会 BrokenPipe，后续重命名就不执行。
 
 import { execFileSync } from 'node:child_process';
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -52,9 +56,14 @@ async function health() {
 }
 
 // 参考图压到 1024px JPEG（~100KB 级）：原图 2.4MB 直传会报豆包 params invalid
+// 缓存副本统一落 _tmp/work/_refcache/（SKILL 规则 35：不在参考图旁边留文件——2026-12-01 曾把 .ref1024.jpg 写进人物目录的 compare/，被对照页当成新图）
 function resizeRef(src) {
-  const dst = src.replace(/\.[^.]+$/, '') + '.ref1024.jpg';
-  execFileSync(PY, ['-c', `
+  const st = fs.statSync(src);
+  const key = crypto.createHash('sha1').update(`${src}|${st.size}|${st.mtimeMs}`).digest('hex').slice(0, 10);
+  const dir = path.join(ROOT, '_tmp', 'work', '_refcache');
+  fs.mkdirSync(dir, { recursive: true });
+  const dst = path.join(dir, path.basename(src).replace(/\.[^.]+$/, '') + `.${key}.ref1024.jpg`);
+  if (!fs.existsSync(dst)) execFileSync(PY, ['-c', `
 import sys
 from PIL import Image
 im = Image.open(sys.argv[1]).convert("RGB")
@@ -119,21 +128,22 @@ async function main() {
     }, out);
   } else if (cmd === 'i2i') {
     requireEnv();
-    const ref = arg('ref');
-    if (!ref || !fs.existsSync(ref)) {
-      console.error('i2i 需要 --ref 指向已选定的定妆图（人物一致性唯一手段）');
+    // --ref 可重复：一张=垫图/底稿；多张=多图输入（Seedream 4.0 支持「让图一人物穿上图二的服装」这类组合指令，提示词里按顺序称图一/图二）
+    const refs = [];
+    for (let i = 0; i < rest.length; i++) if (rest[i] === '--ref' && rest[i + 1]) refs.push(rest[++i]);
+    if (!refs.length || refs.some(r => !fs.existsSync(r))) {
+      console.error('i2i 需要 --ref 指向已选定的定妆图（人物一致性唯一手段；可重复传多张）');
       process.exitCode = 1;
       return;
     }
-    const small = resizeRef(ref);
     await generate('/v1/images/edits', {
       prompt,
       size: arg('size', '864x1152'),
       response_format: 'b64_json',
-      images: ['data:image/jpeg;base64,' + fs.readFileSync(small).toString('base64')],
+      images: refs.map(ref => 'data:image/jpeg;base64,' + fs.readFileSync(resizeRef(ref)).toString('base64')),
     }, out);
   } else {
-    console.error('未知命令。用法: gen-portrait.mjs health | t2i --prompt … | i2i --ref … --prompt …');
+    console.error('未知命令。用法: gen-portrait.mjs health | t2i --prompt … | i2i --ref … [--ref …] --prompt …');
     process.exitCode = 1;
   }
 }

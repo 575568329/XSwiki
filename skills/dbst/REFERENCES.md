@@ -1,0 +1,54 @@
+# 参考词汇库地图（立绘蒸馏外部资源）
+
+> 用途：为提示词蒸馏提供姿势/表情/服饰/兵器词汇参考。**使用总原则**：Seedream 吃中文自然语言提示词，英文 tag 典只当"概念→中文转写"的查询地图；一律不批量下载图片库（体积+许可双限制）；每个资源独立核查许可。2026-10-29 检索定稿。
+> **拉取纪律（2026-10-29 用户确认）**：本清单所有资源**一律不预拉本地**——原文忠实是第一权威（SKILL 规则 1），词穷不是本项目已知失败模式；蒸馏/修订代理遇到术语缺口时直接 WebFetch 对应条目在线查阅即可（代理有网络权限）。仅当同一术语域反复出问题时（如甲胄形制连续多图被画错），才做该域 ≤50 词的定向提炼并入 SKILL 对应条款，禁止整库搬运。
+
+## 姿势
+
+| 资源 | 用途 | 状态 |
+|---|---|---|
+| [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | 1439 条姿势名称索引（288 姿势×5 角度）；图片与数据**不得商用**，只取分类法 | ✅ 已提炼为 `skills/dbst/POSES.md`；原始 JSON 在 `tools/ai-pose-gallery-zh/`（gitignored） |
+| [Danbooru pose/posture tag wiki](https://danbooru.donmai.us/wiki_pages/pose) | 英文姿势 tag 分类树（standing/sitting/kneeling/…细分子类极全），作概念地图转写中文 | 可查，许可宽松（tag 文本事实性词汇） |
+
+## 表情
+
+| 资源 | 用途 | 状态 |
+|---|---|---|
+| [Danbooru expression tag 树](https://danbooru.donmai.us/wiki_pages/tag_group%3Afacial_expressions)（入口页，站内搜 tag group:facial_expressions） | 表情词汇最全的结构化分类（grin/smirk/bee sting lips 等数百种），转写中文神态词 | ✅ 推荐 |
+| FACS 面部动作编码系统（FACS Action Units 对照表，公开学术资料） | 七基础情绪×肌肉动作的学术映射，写"眉梢/眼睑/嘴角"微表情词时比 AI 生造词准 | 可查 |
+| 聊天表情包库（[getActivity/EmojiPackage](https://github.com/getActivity/EmojiPackage)、[microsoft/fluentui-emoji](https://github.com/microsoft/fluentui-emoji) 等） | ❌ 不采——聊天贴图/emoji 风格，与写实插画定妆无关（2026-10-29 检索实锤，无可用开源表情参考库） | 不采 |
+
+## 服饰（中式为主，FE-013 用）
+
+| 资源 | 用途 | 状态 |
+|---|---|---|
+| 汉服资料馆数据库（http://120.25.237.190/hanfu） | 出土实物简报+古籍图像按朝代时间线，"以物为证"的形制字典（齐胸襦裙/曲裾/褙子等术语） | ✅ 首选查询站（个人站，仅查阅引用术语，不搬运内容） |
+| 《中国冷兵器图典》（蒋丰维）、《中国兵器甲胄图典》 | 兵器甲胄形制图典（纸本），写兵器正向描述法时的形制依据 | 可购纸本查阅 |
+| [Danbooru clothes tags](https://danbooru.donmai.us/wiki_pages/tag_group%3Aclothing)（tag group:clothing） | 服装品类英文 tag 树（东方/西幻皆有），转写中文 | ✅ 推荐 |
+| [Hanfu-Bench（arXiv 2025）](https://arxiv.org/html/2506.01565v1) | 汉服形制术语标注基准（学术），可作术语表参考 | 可查 |
+
+## 透纱与材质（Seedream 提示词写法；2026-12-01 透纱专项时检索）
+
+**结论先说**：网上没有专门讲「薄纱透肤」的 Seedream 提示词页面；能用的是官方指南里的编辑／多图机制和时装向的材质写法。项目内部的写法与边界以 POSES §九.7–9.9 + `docs/透纱专项实测-20261201.md` 为准，下表只作外部依据。
+
+| 资源 | 用途 | 状态 |
+|---|---|---|
+| [火山方舟《Seedream 4.0–5.0 提示词指南》](https://docs.volcengine.com/docs/ark/seedream-4-0-5-0-prompt-guide?lang=zh)（[英文版](https://docs.byteplus.com/en/docs/modelark/seedream-4-0-5-0-prompt-guide)） | **官方**：自然语言写「主体+行为+环境」；文生图「简洁精确优于堆砌华丽词汇」；图像编辑＝简洁明确的指令 + 强调其余保持不变；涂鸦／线框标区域；多图输入「让图一人物穿上图二服装」；「透明背景／半透明／PNG 透明底」会触发透明底输出 | ✅ 必读；本项目的局部改绘与多图组合即据此 |
+| [Sider：Seedream 4.0 时装／人像提示词指南](https://sider.ai/blog/ai-tools/fashion-portrait-workflow-seedream-4-0-prompts-for-poses-fabrics-and-skin-tones) | 面料三要素（织法／垂坠／光线反应）；薄纱类要**逆光**才显层次（“Sheer textiles: backlight to show layering and transparency”）；雪纺缺透明感补 “layered translucency, slight backlight”；多图融合权重建议（姿态 0.6–0.7、面料 0.2–0.3、光线 0.1–0.2） | ✅ 面料词库 |
+| [即梦 4.0 提示词全攻略（知乎）](https://zhuanlan.zhihu.com/p/1952769077547341542)、[即梦 Prompt 大全（掘金）](https://juejin.cn/post/7687540119348510762) | 中文社区写法：服饰写具体名（齐胸襦裙、堕马髻）比「古装」准；质感词要具体（雪纺、欧根纱、缎面光泽） | 可查 |
+| [即梦 Seedream 5.5 的 13 个玩法（知乎）](https://zhuanlan.zhihu.com/p/2103436485303260442) | 「透明背景／半透明／PNG 透明底」触发透明底输出的来源说明；与薄纱透视是两回事 | 避坑 |
+| 知乎「AI 绘画的提示词怎么写」（赛博番茄的回答） | 纱写「外层通透、内衬完整遮挡」避免画成透视装；末尾补「精致克制，不喧宾夺主」防堆砌 | 可查（未留链接，检索词：即梦 提示词 材质 半透明欧根纱） |
+
+## 武器
+
+| 资源 | 用途 | 状态 |
+|---|---|---|
+| [Danbooru weapon tags](https://danbooru.donmai.us/wiki_pages/tag_group%3Aweapons)（tag group:weapons） | 兵器分类 tag 树，转写中文形制词 | ✅ 推荐 |
+| 本项目 SKILL 规则 9 + 提示词模板"兵器正向描述法" | 短兵器不入画/每端正向描述——**本项目兵器条款以 SKILL 为准**，外部词汇只补形制名词 | 已内置 |
+
+## 明确不采清单（防未来会话误拉）
+
+- **CV 姿态估计数据集**（COCO/MPII/[dragonmeteor/AnimeDrawingsDataset](https://github.com/dragonmeteor/AnimeDrawingsDataset)/[awesome-human-pose-estimation](https://github.com/eric-erki/awesome-human-pose-estimation) 系）：是计算机视觉训练标注集，不是绘画参考，与提示词管线无关。
+- **pose2img 等姿态驱动扩散研究仓库**（[rese1f/pose2img](https://github.com/rese1f/pose2img)）：学术实现，无法接入豆包 Seedream i2i 管线。
+- **AI 表情包生成工具**（Mako/LangChain-Emoji 等）：产品工具非参考素材。
+- **han-design 等中国风设计 skill**：面向 UI/平面设计，非人物立绘。
