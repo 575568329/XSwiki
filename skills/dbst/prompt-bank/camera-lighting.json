@@ -18,7 +18,8 @@
       "zh": "远景全身立绘，人物缩小居中约占竖幅五成半至六成高度，头顶与双脚完整入画，脚下仅一小片孤岛景致向四周晕散消融，画幅四边与四角保留大片纯白生宣纸留白",
       "en": "Wide distant full-body shot, figure zoomed out centered at 55-60% of canvas height, head and feet fully inside the frame, small vignette ground fading cleanly into huge empty blank xuan-paper margins on all four sides and corners",
       "usage": "5.0 Flash 全角色默认开机位：根治 93-97% 满幅压角、坐姿裁家具裁裙摆（PLAYBOOK 防裁切三件套）；站/坐/跪/卧/悬通用，卧姿按人物+承托物合并外接框计占幅",
-      "scenes": ["*"]
+      "scenes": ["*"],
+      "styleChannel": "ink_fe013"
     },
     {
       "id": "ca_low_angle_legs",
@@ -50,7 +51,8 @@
       "zh": "斜侧全身构图，画幅带极轻的荷兰角倾侧（两三度以内），出招侧前方留冲刺空间，衣袂披帛顺动势方向翻卷",
       "en": "Dynamic three-quarter full-body composition with a subtle 2-3 degree dutch tilt, leading space ahead of the strike, sleeves and ribbons sweeping along the motion",
       "usage": "combat dutch-hint：近战/斗法增张力但不过度（过度倾角破坏立绘识别）；中远景对手填充时保持屏幕方向一致（fight-prompt-director 连续性规则）",
-      "scenes": ["battle_melee", "battle_spell", "western_combat"]
+      "scenes": ["battle_melee", "battle_spell", "western_combat"],
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ca_high_omen_overlook",
@@ -74,7 +76,8 @@
       "zh": "3/4 斜侧行走瞬间，前迈腿顶开裙片偶露一截、后腿藏于裙内，衣摆披帛向后飘送",
       "en": "Three-quarter mid-stride moment, front leg pressing the skirt panel open to show a glimpse, back leg hidden inside the skirt, hem and ribbons trailing behind",
       "usage": "半遮半掩行止通用（H 系实测）：露而不直白；法 A-G 剪裁路线的动态呈现；比静立更能显身段",
-      "scenes": ["sect_quiet", "travel_water_wind", "palace_court", "western_society", "boudoir_leisure"]
+      "scenes": ["sect_quiet", "travel_water_wind", "palace_court", "western_society", "boudoir_leisure"],
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ca_side_profile_still",
@@ -98,7 +101,8 @@
       "zh": "过肩机位自虚化对手肩后看主角，主角前景居中笔墨最实、面部与器物最清晰，对手只余淡墨背影不入正脸",
       "en": "Over-shoulder shot past a blurred foe silhouette toward the protagonist, protagonist foreground sharpest with clearest face and weapon",
       "usage": "对峙/厮杀建立双方相对位置与轴线（fight-prompt-director 展示弹道/反制职责）；对手绝不并排抢正脸（战斗配方 ②）",
-      "scenes": ["battle_melee", "battle_spell", "standoff", "western_combat"]
+      "scenes": ["battle_melee", "battle_spell", "standoff", "western_combat"],
+      "styleChannel": "ink_fe013"
     },
     {
       "id": "ca_leap_low_to_high",
@@ -106,7 +110,8 @@
       "zh": "低机位仰拍起跳瞬间、动势承接高机位落点，御器凌空时镜头自下而上追随遁光轨迹",
       "en": "Low-angle launch matched by high-angle landing momentum, camera chasing upward along the flight-light trail",
       "usage": "凌空御器/腾跃破阵的高度变化专用（fight-prompt-director 高度变化条款）；遁光写单色（凡人锚）",
-      "scenes": ["battle_aerial", "battle_spell", "travel_water_wind"]
+      "scenes": ["battle_aerial", "battle_spell", "travel_water_wind"],
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ca_wide_arena_scale",
@@ -146,7 +151,8 @@
       "zh": "人物转身瞬间定格，披帛裙摆甩出最大弧线，镜头取正面 3/4 捕捉面部与飞旋衣缘",
       "en": "Frozen mid-turn moment, cape and skirt at maximum arc, camera at three-quarter front catching face and flying hem",
       "usage": "舞姬/花魁风情与战斗闪身共用；转势方向与披帛飘向须同句写明防肢体错位",
-      "scenes": ["boudoir_leisure", "battle_melee", "travel_water_wind"]
+      "scenes": ["boudoir_leisure", "battle_melee", "travel_water_wind"],
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     }
   ],
   "lighting_sculpt": [
@@ -197,7 +203,8 @@
       "zh": "暗调羊皮纸底色上以侧光排线塑形，人物一侧受光、另一侧用交叉排线压暗，钢版画质感",
       "en": "Side-light hatching over dark parchment tone, one side of the figure lit, the other deepened with cross-hatching, steel-engraving texture",
       "usage": "诡秘之主/神秘学面板书房、礼堂、密室专用；把底色压成灰褐冷调防与黎明之剑同底色（诡秘条目冲突点 ②）",
-      "scenes": ["western_society", "western_combat"]
+      "scenes": ["western_society", "western_combat"],
+      "styleChannel": "pen_fh040_fd012"
     },
     {
       "id": "ls_dusk_soft_diffuse",
@@ -213,7 +220,8 @@
       "zh": "以宣纸留白本身为光源，人物墨色浓处与四边纸白形成反差，光感来自纸白",
       "en": "Blank xuan-paper as the light source, the figure's dense ink contrasted against paper white margins",
       "usage": "FE-013 水墨通用底光逻辑；防 CG 化兜底——当术法光与景深光都无处安放时退回纸白反差",
-      "scenes": ["*"]
+      "scenes": ["*"],
+      "styleChannel": "ink_fe013"
     },
     {
       "id": "ls_fire_spring_upglow",
@@ -226,10 +234,11 @@
     {
       "id": "ls_mist_grey_flat",
       "name": "灰雾漫射平光",
-      "zh": "灰白雾气漫射平光，远景淡入雾中，人物墨色最实，近实远虚",
-      "en": "Grey mist diffusion flattening the scene, distance fading into fog, the figure's ink the densest element",
+      "zh": "灰白雾气漫射平光，远景淡入雾中，人物线条最实，近实远虚",
+      "en": "Grey mist diffusion flattening the scene, distance fading into fog, the figure's lines the densest element",
       "usage": "诡秘雾都、凡人灰白鬼雾、夜无疆夜雾海；雾只吞远景不吞主角轮廓",
-      "scenes": ["western_society", "western_combat", "travel_water_wind", "sect_quiet"]
+      "scenes": ["western_society", "western_combat", "travel_water_wind", "sect_quiet"],
+      "verified": false
     },
     {
       "id": "ls_moonlight_pillar",
@@ -245,7 +254,8 @@
       "zh": "术法光以干笔飞白与朱砂、矿物淡金晕染表现，光晕如墨在水中散开",
       "en": "Spell light rendered as dry-brush flying-white with cinnabar and mineral-gold washes, halo blooming like ink in water",
       "usage": "战斗防 CG 化配方核心条（2026-12-03）：真火/剑气/法阵全走传统笔墨；异火只取一色（斗破本命异火锚）；现代 CG 词（激光/霓虹/爆炸光柱）零入提示词——正向描述法，禁词只写在本 usage 不写进合同句",
-      "scenes": ["battle_spell", "battle_melee", "battle_aerial", "western_combat"]
+      "scenes": ["battle_spell", "battle_melee", "battle_aerial", "western_combat"],
+      "styleChannel": "ink_fe013"
     },
     {
       "id": "ls_rim_silhouette_void",
@@ -261,7 +271,9 @@
       "zh": "一处稳定的冷调魔能光自器物或阵纹表面匀匀发亮，蓝白光只在器物表面与近处衣缘晕开",
       "en": "One stable cold arcane glow glowing evenly from a device or circle surface, blue-white tint blooming across the surface and the nearby hem only",
       "usage": "黎明之剑「允许一处稳定的冷调魔能光源」（条目冲突点 ③ 解法）；魔晶石光、屏障辉光、全息投影皆走此句，不写灯具本体",
-      "scenes": ["western_society", "western_combat", "battle_spell"]
+      "scenes": ["western_society", "western_combat", "battle_spell"],
+      "worlds": ["western_fantasy"],
+      "books": ["limingzhijian"]
     },
     {
       "id": "ls_rain_gloom_diffuse",
@@ -285,7 +297,8 @@
       "zh": "煤气灯昏黄仅作光源、不作色块，光线自街面与窗格漫射开来，画面无灯具本体入画",
       "en": "Gaslight amber as ambient source only and never a color block, light diffusing from street and window panes, no fixture rendered in frame",
       "usage": "唯一条目合同句授权写法（诡秘之主/神秘学面板替换句原文）；其余任何书禁用灯具名词",
-      "scenes": ["western_society", "western_combat"]
+      "scenes": ["western_society", "western_combat"],
+      "worlds": ["victorian_gothic", "edwardian_mystery"]
     }
   ],
   "vignette_margins": [
@@ -295,7 +308,8 @@
       "zh": "全图水墨手绘、生宣纸肌理，画幅四边与四角保留大片纯白留白，人物与孤岛景致不被任何一边切断",
       "en": "Ink-wash hand-painted over xuan-paper texture, large pure blank margins on all sides and corners, figure and ground never clipped by any edge",
       "usage": "文末重申锚：所有孤岛收边最后都要接回这一条（战斗配方 ④）；防四角被背景压实",
-      "scenes": ["*"]
+      "scenes": ["*"],
+      "styleChannel": "ink_fe013"
     },
     {
       "id": "vm_stone_steps_inkfade",
@@ -303,7 +317,8 @@
       "zh": "脚下数级青石阶以淡墨画出，向四周晕散消融入纯白宣纸留白",
       "en": "A few bluestone steps underfoot painted in faded ink, dissolving outward into blank xuan-paper margins",
       "usage": "宗门山道/青铜长阶/巫山圣阶通用孤岛；台阶级数少写防抢镜",
-      "scenes": ["sect_quiet", "palace_court", "standoff"]
+      "scenes": ["sect_quiet", "palace_court", "standoff"],
+      "styleChannel": "ink_fe013"
     },
     {
       "id": "vm_shallow_ripple_fade",
@@ -319,7 +334,8 @@
       "zh": "一方覆霜青石台作孤岛，霜白以留白点出，台缘淡墨消融",
       "en": "A frost-covered bluestone platform as isolated ground, frost rendered as paper-white, platform edges dissolving into ink wash",
       "usage": "玄鉴祠堂后院青石台、冬雪场面；霜只点台面不铺满画幅",
-      "scenes": ["sect_quiet", "standoff"]
+      "scenes": ["sect_quiet", "standoff"],
+      "styleChannel": "ink_fe013"
     },
     {
       "id": "vm_mountain_slope_feibai",
@@ -327,7 +343,8 @@
       "zh": "荒山青坡以干笔飞白收边，坡石轮廓未完即散，四角大片留白",
       "en": "Barren green slope finished with dry-brush flying-white, rock contours dissolving unfinished, large blank corners",
       "usage": "荒古禁地/山巅威压；飞白收边与水墨防 CG 化同源笔意",
-      "scenes": ["standoff", "battle_aerial", "sect_quiet"]
+      "scenes": ["standoff", "battle_aerial", "sect_quiet"],
+      "styleChannel": "ink_fe013"
     },
     {
       "id": "vm_cloudship_prow",
@@ -335,7 +352,8 @@
       "zh": "云海上一角灵舟船头作孤岛立足点，船身以外云海与留白相接",
       "en": "A corner of a spirit-boat prow as isolated footing above a sea of clouds, beyond it cloud fading into blankness",
       "usage": "凡人黑色巨舟/御风车、凌空出行；船体只取一角防巨型道具占幅失控",
-      "scenes": ["travel_water_wind", "battle_aerial"]
+      "scenes": ["travel_water_wind", "battle_aerial"],
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "vm_antique_steps_darkwash",
@@ -351,7 +369,8 @@
       "zh": "雪原以留白为底，人物脚下只余一小片淡墨雪坡孤岛，四边纯白",
       "en": "Snowfield rendered as blank paper, a small faded-ink snow patch underfoot as the only ground, pure white margins",
       "usage": "夜无疆冻土、凡人寒雾、玄鉴冬雪；留白即雪，不铺灰",
-      "scenes": ["travel_water_wind", "sect_quiet", "standoff"]
+      "scenes": ["travel_water_wind", "sect_quiet", "standoff"],
+      "styleChannel": "ink_fe013"
     },
     {
       "id": "vm_wood_corridor_island",
@@ -359,7 +378,8 @@
       "zh": "木廊地板与一根廊柱入画一角，木质暖褐淡墨向画外消融",
       "en": "A corner of wooden corridor floor and a single pillar in frame, warm brown ink dissolving off-frame",
       "usage": "楼阁木廊/妆楼/丹阁；廊柱只取一根防纵深透视压角",
-      "scenes": ["boudoir_leisure", "sect_quiet", "palace_court"]
+      "scenes": ["boudoir_leisure", "sect_quiet", "palace_court"],
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "vm_pavilion_railing_island",
@@ -367,7 +387,8 @@
       "zh": "一角凭栏与小亭檐角入画，栏外留白如雾",
       "en": "A stretch of railing and a pavilion eave corner in frame, beyond the railing blankness like mist",
       "usage": "贵女凭栏轻搭标配收边；飞檐翘角一笔带过防古建细节抢镜",
-      "scenes": ["boudoir_leisure", "palace_court", "sect_quiet"]
+      "scenes": ["boudoir_leisure", "palace_court", "sect_quiet"],
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "vm_dune_feibai",
@@ -375,7 +396,8 @@
       "zh": "沙丘脊线以赭石飞白扫出，丘体即止于留白，不画天地交界",
       "en": "Dune ridge swept in ochre flying-white, the dune ending straight into blankness, no horizon line drawn",
       "usage": "斗破塔戈尔大沙漠/荒原暮色；无天地线=防背景压实四角",
-      "scenes": ["battle_melee", "travel_water_wind", "standoff"]
+      "scenes": ["battle_melee", "travel_water_wind", "standoff"],
+      "styleChannel": "ink_fe013"
     },
     {
       "id": "vm_mist_cobble_island",
@@ -383,7 +405,8 @@
       "zh": "石板街一角以灰褐暗调收边，雾气吞没街景其余部分，人物立足处最实",
       "en": "A corner of cobblestone street closed off in grey-brown dark vignette, fog swallowing the rest of the street, footing the sharpest",
       "usage": "诡秘雾都街景/蒸汽列车月台；FH-040 暗调羊皮纸底对应收边",
-      "scenes": ["western_society", "western_combat"]
+      "scenes": ["western_society", "western_combat"],
+      "worlds": ["victorian_gothic", "edwardian_mystery"]
     },
     {
       "id": "vm_brick_alley_dark",
@@ -391,7 +414,8 @@
       "zh": "矿渣巷红砖墙一角入画，四角以暗调收束压暗，仅人物居中清晰",
       "en": "A corner of red-brick alley wall in frame, corners darkened in vignette, figure centered and clear",
       "usage": "神秘学面板矿渣巷/红砖排屋；暗巷激战时防砖墙纹样满幅铺开",
-      "scenes": ["western_combat", "western_society"]
+      "scenes": ["western_combat", "western_society"],
+      "worlds": ["victorian_gothic", "edwardian_mystery"]
     },
     {
       "id": "vm_altar_circle_island",
@@ -399,7 +423,8 @@
       "zh": "法坛石台与阵纹一角作孤岛，阵纹淡金描线，台外草原虚化留白",
       "en": "Altar platform with circle lines as isolated ground, lines in pale gold, grassland beyond blurring into blankness",
       "usage": "凡人草原法坛/玉亭传送阵；阵纹走水墨淡金不走发光圆环",
-      "scenes": ["battle_spell", "sect_quiet", "standoff"]
+      "scenes": ["battle_spell", "sect_quiet", "standoff"],
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "vm_battlefield_debris_fade",
@@ -407,7 +432,8 @@
       "zh": "脚下残甲断刃碎石以淡墨散点，向四周晕散消融，战尘以飞白收边",
       "en": "Broken armor, blades and rubble scattered as faded ink specks, dissolving outward, battle dust edged in flying-white",
       "usage": "近战厮杀收边（战斗配方 ④ 孤岛宣纸留白）；碎石密度低写防抢镜",
-      "scenes": ["battle_melee", "western_combat", "battle_aerial"]
+      "scenes": ["battle_melee", "western_combat", "battle_aerial"],
+      "styleChannel": "ink_fe013"
     },
     {
       "id": "vm_boudoir_screen_island",
@@ -415,7 +441,45 @@
       "zh": "一角妆台屏风与垂落纱幔作孤岛，织物边缘淡墨晕散，四边留白",
       "en": "A corner of dressing table, screen and hanging gauze as isolated ground, fabric edges dissolving in faded ink, blank margins",
       "usage": "大奉妆楼纱幔、花楼风情收边；纱幔与薄纱面料条款联动配微逆光",
-      "scenes": ["boudoir_leisure", "western_society"]
+      "scenes": ["boudoir_leisure", "western_society"],
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
+    },
+    {
+      "id": "vm_parchment_blank_margin",
+      "name": "羊皮纸四边留白金标",
+      "zh": "暗调羊皮纸底，画幅四边与四角保留大片纸面本色留白，人物与脚下小景不被任何一边切断",
+      "en": "parchment ground with large blank margins on all four sides and corners, figure and small ground patch never clipped by any edge",
+      "usage": "西幻三书通用收边金标（对应水墨通道的 vm_xuanpaper_pure_margin）；任何场景都可兜底",
+      "scenes": ["battle_melee", "battle_spell", "battle_aerial", "standoff", "travel_water_wind", "palace_court", "sect_quiet", "boudoir_leisure", "western_combat", "western_society"],
+      "verified": false,
+      "styleChannel": "pen_fh040_fd012"
+    },
+    {
+      "id": "vm_cobble_island_fade",
+      "name": "石板地一角晕散消融",
+      "zh": "脚下一小片石板地面作孤岛，石缝线条向外渐稀，消融入四周空白",
+      "en": "a small patch of cobblestone ground underfoot as the island, joint lines thinning outward and dissolving into blankness",
+      "usage": "西幻街面/庭院通用；石缝线条只画立足处一小片，防铺满画幅",
+      "scenes": ["western_combat", "western_society", "standoff", "palace_court", "sect_quiet"],
+      "verified": false
+    },
+    {
+      "id": "vm_grass_slope_island",
+      "name": "荒草坡地孤岛",
+      "zh": "一小片荒草坡地作孤岛立足点，草叶向外渐疏，四边留白",
+      "en": "a small patch of wild grass slope as the footing island, blades thinning outward, blank on all sides",
+      "usage": "西幻城外/战阵/荒野通用，水墨钢笔两通道皆可",
+      "scenes": ["western_combat", "western_society", "standoff", "palace_court", "sect_quiet"],
+      "verified": false
+    },
+    {
+      "id": "vm_stone_hall_island",
+      "name": "石殿地面孤岛",
+      "zh": "石殿地面一方作孤岛，石板接缝向外渐淡，仅人物立足处最实",
+      "en": "a slab of stone-hall floor as the island, slab joints fading outward, only the footing area kept solid",
+      "usage": "西幻殿堂/城堡/教堂内景通用，接缝线条向外渐淡",
+      "scenes": ["western_society", "palace_court", "sect_quiet"],
+      "verified": false
     }
   ]
 }

@@ -19,7 +19,12 @@
       "grip": "one_hand",
       "safetyNote": "正向写清剑柄、剑格、单锋剑身与全长入画，避免出现双刃叉尖或剑尖出画",
       "scenes": ["combat_melee", "duel", "standoff"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "剑",
+      "gripText": "单手紧握一柄古风直刃长剑",
+      "handsFree": "连鞘斜佩于腰侧或背负于身后，剑柄自肩后露出",
+      "element": "sword"
     },
     {
       "id": "wp_02",
@@ -30,7 +35,12 @@
       "grip": "one_hand",
       "safetyNote": "按剑高危先验唯一稳态写法：明确连鞘与鞘尾点地，防剑柄悬空或凭空多出一柄剑",
       "scenes": ["standoff", "court", "arrival"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "剑",
+      "gripText": "单手按住一柄入鞘长剑的剑柄首端",
+      "handsFree": "连鞘斜佩于腰际或负于背后，双手完全空出",
+      "element": "sword"
     },
     {
       "id": "wp_03",
@@ -41,7 +51,12 @@
       "grip": "two_hands",
       "safetyNote": "双持剑与鞘保持同一轴线，且握鞘手远离腰间玉佩防三只手分裂",
       "scenes": ["combat_melee", "duel", "ambush"],
-      "verified": true
+      "verified": true,
+      "hand": 2,
+      "type": "剑",
+      "gripText": "画面一侧手握黑漆剑鞘压于腰侧外沿",
+      "handsFree": "剑已全数归入黑漆剑鞘斜悬腰侧，不再手握",
+      "element": "sword"
     },
     {
       "id": "wp_04",
@@ -52,7 +67,11 @@
       "grip": "two_hands",
       "safetyNote": "PLAYBOOK §1.1 实测定稿金标准：正向分别定义两端结构，根治双头枪先验",
       "scenes": ["combat_melee", "group_battle", "standoff"],
-      "verified": true
+      "verified": true,
+      "hand": 2,
+      "type": "枪",
+      "gripText": "手持一杆普通长枪",
+      "handsFree": "斜插于身侧地面或稳稳斜负于背后，单矛头红缨朝上露出"
     },
     {
       "id": "wp_05",
@@ -63,7 +82,11 @@
       "grip": "two_hands",
       "safetyNote": "明确前尖后钝木柄收口，防止尾端长出第二矛头",
       "scenes": ["combat_melee", "charge", "group_battle"],
-      "verified": true
+      "verified": true,
+      "hand": 2,
+      "type": "枪",
+      "gripText": "双手斜持一杆乌黑玄铁长枪",
+      "handsFree": "斜插于身侧地面或负于身后，仅上端菱形枪尖朝上露出"
     },
     {
       "id": "wp_06",
@@ -74,7 +97,11 @@
       "grip": "two_hands",
       "safetyNote": "大刀同长枪走正向两端定义，整柄入画不裁刀尖",
       "scenes": ["combat_melee", "group_battle", "duel"],
-      "verified": true
+      "verified": true,
+      "hand": 2,
+      "type": "刀",
+      "gripText": "双手紧握一柄长柄大刀",
+      "handsFree": "长柄斜立插于身侧地面或斜背于身后，宽厚刀头朝上露出"
     },
     {
       "id": "wp_07",
@@ -85,7 +112,11 @@
       "grip": "two_hands",
       "safetyNote": "明确顶端戟头与下端平头木尾，避免尾端衍生多余尖刃",
       "scenes": ["combat_melee", "standoff", "group_battle"],
-      "verified": true
+      "verified": true,
+      "hand": 2,
+      "type": "枪",
+      "gripText": "双手斜握一杆长柄画戟",
+      "handsFree": "画戟斜插于身侧地面稳立，顶端月牙戟头朝上、木尾着地"
     },
     {
       "id": "wp_08",
@@ -96,7 +127,11 @@
       "grip": "one_hand",
       "safetyNote": "严守防穿颈规则：单手挥于身前外侧空白处，绝不扛肩或横过颈后，防锤柄穿透脖子",
       "scenes": ["combat_melee", "duel"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "锤",
+      "gripText": "单手握持一柄约六十厘米短柄八瓣瓜棱金锤",
+      "handsFree": "短柄瓜棱金锤稳稳系挂于腰侧皮扣，锤头朝下避开肩颈"
     },
     {
       "id": "wp_09",
@@ -107,7 +142,11 @@
       "grip": "one_hand",
       "safetyNote": "环首直刀结构简洁，单手持握远离腰饰即可稳出",
       "scenes": ["combat_melee", "duel", "escort"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "刀",
+      "gripText": "单手斜握一柄古风环首长刀",
+      "handsFree": "连鞘斜佩于腰侧，圆铁环首自鞘外清晰露出"
     },
     {
       "id": "wp_10",
@@ -118,7 +157,11 @@
       "grip": "one_hand",
       "safetyNote": "刀身指向身前外侧空白处，避免横切身体遮挡胸腹服装锚点",
       "scenes": ["combat_melee", "duel", "ambush"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "刀",
+      "gripText": "单手斜持一柄修长微弧雁翎长刀",
+      "handsFree": "入鞘斜佩于腰际一侧，圆盘护手与缠绳刀柄斜向前外"
     },
     {
       "id": "wp_11",
@@ -129,7 +172,11 @@
       "grip": "two_hands",
       "safetyNote": "写清一臂持弓一臂拉弦与单支箭矢位置，防箭身断裂或凭空多箭",
       "scenes": ["combat_melee", "ranged", "duel"],
-      "verified": true
+      "verified": true,
+      "hand": 2,
+      "type": "弓",
+      "gripText": "一臂前伸稳握古风反曲木弓弓弣",
+      "handsFree": "反曲长弓斜背于背后、羽箭收入腰侧箭囊"
     },
     {
       "id": "wp_12",
@@ -140,7 +187,11 @@
       "grip": "two_hands",
       "safetyNote": "适合弓手对峙或行止场面，弓身放于身体外侧空白处不挡衣纹",
       "scenes": ["standoff", "arrival", "scout"],
-      "verified": true
+      "verified": true,
+      "hand": 2,
+      "type": "弓",
+      "gripText": "单手握持一柄未拉弦的素木反曲长弓垂于身侧外沿",
+      "handsFree": "素木反曲长弓斜背于背后，白羽箭收束于箭筒"
     },
     {
       "id": "wp_13",
@@ -151,7 +202,11 @@
       "grip": "one_hand",
       "safetyNote": "软鞭甩向人物外侧空白处，绝不缠绕身体或颈部，防解剖错乱",
       "scenes": ["combat_melee", "duel"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "其他",
+      "gripText": "单手握持一柄缠皮短鞭柄",
+      "handsFree": "乌黑编织软鞭盘卷成环稳稳系挂于腰侧"
     },
     {
       "id": "wp_14",
@@ -162,7 +217,12 @@
       "grip": "one_hand",
       "safetyNote": "微弧即可，避免写成大卷蛇形导致剑身扭断",
       "scenes": ["combat_melee", "duel"],
-      "verified": false
+      "verified": false,
+      "hand": 1,
+      "type": "剑",
+      "gripText": "单手握持一柄细窄柔韧的古风软剑",
+      "handsFree": "柔韧软剑盘绕束作腰带贴合腰际，短格隐于腰侧",
+      "element": "sword"
     },
     {
       "id": "wp_15",
@@ -173,7 +233,11 @@
       "grip": "one_hand",
       "safetyNote": "同长杆正向两端法，确保下端无金属尖头",
       "scenes": ["standoff", "combat_melee", "arrival"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "杖",
+      "gripText": "单手竖握一杆古朴青铜禅杖",
+      "handsFree": "斜倚于身侧石壁或斜负于背后，铜环锡头自肩后露出"
     },
     {
       "id": "wp_16",
@@ -184,7 +248,11 @@
       "grip": "one_hand",
       "safetyNote": "手位与杖头同句绑定，防杖体悬空或长出多余分叉",
       "scenes": ["standoff", "court", "arrival"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "杖",
+      "gripText": "单手扶握一根古朴深褐柏木长杖",
+      "handsFree": "柏木龙头长杖斜靠于身侧廊柱或石畔"
     },
     {
       "id": "wp_17",
@@ -195,7 +263,11 @@
       "grip": "two_hands",
       "safetyNote": "仅明确双持设定的角色使用；双刃分别朝外侧空白处展开，不交叉遮胸",
       "scenes": ["combat_melee", "ambush", "duel"],
-      "verified": true
+      "verified": true,
+      "hand": 2,
+      "type": "匕首",
+      "gripText": "双手各紧握一柄形制相同的素铁短刀",
+      "handsFree": "双短刀各自入鞘对称斜佩于后腰两侧"
     },
     {
       "id": "wp_18",
@@ -206,7 +278,11 @@
       "grip": "two_hands",
       "safetyNote": "重剑斜指身前外侧地面，避免扛肩穿颈",
       "scenes": ["combat_melee", "standoff", "duel"],
-      "verified": true
+      "verified": true,
+      "hand": 2,
+      "type": "剑",
+      "gripText": "双手斜握一柄宽厚古朴的玄铁重剑",
+      "handsFree": "玄铁重剑斜背于身后布带固定，长柄自肩后斜出"
     },
     {
       "id": "wp_19",
@@ -217,7 +293,11 @@
       "grip": "one_hand",
       "safetyNote": "PLAYBOOK §1.1 提示锏易被画成长杆尖锋；若两轮仍画尖即按破局序列换剑/刀或去械",
       "scenes": ["combat_melee", "duel"],
-      "verified": false
+      "verified": false,
+      "hand": 1,
+      "type": "其他",
+      "gripText": "单手斜提一柄深灰四棱铁锏于身前外侧",
+      "handsFree": "四棱铁锏稳稳系挂于腰侧皮套，圆盘护手外露"
     },
     {
       "id": "wp_20",
@@ -228,7 +308,11 @@
       "grip": "two_hands",
       "safetyNote": "长柄兵器统一正向定义前刃后木尾，防双头",
       "scenes": ["combat_melee", "group_battle"],
-      "verified": true
+      "verified": true,
+      "hand": 2,
+      "type": "刀",
+      "gripText": "双手横握一柄修长双刃陌刀",
+      "handsFree": "长柄陌刀斜插于身侧地面或斜背于身后，刀刃朝上"
     },
     {
       "id": "wp_21",
@@ -239,7 +323,11 @@
       "grip": "two_hands",
       "safetyNote": "明确单侧斧刃与素木柄尾，防双头斧或穿肩",
       "scenes": ["combat_melee", "group_battle"],
-      "verified": true
+      "verified": true,
+      "hand": 2,
+      "type": "其他",
+      "gripText": "双手斜持一柄古朴长柄战斧",
+      "handsFree": "长柄战斧斜背于身后皮带固定，单侧斧刃朝外避开颈侧"
     },
     {
       "id": "wp_22",
@@ -250,7 +338,11 @@
       "grip": "one_hand",
       "safetyNote": "细小兵器必须伸出袖口置于外侧空白处，防与手指融合",
       "scenes": ["combat_melee", "duel"],
-      "verified": false
+      "verified": false,
+      "hand": 1,
+      "type": "其他",
+      "gripText": "单手轻捏一枚约尺余长的玄铁判官笔于身前外侧",
+      "handsFree": "玄铁判官笔插于腰带侧袋，末端圆环微露"
     }
   ],
   "xianxia_artifacts": [
@@ -263,7 +355,12 @@
       "grip": "one_hand",
       "safetyNote": "哑光古铜镜面防现代玻璃强反光，置于身前外侧不遮面",
       "scenes": ["spellcast", "duel", "standoff"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "镜",
+      "gripText": "单手平托一面古朴圆形青灰铜镜于身前外侧",
+      "handsFree": "青灰铜镜悬停于身侧外方半空，与躯干保持清晰间距",
+      "element": "arcane"
     },
     {
       "id": "art_02",
@@ -274,7 +371,12 @@
       "grip": "one_hand",
       "safetyNote": "防双瓶合同：挂腰或手持严格二选一，避免手持一瓶腰间又复制一瓶",
       "scenes": ["spellcast", "standoff", "court"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "其他",
+      "gripText": "单手托举一只唯一且温润的素面琉璃白玉细颈净瓶",
+      "handsFree": "唯一一只素面琉璃白玉净瓶以丝绦系挂于腰侧，不占手",
+      "element": "water"
     },
     {
       "id": "art_03",
@@ -285,7 +387,12 @@
       "grip": "waist_only",
       "safetyNote": "挂腰态下双手绝不再写持瓶，且持物手远离该侧腰饰防三只手",
       "scenes": ["standoff", "daily", "arrival"],
-      "verified": true
+      "verified": true,
+      "hand": 0,
+      "type": "其他",
+      "gripText": "腰带一侧以青丝绦稳稳悬垂一只唯一的小巧素面白玉净瓶",
+      "handsFree": "腰带一侧以青丝绦悬垂唯一素面白玉净瓶，双手完全空出",
+      "element": "water"
     },
     {
       "id": "art_04",
@@ -296,7 +403,12 @@
       "grip": "one_hand",
       "safetyNote": "高频 TOP1 器物（83次）：必写「素面无字无刻痕」，根治伪汉字乱码",
       "scenes": ["court", "standoff", "spellcast"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "其他",
+      "gripText": "单手轻捏一枚窄长素面紫玉玄简于胸前外侧",
+      "handsFree": "素面紫玉玄简悬停于身侧半空或斜插于腰带外侧",
+      "element": "arcane"
     },
     {
       "id": "art_05",
@@ -307,7 +419,12 @@
       "grip": "one_hand",
       "safetyNote": "素面无字合同，防模型自动在玉简上画乱码小字",
       "scenes": ["court", "daily", "arrival"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "其他",
+      "gripText": "单手展持一枚狭长素面青白玉简",
+      "handsFree": "素面青白玉简悬停于身侧半空或收入腰间玉佩旁插袋",
+      "element": "arcane"
     },
     {
       "id": "art_06",
@@ -318,7 +435,12 @@
       "grip": "one_hand",
       "safetyNote": "配雷法使用时钵口可引出淡金干笔飞白雷弧，避免写成现代电球",
       "scenes": ["spellcast", "duel", "group_battle"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "钵",
+      "gripText": "单手托举一只厚重古朴的青铜圆钵于身前外侧",
+      "handsFree": "青铜雷钵悬停于身前外侧半空，与躯干留出清晰间距",
+      "element": "lightning"
     },
     {
       "id": "art_07",
@@ -329,7 +451,12 @@
       "grip": "floating",
       "safetyNote": "浮空法宝必须与人物躯干、手掌留出清晰空隙，防铁环嵌进手臂或衣袖",
       "scenes": ["spellcast", "duel", "group_battle"],
-      "verified": true
+      "verified": true,
+      "hand": 0,
+      "type": "环",
+      "gripText": "身周外侧半空中悬飞着十余枚大小匀称的乌黑寒铁圆环",
+      "handsFree": "十余枚乌黑寒铁圆环悬飞环绕于身周外侧半空，完全不占手",
+      "element": "metal"
     },
     {
       "id": "art_08",
@@ -340,7 +467,12 @@
       "grip": "one_hand",
       "safetyNote": "盾牌置于身前外侧，不遮挡主角正脸与核心衣襟",
       "scenes": ["combat_melee", "spellcast", "group_battle"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "盾",
+      "gripText": "一臂前抬稳持一面古朴暗褐巨龟甲盾于身前外侧",
+      "handsFree": "古朴龟甲盾斜背于身后或悬护于身侧半空不占手",
+      "element": "earth"
     },
     {
       "id": "art_09",
@@ -351,7 +483,12 @@
       "grip": "one_hand",
       "safetyNote": "符箓防伪文字铁律：写「极简抽象几何朱砂墨线、无可辨文字」",
       "scenes": ["spellcast", "duel", "standoff"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "其他",
+      "gripText": "指间竖夹两张窄长古旧黄纸符箓",
+      "handsFree": "两张抽象墨线黄纸符箓浮空悬停于身侧外方半空",
+      "element": "formation"
     },
     {
       "id": "art_10",
@@ -362,7 +499,12 @@
       "grip": "one_hand",
       "safetyNote": "PLAYBOOK §2.3 防双伞合同：撑开态即明确唯一一把，绝不同时提合闭伞",
       "scenes": ["spellcast", "combat_melee", "arrival"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "伞",
+      "gripText": "单手斜举唯一一把完全撑开的古风油纸灵伞于身侧上方",
+      "handsFree": "唯一一把撑开素绢灵伞悬停于身侧上方半空，不占手",
+      "element": "wind"
     },
     {
       "id": "art_11",
@@ -373,7 +515,12 @@
       "grip": "one_hand",
       "safetyNote": "合闭伞高危双伞先验：若两轮仍凭空长出撑开伞，立即按破局序列换器物或改撑开态",
       "scenes": ["standoff", "daily", "arrival"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "伞",
+      "gripText": "单手斜提唯一一把紧紧收拢捆扎的古风细长油纸折伞",
+      "handsFree": "唯一一把收拢油纸折伞斜负于背后，画面中无撑开伞",
+      "element": "wind"
     },
     {
       "id": "art_12",
@@ -384,7 +531,11 @@
       "grip": "floating",
       "safetyNote": "明确掌心上方数寸间距，防鼎足与手指粘连",
       "scenes": ["spellcast", "standoff", "duel"],
-      "verified": true
+      "verified": true,
+      "hand": 0,
+      "type": "其他",
+      "gripText": "掌心上方数寸悬停一只巴掌大小的古朴三足双耳青铜小鼎",
+      "handsFree": "巴掌大小青铜小鼎悬停于身侧外方半空，微吐淡青灵烟"
     },
     {
       "id": "art_13",
@@ -395,7 +546,12 @@
       "grip": "one_hand",
       "safetyNote": "印面不朝镜头且四面素净无字，防伪篆文乱码",
       "scenes": ["spellcast", "court", "standoff"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "印",
+      "gripText": "单手平托一方温润古朴的蟠螭钮素面白玉大印于身前外侧",
+      "handsFree": "素面白玉大印悬停于身前外侧半空，与躯干保持清晰留白",
+      "element": "arcane"
     },
     {
       "id": "art_14",
@@ -406,7 +562,11 @@
       "grip": "one_hand",
       "safetyNote": "高频器物（64次）：牌心必须写素净无文字，杜绝乱码汉字",
       "scenes": ["court", "standoff", "arrival"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "其他",
+      "gripText": "单手亮出一枚手掌大小的青铜/玄铁长方令牌于身前外侧",
+      "handsFree": "素面无字长方令牌以丝绦系挂于腰带外侧"
     },
     {
       "id": "art_15",
@@ -417,7 +577,12 @@
       "grip": "floating",
       "safetyNote": "用半透玉石与极淡水晕替代刺眼发光球，防 CG 化",
       "scenes": ["spellcast", "duel", "standoff"],
-      "verified": true
+      "verified": true,
+      "hand": 0,
+      "type": "珠",
+      "gripText": "掌心上方数寸浮空一枚拳头大小的温润青白灵珠",
+      "handsFree": "青白灵珠浮空悬停于身侧外方半空，绕极淡墨青水晕",
+      "element": "arcane"
     },
     {
       "id": "art_16",
@@ -428,7 +593,12 @@
       "grip": "one_hand",
       "safetyNote": "高频器物（17次）：拂尘丝垂于前臂外侧，避免与人物长发缠混",
       "scenes": ["spellcast", "standoff", "court"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "拂尘",
+      "gripText": "单手握持一柄古朴深褐紫檀木柄拂尘",
+      "handsFree": "紫檀木柄拂尘斜插于背后领口或系于腰带一侧，尘丝自然垂顺",
+      "element": "wind"
     },
     {
       "id": "art_17",
@@ -439,7 +609,12 @@
       "grip": "floating",
       "safetyNote": "悬停态与人物保持清晰留白，防钟体遮挡肩臂",
       "scenes": ["spellcast", "duel", "group_battle"],
-      "verified": true
+      "verified": true,
+      "hand": 0,
+      "type": "其他",
+      "gripText": "单手轻提或身侧悬停一只古朴青铜古钟",
+      "handsFree": "古朴青铜镇魂钟悬停于身侧外方半空，与肩臂保持留白",
+      "element": "shadow"
     },
     {
       "id": "art_18",
@@ -450,7 +625,12 @@
       "grip": "one_hand",
       "safetyNote": "单掌平托于身前外侧，避免塔尖贴近人脸",
       "scenes": ["spellcast", "standoff", "duel"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "其他",
+      "gripText": "单掌平托一座尺余高的古朴多檐青铜小宝塔",
+      "handsFree": "七层青铜小宝塔悬停于身侧外方半空，塔尖完整入画",
+      "element": "formation"
     },
     {
       "id": "art_19",
@@ -461,7 +641,12 @@
       "grip": "one_hand",
       "safetyNote": "PLAYBOOK §2.3 提示 FE-013 下勿强求无竹节无音孔，只正向写修长玉箫即可",
       "scenes": ["standoff", "daily", "spellcast"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "笛箫",
+      "gripText": "单手轻握一支修长温润的青白玉箫于身侧外沿",
+      "handsFree": "青白玉箫斜插于腰带外侧，尾端素色短穗轻垂",
+      "element": "arcane"
     },
     {
       "id": "art_20",
@@ -472,7 +657,12 @@
       "grip": "two_hands",
       "safetyNote": "坐姿弹琴须连石案与双脚完整入画，防裁脚",
       "scenes": ["daily", "spellcast", "court"],
-      "verified": true
+      "verified": true,
+      "hand": 2,
+      "type": "其他",
+      "gripText": "双手怀抱或置于身前石案上一张古朴深栗色漆面七弦古琴",
+      "handsFree": "七弦古琴以琴囊斜背于身后，或横置于身前石案上",
+      "element": "arcane"
     },
     {
       "id": "art_21",
@@ -483,7 +673,11 @@
       "grip": "one_hand",
       "safetyNote": "提物手自然下垂于身侧外沿，与裙摆留出空隙",
       "scenes": ["daily", "arrival"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "其他",
+      "gripText": "单手稳提一只古朴双层竹编提梁食盒于身侧外沿",
+      "handsFree": "双层竹编提梁食盒安放于脚畔石台或身侧石案上"
     },
     {
       "id": "art_22",
@@ -494,7 +688,12 @@
       "grip": "one_hand",
       "safetyNote": "同防双瓶合同，确保全图仅此一只瓶",
       "scenes": ["spellcast", "standoff"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "其他",
+      "gripText": "单手托举一只唯一且沉古的黑釉玄瓶",
+      "handsFree": "唯一一只黑釉玄瓶悬停于身侧半空或系挂腰侧，不占手",
+      "element": "water"
     },
     {
       "id": "art_23",
@@ -505,7 +704,12 @@
       "grip": "one_hand",
       "safetyNote": "扇面素净无字防伪书法，置于胸前外侧不遮脸",
       "scenes": ["standoff", "court", "daily"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "扇",
+      "gripText": "单手轻展一柄素白宣纸面竹骨折扇于胸前外侧",
+      "handsFree": "素白竹骨折扇合拢斜插于腰带外侧",
+      "element": "wind"
     },
     {
       "id": "art_24",
@@ -516,7 +720,12 @@
       "grip": "one_hand",
       "safetyNote": "高频器物（20次）：念珠垂于袖外，防与手指缠连",
       "scenes": ["standoff", "spellcast", "court"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "珠",
+      "gripText": "单手轻捻一串温润深褐檀木长念珠",
+      "handsFree": "深褐檀木长念珠挂于颈间垂落胸前或绕缠腕际",
+      "element": "arcane"
     },
     {
       "id": "art_25",
@@ -527,7 +736,12 @@
       "grip": "floating",
       "safetyNote": "悬停于身侧外方空白处，不紧贴脑后防沦为宗教光环失真",
       "scenes": ["spellcast", "duel"],
-      "verified": true
+      "verified": true,
+      "hand": 0,
+      "type": "环",
+      "gripText": "身侧外方半空悬旋一枚尺余宽的古朴青铜八辐法轮",
+      "handsFree": "青铜八辐法轮悬旋于身侧外方半空，与躯干留出清晰间距",
+      "element": "arcane"
     },
     {
       "id": "art_26",
@@ -538,7 +752,12 @@
       "grip": "one_hand",
       "safetyNote": "旗面素净无字防乱码；若高危去旗化先验复现则改手持玉简/符箓",
       "scenes": ["spellcast", "group_battle"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "其他",
+      "gripText": "单手斜持一杆尺余长的素色小阵旗",
+      "handsFree": "素色小阵旗斜插于身后背囊或插立于身侧地面阵角",
+      "element": "formation"
     },
     {
       "id": "art_27",
@@ -549,7 +768,12 @@
       "grip": "waist_only",
       "safetyNote": "大型器物须写明稳立地面并与人物留距，按合并外接框控占幅",
       "scenes": ["daily", "spellcast"],
-      "verified": false
+      "verified": false,
+      "hand": 0,
+      "type": "其他",
+      "gripText": "人物身侧地面稳稳立着一尊半人高的三足双耳青铜古丹炉",
+      "handsFree": "半人高三足青铜古丹炉稳立于身侧地面，不占手",
+      "element": "fire"
     }
   ],
   "western_weapons": [
@@ -558,22 +782,30 @@
       "name": "复古左轮手枪",
       "zh": "单手平举或斜持一支维多利亚时代复古左轮手枪：胡桃木握把、深蓝钢质转轮与六角枪管结构清晰，枪口指向身前外侧",
       "en": "holding a Victorian-era antique revolver in one hand, walnut grip, blued-steel cylinder and octagonal barrel angled cleanly outward",
-      "worlds": ["western_victorian", "western_fantasy"],
+      "worlds": ["victorian_gothic", "edwardian_mystery"],
       "grip": "one_hand",
       "safetyNote": "高频器物（10次）：钢笔排线风下写清木握把与钢转轮，避免画成现代战术手枪",
       "scenes": ["combat_melee", "duel", "ambush"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "左轮",
+      "gripText": "单手平举或斜持一支维多利亚时代复古左轮手枪",
+      "handsFree": "复古左轮手枪收入腰间旧皮革枪套，胡桃木握把外露"
     },
     {
       "id": "ww_02",
       "name": "银镶黑木手杖",
       "zh": "单手扶握一根维多利亚黑檀木绅士手杖：杖首镶嵌雕花暗银圆柄，通直黑木杖身完整入画、杖尾铜箍点地",
       "en": "resting one hand on the engraved tarnished-silver handle of a straight ebony Victorian walking cane, brass ferrule planted cleanly on the ground",
-      "worlds": ["western_victorian", "western_fantasy"],
+      "worlds": ["victorian_gothic", "edwardian_mystery"],
       "grip": "one_hand",
       "safetyNote": "高频 TOP1 西幻器物（29次）：手位与杖首同句绑定，整杖入画",
       "scenes": ["standoff", "court", "arrival"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "手杖",
+      "gripText": "单手扶握一根维多利亚黑檀木绅士手杖",
+      "handsFree": "黑檀木绅士手杖斜靠于身侧矮桌或椅背旁"
     },
     {
       "id": "ww_03",
@@ -584,7 +816,11 @@
       "grip": "one_hand",
       "safetyNote": "高频器物（28次）：同长杆正向两端法，下端平头点地",
       "scenes": ["court", "standoff", "spellcast"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "杖",
+      "gripText": "单手竖握一柄庄重古朴的教廷长权杖",
+      "handsFree": "教廷长权杖斜倚于身侧石柱或祭坛边缘"
     },
     {
       "id": "ww_04",
@@ -595,7 +831,11 @@
       "grip": "one_hand",
       "safetyNote": "剑刃指向外侧空白处，护手篮结构清晰不缠手指",
       "scenes": ["combat_melee", "duel"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "剑",
+      "gripText": "单手斜握一柄欧洲复古细剑",
+      "handsFree": "欧洲细剑连鞘斜佩于腰间皮带，暗银护手篮清晰外露"
     },
     {
       "id": "ww_05",
@@ -606,7 +846,11 @@
       "grip": "two_hands",
       "safetyNote": "十字护手简洁明了，整剑入画不裁剑尖",
       "scenes": ["combat_melee", "standoff", "group_battle"],
-      "verified": true
+      "verified": true,
+      "hand": 2,
+      "type": "剑",
+      "gripText": "双手紧握一柄古朴中世纪骑士双手重剑",
+      "handsFree": "骑士双手重剑连鞘斜背于身后，十字钢护手自肩后露出"
     },
     {
       "id": "ww_06",
@@ -617,7 +861,11 @@
       "grip": "one_hand",
       "safetyNote": "高频器物（15次）：旧银哑光防过曝反光",
       "scenes": ["spellcast", "standoff", "court"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "十字架",
+      "gripText": "单手轻举一枚暗银锻造的古朴圣徽十字架于胸前外侧",
+      "handsFree": "暗银圣徽十字架以银链垂挂于胸前外衣之上"
     },
     {
       "id": "ww_07",
@@ -628,18 +876,26 @@
       "grip": "two_hands",
       "safetyNote": "明确无可辨文字，防模型生成乱码拉丁字母",
       "scenes": ["court", "spellcast", "standoff"],
-      "verified": true
+      "verified": true,
+      "hand": 2,
+      "type": "其他",
+      "gripText": "双手微展一卷泛黄陈旧的羊皮纸古卷于身前",
+      "handsFree": "羊皮古卷卷拢系绳斜插于腰侧皮袋或置身旁案几"
     },
     {
       "id": "ww_08",
       "name": "黄铜复古怀表",
       "zh": "单手轻捏一枚翻盖古旧黄铜怀表，细黄铜表链自然垂落回马甲暗袋，表盘仅以极简指针示意、无清晰数字",
       "en": "holding an open-lid antique brass pocket watch in one hand with a fine brass chain trailing neatly to the waistcoat pocket, minimal hands and no legible numerals",
-      "worlds": ["western_victorian"],
+      "worlds": ["victorian_gothic", "edwardian_mystery"],
       "grip": "one_hand",
       "safetyNote": "表盘写无清晰数字防畸形乱码，表链自然垂落",
       "scenes": ["standoff", "daily", "court"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "怀表",
+      "gripText": "单手轻捏一枚翻盖古旧黄铜怀表",
+      "handsFree": "黄铜怀表收入马甲暗袋，细黄铜表链垂挂于胸前衣襟外"
     },
     {
       "id": "ww_09",
@@ -650,7 +906,11 @@
       "grip": "one_hand",
       "safetyNote": "置于身前外侧空白处，镂空圆环与钢笔排线风高度契合",
       "scenes": ["spellcast", "court", "standoff"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "其他",
+      "gripText": "单手托持一枚精密古旧的黄铜镂空星盘于身前外侧",
+      "handsFree": "黄铜星盘以皮绳系挂于腰间皮带外侧，或置身旁木案"
     },
     {
       "id": "ww_10",
@@ -661,7 +921,11 @@
       "grip": "one_hand",
       "safetyNote": "深色调药液防霓虹荧光绿/荧光蓝破坏复古羊皮纸调性",
       "scenes": ["spellcast", "daily", "standoff"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "其他",
+      "gripText": "单手轻捏一只小巧的复古厚壁玻璃药瓶",
+      "handsFree": "复古玻璃药瓶整齐插装于腰间皮质药剂扣带"
     },
     {
       "id": "ww_11",
@@ -672,7 +936,11 @@
       "grip": "one_hand",
       "safetyNote": "PLAYBOOK §1.2 光源纪律：仅作暗调道具，严禁写强发光/照明，防召出过曝光柱破坏画风",
       "scenes": ["arrival", "ambush", "daily"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "其他",
+      "gripText": "单手低提一盏暗橙余烬的旧黄铜玻璃提灯于身侧外沿",
+      "handsFree": "暗调旧黄铜提灯稳放于脚侧石阶或挂于身旁铁钩"
     },
     {
       "id": "ww_12",
@@ -683,18 +951,26 @@
       "grip": "one_hand",
       "safetyNote": "封面素净无文字防乱码书名",
       "scenes": ["court", "spellcast", "daily"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "其他",
+      "gripText": "单手抱持或双手捧着一本厚重的深褐旧皮革精装典籍",
+      "handsFree": "旧皮革精装典籍以皮带扣挂于腰侧或安放身旁木案"
     },
     {
       "id": "ww_13",
       "name": "复古双管猎枪/火铳",
       "zh": "双手斜端一支维多利亚时代胡桃木托双管猎枪：深褐木托与乌黑双管枪身清晰完整，枪口斜指身前外侧",
       "en": "holding a Victorian walnut-stocked double-barreled shotgun diagonally in both hands, dark matte barrels angled cleanly outward",
-      "worlds": ["western_victorian", "western_fantasy"],
+      "worlds": ["victorian_gothic", "edwardian_mystery"],
       "grip": "two_hands",
       "safetyNote": "木托与乌黑枪管写实复古，防出现现代瞄准镜或战术导轨",
       "scenes": ["combat_melee", "duel", "ambush"],
-      "verified": true
+      "verified": true,
+      "hand": 2,
+      "type": "火枪",
+      "gripText": "双手斜端一支维多利亚时代胡桃木托双管猎枪",
+      "handsFree": "双管猎枪以皮革背带斜背于肩后，枪口斜朝下或斜朝上"
     },
     {
       "id": "ww_14",
@@ -705,7 +981,11 @@
       "grip": "one_hand",
       "safetyNote": "适合航海/侦查角色，置于身侧不挡面",
       "scenes": ["arrival", "scout", "standoff"],
-      "verified": false
+      "verified": false,
+      "hand": 1,
+      "type": "其他",
+      "gripText": "单手轻握一具古旧黄铜包皮单筒望远镜于身侧外沿",
+      "handsFree": "收拢的黄铜单筒望远镜挂于腰侧皮套或颈间皮带"
     },
     {
       "id": "ww_15",
@@ -716,7 +996,11 @@
       "grip": "one_hand",
       "safetyNote": "结构简洁，适合学者/时间系非凡者",
       "scenes": ["spellcast", "court", "standoff"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "其他",
+      "gripText": "单手托持一只小巧的黄铜柱架玻璃沙漏",
+      "handsFree": "小巧黄铜沙漏置放于身旁案几或挂于腰带皮扣"
     },
     {
       "id": "ww_16",
@@ -727,7 +1011,11 @@
       "grip": "one_hand",
       "safetyNote": "短匕置于身前外侧空白处，避免贴近腰带或衣褶",
       "scenes": ["combat_melee", "spellcast", "ambush"],
-      "verified": true
+      "verified": true,
+      "hand": 1,
+      "type": "匕首",
+      "gripText": "单手反握或正握一柄暗银雕花仪式短匕于身前外侧",
+      "handsFree": "暗银仪式短匕连鞘横插于腰侧皮带，乌木短柄微露"
     }
   ],
   "holding_safety_rules": [

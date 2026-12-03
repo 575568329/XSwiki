@@ -21,7 +21,14 @@
       "bodyFocus": ["挥臂肩背线条", "跨步腰胯扭转", "重心前压"],
       "zh": "他/她向画面左侧跨出弓步、重心前压，双手紧握短柄瓜棱锤自肩上向身前左下方奋力挥落，锤身置于身前外侧空白处完全避开头颈；画面右侧的手臂随挥势后展平衡，衣摆与发带向右侧疾风方向猎猎翻卷；双目锐利锁定左前下方来敌。",
       "en": "lunging forward with the mace swung down in both hands into clear open space away from head and neck, trailing arm extended for balance, robes billowing with the strike",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "双手紧握短柄瓜棱锤自肩上挥落",
+      "right": "随挥势后展平衡",
+      "held": "锤",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_02",
@@ -34,7 +41,14 @@
       "bodyFocus": ["弓步下肢张力", "送枪腰背发力链", "前倾躯干"],
       "zh": "他/她前腿向画面右侧跨出深弓步、后腿蹬直，双手前后错握白腊木长枪向右前方平直送出，仅顶端金属矛头携红缨直指敌手、尾端布条收口木柄拖于体后；脊背拉成一条发力直线，双目紧锁枪尖所指方向。",
       "en": "deep forward lunge thrusting a straight white-ash spear with both hands, single spearhead with red tassel aimed at the enemy, cloth-wrapped butt trailing behind",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "双手前后错握白腊木长枪平直送出",
+      "right": "双手前后错握白腊木长枪平直送出",
+      "held": "枪",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_03",
@@ -47,7 +61,13 @@
       "bodyFocus": ["拧腰旋身", "格挡臂 skeletal 链", "对峙眼神"],
       "zh": "他/她腰身向画面左侧拧转半步，画面左侧的手横举长剑以剑身斜架格挡来势，剑身斜横于身前外侧空白处、剑格清晰；画面右侧的手收于肋侧蓄力，重心落于右腿；下颌微收、目光沉静直视来敌。",
       "en": "twisting into a half-step parry with the sword held diagonally across the front in the leading hand, rear hand coiled at the ribs, calm eyes locked on the attacker",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "横举长剑以剑身斜架格挡来势",
+      "right": "收于肋侧蓄力",
+      "held": "剑",
+      "needsSleeves": false
     },
     {
       "id": "ps_04",
@@ -60,7 +80,13 @@
       "bodyFocus": ["腾空舒展", "双手举刀过顶外侧", "下劈动势线"],
       "zh": "他/她双足蹬地跃至半空、身体舒展微后弓，双手合握长刀高举过头并斜向画面右外侧，刀身完全避开头颈轮廓；双腿一前一后绷直，衣摆与披帛向下方和左侧翻卷，目视右下方落点即将劈落。",
       "en": "leaping airborne with a heavy dao raised overhead and angled outward in both hands clear of the head, body arched mid-descent, robes streaming upward",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "双手合握长刀高举过头斜向右外侧",
+      "right": "双手合握长刀高举过头斜向右外侧",
+      "held": "刀",
+      "needsSleeves": false
     },
     {
       "id": "ps_05",
@@ -73,7 +99,14 @@
       "bodyFocus": ["回眸颈线", "拔剑臂后展", "腰背 S 力线"],
       "zh": "他/她上身侧背而立、颈项回转目光凌厉掠向观者，画面左侧的手将黑漆剑鞘压向左腰外侧，画面右侧的手反手将长剑拔出一半、银亮剑身与鞘同轴斜指后方；衣摆随回身之势向右侧甩起。",
       "en": "half-turned with a sharp glance back over the shoulder, scabbard pressed to the outer hip while the other hand draws the blade halfway along its axis, hem flaring with the spin",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "将黑漆剑鞘压向左腰外侧",
+      "right": "反手将长剑拔出一半",
+      "held": "剑",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_06",
@@ -86,7 +119,13 @@
       "bodyFocus": ["伏身压低重心", "持械臂平直", "后腿绷直"],
       "zh": "他/她全身伏低、前腿深屈后腿绷直呈突进之势，画面右侧的手持短刃贴身向左前方平直刺出、置于身前外侧空白处，画面左侧的手后摆维持平衡；肩背压低成流线，目光死死咬住刺击目标。",
       "en": "crouched low in a deep lunge stabbing a short blade flat and forward into open space, trailing arm swept back, eyes fixed on the target",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 1,
+      "left": "后摆维持平衡",
+      "right": "持短刃贴身向左前方平直刺出",
+      "held": "匕首",
+      "needsSleeves": false
     },
     {
       "id": "ps_07",
@@ -99,7 +138,14 @@
       "bodyFocus": ["单膝跪地重心", "横戟肩线展开", "抬眼威势"],
       "zh": "他/她画面左侧的单膝点地、右腿屈膝踏稳，双手横握方天画戟于身前横向蓄势，戟头月牙刃斜指画面右外侧空白处、木尾收于体后；上身微沉，抬眼冷冷锁定右前方，披风一角搭落膝侧。",
       "en": "one knee grounded with the halberd held level in both hands, crescent blades angled outward into clear space, body coiled and eyes cold on the horizon",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "双手横握方天画戟于身前横向蓄势",
+      "right": "双手横握方天画戟于身前横向蓄势",
+      "held": "枪",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_08",
@@ -112,7 +158,13 @@
       "bodyFocus": ["腾跃后展身", "反手撩击臂", "空中双腿收展"],
       "zh": "他/她双足蹬地向画面左后方腾跃撤身，空中腰身微拧、画面右侧的手持剑反手向右后方撩出一记回防反击，剑身斜向右外空白处；画面左侧的手前伸掌心向下稳住空中姿态，衣袂全体向后飘扬。",
       "en": "leaping back and twisting midair with a rear-hand counter slash angled outward, front arm extended level for balance, robes streaming behind",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 1,
+      "left": "前伸掌心向下稳住空中姿态",
+      "right": "持剑反手向右后方撩出回防反击",
+      "held": "剑",
+      "needsSleeves": false
     },
     {
       "id": "ps_09",
@@ -125,7 +177,13 @@
       "bodyFocus": ["蹬踏腿爆发", "扑击前倾躯干", "持械双手前探"],
       "zh": "他/她一足仍踏在身侧斜石上蹬力弹起、另一腿后蹬拉直，身体向画面右前方凌空扑出，双手握刀向前下方探击、刀身置于身前外侧；脊背拉满弓形，衣摆向后狂卷，目露锐光锁定扑击点。",
       "en": "kicking off a slanted rock to launch forward through the air, blade thrust ahead into open space, body arched like a drawn bow",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "双手握刀向前下方探击",
+      "right": "双手握刀向前下方探击",
+      "held": "刀",
+      "needsSleeves": false
     },
     {
       "id": "ps_10",
@@ -138,7 +196,14 @@
       "bodyFocus": ["撩击腕臂线", "拧身上扬", "衣摆逆卷"],
       "zh": "他/她侧身向画面左侧拧腰迈步，画面左侧的手持雁翎刀自下而上向左外斜撩上挑，刀锋划向左上空白处；画面右侧的手掌心向后自然展开，重心随撩势前移，下颌微抬目送刀锋去向。",
       "en": "rising diagonal slash with the saber sweeping upward and outward in the lead hand, rear palm open behind, weight driving into the cut",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 1,
+      "left": "持雁翎刀自下而上向左外斜撩上挑",
+      "right": "掌心向后自然展开",
+      "held": "刀",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_11",
@@ -151,7 +216,14 @@
       "bodyFocus": ["前倾冲锋躯干", "持戟双臂夹稳", "大跨步"],
       "zh": "他/她上身前倾大步向画面右侧突进，双手一前一后夹持长枪平端于腰侧高度、矛头与红缨直指右前方敌阵，尾端布条木柄拖曳于身后；双腿交替大跨步，披风向后平展猎猎作响。",
       "en": "charging forward leaning into a couched spear thrust leveled at hip height, tasseled spearhead aimed ahead, cape streaming flat behind",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "双手一前一后夹持长枪平端于腰侧",
+      "right": "双手一前一后夹持长枪平端于腰侧",
+      "held": "枪",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_12",
@@ -164,7 +236,13 @@
       "bodyFocus": ["拉弓背肌展开", "仰角抬颌", "前臂稳直"],
       "zh": "他/她双脚与肩同宽踏定，画面左侧的手臂前伸稳举反曲长弓斜指左上高空，画面右侧的手将弓弦拉至颊侧、白羽箭搭弦待发；后背肌理随开弓舒展，微仰下颌目送箭矢预计弧线。",
       "en": "anchored archer stance drawing the recurve bow toward a high left angle, string pulled to the cheek, back muscles spread, eyes tracking the arc",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "前伸稳举反曲长弓斜指左上高空",
+      "right": "将弓弦拉至颊侧白羽箭搭弦待发",
+      "held": "弓",
+      "needsSleeves": false
     },
     {
       "id": "ps_13",
@@ -177,7 +255,13 @@
       "bodyFocus": ["双持小臂交叉", "屈膝低重心", "锐利眼神"],
       "zh": "她双膝微屈压低重心，双手各握一柄短刃于身前外侧呈浅浅交叉的格挡预备架势、刀尖分别斜指左右上角空白处；肩背紧而脊背直，目光如钉直视观者右前方的来敌。",
       "en": "low guarded stance with twin short blades crossed shallow in front angled outward, knees flexed, eyes hard on the incoming foe",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "双手各握短刃于身前交叉格挡预备",
+      "right": "双手各握短刃于身前交叉格挡预备",
+      "held": "匕首",
+      "needsSleeves": false
     },
     {
       "id": "ps_14",
@@ -190,7 +274,14 @@
       "bodyFocus": ["甩鞭肩腕发力", "拧腰回旋", "鞭身弧线"],
       "zh": "他/她向画面左侧拧腰送肩，画面右侧的手持软鞭自体后向左前方凌空横卷抽出，鞭身划出一道修长弧线伸向左侧空白处、鞭梢聚力；前脚踏稳后足跟微起，目光随鞭梢走向锁定敌手。",
       "en": "whipping a long flexible lash in a sweeping arc toward the left flank, hips coiled into the strike, eyes following the cracking tip",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 1,
+      "left": "空",
+      "right": "持软鞭自体后向左前方凌空横卷抽出",
+      "held": "其他",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_15",
@@ -201,9 +292,15 @@
       "vibes": ["战后沉毅", "疲惫余威"],
       "scenes": ["combat_melee", "standoff"],
       "bodyFocus": ["拄刀承重臂", "微躬肩背", "低垂又抬起的目光"],
-      "zh": "他/她双手交叠按拄竖立于身前地面的长刀刀柄柄首，刀身垂直刀尖触地、身体重量微微压靠刀背，肩背微躬气息未匀；衣摆沾几笔淡墨战尘，双目低垂一瞬又抬眼直视观者，余威不减。",
+      "zh": "他/她双手交叠按拄竖立于身前地面的长刀刀柄柄首，刀身垂直刀尖触地、身体重量微微压靠刀背，肩背微躬气息未匀；衣摆沾几笔淡色战尘，双目低垂一瞬又抬眼直视观者，余威不减。",
       "en": "bracing both hands on the pommel of a vertical dao planted into the ground, shoulders heaving from the fight, dust-flecked hem, weary eyes lifting back to the viewer",
-      "verified": true
+      "verified": false,
+      "kind": "presence",
+      "handUse": 2,
+      "left": "双手交叠按拄竖立地面长刀柄首",
+      "right": "双手交叠按拄竖立地面长刀柄首",
+      "held": "刀",
+      "needsSleeves": false
     },
     {
       "id": "ps_16",
@@ -216,7 +313,13 @@
       "bodyFocus": ["扫刀腰胯大扭转", "双臂展开", "回眸余光"],
       "zh": "他/她腰胯向画面左侧大幅回旋带动双臂，双手持长柄大刀横扫至身体左外侧、刀刃划出饱满弧线伸向左侧空白处；后腿随拧转蹬直，头颈回转以余光锁敌，战袍下摆大幅甩起。",
       "en": "hip-driven horizontal sweep of a guandao arcing out to the left flank, rear leg driving the pivot, glance back over the shoulder, war robe flaring wide",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "双手持长柄大刀横扫至身体左外侧",
+      "right": "双手持长柄大刀横扫至身体左外侧",
+      "held": "刀",
+      "needsSleeves": false
     },
     {
       "id": "ps_17",
@@ -229,7 +332,13 @@
       "bodyFocus": ["抢步交叉腿", "斜斩臂线", "裙摆追势"],
       "zh": "她抢步向画面右侧斜进、双腿短暂交错，画面右侧的手持连鞘拔出的长剑向右下斜斩，剑身斜向右外空白处；画面左侧的手反掌后展，裙裾与束袖随疾步追势向后掀起，目光锁死斩击落点。",
       "en": "quick crossing step into a downward diagonal sword cut toward the right, rear palm flaring open, skirt and tied sleeves swept up by the momentum",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 1,
+      "left": "反掌后展",
+      "right": "持连鞘拔出的长剑向右下斜斩",
+      "held": "剑",
+      "needsSleeves": false
     },
     {
       "id": "ps_18",
@@ -242,7 +351,14 @@
       "bodyFocus": ["抡杖肩背大回环", "马步步架", "怒目"],
       "zh": "他/她扎稳马步下沉重心，双手抡动青铜禅杖自上而下向身体左外侧力劈横扫，锡头铜环甩向左侧空白处、木尾端收在体侧；僧袍下摆鼓荡，浓眉倒竖目视左前下方。",
       "en": "wide horse stance slamming a bronze monk staff down in a sweeping arc to the left flank, ringed finial whistling through the arc, robes billowing",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "双手抡动青铜禅杖向身体左外侧力劈横扫",
+      "right": "双手抡动青铜禅杖向身体左外侧力劈横扫",
+      "held": "杖",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_19",
@@ -255,7 +371,14 @@
       "bodyFocus": ["前顶盾臂", "后手蓄拳", "低姿跨步"],
       "zh": "他/她低姿跨步向画面右前方推进，画面右侧的手臂将古朴龟甲盾前顶至身侧右外、盾缘斜指前方；画面左侧的手于肋侧握拳蓄势，肩背厚实前倾，目光从盾沿上方锁定敌阵。",
       "en": "advancing low behind a raised tortoise-shell shield angled forward in the lead arm, rear fist coiled at the ribs, eyes over the rim",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "于肋侧握拳蓄势",
+      "right": "将古朴龟甲盾前顶至身侧右外",
+      "held": "盾",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_20",
@@ -268,7 +391,13 @@
       "bodyFocus": ["旋身轴心腿", "双剑对称展开", "空中发丝"],
       "zh": "她以一足为轴凌空拧身回旋，双手各持短刃向身体两侧对称展开剪掠、双刃分别伸向左右外侧空白处；另一腿屈膝收起，长发与裙裾随旋势水平扬起成弧，目光锐利扫过旋转前缘。",
       "en": "spinning aerial pivot with twin blades fanned symmetrically outward into clear space on both sides, one knee tucked, hair and skirt swept into the spin",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "双手各持短刃向身体两侧对称展开剪掠",
+      "right": "双手各持短刃向身体两侧对称展开剪掠",
+      "held": "匕首",
+      "needsSleeves": false
     },
     {
       "id": "ps_21",
@@ -281,7 +410,14 @@
       "bodyFocus": ["归鞘手稳定", "松肩静气", "侧目"],
       "zh": "他/她画面右侧的手将长剑稳稳送回画面左侧的手扶定的黑漆剑鞘、剑身与鞘口同轴将合未合；双肩松弛下沉，衣摆刚从疾风里落定微颤，下颌微侧目光已掠向画外下一处战场。",
       "en": "sliding the blade home into the scabbard held steady in the other hand, shoulders easing down, hem settling, gaze already drifting to the next fight",
-      "verified": true
+      "verified": true,
+      "kind": "presence",
+      "handUse": 2,
+      "left": "扶定黑漆剑鞘",
+      "right": "将长剑稳稳送回剑鞘",
+      "held": "剑",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_22",
@@ -294,7 +430,14 @@
       "bodyFocus": ["垂锤臂肌肉线条", "立地沉稳", "平视压迫"],
       "zh": "他/她正面微侧而立、双脚开立如钉入地，画面右侧的手单手提着短柄瓜棱金锤垂于身前右外侧空白处、锤头接近地面却不触地；肩背舒展沉静，平视观者目光如铁，衣摆无风自动微掀。",
       "en": "standing planted with the melon mace held low in one hand just off the ground at the outer side, shoulders easy, gaze level and unmoving",
-      "verified": true
+      "verified": true,
+      "kind": "presence",
+      "handUse": 1,
+      "left": "空",
+      "right": "单手提短柄瓜棱金锤垂于右外侧",
+      "held": "锤",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     }
   ],
   "combat_spell_aerial": [
@@ -309,7 +452,14 @@
       "bodyFocus": ["急降单腿前探", "掐诀手印", "衣袂上扬"],
       "zh": "他/她自半空向画面左侧急速降落、前腿微屈后腿舒展，画面右侧的手于胸前掐动法诀、画面左侧的手反掌下压催动朱砂真火霞带向下方铺展；衣袍与长发向上翻卷，俯视下方目光带着俯冲威压。",
       "en": "descending fast from mid-air with one knee leading, fingers knotted into a seal as cinnabar flame wash spreads downward, robes rushing upward",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "反掌下压催动朱砂真火霞带铺展",
+      "right": "于胸前掐动法诀",
+      "held": null,
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_24",
@@ -322,7 +472,14 @@
       "bodyFocus": ["旋伞手腕", "回眸颈线", "足尖点水"],
       "zh": "她足尖轻点水面、腰身向画面右侧旋展，画面右侧的手单手斜举唯一一把撑开的素绢灵伞随旋势甩出一圈伞缘弧影；画面左侧的手舒展后扬，回眸颈线优美、目光掠向观者，裙裾与水痕涟漪同向旋开。",
       "en": "skimming atop the water in a graceful spin, one hand tilting a single open spirit umbrella through the arc, glancing back over the shoulder, skirt and ripples swirling together",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 1,
+      "left": "舒展后扬",
+      "right": "单手斜举撑开的素绢灵伞甩出弧影",
+      "held": "伞",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_25",
@@ -335,7 +492,14 @@
       "bodyFocus": ["甩袖大臂弧", "抛宝手指", "腾空收腿"],
       "zh": "他/她腾空半悬、双腿前后微错，宽袖向画面右侧大幅甩出，画面右侧的手自袖中向前外抛出十余枚勾连飞旋的寒铁小圈，环链悬飞于身前右侧空白处；画面左侧的手于体侧展开稳住气机，目光沉静注视环影去向。",
       "en": "airborne with one wide sleeve flaring as the hand casts a dozen interlinking iron rings spinning into open air, other arm extended level, calm eyes tracking the rings",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 1,
+      "left": "于体侧展开稳住气机",
+      "right": "自袖中向前外抛出十余枚寒铁小圈",
+      "held": "环",
+      "needsSleeves": true,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_26",
@@ -348,7 +512,14 @@
       "bodyFocus": ["御剑踏立平衡", "前倾迎风躯干", "衣发同向后掠"],
       "zh": "他/她双足前后错立踏于一柄横悬的长剑剑身中段，身形向画面左前方斜掠破空，前腿微屈后腿绷直；一手扶定剑身中段上方的空气平衡，另一手负于身后，衣袍长发尽数向后猎猎掠去，目视前方云路。",
       "en": "riding a hovering sword in a diagonal dash across the sky, one hand balanced forward, the other behind the back, robes streaming hard behind",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 1,
+      "left": "扶定剑身中段上方空气平衡，另手负身后",
+      "right": "空",
+      "held": null,
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_27",
@@ -361,7 +532,14 @@
       "bodyFocus": ["盘坐平稳", "搭膝手位", "远眺目光"],
       "zh": "他/她盘膝稳坐于一朵淡墨流云之上悬停半空，双手自然搭于双膝、脊背端直，衣摆沿云缘自然垂落；下颌微抬远眺右前方天际，神色沉静如古井。",
       "en": "seated cross-legged on a drifting ink-wash cloud, hands resting on the knees, spine straight, gazing calmly toward the far horizon",
-      "verified": true
+      "verified": true,
+      "kind": "presence",
+      "handUse": 2,
+      "left": "双手自然搭于双膝",
+      "right": "双手自然搭于双膝",
+      "held": null,
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_28",
@@ -374,7 +552,14 @@
       "bodyFocus": ["胸前结印双手", "挺直脊背", "垂目凝神"],
       "zh": "他/她双脚与肩同宽踏定、脊背挺直如松，双臂于胸前振袖翻飞、十指结成繁复法诀，指间浮起两三道极细哑光淡金抽象几何流韵；双目微垂凝神内视，周身衣袂随法力微微浮起。",
       "en": "standing rooted with both sleeves swirling as the fingers knot a complex seal, faint pale-gold abstract filigree floating between the hands, eyes lowered in focus",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "双臂胸前振袖翻飞十指结成法诀",
+      "right": "双臂胸前振袖翻飞十指结成法诀",
+      "held": null,
+      "needsSleeves": true,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_29",
@@ -387,7 +572,14 @@
       "bodyFocus": ["后撤交叉步", "举盾前臂", "紧盯来势"],
       "zh": "他/她向画面右后方急撤半步、双腿交叉蓄劲，画面左侧的手臂将古朴龟甲盾高举斜架于左前上方挡住来势，画面右侧的手按于盾后暗劲相抵；肩背紧绷回首锁敌，衣摆仍向后未落。",
       "en": "backpedal half-step with the tortoise-shell shield raised high on the lead arm to catch a blow, rear hand braced behind it, eyes locked through the guard",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "将古朴龟甲盾高举斜架于左前上方",
+      "right": "按于盾后暗劲相抵",
+      "held": "盾",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_30",
@@ -398,9 +590,15 @@
       "vibes": ["高人威仪", "不言自威"],
       "scenes": ["arrival", "standoff", "spellcast"],
       "bodyFocus": ["负手挺立", "悬空垂直姿态", "俯视平远目光"],
-      "zh": "他/她垂直悬停于半空、双脚自然并拢离地数尺，双手负于身后、脊背挺拔，衣袍自肩头垂直垂落微微浮展；下颌端平，目光淡淡俯瞰前方如视蝼蚁，周身两三缕淡墨云气缭绕。",
-      "en": "hovering perfectly upright with hands clasped behind the back, robes hanging with a subtle float, gazing down with quiet domination amid faint ink mist",
-      "verified": true
+      "zh": "他/她垂直悬停于半空、双脚自然并拢离地数尺，双手负于身后、脊背挺拔，衣袍自肩头垂直垂落微微浮展；下颌端平，目光淡淡俯瞰前方如视蝼蚁，周身两三缕淡色云气缭绕。",
+      "en": "hovering perfectly upright with hands clasped behind the back, robes hanging with a subtle float, gazing down with quiet domination amid faint drifting mist",
+      "verified": false,
+      "kind": "presence",
+      "handUse": 2,
+      "left": "双手负于身后",
+      "right": "双手负于身后",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_31",
@@ -413,7 +611,14 @@
       "bodyFocus": ["俯冲弓身", "御宝手位", "衣袍倒卷"],
       "zh": "他/她俯身弓背自高空向画面右下方疾坠，画面右侧的手单手按于身前悬空的青铜小鼎鼎沿御器而下，画面左侧的手向后伸展配平；衣袍发丝全部向上倒卷，目光锁定下方落点锐利如鹰。",
       "en": "diving steeply with one hand resting on the rim of a hovering bronze cauldron, body arched into the descent, robes whipping upward, hawk-sharp eyes on the target below",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 1,
+      "left": "向后伸展配平",
+      "right": "单手按于悬空青铜小鼎鼎沿御器而下",
+      "held": "其他",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_32",
@@ -426,7 +631,14 @@
       "bodyFocus": ["托珠掌平展", "另手袖中", "注视灵珠"],
       "zh": "他/她侧身而立、画面左侧的手单掌平展于身前外侧，掌心上方数寸悬浮一枚温润青白灵珠、周遭绕一圈极淡墨青水晕缓缓流转；画面右侧的手拢于袖中，双目沉静注视珠内流光。",
       "en": "one palm held flat as a pale jade orb hovers above it ringed by faint ink-teal mist, the other hand tucked in the sleeve, eyes resting on the light within",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "单掌平展于身前外侧托悬浮青白灵珠",
+      "right": "拢于袖中",
+      "held": "珠",
+      "needsSleeves": true,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_33",
@@ -439,7 +651,14 @@
       "bodyFocus": ["掷符挥臂", "拧腰发力", "目光如炬"],
       "zh": "他/她向画面右侧拧腰跨步，画面右侧的手将两张素面抽象墨线黄纸符箓向右前方掷出，符纸离手旋舞、尾迹拖出两道透明朱砂真火霞带；画面左侧的手掐诀于肋侧，双目如炬直视符落之处。",
       "en": "flinging two plain talismans forward where they spiral trailing translucent cinnabar flame ribbons, hips twisted into the throw, eyes blazing on the impact point",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "掐诀于肋侧",
+      "right": "将两张黄纸符箓向右前方掷出",
+      "held": "其他",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_34",
@@ -452,7 +671,14 @@
       "bodyFocus": ["高举托钵臂", "仰面承雷", "僧袍鼓荡"],
       "zh": "他/她双手将古朴青铜雷钵高举过顶、钵口朝天承引，两三道银白淡金干笔飞白雷弧自钵口垂落勾连；上身微微后仰、仰面向天，僧袍广袖向下鼓荡翻卷，眉宇肃穆不动。",
       "en": "hoisting the bronze thunder bowl overhead to catch thin pale-gold dry-brush lightning arcs from the sky, face upturned serene, wide sleeves billowing down",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "双手将青铜雷钵高举过顶承引雷弧",
+      "right": "双手将青铜雷钵高举过顶承引雷弧",
+      "held": "钵",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_35",
@@ -465,7 +691,14 @@
       "bodyFocus": ["拨弦手指", "端坐脊背", "垂眸凝听"],
       "zh": "他/她端坐于身前石案后的蒲团上、双脚与琴案下缘完整入画，双手悬于古朴七弦古琴上方、指尖拨弦，两三道极细淡青墨同心弧线波纹自琴身荡开；垂眸凝听弦音，神色静而衣袖微振。",
       "en": "seated behind a guqin on a stone table with feet fully in frame, fingers plucking the strings as delicate pale-ink ripple arcs radiate outward, eyes lowered listening",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "双手悬于七弦古琴上方指尖拨弦",
+      "right": "双手悬于七弦古琴上方指尖拨弦",
+      "held": "其他",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_36",
@@ -478,7 +711,14 @@
       "bodyFocus": ["挥拂尘腕臂", "道袍飘举", "尘丝散雪弧"],
       "zh": "他/她广袖飘逸向画面左侧跨步转身，画面右侧的手持紫檀木柄拂尘向左外一挥，雪白修长拂尘丝在空中散作一阵细密白粉霜花雪屑弧线；画面左侧的手掐道诀于腰前，目光清淡扫视敌阵。",
       "en": "sweeping a horsetail whisk outward so the white strands scatter into a fine arc of frost motes, Taoist robes streaming, eyes cool on the enemy line",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "掐道诀于腰前",
+      "right": "持紫檀木柄拂尘向左外一挥",
+      "held": "拂尘",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_37",
@@ -491,7 +731,13 @@
       "bodyFocus": ["倒悬绷直身线", "持剑臂后引", "锁敌俯视"],
       "zh": "他/她自高空垂直倒悬、身体绷成一条向下的直线，画面右侧的手单手倒握长剑剑柄引于体后、剑尖斜垂向下方空白处；画面左侧的手五指舒张垂落，长发与衣摆尽数向天倒垂，俯视地面敌手目光寒彻。",
       "en": "hanging inverted in mid-air in one clean vertical line, sword reversed in one hand trailing down behind, hair and robes falling toward the sky, frost-cold eyes on the foe below",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 1,
+      "left": "五指舒张垂落",
+      "right": "单手倒握长剑剑柄引于体后",
+      "held": "剑",
+      "needsSleeves": false
     },
     {
       "id": "ps_38",
@@ -504,7 +750,14 @@
       "bodyFocus": ["踏伞单足平衡", "回眸", "另腿后抬"],
       "zh": "她单足踏立于一把斜悬半空、伞面朝下旋舞的素绢灵伞伞柄顶端，另一腿向体后舒展抬起，画面左侧的手提裙侧展、画面右侧的手平伸配平；上身回转回眸，裙裾随风与旋转伞缘同向飘卷。",
       "en": "balanced on one foot atop the finial of a spinning inverted spirit umbrella hovering in the air, rear leg extended, glancing back as skirt and canopy swirl together",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 1,
+      "left": "提裙侧展",
+      "right": "平伸配平",
+      "held": null,
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_39",
@@ -517,7 +770,14 @@
       "bodyFocus": ["撒物扬手弧", "压阵另手", "脚下阵纹"],
       "zh": "他/她向画面左侧扬手挥撒，画面右侧的手自袖袋向前外上方扬出一把细小素色阵旗与几何木牌虚影，散物在空中排布成弧；画面左侧的手向下按定，脚下以极细淡青墨线勾出的几何阵纹泛起微光，目光沉稳检视阵势。",
       "en": "scattering a handful of plain pennants and geometric tokens that arc into formation through the air, other palm pressing down over a faint teal geometric array glowing underfoot",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "向下按定",
+      "right": "自袖袋向前外上方扬出阵旗木牌虚影",
+      "held": "其他",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_40",
@@ -530,7 +790,14 @@
       "bodyFocus": ["托鼎掌平稳", "垂目内视", "凝立下盘"],
       "zh": "他/她双脚微分沉肩凝立，画面右侧的手单掌平托一只巴掌大小的三足青铜小鼎悬于掌心上方数寸，鼎口袅袅升起一缕极细淡青墨灵烟盘旋而上；画面左侧的手拢袖于体侧，垂目内视鼎中变化。",
       "en": "one palm steadying a palm-sized bronze tripod cauldron floating inches above it with a ribbon of pale teal spirit smoke rising, the other hand sleeve-tucked, eyes lowered in concentration",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "拢袖于体侧",
+      "right": "单掌平托悬空三足青铜小鼎",
+      "held": "其他",
+      "needsSleeves": true,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_41",
@@ -543,7 +810,14 @@
       "bodyFocus": ["斜升腾跃线", "回首", "衣带当风"],
       "zh": "她足踏两三朵淡墨流云逐级向画面左上方斜升而起，前腿屈膝后腿蹬展如跃，上身微微回转回眸望向画外下方；披帛与裙带向上扬起当风而舞，神色澄澈向往。",
       "en": "stepping up a cascade of ink-wash clouds toward the upper left, mid-leap extension, glancing back down, ribbons and skirts caught soaring in the wind",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 0,
+      "left": "空",
+      "right": "空",
+      "held": null,
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_42",
@@ -556,7 +830,14 @@
       "bodyFocus": ["托镜双手对称", "悬停端凝", "直视"],
       "zh": "他/她端凝悬停半空，双手于身体两侧对称平托两面暗金纹边青灰铜镜、镜面微微外斜照向下方空白处；脊背笔直衣袍自然垂展，双目平视观者、眼神古井无波。",
       "en": "hovering upright with a patina bronze mirror balanced flat on each palm angled slightly down on both sides, spine straight, gaze perfectly still",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "双手于两侧对称平托青灰铜镜外斜",
+      "right": "双手于两侧对称平托青灰铜镜外斜",
+      "held": "镜",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     }
   ],
   "agile_martial_female": [
@@ -572,7 +853,13 @@
       "zh": "她凌空拧腰旋身、一条腿绷直向画面右侧上方踢出高逾肩线的侧踢，支撑腿屈膝收于体下；画面左侧的手向左平展、画面右侧的手收于颌前护面，长发与束袖随旋势横扬，目光锐利锁定踢击方向。",
       "highKick": true,
       "en": "mid-air spinning side kick arcing above shoulder line, supporting knee tucked, arms flared for balance, hair snapping with the rotation",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 1,
+      "left": "向左平展",
+      "right": "收于颌前护面",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_44",
@@ -585,7 +872,13 @@
       "bodyFocus": ["双腿前后剪展", "腾空核心收紧", "双臂后摆"],
       "zh": "她腾空跃起、双腿在空中向前后方向剪式展开（前腿向画面左侧伸展、后腿向右侧屈收），上身微后仰拉出弓线；双臂向体后舒展配平，裙裾束口利落不散乱，目视前腿踢击去向。",
       "en": "airborne scissor kick with legs split front and back, torso arched, arms swept behind, hem tied clean and sharp, eyes on the leading kick",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 0,
+      "left": "双臂向体后舒展配平",
+      "right": "双臂向体后舒展配平",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_45",
@@ -599,7 +892,13 @@
       "zh": "她腰身向画面右后方缓缓下腰成一道柔韧后弯弧线，画面右侧的手掌轻撑身后石面借力，画面左侧的手随势上扬拂过鬓发；仰面颈线舒展、目光自下而上回视掠过头顶上方袭来的兵刃，裙摆铺展如花。",
       "flexibility": true,
       "en": "deep backbend dodge with one palm braced on the stone behind, free hand brushing past the temple, face upturned watching the blade skim overhead, skirt spread like a blossom",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "随势上扬拂过鬓发",
+      "right": "手掌轻撑身后石面借力",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_46",
@@ -612,7 +911,13 @@
       "bodyFocus": ["背脊 3/4 曲线", "抽剑手后引", "回眸眼波"],
       "zh": "她背身斜侧而立、自背后可见腰背拉出的优美 3/4 脊线，画面右侧的手向后斜引半出鞘的长剑剑柄、银亮一截剑身映光；头颈回转回眸，眼波凌厉里带着三分笑意，束腰衣背剪裁利落。",
       "en": "standing angled away with the back's three-quarter line on display, one hand drawing the sword partway behind her, glancing back with a sharp glint of a smile",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 1,
+      "left": "空",
+      "right": "向后斜引半出鞘的长剑剑柄",
+      "held": "剑",
+      "needsSleeves": false
     },
     {
       "id": "ps_47",
@@ -625,7 +930,14 @@
       "bodyFocus": ["回首颈肩线", "提裙前步", "足下水痕"],
       "zh": "她提着裙摆向画面左侧轻步行于浅水面之上、足尖点起细密水墨涟漪，上身侧转回首向观者方向莞尔抬手引路；画面左侧的手虚引前方，画面右侧的手提裙，衣带当风向后轻扬。",
       "en": "stepping lightly across shallow water leaving fine ink ripples, turning back with a smile and a beckoning gesture to lead the way, ribbons trailing",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 2,
+      "left": "虚引前方",
+      "right": "提裙",
+      "held": null,
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_48",
@@ -638,7 +950,14 @@
       "bodyFocus": ["迎风舒展衣袂", "扶舟栏手", "远眺舒眉"],
       "zh": "她立于灵舟船头、画面左侧的手轻扶腰侧船栏，画面右侧的手向身前舒展任衣袖随风鼓满，宽袖与披帛向右侧大片舒卷如翼；微仰下颌远眺前方山水，眉目疏朗开阔。",
       "en": "standing at the spirit-boat prow with one hand on the rail and the other sleeve billowing wide like a wing, chin lifted toward the open waters",
-      "verified": true
+      "verified": true,
+      "kind": "presence",
+      "handUse": 1,
+      "left": "轻扶腰侧船栏",
+      "right": "向身前舒展任衣袖随风鼓满",
+      "held": null,
+      "needsSleeves": true,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_49",
@@ -651,7 +970,13 @@
       "bodyFocus": ["弓步腰腿张力", "开弓满月背线", "凝目箭道"],
       "zh": "她前腿跨出深弓步、后腿绷直蹬地，立于高台石沿之上；画面左侧的手臂前伸举弓，画面右侧的手将弓弦拉满至颊侧成满月，白羽铁镞木箭直指左前下方；开弓姿态拉出腰腿十足张力线，凝目锁定箭道尽头。",
       "en": "full draw on a stone terrace in a deep lunge, bow arm extended and string anchored at the cheek, body a drawn line of tension, eyes down the arrow's path",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "前伸举弓",
+      "right": "将弓弦拉满至颊侧成满月",
+      "held": "弓",
+      "needsSleeves": false
     },
     {
       "id": "ps_50",
@@ -664,7 +989,13 @@
       "bodyFocus": ["旋身收势", "归剑手腕翻转", "裙旋余韵"],
       "zh": "她以足尖为轴利落旋身半周收势，画面右侧的手将长剑顺势归入画面左侧的手扶定的剑鞘，旋势带起裙裾划出将落未落的圆弧；肩背随即沉静，目光自旋转余势中稳稳落回观者方向。",
       "en": "finishing a crisp half-spin as the blade slides home into the scabbard, skirt still flaring from the turn, eyes settling calmly forward",
-      "verified": true
+      "verified": true,
+      "kind": "presence",
+      "handUse": 2,
+      "left": "扶定剑鞘",
+      "right": "将长剑顺势归入剑鞘",
+      "held": "剑",
+      "needsSleeves": false
     },
     {
       "id": "ps_51",
@@ -677,7 +1008,13 @@
       "bodyFocus": ["蹲姿平衡", "扶膝手", "回望眼神"],
       "zh": "她双膝蹲定、画面右侧的手扶于右膝上，画面左侧的手搭在肩侧竹枝借力，上身回转回眸望向观者；裙摆铺散于脚踝四周完整入画，眼尾带笑透着机敏。",
       "en": "crouched with one hand on her knee, turning back toward the viewer with a bright clever smile, skirt spread neatly around her ankles",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 2,
+      "left": "搭在肩侧竹枝借力",
+      "right": "扶于右膝上",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_52",
@@ -690,7 +1027,13 @@
       "bodyFocus": ["侧翻落定姿", "点地手", "屈收双腿"],
       "zh": "她自侧翻中利落落定，画面左侧的手掌轻点地面卸去余力、双膝一屈一伸呈燕式平衡将起未起；画面右侧的手已扣住腰间短刃柄首，回身目光捕捉下一个目标，裙裾残旋未平。",
       "en": "landing from a roll with fingertips kissing the ground, legs folded in a swallow balance as the other hand already finds the dagger hilt, eyes on the next mark",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "手掌轻点地面卸去余力",
+      "right": "扣住腰间短刃柄首",
+      "held": "匕首",
+      "needsSleeves": false
     },
     {
       "id": "ps_53",
@@ -703,7 +1046,13 @@
       "bodyFocus": ["接物掌心向上", "回眸浅笑", "微侧腰身"],
       "zh": "她斜侧身而立、画面左侧的手掌心向上轻抬于胸前接住一片飘落的浅绯花瓣，头颈微回、唇角浅浅弯起望向花瓣落处；画面右侧的手自然垂落拢住被风掀起的裙角，神态温婉安静。",
       "en": "catching a falling petal on an upturned palm while turning slightly toward it with a soft smile, the other hand settling a wind-lifted hem",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 2,
+      "left": "掌心向上轻抬胸前接住飘落花瓣",
+      "right": "自然垂落拢住被风掀起的裙角",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_54",
@@ -716,7 +1065,13 @@
       "bodyFocus": ["束腕双手交叠", "垂目专注", "站姿利落"],
       "zh": "她双足微分站定、上身微前倾，双手交叠于画面右侧腕间利落勒紧束袖绑带，垂目专注于手上的动作；腰间短刃与发带一并束紧，下颌线条绷出临战前的沉静。",
       "en": "leaning slightly forward to cinch the wrist wraps tight with both hands, eyes down on the knot, everything about her settled and ready",
-      "verified": true
+      "verified": true,
+      "kind": "presence",
+      "handUse": 2,
+      "left": "双手交叠于右侧腕间勒紧束袖绑带",
+      "right": "双手交叠于右侧腕间勒紧束袖绑带",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_55",
@@ -729,7 +1084,14 @@
       "bodyFocus": ["纵身向上伸展", "踏枝足尖", "衣袂下坠感"],
       "zh": "她足尖在一根横伸的淡墨竹枝上一点借力、身体向画面左上方轻纵而起，双臂向上舒展、一腿屈收一腿向后绷直；披帛与裙裾因向上之势向下轻坠，回眸间目光清亮。",
       "en": "springing upward from a bamboo branch with toes barely touching, arms reaching, legs folded and extended in flight, ribbons trailing down against the rise",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 0,
+      "left": "双臂向上舒展",
+      "right": "双臂向上舒展",
+      "held": null,
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_56",
@@ -742,7 +1104,13 @@
       "bodyFocus": ["拧腰侧让弧", "贴锋颈线", "错身步"],
       "zh": "她腰身向画面右侧极轻巧地拧转让开、上身侧倾成浅弧，一柄来势的剑锋自左侧身前外侧毫厘之差贴空掠过；画面左侧的手于身前轻抬作格挡预备，目光沉静侧视来敌方向，足下重心已悄悄换位。",
       "en": "slipping a blade by a hair's breadth with a slight waist twist and shallow lean, guard hand rising, weight already shifting for the answer",
-      "verified": true
+      "verified": true,
+      "kind": "combat",
+      "handUse": 1,
+      "left": "于身前轻抬作格挡预备",
+      "right": "空",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_57",
@@ -755,7 +1123,13 @@
       "bodyFocus": ["提裙双臂", "疾步大跨", "回首急切"],
       "zh": "她双手在体侧轻轻提起裙摆两侧、大步向画面左侧疾行，步幅拉开裙裾后扬，上身急切回转回眸望向画外后方来人；发带与披帛向身后拉出直势，神情急切而清亮。",
       "en": "hurrying left with skirts gathered in both hands, hem kicked up by long strides, turning back urgently toward someone off-frame, ribbons streaming",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 2,
+      "left": "双手在体侧轻轻提起裙摆两侧",
+      "right": "双手在体侧轻轻提起裙摆两侧",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_58",
@@ -768,7 +1142,13 @@
       "bodyFocus": ["抱剑臂弯", "斜倚身线", "微阖眼"],
       "zh": "她将连鞘长剑横抱于胸前臂弯里、后背轻斜倚着画面左侧的廊柱门框，重心懒懒落在一侧腿上；画面右侧的手指轻轻搭着剑鞘铜箍，眼帘半阖似在听风小憩，唇角带着一丝不设防的松弛。",
       "en": "leaning back against a pillar with a sheathed sword cradled across her arms, weight lazy on one leg, eyes half closed in an unguarded moment",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 2,
+      "left": "臂弯横抱连鞘长剑",
+      "right": "手指轻搭剑鞘铜箍",
+      "held": "剑",
+      "needsSleeves": false
     },
     {
       "id": "ps_59",
@@ -781,7 +1161,13 @@
       "bodyFocus": ["持扇腕翻转", "半遮面构图", "眼梢上挑"],
       "zh": "她侧身而立、画面右侧的手将素白竹骨折扇半开半合斜遮下半张面容，只露出一双眼梢上挑的含笑眼波；画面左侧的手于腰侧轻拢披帛，扇骨开合利落带出英气，站姿端而带三分慵。",
       "en": "a plain folding fan held half open covering the lower face so only bright knowing eyes show, the other hand gathering a shawl, stance poised with a lazy edge",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 2,
+      "left": "于腰侧轻拢披帛",
+      "right": "将素白竹骨折扇半开半合斜遮下半张面容",
+      "held": "扇",
+      "needsSleeves": false
     },
     {
       "id": "ps_60",
@@ -792,9 +1178,15 @@
       "vibes": ["内家劲力", "柔中藏刚"],
       "scenes": ["combat_melee", "spellcast"],
       "bodyFocus": ["推掌双臂圆撑", "弓步下沉", "目凝掌前"],
-      "zh": "她/他前腿弓、后腿绷沉入马步，双掌掌心相对蓄于腰侧随即向画面左侧前方圆撑推出、掌心向外发劲，袖口随劲力向后鼓荡；脊背正直目凝掌前，脚下青石泛起一圈极淡墨晕裂纹。",
+      "zh": "她/他前腿弓、后腿绷沉入马步，双掌掌心相对蓄于腰侧随即向画面左侧前方圆撑推出、掌心向外发劲，袖口随劲力向后鼓荡；脊背正直目凝掌前，脚下青石泛起一圈极淡晕色裂纹。",
       "en": "rooted horse stance driving both palms forward in a rounded push, cuffs bulging with the force, spine tall, eyes fixed past the palms as faint cracks radiate underfoot",
-      "verified": true
+      "verified": false,
+      "kind": "combat",
+      "handUse": 2,
+      "left": "双掌向左侧前方圆撑推出发劲",
+      "right": "双掌向左侧前方圆撑推出发劲",
+      "held": null,
+      "needsSleeves": false
     }
   ],
   "standoff_presence": [
@@ -809,7 +1201,13 @@
       "bodyFocus": ["前压步幅", "衣袍逆风", "平视锁定"],
       "zh": "他/她踏风大步向画面右侧前压迈步，前足踏实后足跟微抬，宽大衣袍与披风被行进之势带得向后翻卷猎猎；肩背沉稳不紧，双手自然垂落或一手按于剑柄，平视前方目标目光沉沉如渊。",
       "en": "striding pressing forward through the wind, robes snapping behind, one hand falling to the hilt, level gaze like deep water on the one ahead",
-      "verified": true
+      "verified": true,
+      "kind": "presence",
+      "handUse": 1,
+      "left": "自然垂落或一手按于剑柄",
+      "right": "空",
+      "held": "剑",
+      "needsSleeves": false
     },
     {
       "id": "ps_62",
@@ -822,7 +1220,13 @@
       "bodyFocus": ["负手背线", "崖沿独立", "远眺侧目"],
       "zh": "他/她负手立于画面右侧孤峰崖沿、双脚微分稳如磐石，衣袍下摆向崖外轻扬；身体侧背而立、头颈微回，目光越过观者投向画面左侧远方云海，神情淡漠里有说不出的高远。",
       "en": "hands clasped behind the back at the cliff edge, hem drifting over the drop, turned just enough to gaze across the sea of clouds beyond the frame",
-      "verified": true
+      "verified": true,
+      "kind": "presence",
+      "handUse": 2,
+      "left": "负手于身后",
+      "right": "负手于身后",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_63",
@@ -835,7 +1239,13 @@
       "bodyFocus": ["抱臂肩线", "斜睨下巴微抬", "倚墙或独立"],
       "zh": "他/她双臂环抱于胸前斜倚画面左侧石壁而立，重心懒懒搭在一条腿上，下颌微抬自上而下斜睨画面右侧来敌方向；衣摆垂顺纹丝不动，神情里有握胜券在握的轻蔑。",
       "en": "arms crossed while leaning a shoulder against the rock, weight lazy on one leg, chin tipped up to look down the nose at the challenger",
-      "verified": true
+      "verified": true,
+      "kind": "presence",
+      "handUse": 2,
+      "left": "双臂环抱于胸前",
+      "right": "双臂环抱于胸前",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_64",
@@ -848,7 +1258,13 @@
       "bodyFocus": ["按剑手", "挺拔站姿", "直视威压"],
       "zh": "他/她正面微侧而立、脊背挺拔如松，画面右侧的手按于腰侧连鞘长剑的剑柄首端、剑鞘斜贴体侧；双脚与肩同宽稳踏地面，平视观者目光沉静、不怒自威，衣袍垂顺整肃。",
       "en": "standing tall with one hand resting on the pommel of a sheathed sword at the hip, feet planted, gaze level and quietly absolute",
-      "verified": true
+      "verified": true,
+      "kind": "presence",
+      "handUse": 1,
+      "left": "空",
+      "right": "按于腰侧连鞘长剑的剑柄首端",
+      "held": "剑",
+      "needsSleeves": false
     },
     {
       "id": "ps_65",
@@ -861,7 +1277,14 @@
       "bodyFocus": ["急停前倾", "拱手呈报", "衣摆余势"],
       "zh": "他/她疾步入殿后戛然急停、上身因收势微微前倾，双手于身前拱手行礼呈报，衣摆与袖口还带着急步的余势微微荡起；微躬下颌、目光恭谨垂向画面前上方殿座方向。",
       "en": "stopping short mid-stride inside the hall with a cupped-hands report bow, hems still swinging from the pace, eyes respectfully lowered toward the seat",
-      "verified": true
+      "verified": true,
+      "kind": "presence",
+      "handUse": 2,
+      "left": "双手于身前拱手行礼呈报",
+      "right": "双手于身前拱手行礼呈报",
+      "held": null,
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_66",
@@ -874,7 +1297,14 @@
       "bodyFocus": ["提盒手", "缓步裙摆轻移", "低眉浅笑"],
       "zh": "她单手稳提一只双层竹编提梁食盒于身侧外沿，沿竹径缓步向画面右侧而行，另一手轻拢被风撩起的披帛；步态舒缓裙摆轻移，低眉浅笑神色温软，画侧两三枝淡墨清竹随风微弯。",
       "en": "walking unhurried down a bamboo path with a woven food box at her side, the other hand settling a wind-lifted shawl, eyes soft and smiling",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 2,
+      "left": "单手稳提双层竹编食盒，另手轻拢披帛",
+      "right": "空",
+      "held": "其他",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_67",
@@ -887,7 +1317,14 @@
       "bodyFocus": ["凭栏搭手", "回眸颈线", "衣袂远扬"],
       "zh": "他/她立于高阁画栏之后、画面左侧的手轻轻搭在栏沿上，身体侧背、衣袂被高阁长风向后掀扬；头颈回转回眸望向观者方向，目光远而带着一层薄薄的怅然，下颌线条清峻。",
       "en": "one hand resting on a high balcony rail, robes pulled back by the wind, head turning back over the shoulder with a distant unreadable look",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 1,
+      "left": "轻轻搭在栏沿上",
+      "right": "空",
+      "held": null,
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_68",
@@ -900,7 +1337,14 @@
       "bodyFocus": ["端坐微前倾", "扶椅双手", "平视如刀"],
       "zh": "他/她端坐于正堂太师椅上、双手自然搭于两侧扶手，上身微微前倾压出无形威慑，双脚稳踏地面与座椅下缘完整入画；衣袍垂顺平展，平视观者目光静而利、似笑非笑。",
       "en": "seated square in the hall's armchair with hands on both rests, leaning in by a degree of pressure, feet planted fully in frame, gaze quiet and cutting",
-      "verified": true
+      "verified": true,
+      "kind": "presence",
+      "handUse": 2,
+      "left": "双手自然搭于两侧扶手",
+      "right": "双手自然搭于两侧扶手",
+      "held": null,
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_69",
@@ -913,7 +1357,14 @@
       "bodyFocus": ["展卷双手", "拱手扬声姿态", "仰扬神采"],
       "zh": "他/她双手将一卷素面无字的明黄绢帛诰书向身前外方舒展示众，下颌微扬、眉目间是宣贺的明亮神采；另一手随即拱起向画侧致礼，广袖翻出利落的礼制弧线。",
       "en": "unrolling a plain bright-yellow silk proclamation wide between both hands, chin lifted with bright ceremony as the other hand folds into a formal salute",
-      "verified": true
+      "verified": true,
+      "kind": "presence",
+      "handUse": 2,
+      "left": "双手舒展明黄绢帛诰书并拱手致礼",
+      "right": "双手舒展明黄绢帛诰书并拱手致礼",
+      "held": "其他",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_70",
@@ -926,7 +1377,14 @@
       "bodyFocus": ["双手扶杖头", "前倾谈姿", "长须衣袍垂顺"],
       "zh": "他双手交叠扶着一根龙头拐杖的杖首、杖尾平头稳点地面，身形微前倾向画面左侧谈话对象沉声而立；长须与深褐袍服垂顺不动，眉目沉静中自有一份多年威望，目光锐而温。",
       "en": "both hands folded over the dragon-head cane planted before him, leaning slightly toward the one he addresses, long beard still, eyes keen and warm",
-      "verified": true
+      "verified": true,
+      "kind": "presence",
+      "handUse": 2,
+      "left": "双手交叠扶龙头拐杖杖首",
+      "right": "双手交叠扶龙头拐杖杖首",
+      "held": "杖",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_71",
@@ -939,7 +1397,14 @@
       "bodyFocus": ["收伞手腕翻转", "回眸半面", "湿巷足音"],
       "zh": "她将唯一一把合闭收拢的素绢折伞斜提于画面左侧身侧外沿、伞尖斜指后下方，沿湿漉漉的石板画径缓步而行、上身回转回眸望向观者；裙摆扫过带起浅浅水痕涟漪，回眸眼波温润带雾。",
       "en": "a single closed paper umbrella carried low at her side as she walks the wet stone lane, turning back with a soft misted gaze, hem brushing up faint ripples",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 1,
+      "left": "斜提合闭收拢的素绢折伞于身侧外沿",
+      "right": "空",
+      "held": "伞",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_72",
@@ -952,7 +1417,14 @@
       "bodyFocus": ["执笔手", "按册另手", "垂目专注"],
       "zh": "他/她侧坐于书案前、双脚与案脚下缘完整入画，画面右侧的手执笔悬于素面册页上方落笔、画面左侧的手轻轻按住册角；脊背微俯垂目专注，广袖挽起利落，神情沉静如水。",
       "en": "seated at the writing table with feet in frame, brush hovering over a blank register held steady by the other hand, sleeves tied back, eyes down in quiet focus",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 2,
+      "left": "轻轻按住册角",
+      "right": "执笔悬于素面册页上方落笔",
+      "held": "其他",
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_73",
@@ -965,7 +1437,14 @@
       "bodyFocus": ["拱手礼", "躬身弧度", "迎前小步"],
       "zh": "他/她双手于身前拱起行半礼、上身随之微微躬迎，正向画面左侧迎前两小步；衣摆随迎步轻荡，眉目含笑而有分寸，姿态恭谨而不卑。",
       "en": "greeting with cupped hands and a shallow bow, two small steps forward, hems swaying, smile measured and warm",
-      "verified": true
+      "verified": true,
+      "kind": "presence",
+      "handUse": 2,
+      "left": "双手于身前拱起行半礼",
+      "right": "双手于身前拱起行半礼",
+      "held": null,
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_74",
@@ -978,7 +1457,13 @@
       "bodyFocus": ["提灯手低位", "回身引路", "夜风掀摆"],
       "zh": "他/她单手低提一盏仅存微弱暗橙余烬的黄铜旧提灯于身侧外沿（仅作暗调道具不成光源柱），沿夜径向画面右侧缓行引路；上身回身回眸确认来客跟上，另一手虚引方向，衣摆被夜风掀向身后。",
       "en": "leading the way down a night path with a muted brass lantern carried low as a dark prop, turning back to confirm the guest follows, hem swept by night wind",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 2,
+      "left": "单手低提黄铜旧提灯，另手虚引方向",
+      "right": "空",
+      "held": "其他",
+      "needsSleeves": false
     },
     {
       "id": "ps_75",
@@ -991,7 +1476,14 @@
       "bodyFocus": ["抚须手", "负手另臂", "垂目观局"],
       "zh": "他负手而立、画面左侧的手抬起两指轻抚长须，上身微微前倾垂目观视身前石案上的残局；袍袖垂顺纹丝不动，眉宇沉吟似笑非笑，一切尽在掌握的从容。",
       "en": "stroking his beard with two fingers while the other hand rests behind his back, leaning in over the board with a faint knowing calm",
-      "verified": true
+      "verified": true,
+      "kind": "presence",
+      "handUse": 2,
+      "left": "抬起两指轻抚长须",
+      "right": "负于身后",
+      "held": null,
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_76",
@@ -1004,7 +1496,13 @@
       "bodyFocus": ["奉物双手平举", "微躬上身", "垂目"],
       "zh": "他/她双手于身前平举奉上一只素面小匣或卷册、上身随之微微前躬，垂目敛神姿态恭谨；双脚并拢站定，衣袖在奉物动作里翻出温顺的弧线。",
       "en": "presenting a plain small box or scroll flat across both palms with a slight bow, eyes lowered, sleeves folding into the gesture",
-      "verified": true
+      "verified": true,
+      "kind": "presence",
+      "handUse": 2,
+      "left": "双手于身前平举奉上素面小匣或卷册",
+      "right": "双手于身前平举奉上素面小匣或卷册",
+      "held": "其他",
+      "needsSleeves": false
     }
   ],
   "leisure_alluring": [
@@ -1019,7 +1517,13 @@
       "bodyFocus": ["S 形腰胯线", "扶胯手", "直视眼波"],
       "zh": "她斜侧身而立、重心全落于画面右侧的腿上另一腿虚点，腰身向画面左侧舒展弯出柔美 S 形曲线；画面右侧的手扶胯、画面左侧的手指自鬓边缓缓撩下一缕长发，直视观者眼波流转、唇角轻勾。",
       "en": "standing in a soft S-curve with weight on one leg and hip cocked, one hand on the hip and the other drawing a strand of hair down from the temple, eyes on the viewer with a curling smile",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 2,
+      "left": "手指自鬓边缓缓撩下一缕长发",
+      "right": "扶胯",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_78",
@@ -1032,7 +1536,13 @@
       "bodyFocus": ["单肘撑栏支点", "侧弯腰线", "挽发手"],
       "zh": "她侧坐于雕花画栏边、画面左侧的手肘撑在栏面上托住侧倾的上身，腰身向左侧柔弯成一道弧；画面右侧的手抬至鬓边将长发缓缓挽起露出颈线，双腿斜向右侧并拢交叠，双脚与裙裾下缘完整入画。",
       "en": "seated sideways along a carved rail, elbow propped and torso curving as the free hand sweeps her hair up from the nape, legs folded neatly with feet fully in frame",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 2,
+      "left": "手肘撑在栏面上托住侧倾上身",
+      "right": "抬至鬓边将长发缓缓挽起",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_79",
@@ -1045,7 +1555,13 @@
       "bodyFocus": ["斜倚榻沿支点", "半仰躯线", "一腿曲一腿伸"],
       "zh": "她斜倚于矮榻一端、上身半仰以榻沿软枕承托，一腿微曲一腿舒展沿榻面伸直，双脚与榻足完整入画；画面左侧的手搭在额侧松松拢发，画面右侧的手搭落腰侧衣带，直视观者眼神慵懒含情。",
       "en": "reclining along a low daybed propped on soft cushions, one knee bent and the other leg stretched with feet in frame, one hand resting at her temple, gaze lazy and warm",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 2,
+      "left": "搭在额侧松松拢发",
+      "right": "搭落腰侧衣带",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_80",
@@ -1058,7 +1574,13 @@
       "bodyFocus": ["裸露背脊线", "回眸", "腰窝光影"],
       "zh": "她背身斜侧而立、露背剪裁的衣衫自颈后敞出一段柔滑背脊与腰窝曲线，头颈回转回眸直视观者；画面左侧的手负于身后轻拢裙裾，画面右侧的手抬起搭在肩头滑落半幅披帛，眼波潋滟欲语还休。",
       "en": "standing angled away with an open-back cut revealing the smooth line of her spine, looking back over the shoulder straight at the viewer as a shawl slips off one shoulder",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 2,
+      "left": "负于身后轻拢裙裾",
+      "right": "抬起搭在肩头滑落半幅披帛",
+      "held": null,
+      "needsSleeves": true
     },
     {
       "id": "ps_81",
@@ -1071,7 +1593,13 @@
       "bodyFocus": ["抱膝双臂", "微倾上身", "下颌搁膝"],
       "zh": "她坐于铺毯窗台边、单膝曲起抱至胸前双臂环拢，上身微微后倾下颌轻搁膝头；另一条腿舒展斜伸，双脚与裙裾完整入画，抬眼望向观者神情慵懒里透着娇憨。",
       "en": "sitting on a cushioned window ledge hugging one knee to the chest, chin resting on it, the other leg stretched, looking up with lazy fondness",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 2,
+      "left": "双臂环拢抱起单膝至胸前",
+      "right": "双臂环拢抱起单膝至胸前",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_82",
@@ -1084,7 +1612,13 @@
       "bodyFocus": ["托腮手", "侧卧 S 曲线", "双腿叠合"],
       "zh": "她侧卧于软榻之上、身体长轴沿画面对角线舒展，双膝并拢微屈；画面右侧的手肘撑榻托腮、画面左侧的手臂贴于体侧，托颊指尖松松散着几缕长发；直视观者眼波流转、唇角似笑非笑，榻沿与双脚完整入画。",
       "en": "reclining on her side along the diagonal of a soft couch, knees together, cheek propped in one hand with loose strands spilling through, eyes roaming the viewer with a half smile",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 1,
+      "left": "手臂贴于体侧",
+      "right": "手肘撑榻托腮指尖散长发",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_83",
@@ -1097,7 +1631,13 @@
       "bodyFocus": ["撩发双手", "后仰颈线", "直视挑眉"],
       "zh": "她双手抬至鬓侧将长发向后潇洒撩起、上身后仰舒展，下颌微抬直视观者挑眉含笑；重心微微后移落于后腿，前腿虚点，腰身前送拉出张力曲线，衣带随之后扬。",
       "en": "sweeping her hair back with both hands as she arches back, chin up, brow raised straight at the viewer, weight rolled onto the rear leg",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 2,
+      "left": "双手抬至鬓侧将长发向后撩起",
+      "right": "双手抬至鬓侧将长发向后撩起",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_84",
@@ -1110,7 +1650,13 @@
       "bodyFocus": ["前倾俯视线", "扶膝手", "发丝垂落"],
       "zh": "她上身自站立大幅前倾、画面右侧的手扶撑在屈起的右膝上俯身逼近观者视角，几缕长发自肩头垂落荡在颊侧；直视观者目光带着居高临下的玩味，唇角轻勾，衣摆随前倾后扬。",
       "en": "bending far forward with one hand braced on a raised knee to loom into the viewer's space, loose strands swinging free, gaze amused and dominating",
-      "verified": true
+      "verified": true,
+      "kind": "presence",
+      "handUse": 1,
+      "left": "空",
+      "right": "扶撑在屈起的右膝上",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_85",
@@ -1123,7 +1669,13 @@
       "bodyFocus": ["后仰脊柱弧", "后撑双手", "斜并双腿"],
       "zh": "她双腿斜并正坐于铺毯软榻前缘、双手于体后撑住榻面，腰背舒展向后仰出一道弧线挺出胸廓；下颌微抬半垂眼帘斜睨观者，裙裾铺展双脚完整入画，神态倨傲而慵懒。",
       "en": "sitting tall with legs folded aside, hands propped on the cushion behind as she arches back, chin lifted, eyes half lidded and imperious, feet fully in frame",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 2,
+      "left": "双手于体后撑住榻面",
+      "right": "双手于体后撑住榻面",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_86",
@@ -1136,7 +1688,13 @@
       "bodyFocus": ["立膝支撑点", "后撑手", "半仰躯线"],
       "zh": "她坐于矮榻之上、一条腿屈膝立起作为支点，双手于体后松松撑榻、上身半仰舒展；另一腿沿榻面自然舒放，抬眼望向观者神情娇纵随性，裙裾滑落膝侧，榻沿双脚完整入画。",
       "en": "one knee drawn up as a prop on the daybed, hands loose behind her, torso leaning half back, gaze playful and self-assured, feet in frame",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 2,
+      "left": "双手于体后松松撑榻",
+      "right": "双手于体后松松撑榻",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_87",
@@ -1149,7 +1707,14 @@
       "bodyFocus": ["滑落披帛", "回眸垂眸", "肩颈线"],
       "zh": "她侧身而立、一段轻软披帛自画面右侧肩头滑落垂坠，露出圆润肩线；头颈回转回眸、眼帘却半垂未抬，唇角轻勾似有若无；画面左侧的手于腹前轻拢另一段披帛，姿态娴静里藏着勾人一瞬。",
       "en": "a length of gauze shawl slipping off one shoulder as she turns back with lashes lowered and the faintest smile, the other hand gathering the shawl at her waist",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 1,
+      "left": "于腹前轻拢另一段披帛",
+      "right": "空",
+      "held": null,
+      "needsSleeves": true,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_88",
@@ -1162,7 +1727,13 @@
       "bodyFocus": ["托腮单肘", "斜倚支点", "垂目书页"],
       "zh": "她斜倚于书案一侧、画面左侧的手肘点在案面单手托腮，上身重量懒懒交给案沿；画面右侧的手指松松捻着一页素面无字书页，垂目阅读神情静雅，双脚与案足完整入画，鬓边一缕发垂落。",
       "en": "elbow on the desk with her cheek in one hand, weight sinking lazily into the edge while the other hand turns a blank page, feet and desk legs fully in frame",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 2,
+      "left": "手肘点在案面单手托腮",
+      "right": "手指松松捻着一页素面无字书页",
+      "held": "其他",
+      "needsSleeves": false
     },
     {
       "id": "ps_89",
@@ -1175,7 +1746,13 @@
       "bodyFocus": ["跪立腰身扭转", "上举单臂弧", "颈肩延伸线"],
       "zh": "她跪立于铺毯之上、腰身向画面右侧扭转，画面右侧的手臂向上斜举过头拉出长长的颈肩延伸线，画面左侧的手扶于侧腰；上身随之侧弯成舞者式张力弧，裙裾铺散膝周，下颌微抬目随指尖。",
       "en": "kneeling upright with a dancer's spiral, one arm sweeping overhead and the torso curving after it, skirt spread around the knees, eyes following the fingertips",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 2,
+      "left": "扶于侧腰",
+      "right": "手臂向上斜举过头拉出延伸线",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_90",
@@ -1188,7 +1765,13 @@
       "bodyFocus": ["托腮俯卧", "小腿交叠上抬", "翻书手"],
       "zh": "她俯卧于软榻之上、双肘撑起上身，画面左侧的手托腮、画面右侧的手翻着一卷素面无字书册；小腿在体后交叠轻轻上抬晃着足尖，双脚完整入画，侧首垂目看书神情松弛，眼尾带笑。",
       "en": "lying prone on the couch propped on both elbows, cheek in one hand and the other turning a blank scroll, calves crossed and toes swaying behind, feet in frame",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 2,
+      "left": "托腮",
+      "right": "翻着一卷素面无字书册",
+      "held": "其他",
+      "needsSleeves": false
     },
     {
       "id": "ps_91",
@@ -1201,7 +1784,13 @@
       "bodyFocus": ["扶腰双肘外撑", "后仰胸廓", "直视"],
       "zh": "她双手叉扶于两侧腰际、双肘向外舒展撑开，上身后仰挺出胸廓与腰身曲线，下颌抬起直视观者；双腿开立沉稳承住后仰重心，衣带披帛向后飞扬，神情明艳自信不设防。",
       "en": "hands on hips with elbows flared as she arches back, chest open and chin high, eyes straight at the viewer, sashes flying behind her",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 2,
+      "left": "双手叉扶于两侧腰际双肘外撑",
+      "right": "双手叉扶于两侧腰际双肘外撑",
+      "held": null,
+      "needsSleeves": false
     },
     {
       "id": "ps_92",
@@ -1214,7 +1803,13 @@
       "bodyFocus": ["倚门斜线", "拢发手", "半垂眼"],
       "zh": "她侧身半倚于画面左侧门框边、重心轻轻搭在门框上，画面右侧的手抬至颊侧缓缓拢起一缕散发别至耳后；半垂眼帘目光向下又似有若无扫向观者，衣摆垂顺、唇角浅浅上扬。",
       "en": "leaning a shoulder into the doorframe, one hand sweeping a loose strand behind her ear, lashes low with a glance that brushes the viewer and moves on",
-      "verified": true
+      "verified": true,
+      "kind": "leisure",
+      "handUse": 1,
+      "left": "空",
+      "right": "抬至颊侧缓缓拢起一缕散发别至耳后",
+      "held": null,
+      "needsSleeves": false
     }
   ]
 }

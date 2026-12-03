@@ -96,7 +96,8 @@
       "styleChannel": "ink_fe013",
       "antiCG": "以书法干笔飞白与枯墨拉丝表现剑意，绝不画激光剑光、霓虹刀芒或现代粒子拖尾",
       "scenes": ["combat_melee", "duel", "group_battle"],
-      "verified": true
+      "verified": true,
+      "needsType": "剑"
     },
     {
       "id": "fx_09",
@@ -217,7 +218,8 @@
       "styleChannel": "ink_fe013",
       "antiCG": "浓淡焦墨晕染表现魔火，绝不画霓虹紫黑光效或荧光粒子",
       "scenes": ["spellcast", "duel", "group_battle"],
-      "verified": true
+      "verified": true,
+      "identity": ["魔道", "魔修"]
     },
     {
       "id": "fx_20",
@@ -228,7 +230,8 @@
       "styleChannel": "ink_fe013",
       "antiCG": "传统冷灰水墨雾气，绝不画荧光幽绿鬼火",
       "scenes": ["standoff", "arrival", "spellcast"],
-      "verified": true
+      "verified": true,
+      "identity": ["阴司", "鬼修"]
     },
     {
       "id": "fx_21",
@@ -327,7 +330,8 @@
       "styleChannel": "ink_fe013",
       "antiCG": "古画泥金薄晕，绝不画刺眼金色佛光圆环",
       "scenes": ["spellcast", "standoff", "arrival"],
-      "verified": true
+      "verified": true,
+      "identity": ["佛门", "僧侣", "禅"]
     },
     {
       "id": "fx_30",
@@ -393,7 +397,8 @@
       "styleChannel": "ink_fe013",
       "antiCG": "细墨水波纹，绝不画发光音符或声波光环",
       "scenes": ["spellcast", "daily", "duel"],
-      "verified": false
+      "verified": false,
+      "identity": ["琴", "音律", "抚琴"]
     },
     {
       "id": "fx_36",
@@ -505,7 +510,8 @@
       "styleChannel": "pen_fh040_fd012",
       "antiCG": "克制硝烟与小点火花，绝不画现代大片爆炸火光",
       "scenes": ["combat_melee", "duel", "ambush"],
-      "verified": true
+      "verified": true,
+      "worlds": ["victorian_gothic", "edwardian_mystery"]
     },
     {
       "id": "wfx_10",
@@ -615,7 +621,8 @@
       "styleChannel": "pen_fh040_fd012",
       "antiCG": "柔和暖灰水彩薄雾，绝不画厚重白烟遮挡双脚",
       "scenes": ["arrival", "daily", "ambush"],
-      "verified": true
+      "verified": true,
+      "worlds": ["victorian_gothic", "edwardian_mystery"]
     },
     {
       "id": "wfx_20",
@@ -669,7 +676,7 @@
       "element": "earth",
       "zh": "脚下战场孤岛随疾步卷起一阵枯墨飞白尘烟，向画幅边缘渐淡消融于空白纸面",
       "en": "dry-brush dust and battle smoke kicking up from the ground vignette underfoot and fading cleanly into blank paper margins",
-      "styleChannel": "both",
+      "styleChannel": "ink_fe013",
       "antiCG": "枯墨干擦尘烟，绝不画厚涂写实烟雾",
       "scenes": ["combat_melee", "group_battle", "duel"],
       "verified": true
@@ -691,7 +698,7 @@
       "element": "water",
       "zh": "画幅斜向掠过数笔极细的淡灰墨雨丝，脚下青石孤岛泛起湿润淡墨水痕",
       "en": "a few delicate slanted pale-ink rain streaks sweeping across the scene with damp ink-wash sheen on the stone vignette",
-      "styleChannel": "both",
+      "styleChannel": "ink_fe013",
       "antiCG": "极细斜雨笔触，不画密集白线遮挡人物面部",
       "scenes": ["standoff", "ambush", "duel"],
       "verified": true
@@ -702,7 +709,7 @@
       "element": "earth",
       "zh": "低饱和淡赭黄风沙随劲风横向掠过脚下沙丘孤岛，边缘以干笔飞白拉出苍茫感",
       "en": "muted ochre windblown sand sweeping laterally across the dune vignette underfoot with dry-brush flying-white streaks",
-      "styleChannel": "both",
+      "styleChannel": "ink_fe013",
       "antiCG": "高频意象（137次）：淡赭薄染配飞白，绝不画写实沙尘暴遮糊全图",
       "scenes": ["standoff", "arrival", "group_battle"],
       "verified": true
@@ -738,7 +745,8 @@
       "styleChannel": "pen_fh040_fd012",
       "antiCG": "暗调水彩寒雾与钢笔衣褶，绝不画路灯强光晕",
       "scenes": ["ambush", "arrival", "standoff"],
-      "verified": true
+      "verified": true,
+      "worlds": ["victorian_gothic", "edwardian_mystery"]
     },
     {
       "id": "atm_11",
@@ -757,7 +765,7 @@
       "element": "fire",
       "zh": "交锋余波中几缕极细焦墨余烟与零星暗灰纸烬随风斜散入画幅上方留白",
       "en": "slender trails of charred-ink residual smoke and sparse dark ash flecks drifting upward into the blank upper margin",
-      "styleChannel": "both",
+      "styleChannel": "ink_fe013",
       "antiCG": "克制枯墨余烟，保留画面呼吸感与主角清晰度",
       "scenes": ["duel", "group_battle", "standoff"],
       "verified": true

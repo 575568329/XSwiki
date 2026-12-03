@@ -7,6 +7,9 @@
       "skills/dbst/PLAYBOOK.md",
       "skills/dbst/POSES.md v3.5",
       "_tmp/work/prompt-bank-sources/github/fight-prompt-director/references/fight-design.md"
+    ],
+    "addenda": [
+      "2026-12-03 补通用西幻配角 cs_39–40（不带维多利亚词，worlds=western_fantasy 三书可用），verified=false 待出图实测后回填；世界闸之后 cs_07/28/33/38 归维多利亚/爱德华两书，黎明之剑非战斗场景只剩 1 条可选。"
     ]
   },
   "duel_standoff": [
@@ -63,19 +66,19 @@
     {
       "id": "cs_06",
       "name": "荒原远影巨兽低伏轮廓",
-      "zh": "中远景风沙淡墨里隐约伏着一头庞大异兽的极淡焦墨虚化背脊轮廓，与前景主角形成人兽体量对峙",
-      "en": "a huge faint dry-ink silhouette of a crouched giant beast half-veiled in distant sand wash, creating man-versus-beast scale contrast",
+      "zh": "中远景风沙里隐约伏着一头庞大异兽的极淡虚化背脊轮廓，与前景主角形成人兽体量对峙",
+      "en": "a huge faint silhouette of a crouched giant beast half-veiled in distant sand haze, creating man-versus-beast scale contrast",
       "worlds": ["xianxia", "western_fantasy"],
       "scenes": ["duel", "standoff"],
-      "separationRule": "巨兽仅露极淡墨虚化远景轮廓、绝不抢占前景清晰度，与主角保持清晰地面间隔",
-      "verified": true
+      "separationRule": "巨兽仅露极淡虚化远景轮廓、绝不抢占前景清晰度，与主角保持清晰地面间隔",
+      "verified": false
     },
     {
       "id": "cs_07",
       "name": "维多利亚暗巷远景持枪对手背影",
       "zh": "暗巷远景薄雾尽头立着一道极淡褐黑钢笔虚化的长风衣礼帽对手小背影，与前景主角隔街对峙",
       "en": "at the misty far end of the Victorian alley, a small lightly hatched sepia silhouette of a trench-coated rival seen from behind",
-      "worlds": ["western_victorian", "western_fantasy"],
+      "worlds": ["victorian_gothic", "edwardian_mystery"],
       "scenes": ["duel", "ambush", "standoff"],
       "separationRule": "纯远景背影剪影，钢笔排线极稀疏虚化，与前景主角隔开大片空白石板路",
       "verified": true
@@ -175,12 +178,12 @@
     {
       "id": "cs_17",
       "name": "中远景扑来的妖兽群虚影",
-      "zh": "中远景山石荒草间隐现两三头极淡焦墨虚化的低伏妖兽小剪影，朝前景方向蓄势扑来",
-      "en": "two or three small faded dry-ink silhouettes of prowling spirit beasts crouched among distant rocks",
+      "zh": "中远景山石荒草间隐现两三头极淡虚化的低伏异兽小剪影，朝前景方向蓄势扑来",
+      "en": "two or three small faded silhouettes of prowling beasts crouched among distant rocks",
       "worlds": ["xianxia", "western_fantasy"],
       "scenes": ["group_battle", "combat_melee"],
-      "separationRule": "妖兽缩至中远景淡墨虚影，与主角四肢及兵器保持清晰空隙",
-      "verified": true
+      "separationRule": "异兽缩至中远景极淡虚影，与主角四肢及兵器保持清晰空隙",
+      "verified": false
     },
     {
       "id": "cs_18",
@@ -211,6 +214,16 @@
       "scenes": ["group_battle", "spellcast"],
       "separationRule": "纯背影退居后方远景，笔墨极淡，不干扰前景主角主轮廓",
       "verified": true
+    },
+    {
+      "id": "cs_39",
+      "name": "西幻远景持盾列阵士兵剪影",
+      "zh": "中远景以稀疏钢笔排线虚化画两三道持盾列阵士兵的小背影剪影，甲面只余一片灰调，不抢主角",
+      "en": "two or three small sparsely hatched back silhouettes of shield-bearing soldiers in formation at mid-distance, armour reduced to a flat grey tone",
+      "worlds": ["western_fantasy"],
+      "scenes": ["group_battle", "combat_melee"],
+      "separationRule": "远景极淡排线背影，无清晰五官与甲片细节，绝不抢占前景主角焦点",
+      "verified": false
     }
   ],
   "escort_arrival": [
@@ -289,7 +302,7 @@
       "name": "西幻码头/车站远景随从剪影",
       "zh": "远景灰雾中以稀疏钢笔线勾出两道提箱随从或船员的小背影剪影，衬出维多利亚出行氛围",
       "en": "two small sparsely sketched back silhouettes of attendants or dockhands in the distant grey mist",
-      "worlds": ["western_victorian", "western_fantasy"],
+      "worlds": ["victorian_gothic", "edwardian_mystery"],
       "scenes": ["arrival", "daily"],
       "separationRule": "远景稀疏排线剪影、无清晰五官，与前景主角留白隔离",
       "verified": true
@@ -302,7 +315,8 @@
       "worlds": ["xianxia"],
       "scenes": ["arrival", "spellcast"],
       "separationRule": "远景淡墨微小点缀，不与主角衣带发生重叠",
-      "verified": true
+      "verified": true,
+      "identity": ["仙鹤", "童子", "高人"]
     }
   ],
   "court_daily": [
@@ -341,7 +355,7 @@
       "name": "西幻暗巷远景巡逻卫兵/马车剪影",
       "zh": "维多利亚暗巷远景薄雾尽头以极淡褐黑钢笔线勾出一道巡逻卫兵背影或模糊马车剪影，无清晰车灯光柱",
       "en": "at the far misty end of the street, a tiny lightly hatched silhouette of a patrolling constable or distant carriage with no bright headlights",
-      "worlds": ["western_victorian", "western_fantasy"],
+      "worlds": ["victorian_gothic", "edwardian_mystery"],
       "scenes": ["daily", "ambush", "arrival"],
       "separationRule": "远景极淡钢笔剪影、绝不画强光车灯，与前景主角隔开大片空白路面",
       "verified": true
@@ -391,10 +405,20 @@
       "name": "西幻沙龙远侧低语宾客剪影",
       "zh": "维多利亚沙龙远侧帷幔边以极淡钢笔排线勾出两道举杯低语的礼服宾客小背影，点出社交语境",
       "en": "two small lightly hatched back silhouettes of evening-dressed guests conversing quietly near a distant salon curtain",
-      "worlds": ["western_victorian"],
+      "worlds": ["victorian_gothic", "edwardian_mystery"],
       "scenes": ["court", "daily"],
       "separationRule": "远侧极淡排线背影、无清晰五官，与前景主角保留充足留白",
       "verified": true
+    },
+    {
+      "id": "cs_40",
+      "name": "西幻远景侍从与随员剪影",
+      "zh": "远景廊柱或门洞边以极淡钢笔线勾出两道侍立侍从或随员的小背影，衬出主角身份",
+      "en": "two tiny faint-penned back silhouettes of attendants or retainers standing by a distant colonnade or doorway, underscoring the central figure",
+      "worlds": ["western_fantasy"],
+      "scenes": ["court", "arrival"],
+      "separationRule": "远景极淡排线背影，绝不抢占前景主角焦点",
+      "verified": false
     }
   ]
 }

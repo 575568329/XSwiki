@@ -462,12 +462,203 @@
       "resolution": "建议战斗场景露肤封顶 T2，把性感浓度留给 boudoir_leisure；纯风情女战斗卡用紧身贴体（F3）而非裸露表达"
     }
   ],
+  "compatibilityRules": {
+    "version": 1,
+    "note": "机器可执行防打架规则矩阵（2026-12-03）：供 pick-recipe.mjs（抽词过滤）与 check-design.mjs（出图前静态拦截）一表两用。",
+    "focusBudget": {
+      "maxBodyFocusPoints": 1,
+      "maxFaceMarks": 1
+    },
+    "batchQuota": {
+      "familyPerBatch": 3,
+      "sideSlitPerBatch": 2,
+      "note": "同批在途（meta.json 未 ingested）角色里，同一流派满 3 人后主装束优先换流派；高开衩满 2 人后本批不再出"
+    },
+    "styleFamilies": {
+      "martial": {
+        "label": "武修轻甲/劲装/皮衣战裙流派",
+        "excludes": ["ethereal_boudoir", "formal_court", "western_formal"]
+      },
+      "robe": {
+        "label": "男装袍服/道袍/儒衫流派",
+        "excludes": ["western_combat", "western_formal"]
+      },
+      "ethereal_boudoir": {
+        "label": "仙裙薄纱/风情流派",
+        "excludes": ["martial", "western_combat", "western_formal"]
+      },
+      "fitted_gown": {
+        "label": "修身软缎/束裙流派",
+        "excludes": ["martial", "formal_court", "western_combat"]
+      },
+      "formal_court": {
+        "label": "朝堂礼制/襦裙袄裙流派",
+        "excludes": ["martial", "western_combat", "western_formal"]
+      },
+      "western_combat": {
+        "label": "西幻猎装/骑装/军警战斗流派",
+        "excludes": ["western_formal", "ethereal_boudoir", "formal_court", "fitted_gown"]
+      },
+      "western_formal": {
+        "label": "西幻礼服/制服/长裙流派",
+        "excludes": ["western_combat", "martial", "formal_court", "robe"]
+      }
+    },
+    "textConflictPairs": [
+      {
+        "id": "cf_short_war_skirt_x_inner_robe",
+        "severity": "error",
+        "a": "短战裙|轻甲战裙|燕尾摆",
+        "b": "长内袍|素白细麻.*内袍|厚重内袍",
+        "message": "短战裙/燕尾摆与长内袍互斥（会把下装吞成宽大灯笼长裤，请删去内袍改单层战裙接长靴）"
+      },
+      {
+        "id": "cf_martial_armor_x_song_sheer",
+        "severity": "warn",
+        "a": "轻甲|护肩臂铠|战甲|乌金甲",
+        "b": "宋抹|抹胸|单肩罗衫|堕马髻|舞姬纱裙",
+        "message": "武修甲胄与柔媚宋抹/抹胸/舞姬纱裙流派打架（不伦不类），须统一流派"
+      },
+      {
+        "id": "cf_barefoot_x_footwear",
+        "severity": "error",
+        "a": "赤足踏波|双足赤裸|赤足踝|光脚",
+        "b": "鹿皮靴|乌金战靴|及膝皮靴|软底绣履|云头翘头履|过膝袜|织金锦履|草履|木屐",
+        "message": "赤足与穿靴/穿履/过膝袜物理互斥，只能保留其一"
+      },
+      {
+        "id": "cf_openback_x_highslit",
+        "severity": "warn",
+        "a": "大露背|交叉系带露背|蝴蝶骨镂空",
+        "b": "高侧开衩|高开衩|单侧高开衩|双侧高开衩|开衩至大腿",
+        "message": "露背与高开衩双强焦点打架（违背单焦点预算与八法轮换），请只留一处焦点"
+      },
+      {
+        "id": "cf_bandeau_x_sheer",
+        "severity": "error",
+        "a": "抹胸",
+        "b": "蝉翼薄纱|透明薄纱|薄纱外衫|透纱长裙|透纱长袖",
+        "message": "「抹胸」与薄纱同现必退化成露肩＋纱披肩（POSES §九 死共识），里层改写实色短内裙/内衬"
+      },
+      {
+        "id": "cf_petite_x_sheer_legs",
+        "severity": "error",
+        "a": "娇小|petite|幼态",
+        "b": "透纱长裙|隔纱透腿|双腿隔.*纱|nearly transparent legs",
+        "message": "娇小/幼态与隔纱透腿互斥（实测触发豆包内容过滤拒答）"
+      },
+      {
+        "id": "cf_highwaist_x_crop_midriff",
+        "severity": "warn",
+        "a": "高腰束带|宽腰封|齐胸褶裙",
+        "b": "露出一截腰|雪白蛮腰|低腰贴身长裙|微露一段腰腹",
+        "message": "高腰束带/齐胸与低腰露腰腹腰线互斥，模型会把腰线画糊"
+      },
+      {
+        "id": "cf_weapon_hammer_x_sword",
+        "severity": "error",
+        "a": "瓜棱金锤|瓜棱锤|短柄.*锤|双手挥锤",
+        "b": "横剑格挡|直刃长剑|拔剑|长剑剑身",
+        "message": "锤类兵器与剑类招式/长剑互斥，须统一为同一兵器"
+      },
+      {
+        "id": "cf_mask_x_face_makeup",
+        "severity": "warn",
+        "a": "鬼脸面具|恶鬼面具|猫头鹰面具|覆住全脸",
+        "b": "眉心一点|眉心红痣|眉心雪白竖纹|蓝色眼影",
+        "message": "全脸面具会遮挡眉心印或眼影妆容，建议二选一"
+      },
+      {
+        "id": "cf_hands_behind_back_x_handheld",
+        "severity": "error",
+        "a": "双手负于身后|双手背在身后|负手而立|双手负后",
+        "b": "单手[^，。；,]{0,3}?(?:握|持|托|举|捏|提|执)|另一只手[^，。；,]{0,3}?(?:捏|握|持|托|举)|一手[^，。；,]{0,3}?(?:握|持|托|举|捏|提|执)",
+        "message": "双手背在身后却又单手持物＝三只手（手位合同自相矛盾），改为一只手腾出来拿，或让器物改免手形态"
+      },
+      {
+        "id": "cf_hands_on_knees_x_handheld",
+        "severity": "error",
+        "a": "双手(?:自然)?搭于双膝|双手分按两膝|双手交叠搭在膝",
+        "b": "单手[^，。；,]{0,3}?(?:握|持|托|举|捏|提|执)|另一只手[^，。；,]{0,3}?(?:捏|握|持|托|举)|一手[^，。；,]{0,3}?(?:握|持|托|举|捏|提|执)",
+        "message": "双手都搭在膝上却又单手持物＝三只手，改一只手持物、另一手搭膝，或让器物改免手形态"
+      },
+      {
+        "id": "cf_beard_x_clean_shaven",
+        "severity": "error",
+        "a": "络腮胡|长须|短须|胡茬|胡须|白须|花白须|两撇胡",
+        "b": "无须|净面|面颊干净|clean-shaven",
+        "message": "体型仪态写了胡须、发式却写无须利落（两块积木打架），须统一"
+      }
+    ]
+  },
+  "vocab": {
+    "version": 1,
+    "note": "词表归一（2026-12-03）：各表 scenes / vibes 早期写法不一，加载时按别名表追加规范 id；tests/prompt-bank.test.mjs 守护「任何原值必须在规范集或别名表里」，防路由静默失效。",
+    "sceneAliases": {
+      "combat_melee": ["battle_melee"],
+      "group_battle": ["battle_melee", "battle_spell"],
+      "charge": ["battle_melee"],
+      "ambush": ["battle_melee", "western_combat"],
+      "ranged": ["battle_melee", "battle_spell"],
+      "duel": ["standoff"],
+      "spellcast": ["battle_spell"],
+      "arrival": ["battle_aerial", "standoff"],
+      "escort": ["travel_water_wind"],
+      "scout": ["travel_water_wind"],
+      "court": ["palace_court"],
+      "daily": ["sect_quiet", "boudoir_leisure", "western_society"],
+      "all": ["battle_melee", "battle_spell", "battle_aerial", "standoff", "travel_water_wind", "palace_court", "sect_quiet", "boudoir_leisure", "western_combat", "western_society"],
+      "*": ["battle_melee", "battle_spell", "battle_aerial", "standoff", "travel_water_wind", "palace_court", "sect_quiet", "boudoir_leisure", "western_combat", "western_society"]
+    },
+    "vibeAliases": {
+      "骁勇": "英气", "爆发": "英气", "战意": "英气", "凌厉": "英气", "一往无前": "英气", "攻防一体": "英气", "霸道": "英气", "决绝": "英气", "凛冽": "英气", "杀意一瞬": "英气", "爆发力": "英气", "势不可挡": "英气", "军阵气": "英气", "远程压制": "英气", "大开大合": "英气", "横扫千军": "英气", "果决": "英气", "刚猛": "英气", "佛门怒相": "英气", "推进压迫": "英气", "双持绝技": "英气", "压迫感": "英气", "威压": "英气", "法威": "英气", "不言自威": "英气", "锋锐": "英气", "法爆": "英气", "雷法大宗师": "英气", "弦上锋芒": "英气", "一击必杀": "英气", "腿法凌厉": "英气", "双足连击": "英气", "临战": "英气", "内家劲力": "英气", "强修气场": "英气", "不怒自威": "英气",
+      "沉静": "清冷", "战后沉毅": "清冷", "疲惫余威": "清冷", "收势余韵": "清冷", "仙姿": "清冷", "仙家气度": "清冷", "闲云": "清冷", "静谧威能": "清冷", "以乐入道": "清冷", "道骨": "清冷", "剑修孤绝": "清冷", "沉潜": "清冷", "静默威压": "清冷", "松弛": "清冷", "高远": "清冷", "寂寞强大": "清冷", "轻蔑从容": "清冷", "开阔怅然": "清冷", "叙事感": "清冷", "静水深流": "清冷", "江南叙事": "清冷", "观局不动": "清冷", "书卷慵": "清冷", "闲散": "清冷",
+      "迅捷": "飒爽", "蓄势待发": "飒爽", "灵动": "飒爽", "潇洒": "飒爽", "快意": "飒爽", "轻灵": "飒爽", "凌舞": "飒爽", "灵巧": "飒爽", "挥洒": "飒爽", "逍遥": "飒爽", "极速": "飒爽", "破空": "飒爽", "轻扫千军": "飒爽", "挥洒从容": "飒爽", "矫捷": "飒爽", "柔功": "飒爽", "惊险灵巧": "飒爽", "飒": "飒爽", "开阔": "飒爽", "御风": "飒爽", "张力": "飒爽", "利落": "飒爽", "机敏": "飒爽", "身法如燕": "飒爽", "静中有动": "飒爽", "利落飒然": "飒爽", "轻功": "飒爽", "身轻如燕": "飒爽", "毫厘之差": "飒爽", "急切": "飒爽", "动态叙事": "飒爽", "侠气闲趣": "飒爽", "柔中藏刚": "飒爽", "叙事动感": "飒爽", "舒展": "飒爽", "舞者张力": "飒爽",
+      "沉稳": "端庄", "后发制人": "端庄", "专注": "端庄", "坚壁": "端庄", "从容": "端庄", "不动如山": "端庄", "法韵": "端庄", "凝神": "端庄", "临危不乱": "端庄", "守势": "端庄", "高人威仪": "端庄", "肃穆": "端庄", "阵法宗师": "端庄", "丹道": "端庄", "收势优雅": "端庄", "落定": "端庄", "惊而不乱": "端庄", "威仪": "端庄", "恭谨": "端庄", "礼制庄重": "端庄", "长者威望": "端庄", "沉静压场": "端庄", "文吏静气": "端庄", "宗门礼仪": "端庄", "温而有度": "端庄", "引路": "端庄", "恭谨奉物": "端庄", "日常礼数": "端庄", "静雅": "端庄",
+      "杀机": "妖异", "野性": "妖异", "秘法": "妖异", "狠决": "妖异", "奇诡": "妖异", "灵物御使": "妖异", "幻术": "妖异", "遮面留眼": "妖异", "桀骜": "妖异", "暗调叙事": "妖异", "老谋深算": "妖异",
+      "轻盈": "娇柔", "俏皮": "娇柔", "温婉": "娇柔", "日常温柔": "娇柔", "烟火气": "娇柔", "喜气宣堂": "娇柔", "少女娇憨": "娇柔", "随性娇纵": "娇柔", "闲趣慵懒": "娇柔", "生活感": "娇柔",
+      "柔中带杀": "妩媚", "背脊美学": "妩媚", "引人入胜": "妩媚", "飒与媚并存": "妩媚", "伞下回眸": "妩媚", "妩媚经典": "妩媚", "曲线": "妩媚", "慵懒风情": "妩媚", "柔弧": "妩媚", "斜倚风情": "妩媚", "含蓄挑逗": "妩媚", "慵懒": "妩媚", "侧卧风情": "妩媚", "眼波": "妩媚", "明艳张扬": "妩媚", "后仰张力": "妩媚", "压迫美": "妩媚", "倨傲慵懒": "妩媚", "半仰": "妩媚", "衣袂风情": "妩媚", "回眸一瞬": "妩媚", "腰线极致": "妩媚", "明艳自信": "妩媚", "展姿": "妩媚", "倚门风情": "妩媚",
+      "降世": "华贵", "奔月": "华贵", "上位者威仪": "华贵", "居高临下": "华贵"
+    },
+    "vibeSynonyms": {
+      "凶悍": "英气", "凶狠": "英气", "威严": "英气", "凌厉": "英气", "冷艳": "清冷", "高冷": "清冷", "淡漠": "清冷", "灵动": "飒爽", "利落": "飒爽", "潇洒": "飒爽", "明艳": "妩媚", "御姐": "妩媚", "风情": "妩媚", "沉稳": "端庄", "老成": "端庄", "儒雅": "端庄", "邪魅": "妖异", "阴鸷": "妖异", "诡谲": "妖异", "可爱": "娇柔", "甜美": "娇柔", "温婉": "娇柔", "高贵": "华贵", "雍容": "华贵", "贵气": "华贵"
+    },
+    "worldAliases": {
+      "xianxia": "eastern_xianxia",
+      "wuxia": "eastern_wuxia",
+      "historical_eastern": "eastern_imperial",
+      "western_victorian": "victorian_gothic"
+    }
+  },
+  "slots": {
+    "version": 1,
+    "note": "固定项 vs 通配项（2026-12-03 用户定：固定一部分内容后，其余通配提示词自动抽、防几千张立绘同质化）。fixed = 由原文/档案与机器锁决定，pick-recipe 不抽；wildcard = 原文没写细处的槽位，pick-recipe 按场景路由后自动轮换（rotate: book = 同书内 least-used；global = 全库 least-used）。",
+    "fixed": [
+      { "slot": "identity", "items": "年龄、性别、发色发长、瞳色、体型、族群、阵营宗门、身份职业、标志器物", "source": "原文与 archive.md；对应词条带 identity 标签，--facts 才放行" },
+      { "slot": "scene_fact", "items": "原文明写的成名场景、招式、衣色衣型与宗门制式", "source": "原文 grep（原文第一）" },
+      { "slot": "book_lock", "items": "垫图、色彩谱合同句、书目专属锚 ≥3、本书禁用件", "source": "design-lock.json + check-design.mjs" },
+      { "slot": "hand_contract", "items": "合并后的左右手位合同（姿势手位 × 兵器持握唯一解）", "source": "pick-recipe 自动合并，原文有招式时以原文为准改写" },
+      { "slot": "safety", "items": "兵器防穿颈握持、露背↔背侧回眸、隔纱↔微逆光、高开衩配额、风控禁词、单焦点预算、流派一致、留白不裁切", "source": "compatibilityRules + POSES/SKILL 红线" }
+    ],
+    "wildcard": [
+      { "slot": "attire_detail", "items": "领型、袖型、下摆等剪裁变体（原文衣色与制式框架内，流派锁约束）", "rotate": "book" },
+      { "slot": "accessories", "items": "非身份性的发饰、腰饰、鞋履", "rotate": "book" },
+      { "slot": "fabric_motif", "items": "面料质感、书内纹样", "rotate": "book" },
+      { "slot": "pose_variant", "items": "同类场景下的姿势变体（朝向/重心/手位/视线）", "rotate": "global" },
+      { "slot": "weapon_form", "items": "原文未指明时的兵器/法宝形制（须与手位合同兼容）", "rotate": "book" },
+      { "slot": "spell_fx", "items": "水墨/钢笔特效表现法（飞白/晕染/矿物色）", "rotate": "global" },
+      { "slot": "crowd", "items": "远景配角类型与方位（对手背影/同门/妖兽/舟子…）", "rotate": "global" },
+      { "slot": "camera_light", "items": "镜头机位、光影塑形", "rotate": "global" },
+      { "slot": "ground", "items": "孤岛留白与环境小景", "rotate": "global" }
+    ]
+  },
   "bookWorlds": {
     "worldDefaults": {
       "eastern_xianxia": { "defaultStyleRef": "FE-013", "note": "东方六书共用水墨垫图；书目区分全靠提示词设计语言（BOOKS §〇.4 用户 2026-12-01 定：现行垫图不换）" },
       "eastern_wuxia": { "defaultStyleRef": "FE-013", "note": "大奉打更人维持 FE-013（中式复古连环画 FE-048 仅为备选）" },
       "western_fantasy": { "defaultStyleRef": "FH-040", "note": "诡秘之主/黎明之剑共用 FH-040；神秘学面板以 FD-012 单书覆盖" }
     },
+    "worldTagsNote": "worldTags = 本书放行的积木 worlds 标签（2026-12-03 世界观闸）。东方书默认放行全部 eastern_*；西幻三书同属 western_fantasy 却分三个时代，只放行「通用西幻 + 本时代」——黎明之剑（魔能帝国）只收 western_fantasy，诡秘之主加 victorian_gothic，神秘学面板加 edwardian_mystery；兵器/配角表的旧写法 xianxia/wuxia/historical_eastern/western_victorian 由 vocab.worldAliases 归一。",
     "books": {
       "xuanjianxianzu": { "title": "玄鉴仙族", "world": "eastern_xianxia", "styleRef": "FE-013" },
       "fanrenxiuxianzhuan": { "title": "凡人修仙传", "world": "eastern_xianxia", "styleRef": "FE-013" },
@@ -475,9 +666,9 @@
       "doupocangqiong": { "title": "斗破苍穹", "world": "eastern_xianxia", "styleRef": "FE-013" },
       "dafengdagengren": { "title": "大奉打更人", "world": "eastern_wuxia", "styleRef": "FE-013" },
       "yewujiang": { "title": "夜无疆", "world": "eastern_xianxia", "styleRef": "FE-013" },
-      "limingzhijian": { "title": "黎明之剑", "world": "western_fantasy", "styleRef": "FH-040" },
-      "guimizhizhu": { "title": "诡秘之主", "world": "western_fantasy", "styleRef": "FH-040" },
-      "wojiazaileshenmixuemianban": { "title": "我加载了神秘学面板", "world": "western_fantasy", "styleRef": "FD-012" }
+      "limingzhijian": { "title": "黎明之剑", "world": "western_fantasy", "styleRef": "FH-040", "worldTags": ["western_fantasy"] },
+      "guimizhizhu": { "title": "诡秘之主", "world": "western_fantasy", "styleRef": "FH-040", "worldTags": ["western_fantasy", "victorian_gothic"] },
+      "wojiazaileshenmixuemianban": { "title": "我加载了神秘学面板", "world": "western_fantasy", "styleRef": "FD-012", "worldTags": ["western_fantasy", "edwardian_mystery"] }
     }
   }
 }
