@@ -767,7 +767,14 @@ export function pickRecipes(rawOpts = {}, bank = loadBank()) {
     }
     const crowdItem = pickOne(crowdPool, opts, usage, usedInBatch, null, i, 'global');
     if (weaponItem?.safetyNote) warnings.push(`兵器安全合同：${weaponItem.safetyNote}`);
-    recipe.action = { pose, poseProp, weapon: weaponItem, spellFx: fxItem, crowdStaging: crowdItem };
+    // 姿势自带器物时兵器槽不另抽，但兵器条目里的「结构安全句」（防双头/防穿颈/全长入画）不能跟着丢——
+    // 冒烟实测只写姿势原文时画出了「一剑两个剑柄」：从兵器/法宝表里借同名词条目的形制句，提示词里仍然只有一件兵器
+    let propContract = null;
+    if (poseProp && pose) {
+      const same = weaponPool.find(it => eligible(it, opts) && weaponPropOf(it) === poseProp);
+      if (same) propContract = { noun: poseProp, refId: same.id, name: same.name, structureZh: same.zh, structureEn: same.en, safetyNote: same.safetyNote || null };
+    }
+    recipe.action = { pose, poseProp, propContract, weapon: weaponItem, spellFx: fxItem, crowdStaging: crowdItem };
 
     // 机位 / 光影 / 孤岛留白（强绑规则 + 空间域对齐）：场景推荐项排前面，但候选不够 3 套不重样时自动放宽到全表
     let camera;
@@ -790,16 +797,18 @@ export function pickRecipes(rawOpts = {}, bank = loadBank()) {
     const recVigIds = (sceneCfg.vignette || []).map(x => x.split('（')[0]);
     const vignette = pickVisual(cl.vignette_margins, recVigIds, i, it => isEnvCompatible(crowdItem, it))
       || pickVisual(cl.vignette_margins, recVigIds, i + 7);
-    recipe.visual = { camera, lighting, vignette };
+    // 留白金标是固定项（不参与轮换）：冒烟实测只写场景小景时四角必被墨团/排线吃掉，金标句必须与小景同写
+    const marginGuard = styleRef === 'FE-013' ? cl.vignette_margins.find(v => v.id === 'vm_xuanpaper_pure_margin') : cl.vignette_margins.find(v => v.id === 'vm_parchment_blank_margin');
+    recipe.visual = { camera, lighting, vignette, marginGuard };
     if (/高空|浮云|云隙|乌云|天光/.test(`${crowdItem?.name || ''}${crowdItem?.zh || ''}${lighting?.name || ''}${lighting?.zh || ''}`)) {
       warnings.push(styleRef === 'FE-013'
         ? '顶部留白护栏：含高空/云隙元素，写词须声明「云墨与天光仅收束于画面中上部孤岛云带，顶边与四角保持大片纯白生宣留白」'
         : '顶部留白护栏：含高空/云隙元素，写词须声明「云线与天光仅收束于画面中上部一小片，顶边与四角保持大片纸面本色留白」');
     }
-    if (mainFamily === 'martial') warnings.push('流派锁生效（martial）：短战裙/轻甲单层直接护胫长靴，严禁叠加「长内袍」以免被画成宽大灯笼裤');
+    if (mainFamily === 'martial') warnings.push('流派锁生效（martial）：提示词里不要出现「长内袍」三个字——连「不出现长内袍」这种否定句也别写（冒烟实测否定句照样画出甲下长袍）；正向写「腰胯以下依次是短甲裙、护胫、战靴，甲面直接接到靴筒」');
 
-    // 如实自检：逐项列出查了什么、过没过
-    const allItems = [...Object.values(recipe.attire), ...Object.values(recipe.styling), ...Object.values(recipe.action), ...Object.values(recipe.visual)].filter(x => x && x.id);
+    // 如实自检：逐项列出查了什么、过没过（留白金标是固定项，不计入 recipeIds 轮换凭证）
+    const allItems = [...Object.values(recipe.attire), ...Object.values(recipe.styling), ...Object.values(recipe.action), ...Object.values(recipe.visual)].filter(x => x && x.id && x !== recipe.visual.marginGuard);
     recipe.recipeIds = allItems.map(x => x.id);
     recipe.conflictCheck = lintRecipeText(allItems.map(x => x._carryText || `${x.name || ''} ${x.zh || ''}`).join('；'), textConflictPairs);
     const subAttire = [recipe.attire.necklineBack, recipe.attire.sleevesLayers, recipe.attire.hemsLegs].filter(Boolean);
@@ -846,8 +855,8 @@ function printHuman(result) {
   }
   if (m.paletteSentence) console.log(`🎨 色彩谱合同：${m.paletteSentence}`);
   if (m.auxTraditionalColors?.length) console.log(`🖌 推荐辅助传统色：${m.auxTraditionalColors.map(c => `${c.name}(${c.usage})`).join('；')}`);
-  console.log(`🔒 固定项（本脚本不抽，由原文/档案与机器锁决定）：年龄·性别·发色瞳色·体型·族群阵营·标志器物｜原文明写的衣色衣型与成名场景招式｜书目垫图·色彩谱·专属锚｜手位合同与兵器安全握持`);
-  console.log(`🎲 通配项（原文没写细的部分，按 least-used + 批内去重自动轮换）：剪裁细节 / 发饰腰饰鞋履 / 面料纹样 / 姿势变体 / 兵器法宝形制 / 术法特效 / 远景配角 / 机位光影 / 孤岛留白`);
+  console.log(`🔒 固定项（本脚本不抽，由原文/档案与机器锁决定）：年龄·性别·发色瞳色·体型·族群阵营·标志器物｜原文明写的衣色衣型与成名场景招式｜书目垫图·色彩谱·专属锚｜手位合同与兵器安全握持｜留白金标句`);
+  console.log(`🎲 通配项（原文没写细的部分，按 least-used + 批内去重自动轮换）：剪裁细节 / 发饰腰饰鞋履 / 面料纹样 / 姿势变体 / 兵器法宝形制 / 术法特效 / 远景配角 / 机位光影 / 孤岛留白小景`);
   console.log(`====================================================================`);
   for (const r of result.recipes) {
     const sc = r.selfCheck;
@@ -871,12 +880,18 @@ function printHuman(result) {
     console.log(fmtItem('专属纹样', r.styling.motif));
     console.log(fmtItem('动态姿态', r.action.pose));
     if (r.action.weapon) console.log(fmtItem('兵器/法宝', r.action.weapon));
-    else if (r.action.poseProp) console.log(`  - 兵器/法宝：（姿势自带「${r.action.poseProp}」，提示词只写姿势原文，不另加兵器）`);
+    else if (r.action.poseProp) {
+      console.log(`  - 兵器/法宝：（姿势自带「${r.action.poseProp}」，提示词只写姿势原文，不另加兵器）`);
+      const pc = r.action.propContract;
+      if (pc) console.log(`  - 兵器结构合同（同一件${pc.noun}，只借形制句防双头/防穿颈；握持动作以姿势为准）：【${pc.name}】(${pc.refId})\n    中：${pc.structureZh}\n    英：${pc.structureEn}${pc.safetyNote ? `\n    ⚠ ${pc.safetyNote}` : ''}`);
+      else console.log(`  - 兵器结构合同：兵器表里没有同名词条目，按 POSES/PLAYBOOK 兵器正向描述法手写每一端（只有一端有刃尖、另一端是握柄）`);
+    }
     if (r.action.spellFx) console.log(fmtItem('水墨/非凡特效', r.action.spellFx));
     if (r.action.crowdStaging) console.log(fmtItem('远景配角填充', r.action.crowdStaging));
     console.log(fmtItem('镜头机位', r.visual.camera));
     console.log(fmtItem('光影塑形', r.visual.lighting));
     console.log(fmtItem('孤岛留白', r.visual.vignette));
+    if (r.visual.marginGuard) console.log(fmtItem('留白金标（固定项，必带）', { ...r.visual.marginGuard, _used: 0 }));
     for (const c of r.checks) console.log(`  ${c.ok ? '✓' : '✗'} 自检·${c.name}：${c.detail}`);
     if (r.conflictCheck.length) { console.log(`  ✗ 互斥自检命中：`); r.conflictCheck.forEach(c => console.log(`    · [${c.severity}] ${c.message}`)); }
     if (r.recipeIds?.length) console.log(`  🔖 写入 meta.json.recipeIds：${JSON.stringify(r.recipeIds)}`);

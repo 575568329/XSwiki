@@ -649,7 +649,7 @@
       { "slot": "spell_fx", "items": "水墨/钢笔特效表现法（飞白/晕染/矿物色）", "rotate": "global" },
       { "slot": "crowd", "items": "远景配角类型与方位（对手背影/同门/妖兽/舟子…）", "rotate": "global" },
       { "slot": "camera_light", "items": "镜头机位、光影塑形", "rotate": "global" },
-      { "slot": "ground", "items": "孤岛留白与环境小景", "rotate": "global" }
+      { "slot": "ground", "items": "孤岛留白与环境小景（留白金标句是固定项，每张必带）", "rotate": "global" }
     ]
   },
   "bookWorlds": {
