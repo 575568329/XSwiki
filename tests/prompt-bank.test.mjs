@@ -125,3 +125,21 @@ test('pickRecipes：建档期产出 recipeIds，且读取同书工作区 meta.js
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }
 });
+
+test('pickRecipes 语义配对守护：男角零女性妆饰与无故僧侣、战斗零文戏配角与坐姿下摆、兵器与姿势不互斥', () => {
+  const maleMelee = pickRecipes({ book: 'xuanjianxianzu', gender: 'male', scene: 'battle_melee', vibe: '凶悍', weapon: '锤', candidates: 3 }, bank);
+  for (const r of maleMelee.recipes) {
+    const allMaleTxt = JSON.stringify([r.attire, r.styling]);
+    assert.ok(!/轻纱面纱|蝶纹|僧侣|光头|戒疤|步摇|花钗/.test(allMaleTxt), `男武将配方不应混入女性妆饰或僧侣词: ${allMaleTxt}`);
+    assert.ok(!/渡口舟子|执笔录册|宫娥|侍女/.test(r.action.crowdStaging?.name || ''), `战斗场景不应抽入文戏配角: ${r.action.crowdStaging?.name}`);
+    const wName = `${r.action.weapon?.name || ''}${r.action.weapon?.zh || ''}`;
+    const pName = `${r.action.pose?.name || ''}${r.action.pose?.zh || ''}`;
+    if (/长剑|直刃/.test(wName)) assert.ok(!/挥锤|擎锤/.test(pName), `长剑不应配挥锤姿势: ${pName}`);
+    if (/金锤|瓜棱/.test(wName)) assert.ok(!/横剑|拔剑/.test(pName), `金锤不应配剑招姿势: ${pName}`);
+  }
+  const femSpell = pickRecipes({ book: 'xuanjianxianzu', gender: 'female', scene: 'battle_spell', vibe: '清冷', candidates: 3 }, bank);
+  for (const r of femSpell.recipes) {
+    assert.ok(!/玉台露足踝/.test(r.attire.hemsLegs?.name || ''), '站立施法场景不应抽入坐姿玉台下摆');
+    assert.ok(!/渡口舟子|执笔录册/.test(r.action.crowdStaging?.name || ''), `斗法场景不应抽入文戏配角: ${r.action.crowdStaging?.name}`);
+  }
+});

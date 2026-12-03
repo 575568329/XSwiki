@@ -167,9 +167,53 @@ function matchesWorld(item, bookId, world, styleRef) {
 }
 
 function matchesGender(item, gender) {
-  if (!item.gender) return true;
-  if (Array.isArray(item.gender)) return item.gender.includes(gender) || item.gender.includes('any') || item.gender.includes('both');
-  return item.gender === gender || item.gender === 'any' || item.gender === 'both';
+  const txt = `${item.name || ''} ${item.zh || ''} ${item.en || ''}`;
+  if (item.gender) {
+    const ok = Array.isArray(item.gender)
+      ? (item.gender.includes(gender) || item.gender.includes('any') || item.gender.includes('both'))
+      : (item.gender === gender || item.gender === 'any' || item.gender === 'both');
+    if (!ok) return false;
+  }
+  // 语义级性别兜底：防女性专属妆饰/纹样串入男角，或僧侣胡须串入女角
+  if (gender === 'male' && /钗|步摇|凤冠|霞帔|轻纱面纱|白色帷帽|眼影|腮红|蝶纹|桂花簪|眉心红痣|银白璎珞|素白软底绣履|花钗|蝴蝶结|娇柔/.test(txt)) {
+    return false;
+  }
+  if (gender === 'female' && /光头|戒疤|僧侣|长须|短须|胡须|兜鍪|凤翅盔|乌纱高帽/.test(txt)) {
+    return false;
+  }
+  return true;
+}
+
+function matchesContextGuards(item, opts) {
+  const txt = `${item.name || ''} ${item.zh || ''}`;
+  // 僧侣/佛门专属形制仅在明确指定 僧/佛/禅 气质时放行
+  if (/僧侣|戒疤|光头/.test(txt) && !/僧|佛|禅/.test(opts.vibe || '')) return false;
+  // 坐姿/玉台专属下摆不进入站立战斗场景
+  if (/battle|combat|standoff/.test(opts.scene) && /玉台|垂落玉台|跪坐|端坐/.test(txt)) return false;
+  return true;
+}
+
+function weaponFamilyOf(text) {
+  if (!text) return null;
+  if (/长剑|直刃|飞剑|剑锋|剑身|横剑|拔剑|剑诀/.test(text)) return 'sword';
+  if (/长枪|矛|戟|枪杆/.test(text)) return 'polearm';
+  if (/长刀|大刀|刀锋|斩刀|横刀/.test(text)) return 'blade';
+  if (/瓜棱|金锤|战锤|短柄.*锤|挥锤|擎锤/.test(text)) return 'hammer';
+  if (/长弓|弯弓|拉弓|箭/.test(text)) return 'bow';
+  if (/短刃|匕首|刺出/.test(text)) return 'dagger';
+  if (/左轮|火枪|步枪|手杖|怀表/.test(text)) return 'western';
+  return null;
+}
+
+function isPoseCompatibleWithWeapon(pose, weaponItem) {
+  const poseText = `${pose.name || ''} ${pose.zh || ''}`;
+  const poseFam = weaponFamilyOf(poseText);
+  if (!poseFam) return true; // 空手/施法/通用身法姿势兼容任意法宝或武器
+  if (!weaponItem) return false; // 无武器场景不选强绑特定冷兵器的动作
+  const wpText = `${weaponItem.name || ''} ${weaponItem.zh || ''}`;
+  const wpFam = weaponFamilyOf(wpText);
+  if (!wpFam) return false; // 法宝（钵/玉简/镜等）不配「横剑/挥锤/拉弓」等强绑冷兵器动作
+  return poseFam === wpFam;
 }
 
 function isSideSlit(item) {
@@ -202,6 +246,7 @@ function rankPool(pool, opts, usage, usedInBatch, seedOffset = 0) {
     if (exclude.has(it.id)) return false;
     if (!matchesWorld(it, bookId, world, styleRef)) return false;
     if (!matchesGender(it, gender)) return false;
+    if (!matchesContextGuards(it, opts)) return false;
     if (maxLevel != null && typeof it.level === 'number' && it.level > maxLevel) return false;
     return true;
   });
@@ -288,13 +333,23 @@ export function pickRecipes(rawOpts = {}, bank = loadBank()) {
   const cl = bank['camera-lighting'];
   const fm = bank['fabrics-motifs'];
 
-  const posePool = [
-    ...ps.combat_melee,
-    ...ps.combat_spell_aerial,
-    ...(gender === 'female' ? ps.agile_martial_female : []),
-    ...ps.standoff_presence,
-    ...ps.leisure_alluring,
-  ];
+  // 按场景精准分池：防战斗场景抽进朝堂/渡口配角，也防文戏抽进厮杀战阵
+  const isCombatScene = /battle|combat|standoff/.test(scene);
+  const posePool = (() => {
+    if (scene === 'battle_melee') {
+      return [...ps.combat_melee, ...(gender === 'female' ? ps.agile_martial_female : []), ...ps.standoff_presence];
+    }
+    if (scene === 'battle_spell' || scene === 'battle_aerial') {
+      return [...ps.combat_spell_aerial, ...(gender === 'female' ? ps.agile_martial_female : []), ...ps.standoff_presence];
+    }
+    if (scene === 'western_combat') {
+      return [...ps.combat_melee, ...ps.combat_spell_aerial, ...(gender === 'female' ? ps.agile_martial_female : []), ...ps.standoff_presence];
+    }
+    if (scene === 'standoff') {
+      return [...ps.standoff_presence, ...(gender === 'female' ? ps.agile_martial_female : []), ...ps.combat_spell_aerial];
+    }
+    return [...ps.leisure_alluring, ...ps.standoff_presence, ...(gender === 'female' ? ps.agile_martial_female : [])];
+  })();
   const weaponPool = world === 'western_fantasy'
     ? [...wp.western_weapons]
     : (scene === 'battle_melee'
@@ -303,7 +358,11 @@ export function pickRecipes(rawOpts = {}, bank = loadBank()) {
   const fxPool = world === 'western_fantasy'
     ? [...fx.western_engraving_fx, ...fx.dynamic_atmosphere]
     : [...fx.eastern_ink_fx, ...fx.dynamic_atmosphere];
-  const crowdPool = [...cr.duel_standoff, ...cr.group_battle, ...cr.escort_arrival, ...cr.court_daily];
+  const crowdPool = (() => {
+    if (isCombatScene) return [...cr.duel_standoff, ...cr.group_battle];
+    if (scene === 'travel_water_wind') return [...cr.escort_arrival, ...cr.duel_standoff];
+    return [...cr.court_daily, ...cr.escort_arrival];
+  })();
 
   const usedInBatch = new Set();
   let sideSlitUsed = 0;
@@ -353,17 +412,19 @@ export function pickRecipes(rawOpts = {}, bank = loadBank()) {
     const motif = pickOne(fm.motifs, opts, usage, usedInBatch, null, i + 1);
     recipe.styling = { hair, headFaceMark: mark, waistFootwear: waistFoot, fabric, motif };
 
-    // 动作、兵器、法术特效、配角填充
+    // 动作、兵器、法术特效、配角填充（先选兵器/法宝，再按兵器兼容性抽选动作防「挥锤配长剑」「横剑配雷钵」）
     const needBackView = gender === 'female' && recipe.attire.necklineBack && isOpenBack(recipe.attire.necklineBack);
-    const pose = pickOne(posePool, opts, usage, usedInBatch, it => {
-      if (needBackView) return /回眸|背|back/i.test(`${it.facing || ''}${it.name}${it.zh || ''}`);
-      return true;
-    }, i) || pickOne(posePool, opts, usage, usedInBatch, null, i + 9);
-
-    const isCombatScene = /battle|combat|standoff/.test(scene);
     const weaponItem = (isCombatScene || opts.weapon)
       ? pickOne(weaponPool, opts, usage, usedInBatch, null, i)
       : null;
+    const pose = pickOne(posePool, opts, usage, usedInBatch, it => {
+      if (needBackView && !/回眸|背|back/i.test(`${it.facing || ''}${it.name}${it.zh || ''}`)) return false;
+      return isPoseCompatibleWithWeapon(it, weaponItem);
+    }, i) || pickOne(posePool, opts, usage, usedInBatch, it => {
+      if (needBackView) return /回眸|背|back/i.test(`${it.facing || ''}${it.name}${it.zh || ''}`);
+      return true;
+    }, i + 9) || pickOne(posePool, opts, usage, usedInBatch, null, i + 13);
+
     const fxItem = (isCombatScene || opts.element || scene === 'travel_water_wind')
       ? pickOne(fxPool, opts, usage, usedInBatch, null, i)
       : null;
