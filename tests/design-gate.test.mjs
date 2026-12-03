@@ -43,3 +43,19 @@ test('清单没有「书目辨识度」条款、或锚数不足，都不过闸',
   assert.equal(two.pass, false);
   assert.ok(checkTexts('yewujiang', null, '1. [硬] 书目辨识度：①大袖长衣②铜殿③火泉', lock).problems.includes('缺 prompt.txt'));
 });
+
+test('露肤尺度不归机器闸管：诡秘「低胸」无论是否妩媚型都不拦；「大面积裸露」这类露骨边界照拦', () => {
+  const p = '画面以炭黑与深蓝近黑为基调，仅以黄铜与绯红作点睛色。一位成年女子身穿低胸晚礼服，鲸骨裙撑，红手套，金链怀表，白纱手套；街角淡黄色雾霾，苍白黯淡的太阳。';
+  const plain = '1. [硬] 书目辨识度：①服制锚——鲸骨裙撑＋红手套；②色彩锚——炭黑＋黄铜；③场景锚——淡黄色雾霾\n类型标签：女｜成年｜气质端庄｜正面';
+  const mei = plain.replace('气质端庄', '气质妩媚');
+  const a = checkTexts('guimizhizhu', p, plain, lock);
+  assert.equal(a.mei, false);
+  assert.equal(a.pass, true, a.problems.join('；'));
+  const b = checkTexts('guimizhizhu', p, mei, lock);
+  assert.equal(b.mei, true);
+  assert.equal(b.pass, true, b.problems.join('；'));
+  const c = checkTexts('zhetian', '画面以玄黑浓墨与月白留白为基调，青铜锈青与荒古紫为辅，赤金点睛。大袖飘飘，披发不冠，腰束玉带，大面积裸露；血色夕阳，荒古禁地。', '1. [硬] 书目辨识度：①大袖飘飘②腰束玉带③血色夕阳\n类型标签：女｜成年｜气质妩媚｜正面', lock);
+  assert.ok(c.problems.some(x => /禁用项.*大面积裸露/.test(x)), '露骨边界对全员生效');
+  const d = checkTexts('guimizhizhu', p + '，大面积裸露。', mei, lock);
+  assert.ok(d.problems.some(x => /禁用项.*大面积裸露/.test(x)), '露骨边界对全 9 书全局生效');
+});

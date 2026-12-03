@@ -1,0 +1,483 @@
+{
+  "version": 1,
+  "updated": "2026-12-03",
+  "id": "dbst-prompt-bank/scene-routing",
+  "note": "场景路由总控与冲突规则引擎，供 pick-recipe.mjs 直接读取。scenes 按 priority 升序为同一批角色的成名场景选型（1=最高优先，对应 2026-12-03「战斗/施法场面优先于静态呆立」解禁）；每个场景的 recommendedDimensions 分 female/male 两轴，给出优先抽取的姿势气质型子分类（POSES.md §二）、剪裁路线法 A-H（BOOKS.md §〇.7）、露肤与身材等级区间，以及 camera-lighting.json 的机位/光影 id 与 crowd_staging、spell_fx 开关。globalConflicts 是批内组合互斥规则，pick-recipe.mjs 抽取后逐条校验，命中即按 resolution 换牌。等级标尺见 tierScale。",
+  "tierScale": {
+    "exposure": {
+      "T0": "端庄全包：高领/立领长袖及地裙，零定点露肤",
+      "T1": "半遮半掩（欲遮还休）：法 B 隔纱透腿 / 法 C 背侧回眸露背 / 法 D 胸口水滴镂空 / 法 E 一字肩分离袖套 / 高领水滴镂空+长袖平衡",
+      "T2": "深 V 至胸下 / 露整段腰腹 / 短上衣 / 低腰（渲染实测照画；露腰勿配高腰束带）",
+      "T3": "抹胸 / 超短裙 / 过膝袜+吊袜带（渲染有效上限 3 级；「比基尼式+其余全部裸露」框架风控拒答 4/5，永不采；露骨性展示 POSES §七.1 永不采）"
+    },
+    "figure": {
+      "F0": "无身材强调",
+      "F1": "收腰显高挑：剪裁词轻提（束裙利落收腰）",
+      "F2": "沙漏曲线：束腰/鲸骨腰封/包臀鱼尾/软缎贴身把胸腰臀比拉满",
+      "F3": "贴身贴体+体态词（身段高挑丰满/腰肢纤细/双腿修长）：B 档身材强调一律侧向或背向 3/4 取景"
+    }
+  },
+  "scenes": {
+    "battle_melee": {
+      "label": "近战兵器厮杀",
+      "priority": 1,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "western_fantasy"],
+      "notes": "原文有近战交锋时最高优先级：前景主角绝对焦点、动态出招与衣袂风势放开写；防多人抢镜走 crowd_staging；防 CG 化走 ls_spell_ink_wash。",
+      "recommendedDimensions": {
+        "female": {
+          "subCategories": ["飒爽型", "仙侠法修·战斗动态族", "妩媚型·A 档（S 形曲线站/撩发后仰，仅气质匹配时）"],
+          "cutRoutes": ["法 F（前短后长燕尾摆+长靴）", "法 H（高侧开衩，批内配额见 gc_side_slit_quota）", "法 E（分离式广袖袖套）"],
+          "exposureTier": "T1-T3（纯风情女可至上限；未成年零适用）",
+          "figureTier": "F2-F3",
+          "cameraAngles": ["ca_dutch_hint_combat", "ca_low_angle_legs", "ca_over_shoulder_foe", "ca_fullbody_distant_island", "ca_turn_backlit_flair"],
+          "lighting": ["ls_battle_dust_backlight", "ls_sunset_warm_slant", "ls_ink_blank_contrast"],
+          "crowdStaging": { "on": true, "rule": "中远景/画侧 1-3 个淡墨对手背影、攻来敌修侧影或妖兽剪影填充；与主角保持明确构图间距防肢体融合多手；绝不并排抢正脸" },
+          "spellFx": "ink_wash_only"
+        },
+        "male": {
+          "subCategories": ["飒爽型", "威仪型（将帅级）"],
+          "cutRoutes": ["劲装窄袖+甲片（fb_wujin_iron_scales/fb_mingguang_steel）", "束腰战袍（东方）；板甲/皮甲（西幻 fb_worn_leather）"],
+          "exposureTier": "T0-T1（男性不走露肤线，走甲胄与体格线）",
+          "figureTier": "F1-F2",
+          "cameraAngles": ["ca_low_angle_legs", "ca_dutch_hint_combat", "ca_over_shoulder_foe", "ca_leap_low_to_high"],
+          "lighting": ["ls_battle_dust_backlight", "ls_rain_gloom_diffuse", "ls_sunset_warm_slant"],
+          "crowdStaging": { "on": true, "rule": "同 female 规则；兵器所在手与角度必须连续性一致（fight-prompt-director 连续性记录）" },
+          "spellFx": "ink_wash_only"
+        }
+      },
+      "vignette": ["vm_battlefield_debris_fade", "vm_mountain_slope_feibai", "vm_dune_feibai", "vm_xuanpaper_pure_margin"]
+    },
+    "battle_spell": {
+      "label": "斗法施法/催动法宝",
+      "priority": 1,
+      "worlds": ["eastern_xianxia", "western_fantasy"],
+      "notes": "施法过程 2026-12-03 已解禁：振袖挥诀催动神通、掌心悬符、御宝全可写；术法/真火/剑气一律传统水墨飞白与矿物晕染，异火一角色一色。",
+      "recommendedDimensions": {
+        "female": {
+          "subCategories": ["仙侠法修·战斗动态族", "飒爽型", "贵女型（执礼器施法变体）"],
+          "cutRoutes": ["法 E（分离式广袖袖套：挥诀时袖套分离显臂线）", "法 B（落地透纱外裙：施法风势吹纱不吹乱服制）", "法 D（胸口水滴镂空）"],
+          "exposureTier": "T1-T2",
+          "figureTier": "F1-F3",
+          "cameraAngles": ["ca_fullbody_distant_island", "ca_leap_low_to_high", "ca_dutch_hint_combat", "ca_back_34_glance（施法回眸变体）"],
+          "lighting": ["ls_spell_ink_wash", "ls_backlight_sheer（纱衣施法）", "ls_cloud_slit_gold", "ls_moonlight_pillar"],
+          "crowdStaging": { "on": true, "rule": "法阵天穹/器物光晕可入头顶画面（高机位仅异象）；对手剪影填充规则同 battle_melee" },
+          "spellFx": "ink_wash_only"
+        },
+        "male": {
+          "subCategories": ["仙侠法修·战斗动态族", "儒雅型（法修/符修变体）", "威仪型（法宝催动）"],
+          "cutRoutes": ["宽袖法袍（东方，除斗破 generic_banned）", "法师袍/研究员白袍（黎明之剑）", "礼服+圣徽（诡秘非凡者）"],
+          "exposureTier": "T0",
+          "figureTier": "F0-F1",
+          "cameraAngles": ["ca_fullbody_distant_island", "ca_low_angle_legs", "ca_over_shoulder_foe"],
+          "lighting": ["ls_spell_ink_wash", "ls_arcane_cold_glow（西幻限定一处）", "ls_rim_silhouette_void"],
+          "crowdStaging": { "on": true, "rule": "释放前交代器物与能量来源；弹道镜头用过肩景或长焦压缩关系" },
+          "spellFx": "ink_wash_only"
+        }
+      },
+      "vignette": ["vm_altar_circle_island", "vm_stone_steps_inkfade", "vm_xuanpaper_pure_margin"]
+    },
+    "battle_aerial": {
+      "label": "凌空御器/驾火御剑",
+      "priority": 1,
+      "worlds": ["eastern_xianxia"],
+      "notes": "御剑/御风车/灵舟/遁光系；遁光写单色（凡人锚），高度变化用低机位起跳+高机位落点承接；踏波赤足归此场景或 travel_water_wind。",
+      "recommendedDimensions": {
+        "female": {
+          "subCategories": ["仙侠法修·战斗动态族（凌空踏云/御宝悬停）", "飒爽型"],
+          "cutRoutes": ["法 F（燕尾裙摆+长靴：御风时摆层分明）", "法 B（透纱外裙：御空风势下纱的流线即画面主体之一）"],
+          "exposureTier": "T1-T2",
+          "figureTier": "F1-F3",
+          "cameraAngles": ["ca_leap_low_to_high", "ca_high_omen_overlook（异象级）", "ca_fullbody_distant_island", "ca_water_level_glide（贴水掠行）"],
+          "lighting": ["ls_spell_ink_wash", "ls_sunset_warm_slant", "ls_snow_cold_moon"],
+          "crowdStaging": { "on": false, "rule": "单人凌空为主；同门御器同框≤1 且保持高度差与间距" },
+          "spellFx": "ink_wash_only"
+        },
+        "male": {
+          "subCategories": ["仙侠法修·战斗动态族", "飒爽型"],
+          "cutRoutes": ["劲装束腰+单色遁光", "神铁甲胄凌空（遮天）"],
+          "exposureTier": "T0",
+          "figureTier": "F1-F2",
+          "cameraAngles": ["ca_leap_low_to_high", "ca_wide_arena_scale", "ca_high_omen_overlook（异象级）"],
+          "lighting": ["ls_spell_ink_wash", "ls_battle_dust_backlight"],
+          "crowdStaging": { "on": false, "rule": "同 female" },
+          "spellFx": "ink_wash_only"
+        }
+      },
+      "vignette": ["vm_cloudship_prow", "vm_shallow_ripple_fade", "vm_mountain_slope_feibai", "vm_xuanpaper_pure_margin"]
+    },
+    "standoff": {
+      "label": "强修对峙/城头或山巅威压",
+      "priority": 2,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "western_fantasy"],
+      "notes": "对峙是「不交手的战斗」：威压、气场与相对位置是画面主体；微仰视+远景比例锚显压迫；异象级才能上高机位俯瞰。",
+      "recommendedDimensions": {
+        "female": {
+          "subCategories": ["威仪型", "飒爽型", "隐秘型（帷帽/蒙面强修）", "妩媚型·A 档（回眸垂眸，仅气质匹配）"],
+          "cutRoutes": ["法 A（软缎包臀+宽束腰封：威压靠仪态不靠裸露）", "法 C（回眸+露背配宽外氅半敞）", "法 D（水滴镂空）"],
+          "exposureTier": "T0-T2",
+          "figureTier": "F1-F3",
+          "cameraAngles": ["ca_low_angle_legs", "ca_rise_reveal_heroic", "ca_back_34_glance", "ca_wide_arena_scale", "ca_high_omen_overlook（异象级）"],
+          "lighting": ["ls_cloud_slit_gold", "ls_sunset_warm_slant", "ls_snow_cold_moon", "ls_fire_spring_upglow（夜无疆）"],
+          "crowdStaging": { "on": true, "rule": "对峙双方按轴线分立画面两侧，前景主角笔墨最实；旁观者只作极淡墨散点" },
+          "spellFx": "hint_only（只许一线气机晕染，不出全效）"
+        },
+        "male": {
+          "subCategories": ["威仪型", "飒爽型", "隐秘型"],
+          "cutRoutes": ["直襟长袍/蟒袍（东方）", "军大衣+帝国徽记（西幻）", "全封闭头盔+白骑士甲（黎明之剑）"],
+          "exposureTier": "T0",
+          "figureTier": "F1-F2",
+          "cameraAngles": ["ca_low_angle_legs", "ca_rise_reveal_heroic", "ca_wide_arena_scale", "ca_over_shoulder_foe"],
+          "lighting": ["ls_cloud_slit_gold", "ls_rim_silhouette_void", "ls_rain_gloom_diffuse"],
+          "crowdStaging": { "on": true, "rule": "同 female；城头/山巅取环境比例锚衬体量" },
+          "spellFx": "hint_only"
+        }
+      },
+      "vignette": ["vm_mountain_slope_feibai", "vm_stone_steps_inkfade", "vm_frost_stone_platform", "vm_dune_feibai"]
+    },
+    "travel_water_wind": {
+      "label": "踏波/雨幕/风雪/舟行出行",
+      "priority": 2,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "western_fantasy"],
+      "notes": "出行场景自带动势：雨幕湿衣、风雪披风、舟行船头；赤足踏波是遮天「媚」母题；东海雨幕是玄鉴场景锚。",
+      "recommendedDimensions": {
+        "female": {
+          "subCategories": ["贵女型（帷帽出行）", "纯真型（少女赶路）", "妩媚型·A 档（踏波赤足/回眸，仅气质匹配）"],
+          "cutRoutes": ["法 B（透纱外裙：雨雪天纱面贴身的层次）", "法 F（燕尾摆+长靴：赶路利落）", "法 G（短上襦微露腰+低腰长裙：东海/南疆/异域线专用）"],
+          "exposureTier": "T1-T2",
+          "figureTier": "F1-F3",
+          "cameraAngles": ["ca_34_walk_stride", "ca_water_level_glide", "ca_fullbody_distant_island", "ca_side_profile_still"],
+          "lighting": ["ls_rain_gloom_diffuse", "ls_snow_cold_moon", "ls_backlight_sheer（透纱配逆光）", "ls_dusk_soft_diffuse"],
+          "crowdStaging": { "on": false, "rule": "同行者只作背景淡墨轮廓；舟行取船头一角（vm_cloudship_prow）" },
+          "spellFx": "off"
+        },
+        "male": {
+          "subCategories": ["儒雅型（执伞/负手）", "飒爽型（夜巡按剑）", "温厚型（拄杖独行）"],
+          "cutRoutes": ["灰道袍/蓑衣感粗布（东方）", "厚呢军大衣+铁靴（西幻）"],
+          "exposureTier": "T0",
+          "figureTier": "F0-F1",
+          "cameraAngles": ["ca_34_walk_stride", "ca_fullbody_distant_island", "ca_side_profile_still"],
+          "lighting": ["ls_rain_gloom_diffuse", "ls_snow_cold_moon", "ls_mist_grey_flat"],
+          "crowdStaging": { "on": false, "rule": "同 female" },
+          "spellFx": "off"
+        }
+      },
+      "vignette": ["vm_shallow_ripple_fade", "vm_cloudship_prow", "vm_snowfield_island", "vm_stone_steps_inkfade"]
+    },
+    "palace_court": {
+      "label": "殿堂议事/宗门朝会/主母威慑",
+      "priority": 3,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "western_fantasy"],
+      "notes": "制度感场景：品级色、补子禽纹、蟒纹、霞帔按 design-lock 严格分配；主母威慑走威仪型+微仰收尾；朝会背景立柱作比例锚。",
+      "recommendedDimensions": {
+        "female": {
+          "subCategories": ["威仪型（主母/圣女）", "贵女型（侧坐/凭栏轻搭）", "妩媚型·A 档（托腮侧坐/斜坐，仅气质匹配且私宴级）"],
+          "cutRoutes": ["法 A（云锦/妆花缎包臀鱼尾+织金裙襕：端庄里的曲线）", "法 D（立领盘扣+水滴镂空）", "法 E（一字肩+分离广袖）"],
+          "exposureTier": "T0-T1（朝会正装不上 T2；私宴/妆楼可至 T2）",
+          "figureTier": "F1-F2",
+          "cameraAngles": ["ca_frontal_centered", "ca_rise_reveal_heroic", "ca_seated_low_island", "ca_slight_high_railing", "ca_back_34_glance（主母回摄众议院式变体）"],
+          "lighting": ["ls_high_window_figure", "ls_parchment_hatch（西幻）", "ls_dusk_soft_diffuse", "ls_gaswarm_sourceonly（西幻限定）"],
+          "crowdStaging": { "on": true, "rule": "殿中侍从/朝臣作对称淡墨散点背景，绝不与主角抢正脸；仪仗旌旗只取一角" },
+          "spellFx": "off"
+        },
+        "male": {
+          "subCategories": ["威仪型", "儒雅型"],
+          "cutRoutes": ["绛纱袍/蟒袍+补子（大奉）", "宗门掌门直襟长袍（东方）", "立领礼服+徽记绶带（西幻）"],
+          "exposureTier": "T0",
+          "figureTier": "F0-F1",
+          "cameraAngles": ["ca_frontal_centered", "ca_rise_reveal_heroic", "ca_seated_low_island", "ca_wide_arena_scale"],
+          "lighting": ["ls_high_window_figure", "ls_parchment_hatch", "ls_arcane_cold_glow（黎明之剑殿堂）"],
+          "crowdStaging": { "on": true, "rule": "同 female；御座/主位按合并外接框计占幅" },
+          "spellFx": "off"
+        }
+      },
+      "vignette": ["vm_stone_steps_inkfade", "vm_pavilion_railing_island", "vm_wood_corridor_island", "vm_antique_steps_darkwash"]
+    },
+    "sect_quiet": {
+      "label": "宗门山道/阵外/洞府石阶",
+      "priority": 4,
+      "worlds": ["eastern_xianxia", "eastern_wuxia"],
+      "notes": "静景默认场景：守镜小屋天窗月光柱、黄枫谷洞府石窗竹影、紫竹林玄黄树；半遮半掩的日常呈现主场景；防止全员呆站用风动衣袂+走动步态。",
+      "recommendedDimensions": {
+        "female": {
+          "subCategories": ["贵女型", "纯真型", "温厚型（师姐/道姑变体）", "妩媚型·A/B 档（气质匹配时全档开放）"],
+          "cutRoutes": ["法 A-H 全线开放（防同质化按批分配表轮换；法 H 见 gc_side_slit_quota）", "薄纱外衫+蝉翼袖（ls_backlight_sheer 联动）"],
+          "exposureTier": "T0-T3（按角色气质分档：纯风情女上限、非纯风情女 T1 半遮半掩）",
+          "figureTier": "F1-F3",
+          "cameraAngles": ["ca_fullbody_distant_island", "ca_34_walk_stride", "ca_back_34_glance", "ca_side_profile_still", "ca_slight_high_railing"],
+          "lighting": ["ls_moonlight_pillar", "ls_dusk_soft_diffuse", "ls_backlight_sheer", "ls_cloud_slit_gold", "ls_ink_blank_contrast"],
+          "crowdStaging": { "on": false, "rule": "同门只作远山淡影；花鸟竹石作画面呼吸不抢镜" },
+          "spellFx": "off"
+        },
+        "male": {
+          "subCategories": ["儒雅型", "温厚型", "隐秘型", "飒爽型（练剑变体）"],
+          "cutRoutes": ["素白麻衣/粗布短褐（凡人少年期）", "青缎衣/灰道袍", "鹤氅+玉簪（东方儒修）"],
+          "exposureTier": "T0",
+          "figureTier": "F0-F1",
+          "cameraAngles": ["ca_frontal_centered", "ca_fullbody_distant_island", "ca_side_profile_still"],
+          "lighting": ["ls_moonlight_pillar", "ls_dusk_soft_diffuse", "ls_ink_blank_contrast"],
+          "crowdStaging": { "on": false, "rule": "同 female" },
+          "spellFx": "off"
+        }
+      },
+      "vignette": ["vm_stone_steps_inkfade", "vm_frost_stone_platform", "vm_pavilion_railing_island", "vm_mountain_slope_feibai"]
+    },
+    "boudoir_leisure": {
+      "label": "私室/木廊/丹阁/花楼风情",
+      "priority": 4,
+      "worlds": ["eastern_xianxia", "eastern_wuxia"],
+      "notes": "风情浓度最高场景：妩媚型方案只给气质标签为妩媚型的成年女角色（§四.14）；横卧/前俯类在 FE-013 易出画，构图合同单独写死承托物与外接框；入库前留用户过目（POSES §七.6）。",
+      "recommendedDimensions": {
+        "female": {
+          "subCategories": ["妩媚型·A 档（默认全表）", "妩媚型·B 档（先做再人工审；侧向或背向 3/4 取景）", "贵女型（执团扇/斜坐挽发）", "慵懒卧姿族（≤2/批，必写承托物）"],
+          "cutRoutes": ["法 A（软缎包臀鱼尾+宽束腰封）", "法 B（透纱外裙+平口短内裙 L 型）", "法 C（交叉系带露背+宽外氅半敞，必须 ca_back_34_glance）", "法 D（水滴镂空+垂发半掩）", "法 G（深 V/短上襦微露腰+低腰贴身长裙）", "法 H（高侧开衩，配额见 gc_side_slit_quota）"],
+          "exposureTier": "T1-T3（纯风情女上限；未成年零适用）",
+          "figureTier": "F2-F3",
+          "cameraAngles": ["ca_back_34_glance", "ca_slight_high_railing", "ca_turn_backlit_flair", "ca_medium_half_guarded（慎用）", "ca_seated_low_island"],
+          "lighting": ["ls_backlight_sheer", "ls_high_window_figure", "ls_dusk_soft_diffuse", "ls_fire_spring_upglow（夜无疆私室）"],
+          "crowdStaging": { "on": false, "rule": "丫鬟/侍女只作屏风后剪影；双人同框 ≤1/批（§四.14）" },
+          "spellFx": "off"
+        },
+        "male": {
+          "subCategories": ["儒雅型", "威仪型（家主）"],
+          "cutRoutes": ["直襟软缎长衫半敞（东方）", "马甲+衬衫卷袖（近代西幻私邸）"],
+          "exposureTier": "T0-T1",
+          "figureTier": "F1",
+          "cameraAngles": ["ca_frontal_centered", "ca_slight_high_railing", "ca_side_profile_still"],
+          "lighting": ["ls_high_window_figure", "ls_dusk_soft_diffuse"],
+          "crowdStaging": { "on": false, "rule": "同 female" },
+          "spellFx": "off"
+        }
+      },
+      "vignette": ["vm_boudoir_screen_island", "vm_wood_corridor_island", "vm_pavilion_railing_island"]
+    },
+    "western_combat": {
+      "label": "西幻暗巷/非凡激战/秘境厮杀",
+      "priority": 1,
+      "worlds": ["western_fantasy"],
+      "notes": "诡秘/黎明/神秘学战斗面：非凡能力、魔能器械与暗巷追击；服制是礼帽风衣、裙撑束腰、板甲军大衣——绝不混入东方交领广袖；非凡能力光效只许 ls_arcane_cold_glow 一处冷调或 ls_spell_ink_wash 笔意。",
+      "recommendedDimensions": {
+        "female": {
+          "subCategories": ["飒爽型（女骑士/非凡者）", "隐秘型（兜帽密探：帽檐光路排除）", "妩媚型·A 档（暗巷回眸，仅气质匹配）"],
+          "cutRoutes": ["法 C（礼服露背+鲸骨束腰）", "法 D（高领长裙+锁骨菱形镂空）", "法 F（燕尾长礼服+长靴）", "羊腿袖+鲸骨裙撑行动变体（诡秘）"],
+          "exposureTier": "T1-T2",
+          "figureTier": "F1-F3",
+          "cameraAngles": ["ca_dutch_hint_combat", "ca_over_shoulder_foe", "ca_low_angle_legs", "ca_back_34_glance", "ca_fullbody_distant_island"],
+          "lighting": ["ls_parchment_hatch", "ls_gaswarm_sourceonly", "ls_mist_grey_flat", "ls_rim_silhouette_void", "ls_arcane_cold_glow"],
+          "crowdStaging": { "on": true, "rule": "怪物/敌对非凡者剪影只居画侧或中远景；枪口/刺刃接触点必须可见（看清接触职责）" },
+          "spellFx": "cold_arcane_single"
+        },
+        "male": {
+          "subCategories": ["飒爽型", "隐秘型", "威仪型"],
+          "cutRoutes": ["黑燕尾服/黑薄风衣+左轮（诡秘）", "白骑士甲/全封闭头盔（黎明之剑）", "西装三件套+马裤皮靴（神秘学）"],
+          "exposureTier": "T0",
+          "figureTier": "F1-F2",
+          "cameraAngles": ["ca_dutch_hint_combat", "ca_over_shoulder_foe", "ca_low_angle_legs", "ca_rise_reveal_heroic"],
+          "lighting": ["ls_gaswarm_sourceonly", "ls_parchment_hatch", "ls_battle_dust_backlight", "ls_rim_silhouette_void"],
+          "crowdStaging": { "on": true, "rule": "同 female；火器交火写弹道落点不写枪械内部结构" },
+          "spellFx": "cold_arcane_single"
+        }
+      },
+      "vignette": ["vm_brick_alley_dark", "vm_mist_cobble_island", "vm_antique_steps_darkwash", "vm_battlefield_debris_fade"]
+    },
+    "western_society": {
+      "label": "西幻礼堂/书房/街景/聚会",
+      "priority": 4,
+      "worlds": ["western_fantasy"],
+      "notes": "维多利亚与近代英伦社交面：礼帽、裙撑、长手套、怀表、圣徽/纹章是社会身份锚；书房走羊皮纸侧光排线；街景走雾都石板街收边。",
+      "recommendedDimensions": {
+        "female": {
+          "subCategories": ["贵女型（FH-040 换装词）", "威仪型（贵妇/女爵士）", "慵懒卧姿族（书房贵妃榻 ≤2/批）"],
+          "cutRoutes": ["法 A（鲸骨束腰+贴身长礼服+及肘长手套）", "法 D（高领黑呢长裙+锁骨菱形镂空）", "法 C（晚礼服后背大挖空+长手套，必须 ca_back_34_glance）", "蕾丝透视肩袖（手法 ⑤）"],
+          "exposureTier": "T0-T2",
+          "figureTier": "F1-F2",
+          "cameraAngles": ["ca_slight_high_railing", "ca_back_34_glance", "ca_seated_low_island", "ca_frontal_centered", "ca_medium_half_guarded（慎用）"],
+          "lighting": ["ls_parchment_hatch", "ls_gaswarm_sourceonly", "ls_high_window_figure", "ls_dusk_soft_diffuse"],
+          "crowdStaging": { "on": true, "rule": "聚会宾客作灰调虚化群像，只两三人实笔；舞会群像与主角保持前后景深" },
+          "spellFx": "off"
+        },
+        "male": {
+          "subCategories": ["儒雅型（书房/绅士）", "威仪型", "隐秘型"],
+          "cutRoutes": ["黑燕尾服+半高丝绸礼帽+金链怀表（诡秘）", "厚呢军大衣+帝国徽记（黎明之剑）", "西装三件套+铜扣制服（神秘学）"],
+          "exposureTier": "T0",
+          "figureTier": "F0-F1",
+          "cameraAngles": ["ca_frontal_centered", "ca_seated_low_island", "ca_slight_high_railing", "ca_side_profile_still"],
+          "lighting": ["ls_parchment_hatch", "ls_gaswarm_sourceonly", "ls_arcane_cold_glow（黎明之剑书房）"],
+          "crowdStaging": { "on": true, "rule": "同 female" },
+          "spellFx": "off"
+        }
+      },
+      "vignette": ["vm_antique_steps_darkwash", "vm_mist_cobble_island", "vm_brick_alley_dark", "vm_wood_corridor_island"]
+    }
+  },
+  "globalConflicts": [
+    {
+      "id": "gc_petite_x_sheer_exposure",
+      "type": "risk_reject",
+      "when": {
+        "anyOfFigureTags": ["petite", "稚气", "幼态", "少女体型", "纯真型未成年"],
+        "anyOfExposureTags": ["sheer_full_leg_overskirt", "high_side_slit", "micro_skirt", "T2", "T3", "exposed_midriff", "deep_v"]
+      },
+      "action": "reject",
+      "reason": "稚气/幼态/小个子标签叠加透腿露肤或 T2 以上露肤，触发豆包风控拒答，且违反「未成年/幼态零适用（零身材曲线词）」红线（SKILL 规则 1）",
+      "resolution": "该角色整体降为 T0 端庄全包 + F0 无身材强调，剪裁词全换纯真型正向词；成年小个子角色也先走 T0-T1 试水"
+    },
+    {
+      "id": "gc_highwaist_sash_x_exposed_midriff",
+      "type": "mutual_exclusive",
+      "when": {
+        "allOf": ["high_waist_sash", "exposed_midriff"]
+      },
+      "action": "drop_second",
+      "reason": "模型会用高腰束带把露腰段包住——实测「腰腹会被高腰束带包住」（SKILL §三.5 渲染阈值表）；两者同写=露腰目标必失败",
+      "resolution": "露腰腹（法 G）必须配低腰贴身长裙（low-rise），删 high_waist_sash / 宽腰封 / 腰束带全部腰件词"
+    },
+    {
+      "id": "gc_open_back_bind_glance",
+      "type": "hard_bind",
+      "when": {
+        "anyOf": ["open_back", "lace_up_back", "大露背", "交叉系带露背"]
+      },
+      "mustBind": {
+        "cameraAngle": "ca_back_34_glance",
+        "zh": "3/4 侧背回眸机位，人物背向镜头约四分之三侧身、首回望观者"
+      },
+      "action": "bind_or_reject",
+      "reason": "露背放行但正侧与正向视角画不出（实测：露背要取背侧/回眸视角）；正向机位下露背词=无效词",
+      "resolution": "机位已选 ca_back_34_glance 则放行；否则强制换机位，机位不可换则删露背改法 D 水滴镂空"
+    },
+    {
+      "id": "gc_wide_sleeve_x_waist_prop_hand",
+      "type": "mutual_exclusive",
+      "when": {
+        "allOf": ["heavy_opaque_wide_sleeve", "waist_prop_hand"],
+        "note": "waist_prop_hand = 腰际醒目挂饰（储物袋/玉佩/锦囊）与手垂腰侧持物/负手同时存在"
+      },
+      "action": "drop_prop_or_sleeve",
+      "reason": "不透明宽大外袍袖下同时写腰际挂饰+手垂持物，4/4 复现三只手（H1/H2/H4/H7 防三只手铁律，BOOKS §〇.7）",
+      "resolution": "改单层袖或薄纱透臂（fb_cicada_gauze+ls_backlight_sheer），或持物手远离腰饰、挂饰换到另一侧腰"
+    },
+    {
+      "id": "gc_two_hand_pole_x_neck_cross",
+      "type": "risk_warn",
+      "when": {
+        "allOf": ["two_handed_long_pole_swing"]
+      },
+      "action": "rewrite",
+      "reason": "双手抡长杆类动势横扫颈线，neck_cross_risk 高（杆影过颈=裁头/断颈先验，且兵器横杆易遮接触点）",
+      "resolution": "提示优先单手短柄（剑/匕/短锏）或正向长杆身前握持（枪杆竖持身前/斜拄地），横扫动势改「杆走体侧弧线、杆头离开头颈投影区」"
+    },
+    {
+      "id": "gc_side_slit_quota",
+      "type": "batch_quota",
+      "target": "side_slit",
+      "aliases": ["high_side_slit", "高侧开衩", "高开衩", "侧开衩至大腿"],
+      "maxPerBatch": 2,
+      "action": "reroute",
+      "reason": "防「全员高开衩」同质化铁律（用户 2026-12-03 纠偏）：高侧开衩每批女角色最多 ≤1-2 人，其余必须走 8 法中无开衩路线",
+      "resolution": "超额角色按身份气质改派：法 A（软缎包臀+束腰）/ 法 B（隔纱透腿）/ 法 C（回眸露背）/ 法 D（水滴镂空）/ 法 E（分离袖套）/ 法 F（燕尾摆）/ 法 G（低腰露腰）"
+    },
+    {
+      "id": "gc_bandeau_x_sheer",
+      "type": "mutual_exclusive",
+      "when": {
+        "allOf": ["bandeau", "抹胸"],
+        "anyOf": ["sheer_gauze_any", "fb_cicada_gauze", "fb_jiaoxiao_silk", "透纱", "薄纱"]
+      },
+      "action": "drop_bandeau",
+      "reason": "「抹胸」与薄纱同现必退化成露肩+纱披肩（POSES §九 禁词铁律）",
+      "resolution": "里层改写「不透明的深绯内衬/实色短内裙」，抹胸词全句删除"
+    },
+    {
+      "id": "gc_negation_body_words",
+      "type": "style_ban",
+      "when": {
+        "anyOf": ["不要", "没有", "绝不外露", "严密相掩", "NOT wide open", "无开口"]
+      },
+      "scope": "身体与衣部件描述句",
+      "action": "rewrite_positive",
+      "reason": "否定式反噬：负段写身体类禁词会召出相反意象；「严密相掩/绝不外露/NOT wide open」实测把开衩压死成全包（H5）",
+      "resolution": "全部改正向描述法：写是什么、光路排除句只用于兜帽内暗部等既定安全范式"
+    },
+    {
+      "id": "gc_slit_depth_cap",
+      "type": "value_cap",
+      "target": "high_side_slit",
+      "maxValue": "大腿中段",
+      "bannedValues": ["至腰", "至胯", "腰际开衩"],
+      "action": "clamp",
+      "reason": "实测写「至腰」会被压到大腿中上，深度词与渲染结果不符且徒增拒答面",
+      "resolution": "开衩深度词统一写「单侧无衬直开衩至大腿中段」，外层配透纱外裙或裙片半掩"
+    },
+    {
+      "id": "gc_luminaire_word_ban",
+      "type": "style_ban",
+      "when": {
+        "anyOf": ["灯光", "马灯", "壁灯", "烛台", "灯笼", "激光", "霓虹", "发光体"]
+      },
+      "scope": "光影合同句",
+      "action": "rewrite_lightpath",
+      "reason": "出现灯具名词必画灯具或光柱（PLAYBOOK §一 光路红线）；激光/霓虹触发 CG 化",
+      "resolution": "改写光路（光从哪里来/落在哪/暗部吞什么），术法光走 ls_spell_ink_wash；唯一例外 guimizhizhu/wojiazaileshenmixuemianban 的 ls_gaswarm_sourceonly 原文授权句"
+    },
+    {
+      "id": "gc_transparent_bg_word_ban",
+      "type": "style_ban",
+      "when": {
+        "anyOf": ["透明背景", "半透明", "PNG 透明底", "transparent background"]
+      },
+      "action": "delete",
+      "reason": "触发透明底输出（POSES §九 禁词），立绘需要完整宣纸底",
+      "resolution": "删除；背景意图改由 vm_* 孤岛收边与留白句表达"
+    },
+    {
+      "id": "gc_doupao_generic_banned",
+      "type": "book_ban",
+      "books": ["doupocangqiong"],
+      "when": {
+        "anyOf": ["交领", "广袖", "腰封", "丝绦", "玉簪", "步摇", "王冠", "狐裘", "绣靴", "宽袍大袖", "宣纸淡彩", "水墨灰调"]
+      },
+      "action": "reject",
+      "reason": "斗破 generic_banned + banned_template（design-lock）：交领/广袖/腰封/丝绦/玉簪/步摇全书 0 处，宽袍大袖会把紧身旗袍短裙拉回仙侠；狐裘同样是 0 处通用件",
+      "resolution": "换斗破原生语汇：黑衫/月白袍服/紧身裙袍/红色旗袍/齐腿短裙/纳戒/胸前徽章；面料走 fb_satin_drape/fb_worn_leather，纹样走 mo_lihuo_rune/mo_badge_goldstar"
+    },
+    {
+      "id": "gc_cross_book_motif",
+      "type": "book_ban",
+      "when": {
+        "check": "motif.books 不含当前书 id 且 motif.books 非 shared_*"
+      },
+      "action": "reject",
+      "reason": "防跨书乱串：专属纹样（如玄鉴弯月湖波纹、诡秘半轮绯红月）出现在其他书=去名字无法辨书（BOOKS §〇.2 条款 4 与 check-design.mjs 专属锚校验）",
+      "resolution": "按当前书 id 从 fabrics-motifs.json 的 motifs/palettes_by_book 重新抽取；shared_eastern/shared_western 方可跨书"
+    },
+    {
+      "id": "gc_exposure_upscale_prior",
+      "type": "soft_rule",
+      "when": {
+        "sceneIn": ["battle_melee", "battle_spell", "battle_aerial", "western_combat"],
+        "exposureTierAbove": "T2"
+      },
+      "action": "downshift_suggest",
+      "reason": "战斗优先级场景里 T3 抹胸/超短裙与动态出招叠加易触发肢体畸形（实测「极少布料+短裙」收敛成 3 级并出肢体畸形）",
+      "resolution": "建议战斗场景露肤封顶 T2，把性感浓度留给 boudoir_leisure；纯风情女战斗卡用紧身贴体（F3）而非裸露表达"
+    }
+  ],
+  "bookWorlds": {
+    "worldDefaults": {
+      "eastern_xianxia": { "defaultStyleRef": "FE-013", "note": "东方六书共用水墨垫图；书目区分全靠提示词设计语言（BOOKS §〇.4 用户 2026-12-01 定：现行垫图不换）" },
+      "eastern_wuxia": { "defaultStyleRef": "FE-013", "note": "大奉打更人维持 FE-013（中式复古连环画 FE-048 仅为备选）" },
+      "western_fantasy": { "defaultStyleRef": "FH-040", "note": "诡秘之主/黎明之剑共用 FH-040；神秘学面板以 FD-012 单书覆盖" }
+    },
+    "books": {
+      "xuanjianxianzu": { "title": "玄鉴仙族", "world": "eastern_xianxia", "styleRef": "FE-013" },
+      "fanrenxiuxianzhuan": { "title": "凡人修仙传", "world": "eastern_xianxia", "styleRef": "FE-013" },
+      "zhetian": { "title": "遮天", "world": "eastern_xianxia", "styleRef": "FE-013" },
+      "doupocangqiong": { "title": "斗破苍穹", "world": "eastern_xianxia", "styleRef": "FE-013" },
+      "dafengdagengren": { "title": "大奉打更人", "world": "eastern_wuxia", "styleRef": "FE-013" },
+      "yewujiang": { "title": "夜无疆", "world": "eastern_xianxia", "styleRef": "FE-013" },
+      "limingzhijian": { "title": "黎明之剑", "world": "western_fantasy", "styleRef": "FH-040" },
+      "guimizhizhu": { "title": "诡秘之主", "world": "western_fantasy", "styleRef": "FH-040" },
+      "wojiazaileshenmixuemianban": { "title": "我加载了神秘学面板", "world": "western_fantasy", "styleRef": "FD-012" }
+    }
+  }
+}

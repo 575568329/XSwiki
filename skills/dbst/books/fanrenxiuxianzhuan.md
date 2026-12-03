@@ -39,6 +39,9 @@
 6. 天渊城与魔界：巨城青冥卫、金甲天卫、黑色巨舟战舟、血袍黑甲（#1700-#1900 段）。
 
 **「媚」的表达方式与尺度**
+
+> **尺度：跟受众走、不跟书走（用户 2026-12-02）**：当前动漫／漫画／游戏的人物身材与衣着整体往凸显身材方向走，全库成年角色的着装默认往这个方向设计——紧身剪裁、高开衩、露肩／露背／露腰、抹胸、束腰、镂空、贴身衣料等，妩媚型取上限，不限妩媚型；东方书用本书自己的服制语汇与设计锚。下文「媚」段里的「不宜」只是原文事实，不作禁令（仍有效的只有：未成年零适用、露骨性展示不采、服制语汇与设计锚用本书自己的）。方案 B：保守长袍长裙也可保留本书服制语汇与设计锚，改用高领镂空／挖肩／侧高开衩／收腰鱼尾／露背等手法凸显身材，详见 BOOKS.md §〇.7。
+
 - 服制剪裁：宽袍宫装内以身段词定形——「婀娜妙曼/修长/凹凸有致/丰满」（403 处），束腰收一寸即可，衣不透不露；「紧身衣饰＋露粉臂小腿＋赤足」仅限乱星海魔道女修（#375）与合欢宗。
 - 姿态：莲步轻移、敛衽一礼、皓腕挽额前青丝、素手拢袖（南宫婉/银月/宝花）。
 - 神态：秋波流动、嫣然/似笑非笑、桃腮绯红；本书定式＝「妩媚和冰寒交织」「媚而不妖」（紫灵 #1237/#749）、「眉宇媚意却无脂粉气」（凌玉灵 #503/#1128）。
@@ -49,7 +52,7 @@
 - vs 玄鉴仙族（宗法世家·礼法森严）：①凡人以「不起眼」为美——相貌普通、粗布灰袍、通身无饰，辨识点不放在世家衣冠与家徽；②伪装件（面纱/银面具/斗篷/斗笠）与腰悬储物袋是本书独有母题；③门派用单色官袍分色（黄枫谷黄衫、巨剑门黑衣、鬼灵门绿袍），靠「袖/领绣标」而非族徽纹章。
 - vs 遮天（上古洪荒史诗·圣地古族）：①凡人的上古遗迹是困居破败的（虚天殿鬼雾、墓室铜缸碧火 archive xuanyewang），不是恢弘圣地；②妖族化形以人形为主、兽形只作虚影（银月/冰凤/敖啸），魔族＝血袍黑甲的低沉，不是洪荒神魔；③色彩无金碧圣光，金只给佛门袈裟与天卫甲，法术光是单色遁光（青/红/蓝）。
 
-**画风建议**（只建议，不改映射）
+**画风建议**（2026-12-01 已定现行垫图不换，以下候选仅作日后返工备选）
 - FE-013 贴合点：水墨人物、古风衣袂、手绘笔压；冲突点：潇洒飘逸＋大面积留白＋淡彩＝「仙气」，与本书的土朴、冷暗、粗布、鬼雾相悖——现存 44 份提示词的女修因此几乎全成素白广袖。
 - 候选① **FE-042 Wild Chinese Ink Fantasy Comic**（早稻）：飞白墨线、斗笠粗布少年、松岩山野——正合七玄门少年与「野、孤独」的凡人气质，墨青灰调天然对应黑/白/青主色。
 - 候选② **FE-014 Wild Ink Eastern Weirdness**（早稻 ZAODAO）：野生墨线＋妖兽＋东方妖异——正合妖族化形、鬼灵门面具、魔道鬼雾一路。
@@ -57,4 +60,4 @@
 
 **范本**：wangchan（银面具＋绿袍，唯一带伪装件）、wentianren（麻衣高冠赤足）、nangongwan（雪白宫装＋朱雀环一点朱红）
 
-**出处清单**：archives: hanli, ziling, nangongwan, yuanyao, yinyue, yanli, bingfeng, wensiyue, lingyuling, dongxuaner, xinruyin, baohua, fanjingmei, gongsunxing, chenqiaoqian, tihun, wangchan, liudaojisheng, wentianren, linghulaozu, lihuayuan, lifeiyu, modaifu, quhun, zhongshenshi, weiwuya, nanlonghou, xiangzhili, manhuzi, dayanshenjun, aoxiao, mojianli, xiedaoren, maliang, xuanyewang, jintong, guhuojin；文本 analysis/fanren/text/store.ndjson（#N＝标题原书章号）与 chapters.json；plugin/data/fanrenxiuxianzhuan.json、archives.json、prompts.json；tools/handraw-style/STYLES.md。
+**出处清单**：archives: hanli, ziling, nangongwan, yuanyao, yinyue, yanli, bingfeng, wensiyue, lingyuling, dongxuaner, xinruyin, baohua, fanjingmei, gongsunxing, chenqiaoqian, tihun, wangchan, liudaojisheng, wentianren, linghulaozu, lihuayuan, lifeiyu, modaifu, quhun, zhongshenshi, weiwuya, nanlonghou, xiangzhili, manhuzi, dayanshenjun, aoxiao, mojianli, xiedaoren, maliang, xuanyewang, jintong, guhuojin；文本 analysis/fanren/text/store.ndjson（#N＝标题原书章号）与 chapters.json；plugin/data/books/fanrenxiuxianzhuan/book.json、archives.json、prompts.json；tools/handraw-style/STYLES.md。

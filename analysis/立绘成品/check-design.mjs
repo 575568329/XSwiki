@@ -5,7 +5,7 @@
 //       node check-design.mjs --lock                      只校验设计锁本身（锁词是否在条目里有据、是否跨书通用）
 // 设计锁 = skills/dbst/books/design-lock.json（要点取自 BOOKS.md §0.3 与 books/<书id>.md 原文；改设计语言先改条目，再同步锁）
 // 四道检查：A 清单有 [硬]「书目辨识度」且 ≥3 锚、其中 ≥2 个用本书专属锚词；B 提示词落实 ≥3 个本书设计词；
-//           C 没带进本书禁用的通用件（否定句里的「不出现发髻」不算）；D 风格合同句按本书色彩谱（基调词命中）。
+//           C 没带进本书禁用的通用件（否定句里的「不出现发髻」不算；露肤尺度不归这里管）；D 风格合同句按本书色彩谱（基调词命中）。
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { fs, bookTitle, parseTarget, charDir, readText, readJSON, exists, WORK } from './lib/layout.mjs';
@@ -45,6 +45,8 @@ const GENERIC = [
   { name: '模板合同句', zh: /青绿淡彩|一线蓝金/g, en: /blue[- ]and[- ]gold|blue[- ]gold|(?:green|teal|verdant|celadon) (?:wash|tints?|tones?)/gi },
 ];
 const TEMPLATE = /青绿淡彩|一线蓝金/g;
+// 妩媚型＝清单「类型标签」行里带「妩媚」（SKILL 规则 41 由建档代理打标），只用于在结果里标注；露肤尺度不归机器闸管
+const MEI_TAG = /类型标签[^\n]*妩媚|妩媚[^\n]*类型标签/;
 // 各书条目全文：用来动态判定「专属」——一个锚词若在另外 ≥2 本书的条目里也出现（素白/玄黑/披散这类），就不算本书专属
 const ENTRIES = Object.fromEntries(fs.readdirSync(ENTRY_DIR).filter(f => /^[a-z]+\.md$/.test(f)).map(f => [f.slice(0, -3), fs.readFileSync(path.join(ENTRY_DIR, f), 'utf8')]));
 const GENERIC_ACROSS = 2;
@@ -81,7 +83,7 @@ export function checkChar(bid, cid, lock = loadLock()) {
 // 核对逻辑本体（不碰文件系统，便于测试）：prompt / checklist 为文本，缺则传 null
 export function checkTexts(bid, prompt, checklist, lock = loadLock()) {
   const L = lock?.books?.[bid];
-  const r = { bid, cid: null, pass: false, problems: [], notes: [], hits: [], specificHits: [], anchors: { total: 0, specific: 0 }, generic: [], template: 0, newFlow: false };
+  const r = { bid, cid: null, pass: false, problems: [], notes: [], hits: [], specificHits: [], anchors: { total: 0, specific: 0 }, generic: [], template: 0, newFlow: false, mei: false };
   if (!L) { r.problems.push(`设计锁缺本书：${bid}`); return r; }
   if (!prompt) { r.problems.push('缺 prompt.txt'); return r; }
   if (!checklist) r.problems.push('缺 checklist.md');
@@ -107,8 +109,11 @@ export function checkTexts(bid, prompt, checklist, lock = loadLock()) {
   r.specificHits = r.hits.filter(t => spec.includes(t));
   if (r.hits.length < 3) r.problems.push(`提示词只落实 ${r.hits.length} 个本书设计词（须 ≥3）：${r.hits.join('、') || '无'}`);
   else if (!r.specificHits.length) r.problems.push(`提示词命中的 ${r.hits.length} 个词全是各书通用词，没有本书专属锚词（如 ${spec.slice(0, 5).join('/')}）`);
-  // C 通用件（中文原词 + 英文合同）；「青绿淡彩一线蓝金」模板句对每本书都禁
-  const banned = [...new Set([...(L.generic_banned || []), ...(L.banned_template || []), '青绿淡彩', '一线蓝金'])];
+  // C 通用件（中文原词 + 英文合同）；「青绿淡彩一线蓝金」模板句对每本书都禁。
+  //   露肤尺度不归这里管（用户 2026-12-02：跟受众走、不跟书走，BOOKS.md §0.7）——低胸/露肩/开衩/抹胸/透纱等词不查；
+  //   「大面积裸露」这类露骨边界对全库 9 书全局生效。妩媚型标签只用来在结果里标注
+  r.mei = !!checklist && MEI_TAG.test(checklist);
+  const banned = [...new Set([...(L.generic_banned || []), ...(L.banned_template || []), '青绿淡彩', '一线蓝金', '大面积裸露'])];
   for (const t of banned) { const n = positiveHits(prompt, t); if (n) r.generic.push(`${t}×${n}`); }
   for (const g of GENERIC) {
     if (!(L.generic_banned || []).some(t => g.zh.test(t))) continue;
@@ -179,7 +184,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     const p = parseTarget(arg);
     if (p.error) { console.error(`✗ ${p.error}`); bad++; continue; }
     const r = checkChar(p.bid, p.cid, lock);
-    console.log(`${r.pass ? '✓' : '✗'} ${p.bid}/${p.cid}${r.pass ? '' : '：' + r.problems.join('；')}`);
+    console.log(`${r.pass ? '✓' : '✗'} ${p.bid}/${p.cid}${r.mei ? '［妩媚型］' : ''}${r.pass ? '' : '：' + r.problems.join('；')}`);
     console.log(`    本书词 ${r.hits.length}：${r.hits.join('、') || '无'}｜清单锚 ${r.anchors.total}（专属 ${r.anchors.specific}）${r.notes.length ? '｜注：' + r.notes.join('；') : ''}`);
     if (!r.pass) bad++;
   }

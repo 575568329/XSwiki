@@ -26,10 +26,15 @@
 | 《中国冷兵器图典》（蒋丰维）、《中国兵器甲胄图典》 | 兵器甲胄形制图典（纸本），写兵器正向描述法时的形制依据 | 可购纸本查阅 |
 | [Danbooru clothes tags](https://danbooru.donmai.us/wiki_pages/tag_group%3Aclothing)（tag group:clothing） | 服装品类英文 tag 树（东方/西幻皆有），转写中文 | ✅ 推荐 |
 | [Hanfu-Bench（arXiv 2025）](https://arxiv.org/html/2506.01565v1) | 汉服形制术语标注基准（学术），可作术语表参考 | 可查 |
+| **[Physton/sd-webui-prompt-all-in-one](https://github.com/physton/sd-webui-prompt-all-in-one)**（`group_tags/zh_CN.yaml`） | 3,967 条中英分级标签（服饰 1323 / 汉服唐宋明 149 / 武器 48 / 魔法 66 / 动作镜头） | ✅ 2026-12-03 已清洗提炼进 `skills/dbst/prompt-bank/`（原料临时存 `_tmp/work/prompt-bank-sources/`） |
+| **[thisjam/sd-webui-oldsix-prompt](https://github.com/thisjam/sd-webui-oldsix-prompt)** | 2,213 条中文分域提示词 JSON（服饰/动作/表情/魔法/动物装饰） | ✅ 同上，已提炼入 `prompt-bank/` |
+| **[chengyansen-ai/cys-portrait-prompts](https://github.com/chengyansen-ai/cys-portrait-prompts)** | 2,400+ 条国风形制/汉服领袖裙面料纹样/传统色/9 段式穿搭词库 | ✅ 同上，已提炼入 `prompt-bank/` |
+| **[SwotAtmk/infinite-creation](https://github.com/SwotAtmk/infinite-creation)**（`skills/prompt-bozo`） | 即梦 AI 优化：女性汉服朝代详解＋男性秦汉唐宋明战甲/武将装备细节＋运镜 | ✅ 同上，已提炼入 `prompt-bank/` |
+| **[irenerachel/fight-prompt-director](https://github.com/irenerachel/fight-prompt-director)** | 战斗动作导演框架（单人突围/双人攻防/远程能量对抗/以一敌多＋动作阶段镜头） | ✅ 同上，已提炼入 `prompt-bank/` |
 
 ## 透纱与材质（Seedream 提示词写法；2026-12-01 透纱专项时检索）
 
-**结论先说**：网上没有专门讲「薄纱透肤」的 Seedream 提示词页面；能用的是官方指南里的编辑／多图机制和时装向的材质写法。项目内部的写法与边界以 POSES §九.7–9.9 + `docs/透纱专项实测-20261201.md` 为准，下表只作外部依据。
+**结论先说**：网上没有专门讲「薄纱透肤」的 Seedream 提示词页面；能用的是官方指南里的编辑／多图机制和时装向的材质写法。项目内部的写法与边界以 POSES §九–十 + `docs/透纱专项实测-20261201.md` 为准，下表只作外部依据。
 
 | 资源 | 用途 | 状态 |
 |---|---|---|

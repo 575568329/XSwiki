@@ -1,0 +1,421 @@
+{
+  "version": 1,
+  "updated": "2026-12-03",
+  "id": "dbst-prompt-bank/camera-lighting",
+  "note": "镜头机位/光影塑形/孤岛收边三组积木。来源=skills/dbst/PLAYBOOK.md（占幅金标、光路红线、战斗水墨配方）、POSES.md §三（视角轴）、BOOKS.md §〇.4/各书条目场景母题，以及外部参考 infinite-creation/prompt-bozo/references/camera.md、chinese-style.md 与 fight-prompt-director/references/camera-guide.md 的通用运镜与选镜职责术语。每条只管镜头/光影/收边，不夹带服制与纹样词——服制锚走 fabrics-motifs.json 与 books/design-lock.json。zh=中文合同句、en=英文合同句，二选一或中英并写均可。",
+  "redLines": [
+    "只写光路不写发光灯具：光源一律写「光从哪里来、落在哪、暗部吞什么」，不写灯/烛台/灯笼/马灯/壁灯/激光/霓虹等灯具与发光体名词（PLAYBOOK §一；诡秘之主/神秘学面板的『煤气灯昏黄仅作光源不作色块』为其条目合同句原文授权的唯一例外写法，见 ls_gaswarm_sourceonly）",
+    "占幅金标（5.0 Flash 防裁切）：远景全身默认 55-60% 占幅 + 孤岛收边 + 四边四角大片纯白宣纸留白；Flash 默认画到 93-97% 满幅压角，开头镜头必须强制写占幅句",
+    "露背/系带露背词必须绑定 ca_back_34_glance（3/4 侧背回眸）机位；正侧与正向视角画不出露背（SKILL §三.5 实测）",
+    "高机位俯瞰+远景 1/3 仅限异象构图（POSES §三、规则 25）",
+    "战斗防 CG 化：术法/真火/剑气一律用传统水墨飞白、矿物颜料晕染与淡彩流韵表现，绝不写激光/霓虹爆炸/现代光柱（PLAYBOOK 战斗配方 2026-12-03）",
+    "微字诀：凡含「微/略/轻/半」的子句仅生成参考，盲审不判，标注写在清单头部注记而非提示词正文（POSES §一）"
+  ],
+  "camera_angles": [
+    {
+      "id": "ca_fullbody_distant_island",
+      "name": "远景全身孤岛留白金标",
+      "zh": "远景全身立绘，人物缩小居中约占竖幅五成半至六成高度，头顶与双脚完整入画，脚下仅一小片孤岛景致向四周晕散消融，画幅四边与四角保留大片纯白生宣纸留白",
+      "en": "Wide distant full-body shot, figure zoomed out centered at 55-60% of canvas height, head and feet fully inside the frame, small vignette ground fading cleanly into huge empty blank xuan-paper margins on all four sides and corners",
+      "usage": "5.0 Flash 全角色默认开机位：根治 93-97% 满幅压角、坐姿裁家具裁裙摆（PLAYBOOK 防裁切三件套）；站/坐/跪/卧/悬通用，卧姿按人物+承托物合并外接框计占幅",
+      "scenes": ["*"]
+    },
+    {
+      "id": "ca_low_angle_legs",
+      "name": "低机位微仰视全身",
+      "zh": "低机位自膝部高度略向上仰拍全身，腿部比例自然拉长，身姿显挺拔与压迫气场",
+      "en": "Low camera angle slightly below knee level looking up at the full body, leg proportions elongated, imposing heroic stance",
+      "usage": "战斗压迫感、神祇/王者/武将威仪；配远景占幅防 CG 化（仰视+大占幅易 CG，慎用，POSES §三）",
+      "scenes": ["battle_melee", "battle_aerial", "standoff", "western_combat", "palace_court"]
+    },
+    {
+      "id": "ca_back_34_glance",
+      "name": "3/4 侧背回眸机位",
+      "zh": "3/4 侧背机位，人物背向镜头约四分之三侧身、首回望观者，背部剪裁与腰臀曲线在轮廓光下成型",
+      "en": "Three-quarter rear view with over-shoulder glance back at the viewer, back cutout and waist-hip curve shaped against rim light",
+      "usage": "open_back / lace-up back / 大露背 / 系带露背的唯一可用机位（正侧与正向画不出露背）；绑定规则由 scene-routing.json 的 gc_open_back_bind_glance 强制执行；兼配腰臀曲线表达（BOOKS §〇.7 法 C）",
+      "scenes": ["boudoir_leisure", "palace_court", "sect_quiet", "western_society", "standoff"]
+    },
+    {
+      "id": "ca_slight_high_railing",
+      "name": "微俯视凭栏/坐姿机位",
+      "zh": "机位略高于人物视线微俯，凭栏或坐姿人物与前景栏杆、案几形成两层景深，裙摆铺陈完整可见",
+      "en": "Camera slightly above eye level looking gently down past a railing or desk, two-layer depth, skirt spread fully visible",
+      "usage": "贵女型凭栏/侧坐、贵妇凭栏轻搭；坐姿必联「裙裾下缘完整入画」条款（裁脚双重灾区）",
+      "scenes": ["boudoir_leisure", "palace_court", "sect_quiet", "western_society"]
+    },
+    {
+      "id": "ca_dutch_hint_combat",
+      "name": "斜侧动感轻倾构图",
+      "zh": "斜侧全身构图，画幅带极轻的荷兰角倾侧（两三度以内），出招侧前方留冲刺空间，衣袂披帛顺动势方向翻卷",
+      "en": "Dynamic three-quarter full-body composition with a subtle 2-3 degree dutch tilt, leading space ahead of the strike, sleeves and ribbons sweeping along the motion",
+      "usage": "combat dutch-hint：近战/斗法增张力但不过度（过度倾角破坏立绘识别）；中远景对手填充时保持屏幕方向一致（fight-prompt-director 连续性规则）",
+      "scenes": ["battle_melee", "battle_spell", "western_combat"]
+    },
+    {
+      "id": "ca_high_omen_overlook",
+      "name": "高机位远景异象俯瞰",
+      "zh": "高机位远景俯瞰，人物立于画面下三分之一，头顶大面积画面留给异象（血月、云隙天光、星河、法阵天穹）",
+      "en": "High vantage wide overlook, figure placed in the lower third, upper frame reserved for omen phenomena such as blood moon, sky cleft light or star river",
+      "usage": "仅异象构图（POSES §三、SKILL 规则 25）：九龙拉棺/血色残阳/灰色雾之上的巨人王殿级场面；非异象场景禁用",
+      "scenes": ["battle_aerial", "standoff", "battle_spell"]
+    },
+    {
+      "id": "ca_frontal_centered",
+      "name": "正向居中平视全身",
+      "zh": "平视正向全身居中构图，双肩对称，脚下留白，锚点在面容者默认机位",
+      "en": "Frontal eye-level full-body centered composition, symmetric shoulders, ground margin preserved",
+      "usage": "识别锚在正脸/眼睛的角色默认（锚点让位规则：锚在正脸者禁背身回眸）；端庄档案与朝会主母适用",
+      "scenes": ["*"]
+    },
+    {
+      "id": "ca_34_walk_stride",
+      "name": "3/4 斜侧行止步态机位",
+      "zh": "3/4 斜侧行走瞬间，前迈腿顶开裙片偶露一截、后腿藏于裙内，衣摆披帛向后飘送",
+      "en": "Three-quarter mid-stride moment, front leg pressing the skirt panel open to show a glimpse, back leg hidden inside the skirt, hem and ribbons trailing behind",
+      "usage": "半遮半掩行止通用（H 系实测）：露而不直白；法 A-G 剪裁路线的动态呈现；比静立更能显身段",
+      "scenes": ["sect_quiet", "travel_water_wind", "palace_court", "western_society", "boudoir_leisure"]
+    },
+    {
+      "id": "ca_side_profile_still",
+      "name": "正侧身静立剪影机位",
+      "zh": "正侧身全身静立，身段剪影与服制轮廓为主要表达，面容转 3/4 保识别锚",
+      "en": "Full side-profile standing still, silhouette of figure and costume dominant, face turned three-quarter toward viewer",
+      "usage": "宽袍内身段剪影（凡人「媚」表达）、隐秘型高竖领侧身；面容锚在眼睛的角色面必须转 3/4",
+      "scenes": ["sect_quiet", "standoff", "boudoir_leisure", "western_combat"]
+    },
+    {
+      "id": "ca_seated_low_island",
+      "name": "低机位坐姿防裁切全身",
+      "zh": "低机位坐姿或跪坐全身，座具与裙摆完整入画，人物与座具按合并外接框计算占幅，坐姿下缘完整",
+      "en": "Low-angle seated or kneeling full-body, seat and skirt fully framed as one combined bounding box, lower edge intact",
+      "usage": "坐姿裁脚双重灾区专用防裁机位（莎伦案）；高座端坐/侧坐/盘坐通用；配 vm 孤岛收边",
+      "scenes": ["palace_court", "sect_quiet", "boudoir_leisure", "western_society"]
+    },
+    {
+      "id": "ca_over_shoulder_foe",
+      "name": "过肩对手景机位",
+      "zh": "过肩机位自虚化对手肩后看主角，主角前景居中笔墨最实、面部与器物最清晰，对手只余淡墨背影不入正脸",
+      "en": "Over-shoulder shot past a blurred foe silhouette toward the protagonist, protagonist foreground sharpest with clearest face and weapon",
+      "usage": "对峙/厮杀建立双方相对位置与轴线（fight-prompt-director 展示弹道/反制职责）；对手绝不并排抢正脸（战斗配方 ②）",
+      "scenes": ["battle_melee", "battle_spell", "standoff", "western_combat"]
+    },
+    {
+      "id": "ca_leap_low_to_high",
+      "name": "起跳仰接落点俯机位",
+      "zh": "低机位仰拍起跳瞬间、动势承接高机位落点，御器凌空时镜头自下而上追随遁光轨迹",
+      "en": "Low-angle launch matched by high-angle landing momentum, camera chasing upward along the flight-light trail",
+      "usage": "凌空御器/腾跃破阵的高度变化专用（fight-prompt-director 高度变化条款）；遁光写单色（凡人锚）",
+      "scenes": ["battle_aerial", "battle_spell", "travel_water_wind"]
+    },
+    {
+      "id": "ca_wide_arena_scale",
+      "name": "大远景环境比例锚机位",
+      "zh": "大远景全身，人物仅占竖幅四成上下，环境母题（大殿立柱、青铜巨棺、断崖、城门）作体量参照衬人物渺小或场面宏大",
+      "en": "Extreme wide full-body at around 40% canvas height, environment motif such as pillar, bronze coffin or cliff as scale anchor",
+      "usage": "宗门朝会/荒古禁地/大漠孤烟级场面；占幅低于金标时须重申头顶双脚完整条款",
+      "scenes": ["standoff", "sect_quiet", "palace_court", "battle_aerial"]
+    },
+    {
+      "id": "ca_medium_half_guarded",
+      "name": "中近景半身构图（慎用）",
+      "zh": "中近景半身构图，显式重申头顶留白与画框完整；全身四轴姿势合同不叠加",
+      "en": "Medium close-up half-body composition with explicit headroom and intact frame; full-body pose contract not stacked",
+      "usage": "非本项目主流（POSES §三）：仅当档案硬性要求半身时用；裁切硬条款由本条自带保护",
+      "scenes": ["boudoir_leisure", "western_society"]
+    },
+    {
+      "id": "ca_water_level_glide",
+      "name": "贴水水平视机位",
+      "zh": "镜头贴水面高度平视，踏波或舟行人物足下波纹与倒影入画，波光灵动",
+      "en": "Water-level camera gliding at surface height, ripples and reflection beneath the feet in frame",
+      "usage": "赤足踏波（遮天）、东海雨幕、灵舟水面（外部参考 camera.md 水面贴镜平移句式）",
+      "scenes": ["travel_water_wind", "battle_aerial"]
+    },
+    {
+      "id": "ca_rise_reveal_heroic",
+      "name": "缓升仰拍收尾机位",
+      "zh": "缓升运镜自衣摆升至全身的定格构图，仰角收束显威严气场",
+      "en": "Slow rising reveal settling into a low-angle full body, majestic final framing",
+      "usage": "威仪型/主母威慑收束镜头（外部参考 camera.md 情绪化运镜：缓升衬庄重）；静态立绘中转译为微仰定格",
+      "scenes": ["palace_court", "standoff", "sect_quiet"]
+    },
+    {
+      "id": "ca_turn_backlit_flair",
+      "name": "侧逆光转身定格机位",
+      "zh": "人物转身瞬间定格，披帛裙摆甩出最大弧线，镜头取正面 3/4 捕捉面部与飞旋衣缘",
+      "en": "Frozen mid-turn moment, cape and skirt at maximum arc, camera at three-quarter front catching face and flying hem",
+      "usage": "舞姬/花魁风情与战斗闪身共用；转势方向与披帛飘向须同句写明防肢体错位",
+      "scenes": ["boudoir_leisure", "battle_melee", "travel_water_wind"]
+    }
+  ],
+  "lighting_sculpt": [
+    {
+      "id": "ls_backlight_sheer",
+      "name": "微逆光透纱轮廓光",
+      "zh": "微逆光自人物身后斜上方来，薄纱衣缘被光打透显出层次，轮廓光勾出发丝与肩线，纱下肌肤与裸手同肤色、比覆在背景上的纱面更亮",
+      "en": "Soft backlight from behind and above shining through single-layer sheer gauze, rim light tracing hair and shoulders, skin beneath gauze the same tone as bare hands and brighter than the gauze over the background",
+      "usage": "实证铁律：薄纱/透纱/蝉翼必配微逆光显层次，否则纱成实布（浮香 20 稿、透纱专项实测）；配 fb_cicada_gauze 类面料",
+      "scenes": ["boudoir_leisure", "sect_quiet", "travel_water_wind", "palace_court"],
+      "binds": ["fb_cicada_gauze", "fb_jiaoxiao_silk", "fb_mesh_panel"]
+    },
+    {
+      "id": "ls_cloud_slit_gold",
+      "name": "云隙一缕清冷暗金天光",
+      "zh": "云隙间一缕清冷暗金天光斜落，只照亮人物半侧衣袍与眉眼，其余沉入青灰调",
+      "en": "A single shaft of cold dark-gold skylight through a cloud gap lighting one side of the robe and the brows, the rest sunk in slate grey",
+      "usage": "玄鉴「暗金天光」点睛色专属光路；克制、守成气质；暗部吞噬细节时以光路排除句兜底",
+      "scenes": ["standoff", "sect_quiet", "battle_spell"]
+    },
+    {
+      "id": "ls_sunset_warm_slant",
+      "name": "夕阳斜照暖光",
+      "zh": "夕阳暖光自画外低角度斜照，衣料受光面起橘暖高光、背光面沉入青灰",
+      "en": "Low warm sunset light slanting in from off-frame, lit side of fabric in amber highlight and shadow side in slate grey",
+      "usage": "不画发光体红线：太阳本体留画外（正向写「自画外斜照」），只写光的落点；遮天血色残阳可换「血色残阳余晖自天边漫过来染红半幅衣袍」",
+      "scenes": ["standoff", "battle_melee", "travel_water_wind", "sect_quiet"]
+    },
+    {
+      "id": "ls_high_window_figure",
+      "name": "高窗斜光勾勒锁骨腰线",
+      "zh": "高窗斜光成一道斜切光带，自锁骨掠至腰线，光带之外细节沉入暗部",
+      "en": "A diagonal band of light from a high window sweeping from collarbone to waistline, details outside the band falling into shadow",
+      "usage": "私室/丹阁/书房室内显身段光路；光带只勾不铺，防满幅平光压掉服制轮廓",
+      "scenes": ["boudoir_leisure", "western_society", "sect_quiet"]
+    },
+    {
+      "id": "ls_snow_cold_moon",
+      "name": "风雪冷月幽光",
+      "zh": "风雪夜里冷月幽光自上洒落，雪地反光自下微亮下颌与衣摆，冷暖两路光夹出人物",
+      "en": "Cold moonlight falling from above in wind and snow, snow-bounce light faintly lifting jaw and hem from below",
+      "usage": "玄鉴冬雪覆杜若、凡人寒雾夜巡；雪景配 vm_snowfield_island；幽光写光路不写月体细节",
+      "scenes": ["travel_water_wind", "sect_quiet", "standoff"]
+    },
+    {
+      "id": "ls_parchment_hatch",
+      "name": "暗调羊皮纸侧光排线",
+      "zh": "暗调羊皮纸底色上以侧光排线塑形，人物一侧受光、另一侧用交叉排线压暗，钢版画质感",
+      "en": "Side-light hatching over dark parchment tone, one side of the figure lit, the other deepened with cross-hatching, steel-engraving texture",
+      "usage": "诡秘之主/神秘学面板书房、礼堂、密室专用；把底色压成灰褐冷调防与黎明之剑同底色（诡秘条目冲突点 ②）",
+      "scenes": ["western_society", "western_combat"]
+    },
+    {
+      "id": "ls_dusk_soft_diffuse",
+      "name": "暮色清润自然漫射光",
+      "zh": "暮色清润的自然漫射光，无硬影，肤色与织物本色温润",
+      "en": "Soft natural dusk diffusion without hard shadows, warm skin tones and true fabric colors",
+      "usage": "半遮半掩含蓄表达首选光（不靠明暗反差靠欲遮还休）；大奉市井、宗门日常",
+      "scenes": ["sect_quiet", "boudoir_leisure", "travel_water_wind", "western_society"]
+    },
+    {
+      "id": "ls_ink_blank_contrast",
+      "name": "水墨留白反差光",
+      "zh": "以宣纸留白本身为光源，人物墨色浓处与四边纸白形成反差，光感来自纸白",
+      "en": "Blank xuan-paper as the light source, the figure's dense ink contrasted against paper white margins",
+      "usage": "FE-013 水墨通用底光逻辑；防 CG 化兜底——当术法光与景深光都无处安放时退回纸白反差",
+      "scenes": ["*"]
+    },
+    {
+      "id": "ls_fire_spring_upglow",
+      "name": "火泉橘暖下侧反光",
+      "zh": "橘暖光自画面下侧漫上来映亮下颌、胸线与衣缘，受光衣料染火泉橘红，夜雾底色压暗四周",
+      "en": "Amber glow rising from the lower frame lifting jaw and hem, lit fabric tinted flame-orange, night-mist ground darkened around",
+      "usage": "夜无疆永夜冻土专属（火泉是地貌光源非灯具）；永夜底色防白昼漂移（banned: 白昼）",
+      "scenes": ["sect_quiet", "standoff", "boudoir_leisure", "battle_melee"]
+    },
+    {
+      "id": "ls_mist_grey_flat",
+      "name": "灰雾漫射平光",
+      "zh": "灰白雾气漫射平光，远景淡入雾中，人物墨色最实，近实远虚",
+      "en": "Grey mist diffusion flattening the scene, distance fading into fog, the figure's ink the densest element",
+      "usage": "诡秘雾都、凡人灰白鬼雾、夜无疆夜雾海；雾只吞远景不吞主角轮廓",
+      "scenes": ["western_society", "western_combat", "travel_water_wind", "sect_quiet"]
+    },
+    {
+      "id": "ls_moonlight_pillar",
+      "name": "天窗月光柱",
+      "zh": "天窗月光柱垂直落在人物所立之处，光柱之内清晰、光柱之外沉入暗黑",
+      "en": "A vertical pillar of moonlight from the roof-window falling where the figure stands, clarity inside the pillar and darkness outside",
+      "usage": "玄鉴守镜小屋/天窗月光柱场景锚；洞府石阶、祠堂后院夜戏",
+      "scenes": ["sect_quiet", "standoff"]
+    },
+    {
+      "id": "ls_spell_ink_wash",
+      "name": "术法水墨笔意光",
+      "zh": "术法光以干笔飞白与朱砂、矿物淡金晕染表现，光晕如墨在水中散开",
+      "en": "Spell light rendered as dry-brush flying-white with cinnabar and mineral-gold washes, halo blooming like ink in water",
+      "usage": "战斗防 CG 化配方核心条（2026-12-03）：真火/剑气/法阵全走传统笔墨；异火只取一色（斗破本命异火锚）；现代 CG 词（激光/霓虹/爆炸光柱）零入提示词——正向描述法，禁词只写在本 usage 不写进合同句",
+      "scenes": ["battle_spell", "battle_melee", "battle_aerial", "western_combat"]
+    },
+    {
+      "id": "ls_rim_silhouette_void",
+      "name": "强逆光剪影与光路排除",
+      "zh": "强逆光把人物压成剪影，兜帽或帽檐之内没有光线进入、内部纯黑不反光",
+      "en": "Strong backlight reducing the figure to silhouette, the hood or brim interior lightless, pure black and non-reflective",
+      "usage": "隐秘型（刺客/密探/阴郁教士）光路排除写法（赫拉伯根 6 轮眼部先验根除法）；帷帽面纱同理",
+      "scenes": ["western_combat", "sect_quiet", "travel_water_wind", "standoff"]
+    },
+    {
+      "id": "ls_arcane_cold_glow",
+      "name": "冷调魔能环境光",
+      "zh": "一处稳定的冷调魔能光自器物或阵纹表面匀匀发亮，蓝白光只在器物表面与近处衣缘晕开",
+      "en": "One stable cold arcane glow glowing evenly from a device or circle surface, blue-white tint blooming across the surface and the nearby hem only",
+      "usage": "黎明之剑「允许一处稳定的冷调魔能光源」（条目冲突点 ③ 解法）；魔晶石光、屏障辉光、全息投影皆走此句，不写灯具本体",
+      "scenes": ["western_society", "western_combat", "battle_spell"]
+    },
+    {
+      "id": "ls_rain_gloom_diffuse",
+      "name": "雨幕阴天灰青光",
+      "zh": "雨幕阴天灰青光均匀铺开，湿衣反光在肩头与袖口提亮一线，地面水光倒影",
+      "en": "Overcast rain gloom spread evenly, wet-fabric highlight tracing shoulders and cuffs, ground water reflections",
+      "usage": "东海雨幕（玄鉴）、雨夜长街（大奉夜巡）；湿衣高光只提一线防塑料感",
+      "scenes": ["travel_water_wind", "battle_melee", "western_combat"]
+    },
+    {
+      "id": "ls_battle_dust_backlight",
+      "name": "战尘逆光颗粒光",
+      "zh": "交锋扬尘在逆光中显出颗粒层次，光自尘后透过来，人物轮廓被尘光半掩半显",
+      "en": "Battle dust catching backlight in granular layers, light passing through from behind, figure outline half-veiled half-revealed by glowing dust",
+      "usage": "近战厮杀余波层次（fight-prompt-director 受击与结果：保留尘土碎片衣摆余波）；黑角域黑雾同理换灰黑颗粒",
+      "scenes": ["battle_melee", "western_combat", "battle_aerial"]
+    },
+    {
+      "id": "ls_gaswarm_sourceonly",
+      "name": "昏黄光仅作光源",
+      "zh": "煤气灯昏黄仅作光源、不作色块，光线自街面与窗格漫射开来，画面无灯具本体入画",
+      "en": "Gaslight amber as ambient source only and never a color block, light diffusing from street and window panes, no fixture rendered in frame",
+      "usage": "唯一条目合同句授权写法（诡秘之主/神秘学面板替换句原文）；其余任何书禁用灯具名词",
+      "scenes": ["western_society", "western_combat"]
+    }
+  ],
+  "vignette_margins": [
+    {
+      "id": "vm_xuanpaper_pure_margin",
+      "name": "纯白宣纸四边留白金标",
+      "zh": "全图水墨手绘、生宣纸肌理，画幅四边与四角保留大片纯白留白，人物与孤岛景致不被任何一边切断",
+      "en": "Ink-wash hand-painted over xuan-paper texture, large pure blank margins on all sides and corners, figure and ground never clipped by any edge",
+      "usage": "文末重申锚：所有孤岛收边最后都要接回这一条（战斗配方 ④）；防四角被背景压实",
+      "scenes": ["*"]
+    },
+    {
+      "id": "vm_stone_steps_inkfade",
+      "name": "青石阶孤岛淡墨消融",
+      "zh": "脚下数级青石阶以淡墨画出，向四周晕散消融入纯白宣纸留白",
+      "en": "A few bluestone steps underfoot painted in faded ink, dissolving outward into blank xuan-paper margins",
+      "usage": "宗门山道/青铜长阶/巫山圣阶通用孤岛；台阶级数少写防抢镜",
+      "scenes": ["sect_quiet", "palace_court", "standoff"]
+    },
+    {
+      "id": "vm_shallow_ripple_fade",
+      "name": "浅青水波涟漪晕散",
+      "zh": "脚下浅青水波涟漪一圈圈向外晕散，愈远愈淡，四边留白",
+      "en": "Shallow blue-green ripples spreading outward ring by ring from the feet, fading with distance into blank margins",
+      "usage": "踏波/渌水大池/望月湖；赤足踏波时波纹即孤岛（遮天锚）",
+      "scenes": ["travel_water_wind", "battle_aerial", "sect_quiet"]
+    },
+    {
+      "id": "vm_frost_stone_platform",
+      "name": "覆霜青石台孤岛",
+      "zh": "一方覆霜青石台作孤岛，霜白以留白点出，台缘淡墨消融",
+      "en": "A frost-covered bluestone platform as isolated ground, frost rendered as paper-white, platform edges dissolving into ink wash",
+      "usage": "玄鉴祠堂后院青石台、冬雪场面；霜只点台面不铺满画幅",
+      "scenes": ["sect_quiet", "standoff"]
+    },
+    {
+      "id": "vm_mountain_slope_feibai",
+      "name": "荒山青坡飞白收边",
+      "zh": "荒山青坡以干笔飞白收边，坡石轮廓未完即散，四角大片留白",
+      "en": "Barren green slope finished with dry-brush flying-white, rock contours dissolving unfinished, large blank corners",
+      "usage": "荒古禁地/山巅威压；飞白收边与水墨防 CG 化同源笔意",
+      "scenes": ["standoff", "battle_aerial", "sect_quiet"]
+    },
+    {
+      "id": "vm_cloudship_prow",
+      "name": "云海灵舟船头一角孤岛",
+      "zh": "云海上一角灵舟船头作孤岛立足点，船身以外云海与留白相接",
+      "en": "A corner of a spirit-boat prow as isolated footing above a sea of clouds, beyond it cloud fading into blankness",
+      "usage": "凡人黑色巨舟/御风车、凌空出行；船体只取一角防巨型道具占幅失控",
+      "scenes": ["travel_water_wind", "battle_aerial"]
+    },
+    {
+      "id": "vm_antique_steps_darkwash",
+      "name": "复古石阶暗调晕染",
+      "zh": "复古石阶以暗调墨染收边，阶面向暗部晕开，仅人物立足处清晰",
+      "en": "Antique steps vignette-darkened, steps blurring into shadow, only the footing under the figure staying sharp",
+      "usage": "诡秘盘旋石梯/廷根石板街、神秘学铸铁穹顶车站；FH/FD 家族暗调收边对应款",
+      "scenes": ["western_society", "western_combat"]
+    },
+    {
+      "id": "vm_snowfield_island",
+      "name": "雪原孤岛淡墨",
+      "zh": "雪原以留白为底，人物脚下只余一小片淡墨雪坡孤岛，四边纯白",
+      "en": "Snowfield rendered as blank paper, a small faded-ink snow patch underfoot as the only ground, pure white margins",
+      "usage": "夜无疆冻土、凡人寒雾、玄鉴冬雪；留白即雪，不铺灰",
+      "scenes": ["travel_water_wind", "sect_quiet", "standoff"]
+    },
+    {
+      "id": "vm_wood_corridor_island",
+      "name": "木廊一角孤岛",
+      "zh": "木廊地板与一根廊柱入画一角，木质暖褐淡墨向画外消融",
+      "en": "A corner of wooden corridor floor and a single pillar in frame, warm brown ink dissolving off-frame",
+      "usage": "楼阁木廊/妆楼/丹阁；廊柱只取一根防纵深透视压角",
+      "scenes": ["boudoir_leisure", "sect_quiet", "palace_court"]
+    },
+    {
+      "id": "vm_pavilion_railing_island",
+      "name": "凭栏小亭孤岛",
+      "zh": "一角凭栏与小亭檐角入画，栏外留白如雾",
+      "en": "A stretch of railing and a pavilion eave corner in frame, beyond the railing blankness like mist",
+      "usage": "贵女凭栏轻搭标配收边；飞檐翘角一笔带过防古建细节抢镜",
+      "scenes": ["boudoir_leisure", "palace_court", "sect_quiet"]
+    },
+    {
+      "id": "vm_dune_feibai",
+      "name": "大漠沙丘飞白收边",
+      "zh": "沙丘脊线以赭石飞白扫出，丘体即止于留白，不画天地交界",
+      "en": "Dune ridge swept in ochre flying-white, the dune ending straight into blankness, no horizon line drawn",
+      "usage": "斗破塔戈尔大沙漠/荒原暮色；无天地线=防背景压实四角",
+      "scenes": ["battle_melee", "travel_water_wind", "standoff"]
+    },
+    {
+      "id": "vm_mist_cobble_island",
+      "name": "雾都石板街一角暗调收边",
+      "zh": "石板街一角以灰褐暗调收边，雾气吞没街景其余部分，人物立足处最实",
+      "en": "A corner of cobblestone street closed off in grey-brown dark vignette, fog swallowing the rest of the street, footing the sharpest",
+      "usage": "诡秘雾都街景/蒸汽列车月台；FH-040 暗调羊皮纸底对应收边",
+      "scenes": ["western_society", "western_combat"]
+    },
+    {
+      "id": "vm_brick_alley_dark",
+      "name": "红砖巷道暗角收束",
+      "zh": "矿渣巷红砖墙一角入画，四角以暗调收束压暗，仅人物居中清晰",
+      "en": "A corner of red-brick alley wall in frame, corners darkened in vignette, figure centered and clear",
+      "usage": "神秘学面板矿渣巷/红砖排屋；暗巷激战时防砖墙纹样满幅铺开",
+      "scenes": ["western_combat", "western_society"]
+    },
+    {
+      "id": "vm_altar_circle_island",
+      "name": "法坛阵纹孤岛",
+      "zh": "法坛石台与阵纹一角作孤岛，阵纹淡金描线，台外草原虚化留白",
+      "en": "Altar platform with circle lines as isolated ground, lines in pale gold, grassland beyond blurring into blankness",
+      "usage": "凡人草原法坛/玉亭传送阵；阵纹走水墨淡金不走发光圆环",
+      "scenes": ["battle_spell", "sect_quiet", "standoff"]
+    },
+    {
+      "id": "vm_battlefield_debris_fade",
+      "name": "战场残甲碎石淡墨消融",
+      "zh": "脚下残甲断刃碎石以淡墨散点，向四周晕散消融，战尘以飞白收边",
+      "en": "Broken armor, blades and rubble scattered as faded ink specks, dissolving outward, battle dust edged in flying-white",
+      "usage": "近战厮杀收边（战斗配方 ④ 孤岛宣纸留白）；碎石密度低写防抢镜",
+      "scenes": ["battle_melee", "western_combat", "battle_aerial"]
+    },
+    {
+      "id": "vm_boudoir_screen_island",
+      "name": "妆楼纱幔孤岛",
+      "zh": "一角妆台屏风与垂落纱幔作孤岛，织物边缘淡墨晕散，四边留白",
+      "en": "A corner of dressing table, screen and hanging gauze as isolated ground, fabric edges dissolving in faded ink, blank margins",
+      "usage": "大奉妆楼纱幔、花楼风情收边；纱幔与薄纱面料条款联动配微逆光",
+      "scenes": ["boudoir_leisure", "western_society"]
+    }
+  ]
+}

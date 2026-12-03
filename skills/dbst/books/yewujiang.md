@@ -45,6 +45,9 @@
 - 永夜冻土密林·黑白双树：暴雪、黑漆漆密林、猩红眼睛、地光（#1-#4）；万龙驮坟冰棺（laocan 档 #608）；太极纹理虚空（yinjiuxu 档 #760）。
 
 **「媚」的表达方式与尺度**
+
+> **尺度：跟受众走、不跟书走（用户 2026-12-02）**：当前动漫／漫画／游戏的人物身材与衣着整体往凸显身材方向走，全库成年角色的着装默认往这个方向设计——紧身剪裁、高开衩、露肩／露背／露腰、抹胸、束腰、镂空、贴身衣料等，妩媚型取上限，不限妩媚型；东方书用本书自己的服制语汇与设计锚。下文「媚」段里的「不宜」只是原文事实，不作禁令（仍有效的只有：未成年零适用、露骨性展示不采、服制语汇与设计锚用本书自己的）。方案 B：保守长袍长裙也可保留本书服制语汇与设计锚，改用高领镂空／挖肩／侧高开衩／收腰鱼尾／露背等手法凸显身材，详见 BOOKS.md §〇.7。
+
 - 服制剪裁：靠束身勾勒，不靠露肤——「束紧其身体，勾勒出完美的曲线」（tangyushang #490）；宽松裘皮斗篷「难掩她异常美好的曲线」（#5）；白鞋白袜下一截雪白小腿（mengzhiyu #638）。露肩/开叉/抹胸/酥胸 0 命中；露肤只见战损（liqingyue #183 肩头、小腿、玉足因衣裙破损而露）。
 - 姿态：袅娜 69/64、亭亭玉立 32、执杯、托炉踏月（#311）、抱琵琶（#661）、赤足蔻丹（#847）；通用词「身段高挑修长、腰肢纤柔」。
 - 神态：底色高冷 93/冷艳 48；媚＝眸波流转＋浅笑（「微笑时眸波流转，居然有几分魅惑感」yunwangshu #617；「顾盼生辉…烟视媚行」#661）；慕强凝视（#628）。
@@ -63,4 +66,4 @@
 
 **范本**：huizhang（素衣银发＋夜雨青砖小院＋伞面一点暖黄，最贴「墨夜＋暖点」）、qingtian（金白天光作点睛，天光母题）、mengzhiyu（披散紫发＋素净紫裙＋白鞋白袜＋星辉）。
 
-**出处清单**：着装档案 qinming、liqingyue、huizhang、mengzhiyu、tangyushang、yunwangshu、duanyin、xuantu、qigen、luyu、zhoutian、mushinian、niuwuwei、yugensheng、kongyuanxing、xuyuan、caoqianqiu、liumo、laocan、yinjiuxu、wuyaozu、mengxinghai；profiles 唐瑾/司夜璃/姚若仙/李清虚/沐清/温灵溪/姜苒/崔贺；原文 `analysis/yewujiang/text/chapters/<N>.txt`（#N＝章号；bundle-N.txt 仅提及计数表，未作依据）；plugin/data/prompts.json；tools/handraw-style/STYLES.md。
+**出处清单**：着装档案 qinming、liqingyue、huizhang、mengzhiyu、tangyushang、yunwangshu、duanyin、xuantu、qigen、luyu、zhoutian、mushinian、niuwuwei、yugensheng、kongyuanxing、xuyuan、caoqianqiu、liumo、laocan、yinjiuxu、wuyaozu、mengxinghai；profiles 唐瑾/司夜璃/姚若仙/李清虚/沐清/温灵溪/姜苒/崔贺；原文 `analysis/yewujiang/text/chapters/<N>.txt`（#N＝章号；bundle-N.txt 仅提及计数表，未作依据）；plugin/data/books/yewujiang/portraits.json（原 prompts.json）；tools/handraw-style/STYLES.md。

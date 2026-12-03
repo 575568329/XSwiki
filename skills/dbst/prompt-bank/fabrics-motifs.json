@@ -1,0 +1,755 @@
+{
+  "version": 1,
+  "updated": "2026-12-03",
+  "id": "dbst-prompt-bank/fabrics-motifs",
+  "note": "传统面料质感/传统纹样/9 书色彩谱三组积木。面料与纹样精选自 cys-portrait-prompts/references/亚洲年轻女性穿搭词库.json 的汉服_面料工艺（45 条）与汉服_纹样（83 条）及中国传统色（203 条），并与 books/design-lock.json 的各书专属锚逐条对齐；西幻面料与纹样取自诡秘之主/黎明之剑/神秘学面板条目。绝不照抄现代词（牛仔裤/西装/赛博/精灵系零收录）。books 字段是防跨书乱串的硬约束：标注具体书 id 的条目不得用于其他书；shared_eastern（FE-013 六书通用）/shared_western（FH/FD 三书通用）可在对应世界内自由取用；每条默认仍需过该书 design-lock 的 banned 检查。",
+  "usageRules": [
+    "世界观服制第一红线：面料/纹样先过该书条目服制语汇，再谈凸显身材（BOOKS §〇.7）；斗破禁用交领/广袖/腰封/丝绦/玉簪/步摇，遮天与夜无疆 generic_banned 详见 design-lock.json",
+    "薄纱/透纱类面料必须联动 ls_backlight_sheer 微逆光，透肤写法按 POSES §九（一个部件一条提示词；禁现抹胸）",
+    "每张卡至少 3 个本书专属设计锚（服制轮廓/色彩/纹样或饰物/场景母题各计一，≥2 个专属）才过 check-design.mjs",
+    "露肤尺度不按书设限（用户 2026-12-02 方案 B）：本文件只管服制语汇与质感，剪裁路线（法 A-H）由 scene-routing.json 场景维度决定"
+  ],
+  "fabrics": [
+    {
+      "id": "fb_satin_drape",
+      "name": "垂坠光泽软缎",
+      "en": "clinging lustrous soft satin with deep drape following the body line",
+      "texture": "缎面垂坠、随身形起水波状高光，贴身处光泽成片、褶皱处沉暗",
+      "books": ["shared_eastern"],
+      "note": "法 A（藏而显）主力面料：不开衩靠曲线光影赢；玄鉴直襟软缎长衫、束裙利落收腰通用"
+    },
+    {
+      "id": "fb_cicada_gauze",
+      "name": "单层蝉翼薄纱（轻罗/素绡）",
+      "en": "single-layer cicada-wing sheer gauze, near-transparent, one or two tenths of pale mist density",
+      "texture": "薄如蝉翼近乎透明，单层纱只是一层一两成浓度的极淡粉雾，只在褶皱与叠层处加深",
+      "books": ["shared_eastern"],
+      "note": "透纱实证主力（浮香 L 稿、孟灼云 H 系）：必配 ls_backlight_sheer 微逆光；透肤写法按 POSES §九，禁与「抹胸」同现；玄鉴蝉翼薄纱外衫、大奉落地透纱外裙"
+    },
+    {
+      "id": "fb_luo_flower",
+      "name": "花罗（杭罗暗纹罗）",
+      "en": "figured silk luo gauze with subtle tonal lattice weave",
+      "texture": "罗孔细密透气，暗纹提花若隐若现，垂感轻软带哑光",
+      "books": ["shared_eastern"],
+      "note": "cys 汉服_面料工艺词条：宋制雅致外衫、夏季宗门常服"
+    },
+    {
+      "id": "fb_yunjin",
+      "name": "云锦",
+      "en": "Nanjing yunjin brocade with cloud-pattern gold-thread weave",
+      "texture": "重锦厚挺，金线彩绒织出云形团花，光泽沉华贵",
+      "books": ["dafengdagengren", "xuanjianxianzu"],
+      "note": "cys：明制制度华服与帝裔礼服；玄鉴金只作细纹不铺满（banned: 金铺满）"
+    },
+    {
+      "id": "fb_zhijin_brocade",
+      "name": "织金锦",
+      "en": "gold-woven brocade, gold thread as fine line-work not full coverage",
+      "texture": "金线织入锦面成纹，金只作线与点，底色深沉",
+      "books": ["shared_eastern"],
+      "note": "cys：织金裙襕、绛紫织金礼服；织金≠金铺满，各书 banned 检查后用"
+    },
+    {
+      "id": "fb_song_jin",
+      "name": "宋锦暗纹提花",
+      "en": "Song brocade with restrained tone-on-tone jacquard",
+      "texture": "锦面细密平整，同色系经纬提花，光泽内敛",
+      "books": ["shared_eastern"],
+      "note": "cys：宋制雅致（月白+烟柳绿/藕荷+黛蓝）外衣；文人儒雅型"
+    },
+    {
+      "id": "fb_zhuanghua_satin",
+      "name": "妆花缎",
+      "en": "zhuanghua satin with multi-color woven floral medallions",
+      "texture": "缎底挖梭妆花，彩色花头分色织入，缎面莹润",
+      "books": ["dafengdagengren", "xuanjianxianzu"],
+      "note": "cys：明制端庄（沉香+妆花红）；嫁衣/正装礼服级"
+    },
+    {
+      "id": "fb_zhang_velvet_satin",
+      "name": "漳缎（起绒缎）",
+      "en": "Zhang velvet-pile satin",
+      "texture": "缎地起绒成纹，绒面哑光、缎底反光，双质感对照",
+      "books": ["shared_eastern"],
+      "note": "cys：冬装华服，御寒与贵气并存；夜无疆裘皮之外的东方替代"
+    },
+    {
+      "id": "fb_kesi",
+      "name": "缂丝",
+      "en": "kesi slit-tapestry silk with crisp color boundaries",
+      "texture": "通经断纬，图案边界利落如刻，织物细薄坚韧",
+      "books": ["shared_eastern"],
+      "note": "cys：挖梭工艺、团花缂丝披肩；高阶礼器感，一卡一锚"
+    },
+    {
+      "id": "fb_fine_hemp",
+      "name": "素白细麻（夏布）",
+      "en": "plain fine white hemp cloth, matte and airy",
+      "texture": "麻布细密素净，哑光透气，褶皱硬朗",
+      "books": ["xuanjianxianzu", "fanrenxiuxianzhuan"],
+      "note": "玄鉴素白麻衣（55 档主力）、凡人麻衣高冠；凡人「素净无纹」原则"
+    },
+    {
+      "id": "fb_coarse_hemp",
+      "name": "粗布短褐",
+      "en": "coarse woven hemp short tunic, rough homespun",
+      "texture": "粗布织纹粗粝，色泽灰褐发暗，边缝毛糙",
+      "books": ["xuanjianxianzu", "fanrenxiuxianzhuan"],
+      "note": "玄鉴粗布短褐（凡人少年期）、杂役与山村少年"
+    },
+    {
+      "id": "fb_raw_silk_pi",
+      "name": "生绢",
+      "en": "raw silk juan, semi-matte with slight stiffness",
+      "texture": "绢面细腻微挺，光泽弱于缎，垂而不坠",
+      "books": ["shared_eastern"],
+      "note": "cys：内衬、中衣、裙里；与外层纱缎形成层次"
+    },
+    {
+      "id": "fb_xiangyun_sha",
+      "name": "香云纱",
+      "en": "gambiered Canton gauze, lacquered sheen with crackled patina",
+      "texture": "薯莨染涂层乌亮发暗，背面棕红，挺括凉爽",
+      "books": ["shared_eastern"],
+      "note": "cys：南方水乡、东海行舟装；玄鉴东海线可用"
+    },
+    {
+      "id": "fb_zhu_ramie",
+      "name": "苎麻",
+      "en": "ramie linen, crisp matte weave",
+      "texture": "苎麻纤维长而挺，布面爽括，哑白带青",
+      "books": ["shared_eastern"],
+      "note": "cys：平民与修士杂役装；比细麻更粗更挺"
+    },
+    {
+      "id": "fb_crepe_gauze",
+      "name": "绉纱",
+      "en": "silk crepe gauze with fine crinkle texture",
+      "texture": "表面细绉纹，光在绉理上碎成星点，垂坠柔软",
+      "books": ["shared_eastern"],
+      "note": "cys：披帛、舞衣飘带；大奉花魁轻纱叠层"
+    },
+    {
+      "id": "fb_heavy_cloud_satin",
+      "name": "重磅云缎",
+      "en": "heavy-weight duchess satin, deep fold shadows",
+      "texture": "重磅厚缎坠感极强，褶皱阴影深，光泽成面",
+      "books": ["xuanjianxianzu", "dafengdagengren"],
+      "note": "玄鉴直襟软缎长衫重磅变体、大奉正装襦裙；法 A 包臀鱼尾首选"
+    },
+    {
+      "id": "fb_fox_fur_white",
+      "name": "雪白狐裘",
+      "en": "snow-white fox fur mantle, dense soft pile",
+      "texture": "绒毛蓬松细密，霜白近纯白，锋毛带银尖",
+      "books": ["xuanjianxianzu", "dafengdagengren", "zhetian"],
+      "note": "冬日贵气件；斗破全书 0 处禁用（BOOKS §〇.1），跨书严禁带入斗破"
+    },
+    {
+      "id": "fb_feather_cloak",
+      "name": "羽衣绒羽（金德羽衣/羽氅）",
+      "en": "feather cloak with layered down and gilded feather tips",
+      "texture": "层叠羽片疏密有致，绒羽柔软、翎羽挺括，羽尖可点金",
+      "books": ["xuanjianxianzu", "zhetian"],
+      "note": "玄鉴金德羽衣/羽氅（design-lock motif）、帝裔大氅；金羽只归金羽与帝裔"
+    },
+    {
+      "id": "fb_beast_fur_coat",
+      "name": "兽皮大衣/裘皮斗篷",
+      "en": "heavy beast-fur greatcoat, shaggy untamed pelt",
+      "texture": "兽皮厚革为底、长毛粗犷，色深褐近黑，毛锋凌乱带风霜感",
+      "books": ["yewujiang"],
+      "note": "夜无疆冻土城邦御寒装（design-lock costume 锚）；禁白昼青绿淡彩"
+    },
+    {
+      "id": "fb_wujin_iron_scales",
+      "name": "黑铁乌金甲片",
+      "en": "black wujin metal scale plates with dark gold sheen at edges",
+      "texture": "甲片乌黑近铁，片缘磨出乌金流光，冷硬压手",
+      "books": ["xuanjianxianzu", "zhetian"],
+      "note": "玄鉴乌金甲、遮天乌金棍/龙纹黑金同源；武将与帝威"
+    },
+    {
+      "id": "fb_mingguang_steel",
+      "name": "精钢明光甲",
+      "en": "polished mingguang cuirass with chest mirror plates",
+      "texture": "精钢打磨如镜，胸前护镜反天光，甲缘錾兽首",
+      "books": ["zhetian", "shared_eastern"],
+      "note": "明光铠原型（chinese-style.md 三国两晋）；反光只写「映天光」不写自发光"
+    },
+    {
+      "id": "fb_shentie_armor",
+      "name": "神铁甲胄",
+      "en": "divine-iron armor, dark and weighty with rune etching",
+      "texture": "神铁色沉近黑，甲体厚重，錾痕古朴",
+      "books": ["zhetian"],
+      "note": "遮天 design-lock costume 锚；配道纹/龙纹黑金"
+    },
+    {
+      "id": "fb_rune_armor",
+      "name": "符文甲（仙篆錾刻）",
+      "en": "armor etched with archaic talisman script, non-luminous",
+      "texture": "甲面錾刻古篆符文，刻痕内填暗金或朱砂，哑光不发光",
+      "books": ["yewujiang"],
+      "note": "夜无疆符文甲（design-lock 锚）；仙篆只錾刻不发光，光路红线"
+    },
+    {
+      "id": "fb_velvet_western",
+      "name": "天鹅绒（维多利亚丝绒）",
+      "en": "Victorian silk velvet, deep pile with shifting light",
+      "texture": "绒毛致密，光随角度流转，暗部近乎吞光",
+      "books": ["guimizhizhu", "limingzhijian", "wojiazaileshenmixuemianban"],
+      "note": "西幻礼服/斗篷/束腰外袍；诡秘暗红丝绒束腰长裙"
+    },
+    {
+      "id": "fb_wool_broadcloth",
+      "name": "厚呢羊毛呢料",
+      "en": "heavy wool broadcloth, dense matte nap",
+      "texture": "呢面细腻厚实，哑光吃光，剪裁利落不起皱",
+      "books": ["limingzhijian", "wojiazaileshenmixuemianban", "guimizhizhu"],
+      "note": "黎明之剑厚呢军大衣、神秘学深蓝校服呢料/粗呢深褐（替换句原文）"
+    },
+    {
+      "id": "fb_victorian_lace",
+      "name": "维多利亚蕾丝（水溶蕾丝/镂空蕾丝）",
+      "en": "Victorian water-soluble lace with floral openwork",
+      "texture": "蕾丝花纹镂空细密，边缘扇齿形，半透处只透轮廓不透肤色细节",
+      "books": ["guimizhizhu", "wojiazaileshenmixuemianban"],
+      "note": "cys 蕾丝系（镂空蕾丝/水溶蕾丝）；诡秘淑女手套、领口胸衣；透肤防跨入东方薄纱写法"
+    },
+    {
+      "id": "fb_mesh_panel",
+      "name": "网纱拼接/薄纱叠层",
+      "en": "sheer mesh panels and layered chiffon inserts",
+      "texture": "网纱细孔半透，叠层处雾感加重，拼接缘以滚边收口",
+      "books": ["shared_eastern", "shared_western"],
+      "note": "BOOKS §〇.7 手法 ⑤（局部透视拼接）通用结构词；必须长在该书世界观服制内（如东方写披帛/外衫拼接、西幻写礼服肩袖拼接）"
+    },
+    {
+      "id": "fb_worn_leather",
+      "name": "做旧牛皮/皮革",
+      "en": "distressed oiled leather with worn creases",
+      "texture": "皮面磨旧起褶，哑光油润，边角磨白露出底色",
+      "books": ["limingzhijian", "guimizhizhu", "wojiazaileshenmixuemianban", "doupocangqiong"],
+      "note": "西幻佣兵/冒险者护具、靴件；斗破佣兵营地/黑角域装束可取（皮衣是斗破原文语汇）"
+    },
+    {
+      "id": "fb_fine_wool_tweed",
+      "name": "细纹花呢",
+      "en": "fine herringbone tweed",
+      "texture": "人字细纹织路清晰，灰蓝杂色纱线，哑光挺括",
+      "books": ["wojiazaileshenmixuemianban"],
+      "note": "神秘学面板 design-lock motif（细纹花呢）；公学制服/猎装"
+    },
+    {
+      "id": "fb_whalebone_corset_satin",
+      "name": "鲸骨束腰缎面",
+      "en": "whale-bone corset over satin, cinched waist structure",
+      "texture": "鲸骨撑出硬挺弧线，缎面绷紧反光，系带交叉在后背",
+      "books": ["guimizhizhu"],
+      "note": "诡秘鲸骨裙撑/束腰（design-lock 锚）；法 A 西式对应（束腰勒细腰+贴身长礼服+及肘长手套）"
+    },
+    {
+      "id": "fb_jiaoxiao_silk",
+      "name": "蛟绡（鲛绡透纱）",
+      "en": "mermaid-silk jiaoxiao gauze, faint pearl sheen",
+      "texture": "蛟绡轻软带极淡珠光，湿而不沾，透而不廓",
+      "books": ["xuanjianxianzu"],
+      "note": "玄鉴东海海夷/龙宫线（cys 鲛绡透纱裙词条同源）；透纱铁律与透肤写法照旧"
+    },
+    {
+      "id": "fb_grey_coarse_wool",
+      "name": "灰白粗纺毛料",
+      "en": "coarse grey-white homespun wool",
+      "texture": "粗纺毛纱杂色灰白，呢面糙手，保暖厚重",
+      "books": ["wojiazaileshenmixuemianban", "fanrenxiuxianzhuan"],
+      "note": "近代底层与山村冬装；与精呢对照出阶层感"
+    }
+  ],
+  "motifs": [
+    {
+      "id": "mo_crescent_lakewave",
+      "name": "弯月湖波纹",
+      "en": "crescent moon over lake-wave line-work",
+      "books": ["xuanjianxianzu"],
+      "note": "李家袖口绘纹身份锚（design-lock：弯月湖波纹/身份靠袖口绘纹）——去名字辨书的头号锚"
+    },
+    {
+      "id": "mo_crescent_moon",
+      "name": "月牙纹",
+      "en": "slim crescent motif",
+      "books": ["xuanjianxianzu"],
+      "note": "design-lock motif；裙裾/帷帽垂缘细绣"
+    },
+    {
+      "id": "mo_qilin_leap",
+      "name": "麒麟扑跃",
+      "en": "leaping qilin in gold line-work on ink-black robe",
+      "books": ["xuanjianxianzu"],
+      "note": "墨袍麒麟金纹（design-lock）；金只作细纹线稿不铺金底"
+    },
+    {
+      "id": "mo_chilong_dragon",
+      "name": "螭龙纹",
+      "en": "hornless chilong dragon scroll on bronze",
+      "books": ["xuanjianxianzu"],
+      "note": "螭龙纹镜架（design-lock）；器物纹，不绣衣身"
+    },
+    {
+      "id": "mo_ink_black_clouds",
+      "name": "淡墨黑云玄纹",
+      "en": "pale-ink black cloud bands",
+      "books": ["xuanjianxianzu", "fanrenxiuxianzhuan"],
+      "note": "淡墨基调的暗纹表达；两书共享但笔意不同——玄鉴守成直线、凡人藏锋内敛"
+    },
+    {
+      "id": "mo_butterfly",
+      "name": "蝶纹",
+      "en": "fluttering butterfly scatter motif",
+      "books": ["xuanjianxianzu"],
+      "note": "蝶纹裙袍（design-lock costume）；裙面散点蝶纹"
+    },
+    {
+      "id": "mo_bronze_mirror",
+      "name": "青灰铜镜纹",
+      "en": "bronze mirror roundel with patina",
+      "books": ["xuanjianxianzu"],
+      "note": "青灰铜镜（design-lock）；手持镜或腰间镜袋，鉴族身份"
+    },
+    {
+      "id": "mo_sleeve_green_flame",
+      "name": "袖绣青色火焰（衣领绣树叶）",
+      "en": "azure flame embroidery on cuff, leaf stitch on collar",
+      "books": ["fanrenxiuxianzhuan"],
+      "note": "design-lock motif（袖绣青色火焰/衣领绣树叶）：身份靠袖领绣标"
+    },
+    {
+      "id": "mo_suzaku_ring",
+      "name": "朱雀环焰纹",
+      "en": "vermilion suzaku flame ring",
+      "books": ["fanrenxiuxianzhuan"],
+      "note": "朱雀环/火凤巾（design-lock）；一点朱红法器原则——朱红只此一处"
+    },
+    {
+      "id": "mo_cinnabar_talisman",
+      "name": "朱红符箓符文",
+      "en": "cinnabar talisman script on yellow paper charm",
+      "books": ["fanrenxiuxianzhuan"],
+      "note": "六丁天甲符（design-lock）；符箓贴身或悬腰，朱砂笔意"
+    },
+    {
+      "id": "mo_daowen",
+      "name": "道纹",
+      "en": "archaic dao-line scroll pattern",
+      "books": ["zhetian", "yewujiang"],
+      "note": "两书共享母题：遮天帝兵道纹、夜无疆器物道纹；写法上遮天更苍莽、夜无疆更篆刻"
+    },
+    {
+      "id": "mo_yuantianwen",
+      "name": "源天纹",
+      "en": "source-heaven veins glowing faintly in stone",
+      "books": ["zhetian"],
+      "note": "design-lock motif；源石/神源内里纹路，哑光不发光"
+    },
+    {
+      "id": "mo_dragon_blackgold",
+      "name": "龙纹黑金",
+      "en": "dragon scroll in black-gold on dark robe",
+      "books": ["zhetian"],
+      "note": "design-lock motif；九龙袍/龙纹鼎同族；帝威专属"
+    },
+    {
+      "id": "mo_bronze_beastface",
+      "name": "青铜锈色兽面纹",
+      "en": "verdigris bronze taotie beast mask",
+      "books": ["zhetian"],
+      "note": "青铜古殿/青铜巨棺系；锈青作色不作脏"
+    },
+    {
+      "id": "mo_lihuo_rune",
+      "name": "离火符文",
+      "en": "li-flame sigil ring around single-colored flame",
+      "books": ["doupocangqiong"],
+      "note": "本命异火/森白火印（design-lock）：一角色一色一火，符文环随火色"
+    },
+    {
+      "id": "mo_badge_goldstar",
+      "name": "徽章金星纹",
+      "en": "guild badge with single gold star inlay",
+      "books": ["doupocangqiong"],
+      "note": "胸前徽章金星（design-lock）：行会气身份锚；银纹变体给无火角色"
+    },
+    {
+      "id": "mo_clan_sigil",
+      "name": "族纹符纹",
+      "en": "clan sigil crest, angular unknown script",
+      "books": ["doupocangqiong"],
+      "note": "族纹/诡异行文（design-lock）；不识读的古怪笔画感"
+    },
+    {
+      "id": "mo_douqi_wings",
+      "name": "斗气双翼纹",
+      "en": "dou-qi energy wings in single hue",
+      "books": ["doupocangqiong"],
+      "note": "斗气双翼/斗气铠甲（design-lock）；水墨笔意画 energy 轮廓防 CG（ls_spell_ink_wash）"
+    },
+    {
+      "id": "mo_huiyun_clouds",
+      "name": "回云纹",
+      "en": "returning-cloud scroll border",
+      "books": ["dafengdagengren"],
+      "note": "design-lock motif：补子缘边/袍服滚边；明代官样云纹"
+    },
+    {
+      "id": "mo_buzi_birds",
+      "name": "补子禽鸟纹（锦鸡/云雁/白鹇/鹭鸶）",
+      "en": "mandarin-square civil-rank bird panel",
+      "books": ["dafengdagengren"],
+      "note": "design-lock motif（锦鸡/云雁/白鹇/鹭鸶按品级）：文官补子，制度浓色不淡彩"
+    },
+    {
+      "id": "mo_python_mang",
+      "name": "蟒纹",
+      "en": "four-claw mang python meander",
+      "books": ["dafengdagengren"],
+      "note": "蟒袍（design-lock costume/motif）：权宦与赐服；四爪别写成龙"
+    },
+    {
+      "id": "mo_plum_lotus",
+      "name": "梅花纹/荷花纹",
+      "en": "plum blossom and lotus scatter",
+      "books": ["dafengdagengren"],
+      "note": "design-lock motif；闺阁与妆楼系女眷纹样"
+    },
+    {
+      "id": "mo_taiji_fish",
+      "name": "太极鱼纹",
+      "en": "yin-yang fish swirl roundel",
+      "books": ["dafengdagengren"],
+      "note": "design-lock motif（太极鱼/风水盘）：术士与观星楼系"
+    },
+    {
+      "id": "mo_thunder_leiwen",
+      "name": "雷纹",
+      "en": "thunder meander angular spiral band",
+      "books": ["xuanjianxianzu", "yewujiang"],
+      "note": "玄鉴雷纹玄瓶（design-lock）、夜无疆雷篆；器物錾纹为主"
+    },
+    {
+      "id": "mo_xianzhuan",
+      "name": "仙篆",
+      "en": "immortal seal-script etching",
+      "books": ["yewujiang"],
+      "note": "design-lock motif：器物表面古篆；只錾刻填色不发光"
+    },
+    {
+      "id": "mo_youming_silk",
+      "name": "幽冥蚕丝纹",
+      "en": "netherworld silk threads with cold sheen",
+      "books": ["yewujiang"],
+      "note": "design-lock motif：丝线暗光流转，冷调细线不写发光"
+    },
+    {
+      "id": "mo_baoxiang_flower",
+      "name": "卷草宝相花",
+      "en": "scrolling vine and baoxiang floral medallion",
+      "books": ["shared_eastern"],
+      "note": "cys 汉服_纹样（宝相花/卷草纹）：东方礼服通用主花；各书降饱和到该书基调"
+    },
+    {
+      "id": "mo_chanzhi_lian",
+      "name": "缠枝莲纹",
+      "en": "interlocking lotus branch scroll",
+      "books": ["shared_eastern"],
+      "note": "cys（缠枝莲/缠枝花）：裙襕滚边、袖口缘饰"
+    },
+    {
+      "id": "mo_haishui_jiangya",
+      "name": "海水江崖纹",
+      "en": "sea-water and cliff hem band",
+      "books": ["dafengdagengren", "shared_eastern"],
+      "note": "cys：明制袍服底襕；大奉官服下摆标准纹"
+    },
+    {
+      "id": "mo_cloud_dragon",
+      "name": "云龙纹",
+      "en": "dragon weaving through cloud scroll",
+      "books": ["zhetian", "shared_eastern"],
+      "note": "cys（云龙纹/戏珠龙纹）；遮天九龙袍、大奉蟒袍近亲——龙爪数按书分"
+    },
+    {
+      "id": "mo_xiangyun_four",
+      "name": "祥云四合云纹",
+      "en": "four-part auspicious cloud rosette",
+      "books": ["shared_eastern"],
+      "note": "cys（祥云纹/四合云/如意云纹）：披帛、云肩通用"
+    },
+    {
+      "id": "mo_huiwen_wanzi",
+      "name": "回纹/万字纹",
+      "en": "fret and swastika-key geometric borders",
+      "books": ["shared_eastern"],
+      "note": "cys：缘边几何带；只作窄滚边不作满铺"
+    },
+    {
+      "id": "mo_crane_clouds",
+      "name": "鹤羽飞云纹",
+      "en": "crane feathers drifting on cloud band",
+      "books": ["shared_eastern"],
+      "note": "cys（仙鹤纹）：仙鹤+流云组合；鹤氅、羽衣近亲纹样"
+    },
+    {
+      "id": "mo_babao_dharmacakra",
+      "name": "八宝法轮纹（八吉祥）",
+      "en": "eight auspicious treasure emblems ring",
+      "books": ["shared_eastern"],
+      "note": "cys（八吉祥/杂宝纹/暗八仙）：佛道器物纹；僧衣法器系"
+    },
+    {
+      "id": "mo_lianzhu_pearls",
+      "name": "联珠纹",
+      "en": "string-of-pearls circular border",
+      "books": ["shared_eastern"],
+      "note": "cys：团窠外环联珠；隋唐锦样，配团花用"
+    },
+    {
+      "id": "mo_guibei_tortoise",
+      "name": "龟背纹",
+      "en": "tortoise-shell hexagon lattice",
+      "books": ["shared_eastern"],
+      "note": "cys：几何底纹；作暗底衬托主花"
+    },
+    {
+      "id": "mo_arcane_sigil_ring",
+      "name": "奥术符文环",
+      "en": "arcane sigil ring etched on baseplate, non-luminous etching",
+      "books": ["limingzhijian"],
+      "note": "design-lock（奥术符文/符文基板）：符文基板刻纹；发光只许一处冷调魔能光（ls_arcane_cold_glow）"
+    },
+    {
+      "id": "mo_sword_plough",
+      "name": "剑与犁徽记",
+      "en": "sword-and-plough imperial crest",
+      "books": ["limingzhijian"],
+      "note": "design-lock motif：帝国徽记布幔/军装佩章"
+    },
+    {
+      "id": "mo_black_red_banner",
+      "name": "黑底红纹徽记",
+      "en": "black field with crimson device banner",
+      "books": ["limingzhijian"],
+      "note": "design-lock motif：黑底红纹；骑士团与军团旗记"
+    },
+    {
+      "id": "mo_gear_thorn",
+      "name": "齿轮荆棘纹",
+      "en": "gear-and-thorn interlocked emblem",
+      "books": ["wojiazaileshenmixuemianban"],
+      "note": "design-lock motif：机械与神学的复合徽记；西幻蒸汽面"
+    },
+    {
+      "id": "mo_eagle_spread",
+      "name": "展翅鹰徽",
+      "en": "spread-wing eagle crest",
+      "books": ["wojiazaileshenmixuemianban"],
+      "note": "design-lock motif：帝国纹章；铜绿旧金双色"
+    },
+    {
+      "id": "mo_laurel_gold_brooch",
+      "name": "金质月桂纹",
+      "en": "gold laurel wreath motif",
+      "books": ["wojiazaileshenmixuemianban"],
+      "note": "design-lock motif（金质月桂胸针）：学府荣誉件"
+    },
+    {
+      "id": "mo_seal_wax_grey",
+      "name": "灰白封印蜡纹",
+      "en": "grey-white sealing wax stamp impression",
+      "books": ["wojiazaileshenmixuemianban"],
+      "note": "design-lock motif：文书信物件；神秘学侧神秘感锚"
+    },
+    {
+      "id": "mo_dark_holy_sigil",
+      "name": "黑暗圣徽（无睫毛之眼）",
+      "en": "dark church holy sigil, lashless eye emblem",
+      "books": ["guimizhizhu"],
+      "note": "design-lock motif（黑暗圣徽/无睫毛之眼/全知之眼）：隐秘教会系"
+    },
+    {
+      "id": "mo_crimson_halfmoon",
+      "name": "半轮绯红月",
+      "en": "half crimson moon emblem",
+      "books": ["guimizhizhu"],
+      "note": "design-lock motif + 点睛色第一（半轮绯红月/红手套）；黎明之剑 banned——严禁跨书带入"
+    },
+    {
+      "id": "mo_tarot_emblem",
+      "name": "塔罗牌纹章",
+      "en": "tarot card sigil set",
+      "books": ["guimizhizhu"],
+      "note": "design-lock motif：灰雾之上圆桌系；牌面符号化不写文字"
+    },
+    {
+      "id": "mo_brass_sextant",
+      "name": "黄铜六分仪/黄铜丝线纹",
+      "en": "brass sextant and brass wire filigree",
+      "books": ["guimizhizhu"],
+      "note": "design-lock motif：占卜与机械复合件；黄铜作点睛第二色"
+    },
+    {
+      "id": "mo_storm_sigil",
+      "name": "风暴圣徽",
+      "en": "storm church sigil, wave-and-gale device",
+      "books": ["guimizhizhu"],
+      "note": "design-lock motif：七大教会之一；与黑暗圣徽同规格不同形"
+    },
+    {
+      "id": "mo_thorn_rose",
+      "name": "荆棘玫瑰暗纹",
+      "en": "thorned rose shadow damask",
+      "books": ["guimizhizhu"],
+      "note": "西幻暗黑通用（cys 荆棘玫瑰洛丽塔词系提纯）：诡秘暗黑底色 compatible；同纹样禁入东方书"
+    }
+  ],
+  "palettes_by_book": {
+    "xuanjianxianzu": {
+      "title": "玄鉴仙族",
+      "world": "eastern_xianxia",
+      "base": ["鉴铜青灰", "素白", "淡墨", "墨黑玄", "浅青"],
+      "accent": ["暗金", "朱砂绛", "暗金天光"],
+      "contractSentence": "画面以鉴铜青灰、素白与淡墨为基调，仅以眉心一点朱砂、暗金天光（或腰间一束金穗）作点睛色。",
+      "auxTraditionalColors": [
+        { "name": "月白", "en": "moon white", "usage": "内层衬裙、帷帽纱面" },
+        { "name": "鸦青", "en": "raven blue-black", "usage": "外袍暗部、夜行装" },
+        { "name": "缥碧", "en": "pale azure-green", "usage": "渌水大池边浅色衣" },
+        { "name": "黛蓝", "en": "indigo-deep blue", "usage": "藏青披风近亲色" },
+        { "name": "秋香", "en": "autumn ochre-yellow", "usage": "仅齐地身份可用（分配规则：秋香黄只归齐地）" }
+      ],
+      "accentPoint": "眉心一点朱砂或暗金天光一缕；紫只归紫烟（紫袍在 banned_template）；金只作细纹、穗、点",
+      "bannedTemplate": ["紫袍", "大面积艳红", "大面积胭脂", "金铺满", "潇洒泼墨"]
+    },
+    "fanrenxiuxianzhuan": {
+      "title": "凡人修仙传",
+      "world": "eastern_xianxia",
+      "base": ["玄墨", "素白", "青灰", "墨青灰调"],
+      "accent": ["一线银", "朱红", "赤红", "一点朱红"],
+      "contractSentence": "画面以玄墨、素白与青灰布色为基调，黑袍白衣青衫皆素净无纹，仅以一线银（面具/衫/发）或一件朱红法器择一作点睛色。",
+      "auxTraditionalColors": [
+        { "name": "缁色", "en": "black silk black", "usage": "玄墨近亲的深黑袍" },
+        { "name": "鸦青", "en": "raven blue-black", "usage": "灰道袍暗纹层" },
+        { "name": "月白", "en": "moon white", "usage": "雪白宫装内层" },
+        { "name": "竹青", "en": "bamboo green-grey", "usage": "青缎衣/青蚕袍的青" }
+      ],
+      "accentPoint": "一线银或一件朱红法器择一，绝不并发；素净无纹是身份感来源",
+      "bannedTemplate": ["大红衣袍", "大面积金色", "蓝金对撞", "粉红桃红", "潇洒飘逸"]
+    },
+    "zhetian": {
+      "title": "遮天",
+      "world": "eastern_xianxia",
+      "base": ["玄黑", "月白", "青铜锈青", "赭石", "荒古紫"],
+      "accent": ["赤金", "一线赤红", "血色残阳"],
+      "contractSentence": "画面以玄黑浓墨与月白留白为基调、青铜锈青与荒古紫为辅，仅以赤金与一线血色残阳作点睛色。",
+      "auxTraditionalColors": [
+        { "name": "玄青", "en": "abyss black-blue", "usage": "玄黑袍的蓝底深浅" },
+        { "name": "凝夜紫", "en": "night-congealed purple", "usage": "荒古紫的近亲深紫" },
+        { "name": "铅白", "en": "lead white", "usage": "月白衣裙的冷白" },
+        { "name": "缁色", "en": "black silk black", "usage": "帝袍玄黑层" }
+      ],
+      "accentPoint": "赤金一线与血色残阳只作天光或衣缘，不画光源本体（ls_sunset_warm_slant）",
+      "bannedTemplate": ["青绿淡彩", "明丽橙黄暖调", "粉红", "桃粉", "鹅黄"],
+      "genericBanned": ["交领"]
+    },
+    "doupocangqiong": {
+      "title": "斗破苍穹",
+      "world": "eastern_xianxia",
+      "base": ["玄黑", "月白", "石灰", "青衫", "银袍"],
+      "accent": ["碧绿", "森白", "深蓝", "金星", "紫金"],
+      "contractSentence": "画面以玄黑、月白与石灰的实色袍服为基调，仅以角色本命异火的一色（碧绿／森白／深蓝／金，择一）与胸前徽章的一点金星作点睛色。",
+      "auxTraditionalColors": [
+        { "name": "翡翠", "en": "jadeite green", "usage": "碧绿异火的实色近亲" },
+        { "name": "官绿", "en": "official green", "usage": "青衫实色袍" },
+        { "name": "品月", "en": "premium moon-blue", "usage": "深蓝异火/袍服蓝" },
+        { "name": "雪青", "en": "snow lilac", "usage": "银袍冷调衬色" }
+      ],
+      "accentPoint": "无火角色改为「仅以徽章银纹与皇室紫金作点睛色」；异火只取一色走 ls_spell_ink_wash 笔意",
+      "bannedTemplate": ["墨色浓淡与淡彩", "水墨一体灰调", "宣纸淡彩", "宽袍大袖"],
+      "genericBanned": ["交领", "广袖", "腰封", "丝绦", "玉簪", "步摇"],
+      "fabricBans": ["fb_fox_fur_white（斗破全书 0 处狐裘）"]
+    },
+    "dafengdagengren": {
+      "title": "大奉打更人",
+      "world": "eastern_wuxia",
+      "base": ["玄黑", "天青", "绯紫", "明黄", "金红", "月白"],
+      "accent": ["铜锣", "银锣", "金锣", "绣金线", "玉簪"],
+      "contractSentence": "画面以玄黑与天青为基调、绯紫·金红·明黄按阵营作品级色，仅以胸前锣牌的铜/银/金与绣金线作点睛色。",
+      "auxTraditionalColors": [
+        { "name": "海天霞", "en": "sea-sky rose", "usage": "花魁轻纱暖调" },
+        { "name": "绛紫", "en": "crimson purple", "usage": "绯紫的深层" },
+        { "name": "缃色", "en": "pale straw yellow", "usage": "明黄降饱和近亲" },
+        { "name": "妃色", "en": "consort pink-red", "usage": "闺阁与教坊司系" }
+      ],
+      "accentPoint": "品级色按阵营分配不混用；制度浓色绝不被淡彩冲成灰；花魁舞姬走轻纱叠层+落地透纱外裙（L 型）",
+      "bannedTemplate": ["青绿淡彩", "一线蓝金", "青莲色", "蓝紫渐变"]
+    },
+    "yewujiang": {
+      "title": "夜无疆",
+      "world": "eastern_xianxia",
+      "base": ["墨蓝近黑", "素白", "黛青", "夜雾"],
+      "accent": ["火泉橘红", "天光金白", "橘暖"],
+      "contractSentence": "画面以墨蓝近黑的夜雾底色与素白、黛青的素色衣袍为基调，仅以一束火泉橘红的暖光与周身天光金白（神环、光雨、金霞）作点睛色。",
+      "auxTraditionalColors": [
+        { "name": "黛蓝", "en": "indigo-deep blue", "usage": "墨蓝的蓝向层" },
+        { "name": "霜色", "en": "frost white", "usage": "冻土反光衣缘" },
+        { "name": "玄青", "en": "abyss black-blue", "usage": "夜雾深部" }
+      ],
+      "accentPoint": "火泉橘红是唯一暖源（ls_fire_spring_upglow 自下而上）；披散垂腰无冠无簪（generic_banned: 交领/发髻/玉冠/高马尾）",
+      "bannedTemplate": ["青绿淡彩", "白昼", "一线暗红"]
+    },
+    "limingzhijian": {
+      "title": "黎明之剑",
+      "world": "western_fantasy",
+      "base": ["白色", "黑色", "钢灰", "铁灰", "灰褐", "暗赭"],
+      "accent": ["金线", "淡金", "魔网蓝", "奥术蓝白", "深蓝"],
+      "contractSentence": "画面以白（制服／裙／甲）、黑（板甲／法袍／大氅）与钢灰为基调，暖赭只作纸底与壁炉光而不作衣色，仅以金线（徽记绣线／绶带／发丝）与魔网蓝（奥术光／全息投影）作点睛色。",
+      "auxTraditionalColors": [
+        { "name": "铅白", "en": "lead white", "usage": "白袍冷白防米黄" },
+        { "name": "老银", "en": "antique silver", "usage": "甲具与扣件" },
+        { "name": "藏青", "en": "navy indigo", "usage": "深蓝制服层" }
+      ],
+      "accentPoint": "白与蓝区域保留纸面本白与冷调不被暖赭浸染（冷调角色换句在 contractSentence）；允许一处稳定冷调魔能光源（ls_arcane_cold_glow）",
+      "bannedTemplate": ["煤气灯昏黄", "半轮绯红月", "青绿淡彩", "蓝金勾线", "大面积糖果色"],
+      "genericBanned": ["交领右衽", "束发", "腰间束带", "宽袍大袖", "发簪", "牛角头盔"]
+    },
+    "guimizhizhu": {
+      "title": "诡秘之主",
+      "world": "western_fantasy",
+      "base": ["炭黑", "铁黑", "深蓝近黑", "灰白", "银白", "羊皮纸灰褐"],
+      "accent": ["绯红", "黄铜", "暗金", "幽蓝"],
+      "contractSentence": "画面以炭黑、深蓝近黑与暗调羊皮纸灰褐为基调，煤气灯昏黄仅作光源、不作色块，仅以绯红（半轮红月、红手套、绣线）与黄铜作点睛色。",
+      "auxTraditionalColors": [
+        { "name": "雪青", "en": "snow lilac", "usage": "淑女裙装的冷紫灰" },
+        { "name": "缁色", "en": "black silk black", "usage": "黑燕尾服/黑薄风衣层" },
+        { "name": "银红", "en": "silver-tinged red", "usage": "绯红的降饱和变体" }
+      ],
+      "accentPoint": "绯红第一、黄铜第二、幽蓝第三（幽蓝仅灵界/通灵场景换「仅以幽蓝烛焰作唯一点睛色」）；煤气灯昏黄只走 ls_gaswarm_sourceonly",
+      "bannedTemplate": ["青绿淡彩", "蓝金勾线", "明亮天蓝", "糖果色", "赭金当主色"],
+      "genericBanned": ["牛角头盔", "全身铠甲", "中世纪骑士"]
+    },
+    "wojiazaileshenmixuemianban": {
+      "title": "我加载了神秘学面板",
+      "world": "western_fantasy",
+      "base": ["煤烟灰", "深灰", "墨蓝", "藏青", "呢褐"],
+      "accent": ["旧金", "铜绿", "昏黄"],
+      "contractSentence": "画面以煤烟灰、墨蓝呢料与粗呢深褐的低饱和近代色为基调，仅以面具旧金、铜器铜绿与煤气灯昏黄作点睛色。",
+      "auxTraditionalColors": [
+        { "name": "鸦青", "en": "raven blue-black", "usage": "墨蓝的冷深部" },
+        { "name": "茶色", "en": "tea brown", "usage": "呢褐降饱和近亲" },
+        { "name": "墨灰", "en": "ink grey", "usage": "煤烟灰的深部" }
+      ],
+      "accentPoint": "低饱和近代色为底，点睛只提旧金/铜绿锈点；女校裙摆压脚踝、收腰剪裁暗示（§〇.3 表）",
+      "bannedTemplate": ["高饱和鲜色", "宣纸米黄", "青绿淡彩", "羊皮纸暖赭", "宝蓝"],
+      "genericBanned": ["交领", "束发", "腰束带"]
+    }
+  }
+}

@@ -26,6 +26,7 @@ const S = globalThis.services;
 
 const cat = JSON.parse(fs.readFileSync(path.join(ROOT, 'plugin', 'data', 'books.json'), 'utf8'));
 const totalPortraits = cat.books.reduce((n, b) => n + b.portraits, 0);
+const xjCatPortraits = cat.books.find(b => b.id === 'xuanjianxianzu').portraits;
 
 test('书架只读书目目录：书目数、立绘数与 books.json 一致', () => {
   const books = S.getBooks();
@@ -34,7 +35,8 @@ test('书架只读书目目录：书目数、立绘数与 books.json 一致', ()
   assert.equal(books.reduce((n, b) => n + b.portraits, 0), totalPortraits);
   const xj = books.find(b => b.id === 'xuanjianxianzu');
   assert.equal(xj.stats.total, 792);
-  assert.equal(xj.portraits, 226);
+  assert.equal(xj.portraits, xjCatPortraits);
+  assert.ok(xj.portraits >= 226);
   assert.ok(Array.isArray(xj.factions) && xj.factions.length > 0 && Array.isArray(xj.generations));
 });
 
@@ -105,7 +107,7 @@ test('热更新清单 v2：内置即最新的书只记账；新增的书落 book
     assert.equal(ids.length, cat.books.length + 1);
     assert.ok(ids.includes('newbook'));
     assert.equal(S.getCharacter('newbook', 'zhujue').name, '主角');
-    assert.equal(S.getBooks().find(b => b.id === 'xuanjianxianzu').portraits, 226, '原有书的立绘数不应被头部覆盖冲掉');
+    assert.equal(S.getBooks().find(b => b.id === 'xuanjianxianzu').portraits, xjCatPortraits, '原有书的立绘数不应被头部覆盖冲掉');
     // 再查一次：已记账，不再下载
     fetched.length = 0;
     const r2 = await S.checkUpdates(true);

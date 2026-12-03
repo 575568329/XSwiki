@@ -38,6 +38,9 @@
 6. 火星废墟·荒败大雷音寺一间古殿：石佛、青铜古灯、菩提古树、红褐大地（#13/#14）。
 
 **「媚」的表达方式与尺度**（中性描述）
+
+> **尺度：跟受众走、不跟书走（用户 2026-12-02）**：当前动漫／漫画／游戏的人物身材与衣着整体往凸显身材方向走，全库成年角色的着装默认往这个方向设计——紧身剪裁、高开衩、露肩／露背／露腰、抹胸、束腰、镂空、贴身衣料等，妩媚型取上限，不限妩媚型；东方书用本书自己的服制语汇与设计锚。下文「媚」段里的「不宜」只是原文事实，不作禁令（仍有效的只有：未成年零适用、露骨性展示不采、服制语汇与设计锚用本书自己的）。方案 B：保守长袍长裙也可保留本书服制语汇与设计锚，改用高领镂空／挖肩／侧高开衩／收腰鱼尾／露背等手法凸显身材，详见 BOOKS.md §〇.7。
+
 - 服制剪裁：本书式样＝长裙曳地＋玉带束腰＋轻纱层叠「若隐若现」＋香肩/玉臂外露＋赤足（#347/#116-117/#120/#157）；不用短裙、紧身上衣、热裤（仅异星/现代段 #1127/#976）。
 - 姿态：袅娜摇曳、莲步款款、凌波踏波（#85/#199）、步步生莲（#200）、月下起舞背后一轮神月（#320）、托腮浅笑（jiziyue 档）。
 - 神态：眼波流转＋嫣然/甜笑（#118/#169）；核心是「既有魔女般的魅惑，又有神女的圣洁」#170 的反差，与「看不真切」的朦胧（瑶池圣女 #199、凤凰面具 #414）。
@@ -50,7 +53,7 @@
 - 最易混②玄鉴仙族（宗法世家·礼法森严）：(a) 色——遮天紫衣姬家/紫气东来/青铜锈青，玄鉴礼制朱红玄端；(b) 制——遮天世家子紫衣披发、皇族龙袍龙冠、骑士神铁甲胄只露双眼，玄鉴冠冕逢掖深衣；(c) 境——遮天禁区深渊/青铜棺/五色祭坛，玄鉴祠堂族学田庄。
 - （对斗破苍穹：玄黑月白冷底对橙黄暖调；荒古禁区对市井学院；宽袍披发对少年劲装。）
 
-**画风建议**（只建议，不改映射）
+**画风建议**（2026-12-01 已定现行垫图不换，以下候选仅作日后返工备选）
 - FE-013 贴合点：水墨写意＋大留白对上书中「白衣胜雪/披发/大袖飘飘」的飘逸系（白衣 716 次、披散 211 次）与荒原星空的空旷；适合 jiangtaixu、henrendadi、xiajiuyou 等白衣角色。
 - 冲突点：(1) 色——伊吹式几乎纯墨＋青绿淡彩，承载不了金血/金毛/赤鳞/紫衣/青铜等本书主色；(2) 质——潇洒笔触偏轻逸，书的气象是「苍凉与霸气」#1692、「雄姿盖世」#1557、「荒古」1414 次的厚重；(3) 兽形——已入库 4 个兽形在淡彩水墨里失色。
 - 候选① FE-040 Digital Chinese Gongbi Fantasy（张旺）：数位皴擦点染＋白描工笔结构，朱红/金/石青石绿矿物色——贴帝王/圣体/皇朝/甲胄的雄浑与金赤；需自带留白合同。
@@ -60,6 +63,6 @@
 **范本**：jiziyue（紫衣姬家＋托腮俏皮——本书独有色与神态）；henrendadi（月白衣裙＋青铜鬼脸面具＋青铜古殿——面具/月白/青铜三锚）；yefan（青衣披发＋头顶悬鼎＋星空古地——主角核心意象）。
 
 **出处清单**
-- 档案 id（plugin/data/archives.json，22 份全读）：yefan, pangbo, shenghuangzi, liheishui, jiziyue, duande, tufei, henrendadi, jichengdao, douzhanshengfo, dongfangtaiyi, jiangtaixu, laofengzi, longma, heihuang, tianhuangzi, litian, yetong, yangxi, gaijiuyou, xiajiuyou, wushidadi。
+- 档案 id（plugin/data/books/zhetian/portraits.json（原 archives.json），22 份全读）：yefan, pangbo, shenghuangzi, liheishui, jiziyue, duande, tufei, henrendadi, jichengdao, douzhanshengfo, dongfangtaiyi, jiangtaixu, laofengzi, longma, heihuang, tianhuangzi, litian, yetong, yangxi, gaijiuyou, xiajiuyou, wushidadi。
 - 原文：analysis/zhetian/text/chapters/<章号>.txt（文中 #N＝章号，共 1812 章，关键词窗口 grep）；**bundle-1~9.txt 仅为花名册提及计数表，未作文本依据**；baike-variants.json 全部 ok=false，无可用描述。
-- 其他：plugin/data/zhetian.json（107 人、五大秘境/帝兵/禁区 codex）；plugin/data/prompts.json（22 人现状，均用「青绿淡彩＋银白＋一线暗红」合同句）；tools/handraw-style/STYLES.md FE 家族＋参考图 FE-013/040/020/014/010/050。
+- 其他：plugin/data/books/zhetian/book.json（107 人、五大秘境/帝兵/禁区 codex）；plugin/data/books/zhetian/portraits.json（原 prompts.json）（22 人现状，均用「青绿淡彩＋银白＋一线暗红」合同句）；tools/handraw-style/STYLES.md FE 家族＋参考图 FE-013/040/020/014/010/050。

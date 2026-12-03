@@ -7,7 +7,7 @@
 //   --ref  ：临时换垫图（测某本书的候选画风用；正式映射在 style-ref.json，一书一张）
 // 对照模式（环境变量）：CMP_REF=<参考图绝对路径> [CMP_TAG=FE-048] [CMP_PROMPT=<换壳后的提示词文件>]
 //   → 输出 <人物目录>/compare/<CMP_TAG>.jpg（对照图只落这里，不会顶替 candidate.jpg，更不会进插件数据）
-//   局部改绘也走这里：CMP_REF=<某张合格成图的副本> + CMP_PROMPT=<编辑指令文件>（POSES §九.9）。底稿先复制到 _tmp/work/<任务>/，
+//   局部改绘也走这里：CMP_REF=<某张合格成图的副本> + CMP_PROMPT=<编辑指令文件>（POSES §十）。底稿先复制到 _tmp/work/<任务>/，
 //   不要直接指 compare/ 里的文件；参考图缓存统一落 _tmp/work/_refcache/。多图输入（图一人物穿图二服装）用 gen-portrait.mjs i2i --ref … --ref …
 // 人物 id 全库唯一（analysis/verify-ids.mjs 保证）；参数带书 id 前缀时会核对归属，给错了直接报错不出图。
 import { execFileSync } from 'node:child_process';
@@ -20,17 +20,20 @@ const GEN = path.join(ROOT, 'skills', 'dbst', 'scripts', 'gen-portrait.mjs');
 const STYLE_DIR = path.join(ROOT, 'tools', 'handraw-style', 'images', 'individual');
 const BRIDGE = process.env.DOUBAO2API_BASE || 'http://127.0.0.1:9090';
 
-const usage = () => console.error('用法: node gen-batch.mjs [--scene <场景slug>] [--ref <画风编号>] <人物id | 书id/人物id> ...');
+const usage = () => console.error('用法: node gen-batch.mjs [--scene <场景slug>] [--ref <画风编号>] [--model <模型名|legacy>] <人物id | 书id/人物id> ...');
 const argv = process.argv.slice(2);
-let scene = null, refOverride = null;
+const DEFAULT_MODEL = 'Seedream 5.0 Flash';
+let scene = null, refOverride = null, modelOverride = process.env.CMP_MODEL || DEFAULT_MODEL;
 const targets = [];
 for (let i = 0; i < argv.length; i++) {
   const a = argv[i];
   if (a === '--scene') { const v = argv[++i]; if (!v || v.startsWith('--')) { console.error('✗ --scene 后面要跟场景名'); process.exit(1); } scene = v; }
   else if (a === '--ref') { const v = argv[++i]; if (!v || !/^(FE|FH|FD)-\d{3}$/.test(v)) { console.error('✗ --ref 后面要跟画风编号，如 FE-014'); process.exit(1); } refOverride = v; }
+  else if (a === '--model') { const v = argv[++i]; if (!v || v.startsWith('--')) { console.error('✗ --model 后面要跟模型名，如 "Seedream 5.0 Flash" / "Seedream 5.5" / legacy'); process.exit(1); } modelOverride = v === 'legacy' ? null : v; }
   else if (a === '-h' || a === '--help') { usage(); process.exit(0); }
   else targets.push({ arg: a, scene });
 }
+if (modelOverride === 'legacy') modelOverride = null;
 if (!targets.length) { usage(); process.exit(1); }
 
 const resolveRef = code => {
@@ -89,15 +92,29 @@ for (const t of targets) {
 
   const ref = CMP ? { code: CMP.tag, file: CMP.ref } : refOverride ? resolveRef(refOverride) : styleRefOf(bid);
   if (!ref.file || !fs.existsSync(ref.file)) { console.error(`✗ [${cid}] 垫图文件不存在：${ref.file || ref.code}`); continue; }
-  const label = `${cid}｜${meta.name || ''}｜${meta.scene || ''}｜垫图 ${ref.code}${CMP ? '｜对照' : ''}`;
+  const label = `${cid}｜${meta.name || ''}｜${meta.scene || ''}｜垫图 ${ref.code}${modelOverride ? `｜模型 ${modelOverride}` : ''}${CMP ? '｜对照' : ''}`;
   console.log(`\n===== ${label} =====`);
   const t0 = Date.now();
-  const run = () => execFileSync('node', [GEN, 'i2i', '--ref', ref.file, '--prompt', prompt, '--out', outBase], { stdio: 'inherit', timeout: 200000 });
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  const classifyFail = sec => sec >= 20 ? '慢失败(≥20s，疑似内容过滤拒答)' : sec <= 10 ? '快失败(≤10s，疑似上游瞬时限流)' : '失败';
+  const genArgs = [GEN, 'i2i', '--ref', ref.file, '--prompt', prompt, '--out', outBase];
+  if (modelOverride) genArgs.push('--model', modelOverride);
+  const run = () => execFileSync('node', genArgs, { stdio: 'inherit', timeout: 200000 });
   try {
     run();
   } catch (e) {
-    console.error(`[${cid}] 第一次失败（${Math.round((Date.now() - t0) / 1000)}s）：${e.status || ''}，重试一次`);
-    try { run(); } catch (e2) { console.error(`[${cid}] 重试仍失败，跳过：${String(e2.message).slice(0, 200)}`); continue; }
+    const dt1 = Math.round((Date.now() - t0) / 1000);
+    console.error(`[${cid}] 第一次${classifyFail(dt1)}（${dt1}s）：${e.status || ''}，${dt1 <= 10 ? '退避 3s 后' : ''}重试一次`);
+    if (dt1 <= 10) await sleep(3000);
+    const t1 = Date.now();
+    try {
+      run();
+    } catch (e2) {
+      const dt2 = Math.round((Date.now() - t1) / 1000);
+      const hint = (dt1 >= 20 && dt2 >= 20) ? ' → 连续两次慢失败，按 POSES §七.6 降敏重写 1 次后再试' : '';
+      console.error(`[${cid}] 重试仍${classifyFail(dt2)}（${dt2}s），跳过${hint}：${String(e2.message).slice(0, 200)}`);
+      continue;
+    }
   }
   for (const raw of [outBase + '.raw.png', outBase + '.raw_nowm.jpg']) if (fs.existsSync(raw)) fs.rmSync(raw);
   fs.renameSync(out, final);

@@ -30,6 +30,9 @@
 6. 帝都米特尔拍卖场：灯光拍卖台、水晶卡、玉瓶丹药（#22／#57）。
 
 **「媚」的表达方式与尺度**：
+
+> **尺度：跟受众走、不跟书走（用户 2026-12-02）**：当前动漫／漫画／游戏的人物身材与衣着整体往凸显身材方向走，全库成年角色的着装默认往这个方向设计——紧身剪裁、高开衩、露肩／露背／露腰、抹胸、束腰、镂空、贴身衣料等，妩媚型取上限，不限妩媚型；东方书用本书自己的服制语汇与设计锚。下文「媚」段里的「不宜」只是原文事实，不作禁令（仍有效的只有：未成年零适用、露骨性展示不采、服制语汇与设计锚用本书自己的）。方案 B：保守长袍长裙也可保留本书服制语汇与设计锚，改用高领镂空／挖肩／侧高开衩／收腰鱼尾／露背等手法凸显身材，详见 BOOKS.md §〇.7。
+
 - 服制剪裁：媚型走「旗袍式高衩露腿、紧身贴体、露腰」（雅妃 #81／#103；漠城皮衣 #173；蛇人族雪白蛮腰 #655）；英气型走「短裙长腿劲装」（萧玉 #37-46）；清冷型走「裙袍被风贴体、凹凸有致」（纳兰嫣然 #105）。
 - 姿态：莲步微移、翘腿时旗袍下露一截雪白、弯身斟茶时领口若隐若现、水蛇腰摇曳、慵懒斜靠树干（#57／#103／#91／#81／#37）。
 - 神态：桃花眸眼波流转、嫣然巧笑、贝齿轻咬红唇、妖艳蛇瞳回眸、掩嘴轻笑（profiles 雅妃；#24；#413；muqingluan 档案）。
@@ -40,8 +43,8 @@
 - vs 凡人修仙传：①胸口有金星／银月／药鼎徽章、指上有纳戒（凡人散修无行会标识）；②服装是黑衫、紧身裙袍、旗袍、皮衣劲装的帝国／佣兵剪裁（凡人是交领长袍道袍的散修剪裁）；③玄黑实色撞一色异火彩焰（凡人是青灰冷调写实）。
 - vs 玄鉴仙族：①社会外显是皇室紫锦凤冠、行会徽章、学院服饰（玄鉴是宗族礼法的家礼服制）；②纹样是星、月、药鼎、云剑的徽章纹＋额头符纹族纹（玄鉴是家纹礼器纹）；③气质是少年野性、魔兽、斗气双翼、妖艳异族（玄鉴是冷峻克制的古朴）。
 
-**画风建议**（只建议，不改映射）：FE-013 贴合点＝黑白墨色正好承「黑袍／月白袍服」的极端对比，大面积留白适合沙漠、荒原、天际。冲突点＝伊吹五月的文人清雅把斗破压成宣纸灰调，压不住异火彩焰与徽章金星的实色撞色；宽袍大袖把「紧身衣裙、旗袍、短裙、皮衣」拉回仙侠；少年热血与黑角域／魂殿的妖异被清雅化。候选（同 FE 家族）：① **FE-014 Wild Ink Eastern Weirdness**（早稻）——同属水墨媒介、迁移成本最低，野生墨线与东方妖异更贴「少年＋魔兽＋异火＋黑角域」的野性热血压；② **FE-019 Ornate Dark-Fantasy Figure**（黑色禁药）——华丽装饰＋暗黑幻想能承载徽章、纳戒、族纹的饰物体系与彩鳞／雅妃／魂族的妖艳，适合中州期与魂殿线。过渡方案：保留 FE-013 笔触，把风格合同句的「墨色浓淡与淡彩」换成上文色彩谱替换句，宣纸纸纹降为弱项。
+**画风建议**（2026-12-01 已定现行垫图不换，以下候选仅作日后返工备选）：FE-013 贴合点＝黑白墨色正好承「黑袍／月白袍服」的极端对比，大面积留白适合沙漠、荒原、天际。冲突点＝伊吹五月的文人清雅把斗破压成宣纸灰调，压不住异火彩焰与徽章金星的实色撞色；宽袍大袖把「紧身衣裙、旗袍、短裙、皮衣」拉回仙侠；少年热血与黑角域／魂殿的妖异被清雅化。候选（同 FE 家族）：① **FE-014 Wild Ink Eastern Weirdness**（早稻）——同属水墨媒介、迁移成本最低，野生墨线与东方妖异更贴「少年＋魔兽＋异火＋黑角域」的野性热血压；② **FE-019 Ornate Dark-Fantasy Figure**（黑色禁药）——华丽装饰＋暗黑幻想能承载徽章、纳戒、族纹的饰物体系与彩鳞／雅妃／魂族的妖艳，适合中州期与魂殿线。过渡方案：保留 FE-013 笔触，把风格合同句的「墨色浓淡与淡彩」换成上文色彩谱替换句，宣纸纸纹降为弱项。
 
 **范本**：xiaoli 萧厉（玄黑实色＋一缕银弧点睛＋荒原暮色，最贴佣兵／黑角域气）；hanfeng 韩枫（深色长袍＋掌心深蓝幽焰作唯一光源＋幽深议事厅，最贴「异火点睛」；袍色应改灰袍 #762）；cailin 彩鳞（紫色系＋沙岩王庭，最贴异族女王；但紫金王冠与紫发均无据，应改淡紫锦袍＋七彩蛇瞳＋青丝 #254）。
 
-**出处清单**：完整档案 id：haibodong、nalanyanran、suqian、xiaoli、hanfeng、muqingluan、tuoshegudi；原文通道C摘录 id：xiaoyan、yaochen、xiaoxuner、xiaoyixian、cailin、yunyun、ziyan、huntiandi（均在 `plugin/data/archives.json`）；`plugin/data/prompts.json`（现状 15 条）；`analysis/doupo/profiles/*.json`（105 张 persona.appearance）；`analysis/doupo/档案/*-外貌提取.md`；`plugin/data/doupocangqiong.json` systemPage.codex（异火色）。原文一律取自 `analysis/doupo/text/chapters/N.txt`，文中「#N」为该文件序号（与档案内【第N章】的章题数字不同，如 #895＝第九百七十二章）。注：`analysis/doupo/bundle-1~7.txt` 仅为花名册提及计数，未作文本依据；archives 中 `yanli` 键实为凡人修仙传·妍丽档案（与斗破炎利 id 串号），已排除不采。
+**出处清单**：完整档案 id：haibodong、nalanyanran、suqian、xiaoli、hanfeng、muqingluan、tuoshegudi；原文通道C摘录 id：xiaoyan、yaochen、xiaoxuner、xiaoyixian、cailin、yunyun、ziyan、huntiandi（均在 `plugin/data/books/doupocangqiong/portraits.json（原 archives.json）`）；`plugin/data/books/doupocangqiong/portraits.json（原 prompts.json）`（现状 15 条）；`analysis/doupo/profiles/*.json`（105 张 persona.appearance）；`analysis/doupo/档案/*-外貌提取.md`；`plugin/data/books/doupocangqiong/book.json` systemPage.codex（异火色）。原文一律取自 `analysis/doupo/text/chapters/N.txt`，文中「#N」为该文件序号（与档案内【第N章】的章题数字不同，如 #895＝第九百七十二章）。注：`analysis/doupo/bundle-1~7.txt` 仅为花名册提及计数，未作文本依据；archives 中 `yanli` 键实为凡人修仙传·妍丽档案（与斗破炎利 id 串号），已排除不采。

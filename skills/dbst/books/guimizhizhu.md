@@ -36,6 +36,9 @@
 6. 地底与暗巷：查尼斯门黑铁大门钉满铆钉、盘旋石梯两侧墙嵌煤气格栅灯（xijiateang）；下水道苔藓暗生、腐蚀墙壁、铁黑煤气灯杆（telisi）；东区街道寥寥几盏煤气路灯、公寓烛光（store #286）。
 
 **「媚」的表达方式与尺度**（中性措辞）
+
+> **尺度：跟受众走、不跟书走（用户 2026-12-02）**：当前动漫／漫画／游戏的人物身材与衣着整体往凸显身材方向走，全库成年角色的着装默认往这个方向设计——紧身剪裁、高开衩、露肩／露背／露腰、抹胸、束腰、镂空、贴身衣料等，妩媚型取上限，不限妩媚型；西幻近代背景用西式晚礼服语汇——低领、露肩、露背、束腰、裙撑、长手套、开衩长裙、披肩滑落。下文「媚」段里的「不宜」只是原文事实，不作禁令（仍有效的只有：未成年零适用、露骨性展示不采、服制语汇与设计锚用本书自己的）。方案 B：保守长袍长裙也可保留本书服制语汇与设计锚，改用高领镂空／挖肩／侧高开衩／收腰鱼尾／露背等手法凸显身材，详见 BOOKS.md §〇.7。
+
 - 服制剪裁：本书式样＝「束腰高腰线」而非露肤——上身紧束、腰勒极细、鲸骨裙撑（aodailihuoer #52）；职业装腰部收紧的收腰剪裁（aidewennaaidehuazi #547）；裤装以「合身的米色长裤，身姿修长却不乏妙曼」体现线条（teleiqian）。露肤仅限魔女途径白袍：两侧开口很高露出双腿（katelinnapeilai）、「两条笔直的女性之腿」（pannadiya），属阵营特例，不外推。
 - 姿态：虚提裙摆行礼、提裙躬身（aodailihuoer、shalun）；独立船头环视空码头（teleiqian）；静立窗后／栏杆后眺望、抬下巴嘴角略勾（beiernadaigusitafu）；慵懒撩发、掩口打哈欠（foersiwoer）；微微抬首浅笑、两指拈纸笺（katelinnapeilai）。
 - 神态：甜美皮相＋阴暗底色（telisi）；顾盼间眸子失焦「迷迷蒙蒙，分外诱人」（teleiqian）；目光清冷疏离的旁观者（aodailihuoer）；笑有酒涡（telisi）；「难以言喻的魅力」（katelinnapeilai）；「笑容明媚眼眸冷淡」的反差（pannadiya）；男角的魅感＝阿蒙式「噙着若有似无的笑意」＋单片眼镜（ameng）。
@@ -47,7 +50,7 @@
 - vs 黎明之剑（蒸汽工业魔法帝国、理性厚重西幻）：①服制骨架——本书＝半高丝绸礼帽＋及膝风衣＋马甲手杖怀表的绅士、羊腿袖束腰裙撑的淑女（kelaienmoleidi #30、aodailihuoer #52）；黎明＝黑色板甲重装骑士＋大剑、铁法杖法师外罩白研究员长袍、皮甲双匕首半精灵（高文／瑞贝卡／琥珀档案）。②点睛色——本书＝绯红（半轮红月／红手套）＋黄铜；黎明＝魔焰赤红剑刃与帝国徽记布幔，不用「半轮绯红月」符号。③纹样与道具——本书＝七大教会圣徽＋塔罗牌＋贵族动物纹章＋煤气灯／雾霾／蒸汽列车／左轮；黎明＝帝国徽记、魔能机械、黑钢高台，无教会圣徽与雾都街景。
 - vs 我加载了神秘学面板（同为神秘学题材，现用 FD-012 怪谈墨线／部分 FH-040，服制同为近代欧陆，最易在「兜帽黑袍＋仪式蜡烛＋灰雾」上撞车）：①地名与人名——本书＝鲁恩／贝克兰德／廷根、英伦式姓名；面板＝都灵／米兰／七丘、罗马式神谱名。②服制——本书＝丝绸礼帽＋燕尾服＋裙撑淑女＋教会绣纹长袍；面板＝深灰深蓝旧式学生装＋围巾帆布包、长风衣毛毡帽＋旧公文包、黑呢立领礼服歪帽（李察／密涅瓦／莫蒂默档案）。③符号体系——本书＝教会圣徽（半轮红月／闪电／三角齿轮／书与眼）＋塔罗牌＋序列途径；面板＝以太面板、铜灯铜星盘铜钥匙、双面金面具。
 
-**画风建议**（只建议，不改映射；已看 FH-040／043／030／011／005／039 共 6 张）
+**画风建议**（2026-12-01 已定现行垫图不换，以下候选仅作日后返工备选；原评估：；已看 FH-040／043／030／011／005／039 共 6 张）
 - 现行 FH-040 贴合点：精密钢笔交错排线＝19 世纪书刊钢版插图语言，与呢料、丝绸、排线裙撑的维多利亚质感相合；暗调羊皮纸＋「静谧而带压迫感的暗黑神秘气息」正是本书隐秘／疯狂基调；参考图的古老石阶遗迹可直接套用于灰雾之上巨人王殿与地底查尼斯门。
 - 冲突点：①参考图主体是中世纪重装牛角铠甲骑士与哥特废墟，本书无板甲文化，合同句须显式排除「牛角头盔、全身铠甲、中世纪骑士」（现有 prompts 已排除，应固化为规则）；②暖赭羊皮纸偏暖，本书主调偏冷（煤雾灰白、深蓝近黑、幽蓝烛焰、绯红冷月），应把底色压成「灰褐羊皮纸＋冷调排线」，否则与黎明之剑同底色难分；③参考图无工业元素，煤气灯、蒸汽、雾霾须靠场景句补足。
 - 候选 1：FH-043 Vintage Risograph and Silkscreen Print Illustration——蚀刻排线＋限色套印（深普鲁士蓝＋灰珊瑚红）恰对应本书「深蓝近黑＋绯红」双色谱，且有旧印刷书刊感；缺点是纸色偏亮留白多，需压暗纸色、以雾填负空间。
@@ -57,6 +60,6 @@
 **范本**：dengenshimisi（黑风衣＋半高礼帽＋金表链＋烟斗，走廊微光尽头，值夜者气质）；lunnademiqieer（廷根石板街煤气路灯暖晕、黑风衣红手套，雾都夜行）；aodailihuoer（立领羊腿袖蛋糕裙＋裙撑排线明暗＋宴会厅帷幔，维多利亚淑女）。
 
 **出处清单**
-- 着装档案（精读 35 份）：kelaienmoleidi、lunnademiqieer、dengenshimisi、azikeaigesi、ameng、bansenmoleidi、aerjieweierxun、andesenhude、aimulinhuaite、dailikeboge、kelinyiliyate、fulankeli、nasitesuoluomen、ludeweier、aodailihuoer、xiudiercha、foersiwoer、jiadeliya、meilishamoleidi、shalun、telisi、beiernadaigusitafu、aidewennaaidehuazi、maligaier、luoweiya、teleiqian、dailiximengni、meigaoousi、katelinnapeilai、pannadiya、sailinnawude、xilisiaruipisi、luoshan、yinsizangeweier；另通读本书 89 份档案的锚点行与卡片摘要（plugin/data/archives.json）。
+- 着装档案（精读 35 份）：kelaienmoleidi、lunnademiqieer、dengenshimisi、azikeaigesi、ameng、bansenmoleidi、aerjieweierxun、andesenhude、aimulinhuaite、dailikeboge、kelinyiliyate、fulankeli、nasitesuoluomen、ludeweier、aodailihuoer、xiudiercha、foersiwoer、jiadeliya、meilishamoleidi、shalun、telisi、beiernadaigusitafu、aidewennaaidehuazi、maligaier、luoweiya、teleiqian、dailiximengni、meigaoousi、katelinnapeilai、pannadiya、sailinnawude、xilisiaruipisi、luoshan、yinsizangeweier；另通读本书 89 份档案的锚点行与卡片摘要（plugin/data/books/guimizhizhu/portraits.json（原 archives.json））。
 - 原文：analysis/guimi/text/store.ndjson（#N＝本地章序，引用 #1、#4、#6、#13、#17、#30、#51、#52、#72、#89、#159、#166、#218、#233、#236、#263、#269、#286、#289、#437、#447、#456、#469、#520、#522、#567）。
-- 百科／设定：plugin/data/guimizhizhu.json；analysis/guimi/repo/世界观/鲁恩王国.md、拿斯.md；势力与组织/大地母神教会.md、蒸汽与机械之神教会.md；现行提示词 plugin/data/prompts.json；画风 tools/handraw-style/STYLES.md FH 族；相邻书档案 limingzhijian／wojiazaileshenmixuemianban（plugin/data/archives.json）。
+- 百科／设定：plugin/data/books/guimizhizhu/book.json；analysis/guimi/repo/世界观/鲁恩王国.md、拿斯.md；势力与组织/大地母神教会.md、蒸汽与机械之神教会.md；现行提示词 plugin/data/books/guimizhizhu/portraits.json（原 prompts.json）；画风 tools/handraw-style/STYLES.md FH 族；相邻书档案 limingzhijian／wojiazaileshenmixuemianban（plugin/data/books/guimizhizhu/portraits.json（原 archives.json））。
