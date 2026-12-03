@@ -51,6 +51,20 @@
 | [Danbooru weapon tags](https://danbooru.donmai.us/wiki_pages/tag_group%3Aweapons)（tag group:weapons） | 兵器分类 tag 树，转写中文形制词 | ✅ 推荐 |
 | 本项目 SKILL 规则 9 + 提示词模板"兵器正向描述法" | 短兵器不入画/每端正向描述——**本项目兵器条款以 SKILL 为准**，外部词汇只补形制名词 | 已内置 |
 
+## 组合兼容与防打架（2026-12-03 调研；结论：没有现成成品，只有方法可借）
+
+**结论先说**：没有哪个开源项目直接解决「几千张立绘提示词的流派/手位/身份/世界观互斥」——最接近的是「提示词属性绑定」研究和游戏数据表的互斥字段。本项目落地的四层防打架（流派锁 / 手位合同 / 身份词条闸 / 世界观闸 + 静态互斥表）是自研，下面是依据来源。项目内部规则以 `SKILL.md` Step 2 §5、`prompt-bank/scene-routing.json → compatibilityRules/slots/bookWorlds` 为准。
+
+| 资源 | 借了什么 | 状态 |
+|---|---|---|
+| [StructureDiffusion（arXiv 2212.05032）](https://arxiv.org/abs/2212.05032) | 用句法结构把属性绑定到对应名词，治「红方块蓝球」串色——对应本项目「一件积木只管一件结构」+ 兵器与姿势按器物名词配对（念珠≠灵珠） | 方法参考 |
+| [SynGen / Linguistic-Structured Diffusion（arXiv 2306.02586）](https://arxiv.org/abs/2306.02586) | 同上思路的实例级绑定；反面教材是「一句里塞两个互相抢占的属性」——对应「单焦点预算」「姿势自带器物时兵器槽不另抽」 | 方法参考 |
+| 提示词自相矛盾研究（arXiv 2506.01929 一类，检索词：contradictory prompts text-to-image） | 自相矛盾的提示词会让模型随机偏向一方、结果不可复现——对应「出图前静态互斥闸」，把矛盾挡在生图之前 | 结论参考 |
+| Stellaris（`opposites` 字段）/ RimWorld（`excludedTraits`）Trait 数据表 | 游戏行业成熟做法：每个条目自带「与谁互斥」字段，由通用校验器统一判——对应 `compatibilityRules.textConflictPairs` + `styleFamilies.excludes`，而不是把规则散落在代码里 | 数据结构参考 |
+| 穿搭兼容性研究（type-aware fashion compatibility，检索词：outfit compatibility learning typed items） | 兼容性按「品类对」判（上装×下装、鞋×裙型），不按单件判——对应女装「主服 family × 子件 families」流派锁 | 方法参考 |
+| [promptfoo](https://www.promptfoo.dev/)（echo provider + llm-rubric 断言） | 「先让规则引擎吐结果，再用断言批量验」的测试思路——对应 `tests/prompt-bank.test.mjs` 用 432 套模拟配方做不变量断言（自检全过、战斗必持械、零身份乱抽、零世界观串味） | 测试思路参考 |
+| json-rules-engine 一类规则引擎 | ❌ 未引入：规则量级（十几条互斥 + 七流派）用 JSON 表 + 一个纯函数足够，引引擎只增加依赖 | 不采 |
+
 ## 明确不采清单（防未来会话误拉）
 
 - **CV 姿态估计数据集**（COCO/MPII/[dragonmeteor/AnimeDrawingsDataset](https://github.com/dragonmeteor/AnimeDrawingsDataset)/[awesome-human-pose-estimation](https://github.com/eric-erki/awesome-human-pose-estimation) 系）：是计算机视觉训练标注集，不是绘画参考，与提示词管线无关。

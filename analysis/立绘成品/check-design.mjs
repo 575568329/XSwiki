@@ -12,10 +12,17 @@ import { fs, bookTitle, parseTarget, charDir, readText, readJSON, exists, WORK }
 
 const ROOT = path.resolve(import.meta.dirname, '..', '..');
 const LOCK_FILE = path.join(ROOT, 'skills', 'dbst', 'books', 'design-lock.json');
+const ROUTING_FILE = path.join(ROOT, 'skills', 'dbst', 'prompt-bank', 'scene-routing.json');
 const ENTRY_DIR = path.join(ROOT, 'skills', 'dbst', 'books');
 export const CIRCLED = /[①②③④⑤⑥⑦⑧⑨⑩]/;
 
 export const loadLock = () => readJSON(LOCK_FILE);
+let RULES_CACHE = null;
+export const loadConflictRules = () => {
+  if (RULES_CACHE) return RULES_CACHE;
+  try { RULES_CACHE = readJSON(ROUTING_FILE)?.compatibilityRules?.textConflictPairs || []; } catch { RULES_CACHE = []; }
+  return RULES_CACHE;
+};
 
 // 「不出现发髻、发簪」这类否定句不算带进通用件：按逗号/分号/句号断句（顿号不断——并列项共享否定），看从句开头到命中处有没有否定词
 const CLAUSE_END = /[，,；;。：:\n—]/;
@@ -33,6 +40,27 @@ function positiveRegex(text, re) {
   let n = 0;
   for (const m of text.matchAll(re)) if (!negatedAt(text, m.index)) n++;
   return n;
+}
+
+// 静态防打架校验（一表两用：复用 scene-routing.json compatibilityRules.textConflictPairs，带否定句豁免与原文豁免）
+// 原文豁免：原文确系如此着装时，在 checklist.md 写一行「[原文豁免: <规则id>]」（或 all），对应规则不再计入——
+// 标记只认 checklist.md（不进提示词，免得被模型画成文字）
+export function checkConflicts(prompt, rules = loadConflictRules(), checklist = '') {
+  if (!prompt || !rules?.length) return [];
+  const exempt = new Set();
+  for (const m of String(checklist || '').matchAll(/\[原文豁免[：:]\s*([^\]]+)\]/g)) {
+    for (const tok of m[1].split(/[,，\s]+/)) if (tok.trim()) exempt.add(tok.trim());
+  }
+  const hits = [];
+  for (const rule of rules) {
+    if (exempt.has('all') || exempt.has(rule.id)) continue;
+    const reA = new RegExp(rule.a, 'gi');
+    const reB = new RegExp(rule.b, 'gi');
+    if (positiveRegex(prompt, reA) > 0 && positiveRegex(prompt, reB) > 0) {
+      hits.push({ id: rule.id, severity: rule.severity || 'warn', message: rule.message });
+    }
+  }
+  return hits;
 }
 
 // 跨书通用件：中文模式（普查用）+ 英文合同写法（只对本书明令禁用者查）
@@ -124,6 +152,12 @@ export function checkTexts(bid, prompt, checklist, lock = loadLock()) {
   const baseHit = L.palette.base.filter(t => positiveHits(prompt, t)), accHit = L.palette.accent.filter(t => positiveHits(prompt, t));
   if (!baseHit.length) r.problems.push(`风格合同句未按本书色彩谱（基调词 0 命中，应含 ${L.palette.base.slice(0, 4).join('/')} 之一）`);
   else if (!accHit.length && baseHit.length < 2) r.notes.push('点睛色未命中且基调词仅 1 个——确认场景是否真无点睛光源');
+  // E 防打架静态自检（复用 prompt-bank 互斥规则，带否定句豁免与 [原文豁免: id]；物理/风控类阻断，审美口味类只提醒）
+  r.conflicts = checkConflicts(prompt, loadConflictRules(), checklist);
+  for (const c of r.conflicts) {
+    if (c.severity === 'error') r.problems.push(`防打架互斥[${c.id}]：${c.message}`);
+    else r.notes.push(`防打架提醒[${c.id}]：${c.message}`);
+  }
   r.template = positiveRegex(prompt, TEMPLATE);
   r.pass = r.problems.length === 0;
   return r;

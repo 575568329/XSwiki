@@ -52,10 +52,16 @@ curl http://127.0.0.1:9090/auth/status   # logged_in:true 且 is_ready_flag:true
 4. **选姿势（四层门）**：按 [`POSES.md`](POSES.md) §〇 取材——普通型：`战斗/施法场景原文 > 档案名场面 > POSES 词表 > 默认立姿`；**妩媚型成年女角**：`场景原文 > POSES §二附表 > 档案名场面 > 默认立姿`。每张卡写全四轴合同（朝向视角 / 重心下肢 / 双臂手位·观者视角 / 视线头颈），微字句注记只放清单头、不进提示词。
 5. **落书目辨识度、多维积木抽选与原文多元服制（建档阶段就做好分层填充，严防同书撞衫）**：
    - **使用时机铁律（建档期填充，生图期纯执行）**：`skills/dbst/prompt-bank/` 与 `pick-recipe.mjs` **一律在 Step 2 建档蒸馏阶段调用并落盘**，**绝不在 Step 4 `gen-batch.mjs` 生图时临时随机拼词**（确保三件套同源、出图前能过 Step 3 设计锁机器闸、盲审能按合同逐条核验、且全批建档期即可统筹去重）；仅在 Step 5 盲审拒收/定向返修时，再用 `--exclude <失败积木id>` 换替代积木同步改写三件套。
-   - **建档前先跑配方抽选器拿防撞款组合**（2026-12-03 新增，基于 `skills/dbst/prompt-bank/` 773 条多维积木，自动扫描本书已入库 `portraits.json` **及工作区在建批次 `meta.json`/`prompt.txt`** 做频次降权）：
+   - **建档前先跑配方抽选器拿防撞款组合**（2026-12-03 新增，基于 `skills/dbst/prompt-bank/` 801 条多维积木，自动扫描本书已入库 `portraits.json` **及工作区在建批次 `meta.json`/`prompt.txt`** 做频次降权）：
      ```bash
-     node analysis/立绘成品/pick-recipe.mjs --book <书id> --gender <female|male> --scene <场景id> --vibe <气质> --candidates 3
+     node analysis/立绘成品/pick-recipe.mjs --book <书id> --gender <female|male> --scene <场景id> --vibe <气质> --facts "原文事实,逗号分隔" --candidates 3
+     node analysis/立绘成品/pick-recipe.mjs --coverage                      # 槽位覆盖度矩阵：每书每性别每个通配槽位真正可选几条
      ```
+   - **固定项不抽、通配项轮换（用户 2026-12-03 定：几千张立绘防同质化）**——
+     - **固定项（脚本不抽，由原文/档案与机器锁决定）**：① 身份事实（年龄·性别·发色发长·瞳色·体型·族群阵营·职业·标志器物，对应词条带 `identity` 标签，**只有 `--facts` 给出原文事实才放行**，含幼/童/少年等事实自动进幼态模式 `maxLevel=0`）；② 原文明写的成名场景、招式、衣色衣型与宗门制式；③ 书目锁（垫图·色彩谱合同句·专属锚 ≥3·本书禁用件）；④ 合并后的**左右手位合同**与兵器安全握持；⑤ 安全合同（防穿颈、露背↔背侧回眸、隔纱↔微逆光、高开衩配额、风控禁词、单焦点预算、流派一致、留白不裁切）。
+     - **通配项（原文没写细处，`least-used` 自动轮换；同批在途 `meta.json` 命中即避开，同一次 3 套候选内也不重样）**：剪裁细节（领型/袖型/下摆，流派锁约束）· 非身份性发式发饰/腰饰/鞋履 · 面料纹样 · 姿势变体 · 原文未指明的兵器法宝形制（须接得住手位）· 术法特效表现法 · 远景配角 · 机位光影 · 孤岛留白。
+     - **世界观闸**：东方书放行全部 `eastern_*` 标签；西幻三书只放行「通用西幻 + 本时代」（`scene-routing.json → bookWorlds.books[*].worldTags`：黎明之剑只收 `western_fantasy`，诡秘之主加 `victorian_gothic`，神秘学面板加 `edwardian_mystery`）；水墨/钢笔双通道按 `styleChannel` 隔离。**黎明之剑男装全是身份专属条目（领主/船长/将军/骑士/法师/技师），不给 `--facts` 时主装束槽位为空——按档案自写，或给出职业事实。**
+     - **读输出时先看三条**：`🤚 手位合同`（观者视角，原样写进 `prompt.txt` 与 `checklist.md`；姿势自带器物时兵器槽不另抽，提示词只写姿势原文）→ `⚠ 槽位过薄`（本书该槽位可选积木少于候选数，轮换救不了，以原文为准或补积木）→ `✗ 自检`（任何一项未过都不得采用该套配方）。
    - **三件套＋元数据分层填充职责（严防生图技术词污染读者档案）**：
      - **`archive.md`（读者可见，进插件档案页）**：坚持**原文事实第一**（原文明写的年龄、容貌、衣色、宗门制式、法宝、成名斗法/场景），在「定妆与视觉补全方案」小节仅用人话写明选定的宏观设计（如「观化道白底金边道氅＋背侧系带露背＋高阁临风回眸」），**不塞镜头机位/光影参数/英文合同/留白占比等生图技术词**；
      - **`prompt.txt`（生图唯一输入）**：按「**原文实写第一 → 原文未写细处用积木库精准填充**」融合落盘——将选中配方的剪裁廓形、袖型下摆、发饰鞋履、动态姿势、兵器安全握持、水墨/西幻特效、淡墨配角填充、镜头光影与孤岛留白完整写入，并按下方 §4.2 槽位定稿；
@@ -66,11 +72,11 @@ curl http://127.0.0.1:9090/auth/status   # logged_in:true 且 is_ready_flag:true
    - `prompt.txt` 与 `checklist.md` 写入 `[硬] 书目辨识度`（≥3 个本书设计锚，含专属锚词）；
    - 成年角色着装走 **世界观服制第一＋方案 B（在原著世界观服制内凸显身材）**，详见下方规则 1 与 `BOOKS.md §〇.7`。
 
-### Step 3｜书目设计机器闸（不过闸不出图）
+### Step 3｜书目设计＋防打架机器闸（不过闸不出图）
 ```bash
 node analysis/立绘成品/check-design.mjs <书id/人物id> ...
 ```
-按 `skills/dbst/books/design-lock.json` 校验四项：A 清单含 `[硬] 书目辨识度` ≥3 锚（≥2 专属）；B 提示词落实 ≥3 个本书词（≥1 专属）；C 无本书禁用件、模板句与全局露骨词；D 色彩基调出自本书色彩谱。
+按 `skills/dbst/books/design-lock.json` 与 `skills/dbst/prompt-bank/scene-routing.json` 校验五项：A 清单含 `[硬] 书目辨识度` ≥3 锚（≥2 专属）；B 提示词落实 ≥3 个本书词（≥1 专属）；C 无本书禁用件、模板句与全局露骨词；D 色彩基调出自本书色彩谱；**E 静态防打架自检（复用 `compatibilityRules.textConflictPairs`：短战裙＋长内袍、武修轻甲＋宋抹薄纱、露背＋高开衩、赤足＋靴履、抹胸＋薄纱、娇小＋隔纱透腿、高腰束带＋露腰、锤＋剑、双手背后/扶膝＋手持物等互斥组合；物理与风控类阻断，审美口味类只提醒；否定句豁免）**。原文确系如此着装时，在 `checklist.md` 写一行 `[原文豁免: <规则id>]`（或 `all`）——标记只认清单、不进提示词。
 
 ### Step 4｜垫图生成与去水印
 ```bash
@@ -165,8 +171,8 @@ node analysis/立绘成品/audit.mjs                             # 全链一致�
 | [`skills/dbst/校准-占幅口径.md`](校准-占幅口径.md) | 占幅数值带全局降软裁定 |
 | [`skills/dbst/REFERENCES.md`](REFERENCES.md) | 外部词汇库与 Seedream 官方指南索引（按需在线查，不预拉） |
 | [`skills/dbst/scripts/gen-portrait.mjs`](scripts/gen-portrait.mjs) | 底层单张生成（health / t2i / i2i 多图输入；新协议无水印原图直出，仅旧通道回退才跑 `remove_wm.py`） |
-| [`skills/dbst/prompt-bank/`](prompt-bank/) | 10 张结构化多维 JSON 提示词积木库（770+ 条：女装身材 / 男装甲胄 / 发饰 / 武器法宝 / 双通道法术特效 / 动态姿势 / 配角填充 / 镜头光影 / 面料纹样 / 10 大场景路由与 14 条冲突规则） |
-| `analysis/立绘成品/pick-recipe.mjs` | 场景路由与全库防重复配方抽选器（读取 `prompt-bank/` 与同书存量 `portraits.json` 自动降权避坑，输出 3 套零撞款组合） |
+| [`skills/dbst/prompt-bank/`](prompt-bank/) | 10 张结构化多维 JSON 提示词积木库（801 条：女装身材 / 男装甲胄 / 发饰 / 武器法宝 / 双通道法术特效 / 动态姿势 / 配角填充 / 镜头光影 / 面料纹样 / 10 大场景路由＋词表归一＋世界观闸＋14 条冲突规则＋固定项/通配项槽位表） |
+| `analysis/立绘成品/pick-recipe.mjs` | 建档期配方抽选器（固定项不抽、通配项 least-used 轮换＋批内去重；手位合同联合选取；身份词条闸 `--facts`；世界观闸；`--coverage` 槽位覆盖度矩阵；输出 3 套带自检的候选配方） |
 | `analysis/立绘成品/style-ref.json` | 9 书垫图正式映射 |
 | `analysis/立绘成品/check-design.mjs` | 书目设计语言机器闸（`--lock` / `--all` / 逐人校验） |
 | `analysis/立绘成品/gen-batch.mjs` | 批量出图驱动（默认 `Seedream 5.0 Flash`，支持 `--model` / `--scene` / `--ref` / 对照与局部改绘模式） |
