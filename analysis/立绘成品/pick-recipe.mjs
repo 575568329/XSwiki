@@ -277,13 +277,41 @@ function isSheer(item) {
 const isBarefoot = item => !!item && /赤足|光脚|bare feet|bare ankles/i.test(`${item.name || ''} ${item.zh || ''} ${item.en || ''}`);
 const hasBootOrShoe = item => !!item && /靴|履|鞋|袜|屐|boots|shoes|stockings/i.test(`${item.name || ''} ${item.zh || ''} ${item.en || ''}`);
 const isBareArm = item => !!item && (item.bareArm === true || /裸臂|肩臂线条裸露|bare arm/i.test(`${item.name || ''} ${item.zh || ''} ${item.en || ''}`));
+// 面料自带色与衣色是否相容：廓形/主服写了衣色（玄黑、素白…）时，面料名里的色系要与之相交（金只作点睛，不算冲突）
+// 起因：测试配方给出「玄黑束裙 × 素白细麻」。只看廓形/主服，不把靴履等下摆件算进衣色
+const COLOR_FAMILIES = [
+  ['黑', /玄黑|乌黑|墨黑|墨色|铁黑|漆黑|玄色|黑/], ['白', /素白|月白|牙白|缟白|纯白|乳白|银白|白/], ['青', /青玉|藏青|鸦青|黛蓝|缥碧|青灰|青色|黛|青/],
+  ['蓝', /深蓝|藏蓝|靛蓝|海蓝|湛蓝|靛|蓝/], ['红', /绯红|赭红|榴红|朱红|朱砂|绛红|茜|赤|红|朱/], ['金', /乌金|暗金|鎏金|淡金|金/],
+  ['黄', /秋香|米黄|鹅黄|杏黄|黄/], ['紫', /藕荷|藕色|紫/], ['灰', /银灰|铅灰|青灰|灰/], ['褐', /褐|棕|驼|栗色|赭/],
+];
+const colorFamiliesOf = text => COLOR_FAMILIES.filter(([, re]) => re.test(text)).map(([f]) => f);
+function fabricColorOk(garmentTxt, fabric) {
+  const G = new Set(colorFamiliesOf(garmentTxt));
+  const F = colorFamiliesOf(`${fabric.name || ''}${fabric.zh || ''}`);
+  if (!G.size || !F.length) return true;
+  if (F.every(f => f === '金')) return true;                       // 金只作点睛
+  return F.some(f => G.has(f));
+}
+
+// 面料 × 廓形：面料表里有几条本身就不是「料子」——甲片（只给武修流派），以及羽氅/裘皮斗篷/狐裘/兽皮大衣这类本身就是一件外披的。
+// 实测「简简单单一身玄黑束裙」被配上「羽衣绒羽」：贴身束裙既没有外披可挂羽毛，也不是「简简单单」的样子（2026-12-04 第三轮配方测试）
+function fabricShapeOk(mainFamily, attire, fabric) {
+  const t = `${fabric.name || ''}${fabric.zh || ''}`;
+  if (/甲片|明光甲|甲胄|符文甲/.test(t) && mainFamily !== 'martial') return false;
+  const attireTxt = Object.values(attire || {}).filter(Boolean).map(it => `${it.name || ''}${it.zh || ''}`).join('；');
+  if (/羽衣|羽氅|裘皮斗篷|兽皮大衣|狐裘/.test(t) && !/披风|斗篷|氅|外衫|罩衫|羽衣|狐裘|裘/.test(attireTxt)) return false;
+  if (/短褐/.test(t) && !/短褐|布衣|麻衣/.test(attireTxt)) return false;
+  return true;
+}
+
 // 整衣防叠穿：下摆项本身若是「另一套完整裙型/制服」，不能叠穿在已自带裙制的主廓形之上
 function isConflictingSecondOutfitHem(sil, hem) {
   if (!sil || !hem) return false;
   const silTxt = `${sil.name || ''} ${sil.zh || ''}`;
   const hemTxt = `${hem.name || ''} ${hem.zh || ''}`;
-  const silHasOwnSkirt = /战裙|白袍|长裙|束裙|襦裙|袄裙|套裙|旗袍|礼服|骑手服|骑装|婚纱|法衣/.test(silTxt);
-  const hemIsOtherFullSkirt = /女警|制服裙|破裙|马面裙|蛋糕裙|月华裙|凤尾裙|南疆短裙|齐腿短裙|舞姬纱裙|象牙缎长拖裙|齐胸裙/.test(hemTxt);
+  const silHasOwnSkirt = /战裙|白袍|长裙|束裙|襦裙|袄裙|套裙|旗袍|礼服|骑手服|骑装|婚纱|法衣|道袍|长袍/.test(silTxt);
+  // 下摆项若本身是「另一件整套裙装/礼服」（锦缎拖尾礼服、连衣裙、旗袍、袄裙…），叠在自带裙制的主廓形上就是穿了两件衣服
+  const hemIsOtherFullSkirt = /女警|制服裙|破裙|马面裙|蛋糕裙|月华裙|凤尾裙|南疆短裙|齐腿短裙|舞姬纱裙|象牙缎长拖裙|齐胸裙|拖尾|礼服|连衣裙|旗袍|袄裙|襦裙|衫裙|套裙|校服|法衣/.test(hemTxt);
   if (silHasOwnSkirt && hemIsOtherFullSkirt) return true;
   if (/魔女白袍/.test(silTxt) && /裙/.test(hemTxt) && !/白袍/.test(hemTxt)) return true;
   return false;
@@ -294,7 +322,7 @@ function envDomainOf(item) {
   if (!item) return 'any';
   const txt = `${item.name || ''} ${item.zh || ''}`;
   if (/高空|云海|浮云|御空|凌空|山巅|孤峰/.test(txt)) return 'sky_peak';
-  if (/大漠|沙丘|荒原|战场|残甲|战尘|妖兽/.test(txt)) return 'battlefield_wild';
+  if (/大漠|沙丘|荒原|战场|残甲|战尘|妖兽|荒草坡|野草/.test(txt)) return 'battlefield_wild';
   if (/海雾|海面|渡口|扁舟|踏波|水面|湖|江/.test(txt)) return 'water';
   if (/大殿|宫廷|石阶|法坛|宗门|廊|案几/.test(txt)) return 'hall_altar';
   if (/维多利亚|暗巷|石板街|石板路|蒸汽|教堂|红砖|雾都|巷/.test(txt)) return 'western_urban';
@@ -367,12 +395,23 @@ export function handFit(pose, weapon) {
 
 // 「自然垂落或一手按于剑柄」这类二选一写法取最后一个、最具体的分句
 const pickClause = t => (typeof t === 'string' && t.includes('或') ? t.split('或').pop().trim() : t);
+// 手位标注只写了名词（「卷册」「剑柄」）没写动作时，拼出来的合同句读不通——退回「见姿势描述」
+const HAND_ACTION = /持|握|托|举|按|扶|搭|垂|展|收|拢|负|背|抬|推|接|拈|捏|翻|递|奉|捧|压|勾|系|绑|勒|伸|摆|张|舒|曲|屈|贴|扣|执|抚|理|撩|挽|抱|叉|撑|点|揽|抄|合|交叠|自然|张开|后摆|蓄力|平衡|松|轻|自然舒展|搭落|垂落|拢于|虚|拢住|轻拢/;
+const handText = (t, fallback) => {
+  if (t == null || t === '空') return t ?? fallback;
+  const s = String(t);
+  // 「或」连接的是两件东西时（「双手于身前平举奉上素面小匣或卷册」），切出来的「卷册」只是个名词——
+  // 切完仍是光杆名词的同样退回（2026-12-04 第三轮配方测试实测 ps_76：合同句成了「画面左侧的手卷册」）
+  if (s.includes('或')) return HAND_ACTION.test(pickClause(s)) ? pickClause(s) : fallback;
+  return (s.length >= 4 || HAND_ACTION.test(s)) ? s : fallback;
+};
 
 // 合并成单份手位合同（观者视角）：姿势手位 + 兵器持握唯一解
 export function buildHandContract(pose, weapon, fit, preferLeft = false) {
   const left0 = pose?.left ?? (/画面左侧的手/.test(pose?.zh || '') ? '（见姿势描述）' : '空');
   const right0 = pose?.right ?? (/画面右侧的手/.test(pose?.zh || '') ? '（见姿势描述）' : '空');
-  let left = pickClause(left0), right = pickClause(right0);
+  const SEE = '（见姿势描述）';
+  let left = handText(pose?.left, SEE), right = handText(pose?.right, SEE);
   if (weapon && fit.mode === 'free') {
     const grip = weapon.gripText || weapon.name;
     if (weaponHand(weapon) >= 2) { left = `${grip}（双手同握）`; right = `与左手同握${weapon.name}`; }
@@ -388,6 +427,34 @@ export function buildHandContract(pose, weapon, fit, preferLeft = false) {
       + (weapon && fit.mode === 'handsfree' ? `；${weapon.name}${fit.text}` : ''),
   };
 }
+
+// 空中姿势 × 地面小景（2026-12-04 第三轮配方测试）：实测「踏云逐月斜升」脚下配了法坛石台——人站在云上，脚下却是一座台。
+// 判定分两步：① 姿势原文命中空中词，且没有「踏定/踏稳/踏在/为轴」这类脚踩实地的线索
+//   （「斜指左上高空」说的是箭的去向、「凌空横卷」说的是鞭子、「以一足为轴」是原地拧转——这几种人都站在地上）；
+// ② 空中还分「悬停/御剑/踏云」这种脚下有立足点的，和跳跃/俯冲/凌空击技这种脚下什么都没有的——前者只配云朵立足点，后者只留纸面
+const AIRBORNE_POSE = /踏云|凌空|半空|高空|悬停|腾空|御剑|悬空|倒悬|斜升|踏剑|踏伞|踏枝/;
+const GROUNDED_CUE = /踏定|踏稳|踏在|为轴/;
+const AIR_FOOTING = /悬停|半悬|御剑|御云|踏云|踏伞|踏剑|斜升/;
+// 地面立足面：石台/法坛/街巷/坡漠…连同水面涟漪——人悬在半空时，脚下这些都不能有
+const GROUND_VIG = /石台|石阶|法坛|大殿|廊|亭|案|街|巷|坡|漠|雪原|石板|船头|门框|妆楼|沙丘|残甲|木廊|砖|水波|涟漪/;
+// 姿势自带的服饰件：实测「踏云逐月斜升」原文写了披帛、着装槽里却没有——照抄姿势原文时这件衣服凭空出现。泛称（衣袍/裙）不算，否则每套都报
+const POSE_GARMENT = /披帛|披风|僧袍|道袍|大氅|斗篷|广袖|束袖|箭袖|长裙|纱裙|战裙/g;
+// 机位 × 姿势（2026-12-04 第三轮配方测试）：机位文案里写死了姿态前提时，姿势原文得有对应的线索——
+// 实测站姿「递物双手奉上」配了「凭栏或坐姿人物与前景栏杆、案几」机位，机位描述的景与人各说各话。每一行 = [机位文案里的前提, 姿势原文里该有的线索]
+const CAMERA_POSE_NEED = [
+  [/坐姿|跪坐|座具/, /坐|跪|踞/],
+  [/凭栏|栏杆/, /凭栏|倚栏|扶栏|凭几/],
+  [/踏波|舟行|贴水面/, /踏波|涉水|舟|船|水面/],
+  [/起跳/, /跃|跳|蹬地|腾空/],
+  [/回望|回眸/, /回眸|回望|回首/],
+  [/行走|步态|前迈腿/, /步|行|走|迈/],
+  [/转身/, /转身|拧转|旋身|回身|拧腰/],
+  [/静立/, /静立|侧身而立|伫立/],
+];
+// 青铜/陶瓷小器物：兵器（或姿势自带器物的形制句）与腰饰同时命中就只留一件，参照兵器表里已有的「防双瓶合同：挂腰或手持二选一」
+const VESSEL = /鼎|钵|瓶|炉|壶|罐|塔|钟/;
+// 腰饰槽里的手持物：手杖/拐杖/提灯要占一只手，得回头和姿势手位核对
+const HANDHELD_WAIST = /手杖|拐杖|提灯|灯笼/;
 
 // ---------- 打分与抽取 ----------
 function stableHash(str) {
@@ -640,7 +707,8 @@ export function pickRecipes(rawOpts = {}, bank = loadBank()) {
         && !(isSideSlit(it) && sideSlitUsed >= maxSideSlitInSuggestions) && !(openBackNeck && isSideSlit(it))
         && !(bandeauNeck && isSheer(it)) && !(lowWaistSil && /高腰束带|腰封|齐胸/.test(`${it.name}${it.zh}`)) && focusOk(it);
       const hem = pickOne(fa.hems_legs, opts, usage, usedInBatch, hemStrict, i + 7)
-        || pickOne(fa.hems_legs, opts, usage, usedInBatch, it => famOk(it) && !(openBackNeck && isSideSlit(it)) && !(isSideSlit(it) && sideSlitUsed >= maxSideSlitInSuggestions), i + 15);
+        // 兜底放宽的是流派锁与开衩配额；整衣叠穿是「穿了两件衣服」的硬伤，兜底也不能放（面板女下摆池只有 2 条、条条叠穿时宁可留空）
+        || pickOne(fa.hems_legs, opts, usage, usedInBatch, it => famOk(it) && !isConflictingSecondOutfitHem(sil, it) && !(openBackNeck && isSideSlit(it)) && !(isSideSlit(it) && sideSlitUsed >= maxSideSlitInSuggestions), i + 15);
       if (!focusAnchor) focusAnchor = bodyFocusAnchorOf(hem);
       if (hem && isSideSlit(hem)) { sideSlitUsed++; warnings.push('配额提醒：本套含高侧开衩（单批女角上限 ≤2 人，同批其余角色须走无开衩路线）'); }
       if ((hem && Array.isArray(hem.conflicts) && hem.conflicts.includes('petite_keyword')) || (isSheer(hem) && /透腿|双腿隔/.test(hem.zh || ''))) {
@@ -657,10 +725,17 @@ export function pickRecipes(rawOpts = {}, bank = loadBank()) {
 
     // 发式 / 印记 / 腰饰鞋履 / 面料 / 纹样（身份词条已在过滤器里按 --facts 把关）
     // 胡须一致性：体型仪态写了络腮胡/短须，发式就不能再写「无须利落」，反过来也一样（CLI 目检抓到的打架）
+    // 12-04 第三轮配方测试补：「络腮胡国字脸」与「青黑胡茬」是两种胡型，同样不能同时写；甲胄已自带「头盔」时，发式槽不再抽第二顶盔
     const bodyTxt = `${recipe.attire.bodyBearing?.name || ''}${recipe.attire.bodyBearing?.zh || ''}`;
+    const beardType = t => (/络腮胡|长须|满髯|连鬓/.test(t) ? 'full' : /胡茬|短须/.test(t) ? 'stubble' : null);
+    const attireHasHelm = Object.values(recipe.attire).some(it => it && /头盔|兜鍪|凤翅盔/.test(`${it.name || ''}${it.zh || ''}`));
     const beardOk = it => {
       const h = `${it.name || ''}${it.zh || ''}`;
-      return !(/胡|须/.test(bodyTxt) && /无须|净面|面颊干净/.test(h)) && !(/无须|净面|面颊干净/.test(bodyTxt) && /胡|须/.test(h));
+      if (/胡|须/.test(bodyTxt) && /无须|净面|面颊干净/.test(h)) return false;
+      if (/无须|净面|面颊干净/.test(bodyTxt) && /胡|须/.test(h)) return false;
+      if (beardType(bodyTxt) && beardType(h) && beardType(bodyTxt) !== beardType(h)) return false;
+      if (attireHasHelm && /盔|兜鍪/.test(h)) return false;
+      return true;
     };
     const hairPool = gender === 'female' ? ha.female_hair : ha.male_hair;
     const hair = pickOne(hairPool, opts, usage, usedInBatch, it => beardOk(it) && !(mainFamily === 'martial' && /堕马髻|双螺髻|飞仙髻/.test(it.name || '')), i)
@@ -679,6 +754,8 @@ export function pickRecipes(rawOpts = {}, bank = loadBank()) {
       if (/甲/.test(`${recipe.attire.mainAttire?.name || ''}${recipe.attire.mainAttire?.zh || ''}`) && /手套/.test(it.name || '')) return false;   // 穿甲不配薄皮手套（手上是甲拳套）
       return true;
     }, i + 4);
+    const cloth = recipe.attire.silhouette || recipe.attire.mainAttire || {};
+    const garmentTxt = `${cloth.name || ''}${cloth.zh || ''}`;       // 衣色只看廓形/主服
     const fabric = pickOne(fm.fabrics, opts, usage, usedInBatch, it => {
       const t = `${it.name || ''} ${it.zh || ''}`;
       if ((mainFamily === 'martial' || (gender === 'male' && /英气|妖异/.test(vibe || ''))) && /妆花缎|蝉翼|鲛绡|薄纱|蕾丝|软缎|罗/.test(t)) return false;
@@ -686,8 +763,10 @@ export function pickRecipes(rawOpts = {}, bank = loadBank()) {
       if (mainFamily === 'formal_court' && /甲|革|皮/.test(t)) return false;
       if (mainFamily === 'western_formal' && /甲|麻/.test(t)) return false;
       if (mainFamily === 'robe' && /甲|皮|蕾丝/.test(t)) return false;
+      if (!fabricShapeOk(mainFamily, recipe.attire, it)) return false;   // 甲片只给武修；羽氅/裘皮斗篷这类本身就是一件外披的面料，着装里得有外披可挂
+      if (!fabricColorOk(garmentTxt, it)) return false;       // 玄黑束裙不能配「素白细麻」：面料自带色与衣色打架
       return true;
-    }, i) || pickOne(fm.fabrics, opts, usage, usedInBatch, null, i + 9);
+    }, i) || pickOne(fm.fabrics, opts, usage, usedInBatch, it => fabricShapeOk(mainFamily, recipe.attire, it) && fabricColorOk(garmentTxt, it), i + 9);
     const motif = pickOne(fm.motifs, opts, usage, usedInBatch, it => !(mainFamily === 'martial' && /蝶纹|莲|花|蕾丝/.test(`${it.name || ''} ${it.zh || ''}`)), i + 1)
       || pickOne(fm.motifs, opts, usage, usedInBatch, null, i + 11);
     recipe.styling = { hair, headFaceMark: mark, waistFootwear: waistFoot, fabric, motif };
@@ -747,6 +826,7 @@ export function pickRecipes(rawOpts = {}, bank = loadBank()) {
       pose = fromRow(pickPoseOnly(i), 'global');
     }
     if (pose) usedInBatch.add(pose.id);
+    const poseTxt = `${pose?.name || ''}${pose?.zh || ''}`;       // 姿势原文（名称 + 正文）：服饰件、头部遮挡、空中判定、机位前提都拿它核对
     const poseProp = posePropOf(pose);                  // 姿势自带器物（有则兵器槽不再另抽，提示词只写姿势原文）
     const fit = weaponItem ? handFit(pose, weaponItem) : { ok: true, mode: poseProp ? 'same' : 'none' };
     if (weaponItem) usedInBatch.add(weaponItem.id);
@@ -774,6 +854,38 @@ export function pickRecipes(rawOpts = {}, bank = loadBank()) {
       const same = weaponPool.find(it => eligible(it, opts) && weaponPropOf(it) === poseProp);
       if (same) propContract = { noun: poseProp, refId: same.id, name: same.name, structureZh: same.zh, structureEn: same.en, safetyNote: same.safetyNote || null };
     }
+    if (pose) {
+      // 姿势自带服饰件：只提醒、不改槽位——原文事实有这件就补进着装描写，没有就改写姿势句把这件去掉
+      const attireTxt = attireAll.map(it => `${it.name || ''}${it.zh || ''}`).join('；');
+      const orphan = [...new Set(poseTxt.match(POSE_GARMENT) || [])].filter(w => !attireTxt.includes(w));
+      if (orphan.length) warnings.push(`姿势自带服饰件：姿势「${pose.name}」原文写了${orphan.join('、')}，但着装槽里没有同一件——原文事实有就补进着装描写，没有就改写姿势句去掉${orphan.length > 1 ? '这几件' : '这件'}（只提醒，不改槽位）`);
+    }
+    // 头部遮挡：全覆盖式头盔（带面甲）把脸和胡须都遮住——本套却写了胡须、或姿势要目光时，提示词必须把面甲掀起，否则按字面出图是一张看不见脸的闭盔
+    const fullHelm = attireAll.find(it => /全覆盖式头盔|面甲/.test(`${it.name || ''}${it.zh || ''}`));
+    if (fullHelm && pose) {
+      const hidden = [];
+      if (/胡|须/.test(bodyTxt)) hidden.push(`体型仪态「${recipe.attire.bodyBearing.name}」`);
+      if (recipe.styling.hair && /胡|须/.test(`${recipe.styling.hair.name || ''}${recipe.styling.hair.zh || ''}`)) hidden.push(`发式槽「${recipe.styling.hair.name}」`);
+      if (/目光|眼神|目视|凝视|注视|锁定|直视/.test(poseTxt)) hidden.push('姿势里的眼神');
+      if (hidden.length) warnings.push(`头部遮挡：主装束「${fullHelm.name}」是全覆盖式头盔（带面甲），但本套还写了${hidden.join('、')}——提示词里把面甲掀起（或写成头盔夹在臂弯），让脸、胡须与目光露出来`);
+    }
+    // 器物防复制（2026-12-04 第三轮配方测试）：实测「手持青铜雷钵 × 腰挂青鼎」——两件青铜小器物，出图端容易画成同一种东西的两份。
+    // 腰饰在姿势之前抽，所以等兵器和姿势自带器物都定了再回头核对；命中就丢弃腰饰并提醒（只提醒提示词里不要再写它）
+    const vesselSrc = weaponItem && VESSEL.test(weaponItem.zh || '') ? `兵器「${weaponItem.name}」`
+      : (propContract && VESSEL.test(propContract.structureZh || '') ? `姿势自带器物的形制句「${propContract.name}」` : null);
+    const vesselWaist = recipe.styling.waistFootwear;
+    if (vesselSrc && vesselWaist && VESSEL.test(`${vesselWaist.name || ''}${vesselWaist.zh || ''}`)) {
+      recipe.styling.waistFootwear = null;
+      warnings.push(`器物防复制：${vesselSrc}与腰饰「${vesselWaist.name}」都是鼎/钵/瓶/炉/塔/钟类小器物——腰饰已丢弃，提示词里不要再写${vesselWaist.name}（同类器物只出现一件）`);
+    }
+    // 腰饰手持物要占手（2026-12-04 第三轮配方测试）：「金链怀表手杖」是腰饰槽抽的，可手杖得有一只手来拄——
+    // 实测配了「双手捧匣」的姿势，等于多出一只手。同样放到姿势选定后回头核对：没有空着的手、或已有兵器/姿势自带器物，就丢弃并提醒
+    const heldWaist = recipe.styling.waistFootwear;
+    if (heldWaist && HANDHELD_WAIST.test(`${heldWaist.name || ''}${heldWaist.zh || ''}`)
+      && !(freeHandsOf(pose) >= 1 && !weaponItem && !poseProp)) {
+      recipe.styling.waistFootwear = null;
+      warnings.push(`手位冲突：腰饰「${heldWaist.name}」是手持物（手杖/提灯要占一只手），但本套没有空着的手——腰饰已丢弃，提示词里不要再写${heldWaist.name}`);
+    }
     recipe.action = { pose, poseProp, propContract, weapon: weaponItem, spellFx: fxItem, crowdStaging: crowdItem };
 
     // 机位 / 光影 / 孤岛留白（强绑规则 + 空间域对齐）：场景推荐项排前面，但候选不够 3 套不重样时自动放宽到全表
@@ -783,7 +895,10 @@ export function pickRecipes(rawOpts = {}, bank = loadBank()) {
       warnings.push('强绑规则生效：已选露背剪裁 → 机位自动锁定为 ca_back_34_glance（3/4 侧背回眸）');
     } else {
       const recCamIds = (sceneCfg.recommendedDimensions?.[gender]?.cameraAngles || []).map(x => x.split('（')[0]);
-      camera = pickVisual(cl.camera_angles, recCamIds, i);
+      // 机位文案写死了姿态前提（坐姿/凭栏/踏波/起跳/回眸/行走/转身/静立）时姿势要对得上；半身机位与全身立绘相悖，不进配方（存量提示词 0 份用过）
+      const camOk = it => !/半身构图/.test(`${it.name || ''}${it.zh || ''}`)
+        && CAMERA_POSE_NEED.every(([need, cue]) => !need.test(`${it.name || ''}${it.zh || ''}`) || cue.test(poseTxt));
+      camera = pickVisual(cl.camera_angles, recCamIds, i, camOk);
     }
     const hasSheer = gender === 'female' && [recipe.attire.sleevesLayers, recipe.attire.hemsLegs].some(isSheer);
     const recLightIds = (sceneCfg.recommendedDimensions?.[gender]?.lighting || []).map(x => x.split('（')[0]);
@@ -794,9 +909,19 @@ export function pickRecipes(rawOpts = {}, bank = loadBank()) {
     } else {
       lighting = pickVisual(cl.lighting_sculpt, recLightIds, i);
     }
+    // 留白金标是固定项、每张必带（见下方 marginGuard），不参与「孤岛留白小景」槽的轮换——否则小景槽会把金标自己再抽一遍
+    const isGoldMargin = it => it.id !== 'vm_xuanpaper_pure_margin' && it.id !== 'vm_parchment_blank_margin';
+    const airborne = Boolean(pose) && AIRBORNE_POSE.test(poseTxt) && !GROUNDED_CUE.test(poseTxt);
+    const airFooting = airborne && AIR_FOOTING.test(poseTxt);
+    const vigOk = it => isGoldMargin(it) && (!airborne || (airFooting && !GROUND_VIG.test(`${it.name || ''}${it.zh || ''}`)));
     const recVigIds = (sceneCfg.vignette || []).map(x => x.split('（')[0]);
-    const vignette = pickVisual(cl.vignette_margins, recVigIds, i, it => isEnvCompatible(crowdItem, it))
-      || pickVisual(cl.vignette_margins, recVigIds, i + 7);
+    const vignette = pickVisual(cl.vignette_margins, recVigIds, i, it => vigOk(it) && isEnvCompatible(crowdItem, it))
+      || pickVisual(cl.vignette_margins, recVigIds, i + 7, vigOk);
+    if (airborne && !vignette) {
+      warnings.push(airFooting
+        ? '空中姿势脚下不画地面小景，只留纸面留白：本书没有可用的云朵立足点，孤岛留白槽留空，提示词只写留白金标句'
+        : '空中姿势（跳跃/俯冲/凌空击技）脚下不画任何立足物，只留纸面留白：孤岛留白槽留空，提示词只写留白金标句，人物悬在纸面留白之中');
+    }
     // 留白金标是固定项（不参与轮换）：冒烟实测只写场景小景时四角必被墨团/排线吃掉，金标句必须与小景同写
     const marginGuard = styleRef === 'FE-013' ? cl.vignette_margins.find(v => v.id === 'vm_xuanpaper_pure_margin') : cl.vignette_margins.find(v => v.id === 'vm_parchment_blank_margin');
     recipe.visual = { camera, lighting, vignette, marginGuard };
@@ -812,7 +937,7 @@ export function pickRecipes(rawOpts = {}, bank = loadBank()) {
     recipe.recipeIds = allItems.map(x => x.id);
     recipe.conflictCheck = lintRecipeText(allItems.map(x => x._carryText || `${x.name || ''} ${x.zh || ''}`).join('；'), textConflictPairs);
     const subAttire = [recipe.attire.necklineBack, recipe.attire.sleevesLayers, recipe.attire.hemsLegs].filter(Boolean);
-    const feetItems = [...attireAll, waistFoot].filter(Boolean);
+    const feetItems = [...attireAll, recipe.styling.waistFootwear].filter(Boolean);
     checks.push({ name: '手位合同', ok: !weaponItem || fit.ok, detail: weaponItem ? `${pose?.name || ''}×${weaponItem.name}（${fit.mode}）` : (poseProp ? `${pose?.name || ''}（姿势自带「${poseProp}」，兵器槽不另抽）` : '空手') });
     checks.push({ name: '流派一致', ok: subAttire.every(x => isFamilyCompatible(mainFamily, x, familyRules)), detail: mainFamily });
     checks.push({ name: '身份词条', ok: allItems.every(x => identityAllowed(x, facts)), detail: `${allItems.filter(x => x.identity?.length).map(x => x.name).join('、') || '无'}` });

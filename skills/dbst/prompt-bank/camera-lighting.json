@@ -480,6 +480,17 @@
       "usage": "西幻殿堂/城堡/教堂内景通用，接缝线条向外渐淡",
       "scenes": ["western_society", "palace_court", "sect_quiet"],
       "verified": false
+    },
+    {
+      "id": "vm_cloud_steps",
+      "name": "淡墨流云孤岛立足点",
+      "zh": "脚下两三朵淡墨流云作孤岛立足点，云缘向外晕散消融，四边留白",
+      "en": "two or three pale ink-wash cloud puffs underfoot as the island footing, cloud edges dissolving outward into blankness, blank on all four sides",
+      "usage": "空中姿势（踏云/御剑/悬停）专用：只画脚下两三朵流云当立足点，云缘晕散即止，脚下不画地面小景，防铺满画幅；西幻钢笔通道不用本条",
+      "scenes": ["battle_melee", "battle_spell", "battle_aerial", "standoff"],
+      "verified": false,
+      "styleChannel": "ink_fe013",
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     }
   ]
 }

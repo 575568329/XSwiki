@@ -598,7 +598,8 @@
       "left": "双手负于身后",
       "right": "双手负于身后",
       "held": null,
-      "needsSleeves": false
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_31",
@@ -737,7 +738,8 @@
       "left": "五指舒张垂落",
       "right": "单手倒握长剑剑柄引于体后",
       "held": "剑",
-      "needsSleeves": false
+      "needsSleeves": false,
+      "worlds": ["eastern_xianxia", "eastern_wuxia", "eastern_imperial"]
     },
     {
       "id": "ps_38",
