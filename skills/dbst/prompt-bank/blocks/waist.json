@@ -1,0 +1,461 @@
+{
+  "version": 1,
+  "slot": "waist",
+  "note": "腰饰",
+  "items": [
+    {
+      "id": "ha_wai_01",
+      "slot": "waist",
+      "name": "成串锦囊药囊",
+      "zh": "腰间配着一连串锦囊药囊",
+      "en": "a string of pouches and medicine bags strung at the waist",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "travel_water_wind"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ]
+      },
+      "attrs": {
+        "kind": "waist",
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_02",
+      "slot": "waist",
+      "name": "素色储物袋",
+      "zh": "素色储物袋悬在腰侧",
+      "en": "plain storage pouch hanging at the waist side",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "travel_water_wind",
+          "battle_melee"
+        ],
+        "books": [
+          "xuanjianxianzu",
+          "fanrenxiuxianzhuan"
+        ],
+        "vibes": [
+          "端庄"
+        ]
+      },
+      "attrs": {
+        "kind": "waist",
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_03",
+      "slot": "waist",
+      "name": "白玉小印",
+      "zh": "白玉小印系绳挂腰",
+      "en": "small white-jade seal on a cord at the waist",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ]
+      },
+      "attrs": {
+        "kind": "waist",
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_04",
+      "slot": "waist",
+      "name": "紫丝绦",
+      "zh": "紫丝绦系腰垂下双穗",
+      "en": "purple silk sash at the waist with twin tassels",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "battle_spell"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "清冷",
+          "妖异"
+        ]
+      },
+      "attrs": {
+        "kind": "waist",
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_05",
+      "slot": "waist",
+      "name": "宽玉带",
+      "zh": "宽玉带束腰玉扣居中",
+      "en": "wide jade belt at the waist, buckle centered",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet"
+        ],
+        "books": [
+          "xuanjianxianzu",
+          "zhetian"
+        ],
+        "vibes": [
+          "华贵",
+          "端庄"
+        ]
+      },
+      "attrs": {
+        "kind": "waist",
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_06",
+      "slot": "waist",
+      "name": "东海贝串",
+      "zh": "腰间裙上挂海贝串饰",
+      "en": "strings of sea shells hung at the waist over the skirt",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "travel_water_wind"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "清冷",
+          "娇柔"
+        ]
+      },
+      "attrs": {
+        "kind": "waist",
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_07",
+      "slot": "waist",
+      "name": "兽骨玉石串饰",
+      "zh": "兽骨与玉石串成的腰饰叮当作响",
+      "en": "waist ornaments strung of beast bone and jade, chiming",
+      "facets": {
+        "worlds": [
+          "eastern_tribal"
+        ],
+        "scenes": [
+          "battle_melee",
+          "sect_quiet"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "妖异",
+          "飒爽"
+        ]
+      },
+      "attrs": {
+        "kind": "waist",
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_15",
+      "slot": "waist",
+      "name": "腰牌",
+      "zh": "腰牌悬在革带上，铜质泛光",
+      "en": "waist tablet slung on the leather belt, brass glinting",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "standoff",
+          "palace_court"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "端庄",
+          "英气"
+        ]
+      },
+      "attrs": {
+        "kind": "waist",
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_16",
+      "slot": "waist",
+      "name": "鹿皮腰包",
+      "zh": "鹿皮腰包贴在腰侧",
+      "en": "deerskin waist-pouch snug at the hip",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "sect_quiet"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "娇柔",
+          "端庄"
+        ]
+      },
+      "attrs": {
+        "kind": "waist",
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_19",
+      "slot": "waist",
+      "name": "宫绦玉佩",
+      "zh": "宫绦结玉佩垂在腰际",
+      "en": "palace-knot cord with jade pendant at the waist",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ]
+      },
+      "attrs": {
+        "kind": "waist",
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_20",
+      "slot": "waist",
+      "name": "金兽乌面束带",
+      "zh": "金兽乌面束带扣在腰前",
+      "en": "belt clasped by a dark-faced gold beast head",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "英气",
+          "华贵"
+        ]
+      },
+      "attrs": {
+        "kind": "waist",
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_21",
+      "slot": "waist",
+      "name": "青鼎挂腰",
+      "zh": "小小青鼎挂于细腰",
+      "en": "a small green-bronze ding hung at the slender waist",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "battle_spell"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "清冷",
+          "妖异"
+        ]
+      },
+      "attrs": {
+        "kind": "waist",
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_22",
+      "slot": "waist",
+      "name": "符笔插腰",
+      "zh": "符笔插在腰带上",
+      "en": "talisman brush tucked through the belt",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ]
+      },
+      "attrs": {
+        "kind": "waist",
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    }
+  ]
+}

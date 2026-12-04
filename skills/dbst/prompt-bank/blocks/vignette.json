@@ -1,0 +1,610 @@
+{
+  "version": 1,
+  "slot": "vignette",
+  "note": "孤岛留白与地面小景（usage→note）",
+  "items": [
+    {
+      "id": "vm_xuanpaper_pure_margin",
+      "slot": "vignette",
+      "name": "纯白宣纸四边留白金标",
+      "zh": "全图水墨手绘、生宣纸肌理，画幅四边与四角保留大片纯白留白，人物与孤岛景致不被任何一边切断",
+      "en": "Ink-wash hand-painted over xuan-paper texture, large pure blank margins on all sides and corners, figure and ground never clipped by any edge",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial",
+          "standoff",
+          "travel_water_wind",
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_combat",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "vignette",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#vignette_margins"
+      },
+      "note": "文末重申锚：所有孤岛收边最后都要接回这一条（战斗配方 ④）；防四角被背景压实"
+    },
+    {
+      "id": "vm_stone_steps_inkfade",
+      "slot": "vignette",
+      "name": "青石阶孤岛淡墨消融",
+      "zh": "脚下数级青石阶以淡墨画出，向四周晕散消融入纯白宣纸留白",
+      "en": "A few bluestone steps underfoot painted in faded ink, dissolving outward into blank xuan-paper margins",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "vignette",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#vignette_margins"
+      },
+      "note": "宗门山道/青铜长阶/巫山圣阶通用孤岛；台阶级数少写防抢镜"
+    },
+    {
+      "id": "vm_shallow_ripple_fade",
+      "slot": "vignette",
+      "name": "浅青水波涟漪晕散",
+      "zh": "脚下浅青水波涟漪一圈圈向外晕散，愈远愈淡，四边留白",
+      "en": "Shallow blue-green ripples spreading outward ring by ring from the feet, fading with distance into blank margins",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "battle_aerial",
+          "sect_quiet"
+        ]
+      },
+      "attrs": {
+        "kind": "vignette"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#vignette_margins"
+      },
+      "note": "踏波/渌水大池/望月湖；赤足踏波时波纹即孤岛（遮天锚）"
+    },
+    {
+      "id": "vm_frost_stone_platform",
+      "slot": "vignette",
+      "name": "覆霜青石台孤岛",
+      "zh": "一方覆霜青石台作孤岛，霜白以留白点出，台缘淡墨消融",
+      "en": "A frost-covered bluestone platform as isolated ground, frost rendered as paper-white, platform edges dissolving into ink wash",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "vignette",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#vignette_margins"
+      },
+      "note": "玄鉴祠堂后院青石台、冬雪场面；霜只点台面不铺满画幅"
+    },
+    {
+      "id": "vm_mountain_slope_feibai",
+      "slot": "vignette",
+      "name": "荒山青坡飞白收边",
+      "zh": "荒山青坡以干笔飞白收边，坡石轮廓未完即散，四角大片留白",
+      "en": "Barren green slope finished with dry-brush flying-white, rock contours dissolving unfinished, large blank corners",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_aerial",
+          "sect_quiet"
+        ]
+      },
+      "attrs": {
+        "kind": "vignette",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#vignette_margins"
+      },
+      "note": "荒古禁地/山巅威压；飞白收边与水墨防 CG 化同源笔意"
+    },
+    {
+      "id": "vm_cloudship_prow",
+      "slot": "vignette",
+      "name": "云海灵舟船头一角孤岛",
+      "zh": "云海上一角灵舟船头作孤岛立足点，船身以外云海与留白相接",
+      "en": "A corner of a spirit-boat prow as isolated footing above a sea of clouds, beyond it cloud fading into blankness",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_wuxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "battle_aerial"
+        ]
+      },
+      "attrs": {
+        "kind": "vignette"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#vignette_margins"
+      },
+      "note": "凡人黑色巨舟/御风车、凌空出行；船体只取一角防巨型道具占幅失控"
+    },
+    {
+      "id": "vm_antique_steps_darkwash",
+      "slot": "vignette",
+      "name": "复古石阶暗调晕染",
+      "zh": "复古石阶以暗调墨染收边，阶面向暗部晕开，仅人物立足处清晰",
+      "en": "Antique steps vignette-darkened, steps blurring into shadow, only the footing under the figure staying sharp",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "western_society",
+          "western_combat"
+        ]
+      },
+      "attrs": {
+        "kind": "vignette"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#vignette_margins"
+      },
+      "note": "诡秘盘旋石梯/廷根石板街、神秘学铸铁穹顶车站；FH/FD 家族暗调收边对应款"
+    },
+    {
+      "id": "vm_snowfield_island",
+      "slot": "vignette",
+      "name": "雪原孤岛淡墨",
+      "zh": "雪原以留白为底，人物脚下只余一小片淡墨雪坡孤岛，四边纯白",
+      "en": "Snowfield rendered as blank paper, a small faded-ink snow patch underfoot as the only ground, pure white margins",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "sect_quiet",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "vignette",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#vignette_margins"
+      },
+      "note": "夜无疆冻土、凡人寒雾、玄鉴冬雪；留白即雪，不铺灰"
+    },
+    {
+      "id": "vm_wood_corridor_island",
+      "slot": "vignette",
+      "name": "木廊一角孤岛",
+      "zh": "木廊地板与一根廊柱入画一角，木质暖褐淡墨向画外消融",
+      "en": "A corner of wooden corridor floor and a single pillar in frame, warm brown ink dissolving off-frame",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_wuxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "boudoir_leisure",
+          "sect_quiet",
+          "palace_court"
+        ]
+      },
+      "attrs": {
+        "kind": "vignette"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#vignette_margins"
+      },
+      "note": "楼阁木廊/妆楼/丹阁；廊柱只取一根防纵深透视压角"
+    },
+    {
+      "id": "vm_pavilion_railing_island",
+      "slot": "vignette",
+      "name": "凭栏小亭孤岛",
+      "zh": "一角凭栏与小亭檐角入画，栏外留白如雾",
+      "en": "A stretch of railing and a pavilion eave corner in frame, beyond the railing blankness like mist",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_wuxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "boudoir_leisure",
+          "palace_court",
+          "sect_quiet"
+        ]
+      },
+      "attrs": {
+        "kind": "vignette"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#vignette_margins"
+      },
+      "note": "贵女凭栏轻搭标配收边；飞檐翘角一笔带过防古建细节抢镜"
+    },
+    {
+      "id": "vm_dune_feibai",
+      "slot": "vignette",
+      "name": "大漠沙丘飞白收边",
+      "zh": "沙丘脊线以赭石飞白扫出，丘体即止于留白，不画天地交界",
+      "en": "Dune ridge swept in ochre flying-white, the dune ending straight into blankness, no horizon line drawn",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "travel_water_wind",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "vignette",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#vignette_margins"
+      },
+      "note": "斗破塔戈尔大沙漠/荒原暮色；无天地线=防背景压实四角"
+    },
+    {
+      "id": "vm_mist_cobble_island",
+      "slot": "vignette",
+      "name": "雾都石板街一角暗调收边",
+      "zh": "石板街一角以灰褐暗调收边，雾气吞没街景其余部分，人物立足处最实",
+      "en": "A corner of cobblestone street closed off in grey-brown dark vignette, fog swallowing the rest of the street, footing the sharpest",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society",
+          "western_combat"
+        ]
+      },
+      "attrs": {
+        "kind": "vignette"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#vignette_margins"
+      },
+      "note": "诡秘雾都街景/蒸汽列车月台；FH-040 暗调羊皮纸底对应收边"
+    },
+    {
+      "id": "vm_brick_alley_dark",
+      "slot": "vignette",
+      "name": "红砖巷道暗角收束",
+      "zh": "矿渣巷红砖墙一角入画，四角以暗调收束压暗，仅人物居中清晰",
+      "en": "A corner of red-brick alley wall in frame, corners darkened in vignette, figure centered and clear",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_combat",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "vignette"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#vignette_margins"
+      },
+      "note": "神秘学面板矿渣巷/红砖排屋；暗巷激战时防砖墙纹样满幅铺开"
+    },
+    {
+      "id": "vm_altar_circle_island",
+      "slot": "vignette",
+      "name": "法坛阵纹孤岛",
+      "zh": "法坛石台与阵纹一角作孤岛，阵纹淡金描线，台外草原虚化留白",
+      "en": "Altar platform with circle lines as isolated ground, lines in pale gold, grassland beyond blurring into blankness",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_wuxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "battle_spell",
+          "sect_quiet",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "vignette"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#vignette_margins"
+      },
+      "note": "凡人草原法坛/玉亭传送阵；阵纹走水墨淡金不走发光圆环"
+    },
+    {
+      "id": "vm_battlefield_debris_fade",
+      "slot": "vignette",
+      "name": "战场残甲碎石淡墨消融",
+      "zh": "脚下残甲断刃碎石以淡墨散点，向四周晕散消融，战尘以飞白收边",
+      "en": "Broken armor, blades and rubble scattered as faded ink specks, dissolving outward, battle dust edged in flying-white",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "western_combat",
+          "battle_aerial"
+        ]
+      },
+      "attrs": {
+        "kind": "vignette",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#vignette_margins"
+      },
+      "note": "近战厮杀收边（战斗配方 ④ 孤岛宣纸留白）；碎石密度低写防抢镜"
+    },
+    {
+      "id": "vm_boudoir_screen_island",
+      "slot": "vignette",
+      "name": "妆楼纱幔孤岛",
+      "zh": "一角妆台屏风与垂落纱幔作孤岛，织物边缘淡墨晕散，四边留白",
+      "en": "A corner of dressing table, screen and hanging gauze as isolated ground, fabric edges dissolving in faded ink, blank margins",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_wuxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "boudoir_leisure",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "vignette"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#vignette_margins"
+      },
+      "note": "大奉妆楼纱幔、花楼风情收边；纱幔与薄纱面料条款联动配微逆光"
+    },
+    {
+      "id": "vm_parchment_blank_margin",
+      "slot": "vignette",
+      "name": "羊皮纸四边留白金标",
+      "zh": "暗调羊皮纸底，画幅四边与四角保留大片纸面本色留白，人物与脚下小景不被任何一边切断",
+      "en": "parchment ground with large blank margins on all four sides and corners, figure and small ground patch never clipped by any edge",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial",
+          "standoff",
+          "travel_water_wind",
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_combat",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "vignette",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#vignette_margins"
+      },
+      "note": "西幻三书通用收边金标（对应水墨通道的 vm_xuanpaper_pure_margin）；任何场景都可兜底"
+    },
+    {
+      "id": "vm_cobble_island_fade",
+      "slot": "vignette",
+      "name": "石板地一角晕散消融",
+      "zh": "脚下一小片石板地面作孤岛，石缝线条向外渐稀，消融入四周空白",
+      "en": "a small patch of cobblestone ground underfoot as the island, joint lines thinning outward and dissolving into blankness",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "western_combat",
+          "western_society",
+          "standoff",
+          "palace_court",
+          "sect_quiet"
+        ]
+      },
+      "attrs": {
+        "kind": "vignette"
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#vignette_margins"
+      },
+      "note": "西幻街面/庭院通用；石缝线条只画立足处一小片，防铺满画幅"
+    },
+    {
+      "id": "vm_grass_slope_island",
+      "slot": "vignette",
+      "name": "荒草坡地孤岛",
+      "zh": "一小片荒草坡地作孤岛立足点，草叶向外渐疏，四边留白",
+      "en": "a small patch of wild grass slope as the footing island, blades thinning outward, blank on all sides",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "western_combat",
+          "western_society",
+          "standoff",
+          "palace_court",
+          "sect_quiet"
+        ]
+      },
+      "attrs": {
+        "kind": "vignette"
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#vignette_margins"
+      },
+      "note": "西幻城外/战阵/荒野通用，水墨钢笔两通道皆可"
+    },
+    {
+      "id": "vm_stone_hall_island",
+      "slot": "vignette",
+      "name": "石殿地面孤岛",
+      "zh": "石殿地面一方作孤岛，石板接缝向外渐淡，仅人物立足处最实",
+      "en": "a slab of stone-hall floor as the island, slab joints fading outward, only the footing area kept solid",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "western_society",
+          "palace_court",
+          "sect_quiet"
+        ]
+      },
+      "attrs": {
+        "kind": "vignette"
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#vignette_margins"
+      },
+      "note": "西幻殿堂/城堡/教堂内景通用，接缝线条向外渐淡"
+    },
+    {
+      "id": "vm_cloud_steps",
+      "slot": "vignette",
+      "name": "淡墨流云孤岛立足点",
+      "zh": "脚下两三朵淡墨流云作孤岛立足点，云缘向外晕散消融，四边留白",
+      "en": "two or three pale ink-wash cloud puffs underfoot as the island footing, cloud edges dissolving outward into blankness, blank on all four sides",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_wuxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "vignette",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#vignette_margins"
+      },
+      "note": "空中姿势（踏云/御剑/悬停）专用：只画脚下两三朵流云当立足点，云缘晕散即止，脚下不画地面小景，防铺满画幅；西幻钢笔通道不用本条"
+    }
+  ]
+}

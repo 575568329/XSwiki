@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "slot": "outerwear",
+  "note": "斗篷披风（自袖组迁入的可选槽，id 不变）",
+  "items": [
+    {
+      "id": "fa_slv_17",
+      "slot": "outerwear",
+      "name": "黑色裘皮斗篷",
+      "zh": "黑色裘皮斗篷裹身遮颈，流动着淡淡乌光",
+      "en": "black fur cloak wrapping the body to the neck, faint dark sheen flowing over it",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "sect_quiet",
+          "standoff"
+        ],
+        "books": [
+          "yewujiang"
+        ],
+        "vibes": [
+          "清冷",
+          "妖异"
+        ],
+        "families": [
+          "fitted_gown",
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "outerwear",
+        "bodyFocus": [
+          "shoulders"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_27",
+      "slot": "outerwear",
+      "name": "刻丝披风半敞",
+      "zh": "藏青刻丝披风半敞单兜，里衬长裙同色系",
+      "en": "navy kesi cloak half-open with one pocketed hand, inner gown in a matched tone",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "sect_quiet"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "formal_court",
+          "fitted_gown",
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "outerwear",
+        "bodyFocus": [
+          "shoulders"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    }
+  ]
+}

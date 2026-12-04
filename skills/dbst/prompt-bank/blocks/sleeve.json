@@ -1,0 +1,1348 @@
+{
+  "version": 1,
+  "slot": "sleeve",
+  "note": "袖型·外披半臂",
+  "items": [
+    {
+      "id": "fa_slv_01",
+      "slot": "sleeve",
+      "name": "分离式广袖袖套",
+      "zh": "与裙身分离的广袖袖套自上臂飘垂，肩臂线条裸露而袖姿翻飞",
+      "en": "detached wide sleeve cuffs falling from the upper arms, shoulders and arms bare while the sleeves fly",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "battle_aerial",
+          "boudoir_leisure"
+        ],
+        "vibes": [
+          "妩媚",
+          "清冷"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "formal_court"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "shoulders",
+          "arms"
+        ],
+        "bareArm": true
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_02",
+      "slot": "sleeve",
+      "name": "蝉翼透纱长袖",
+      "zh": "单层蝉翼薄纱长袖覆臂，纱下肤色一两成浓度极淡白雾，与裸手同色且比背景纱面更亮",
+      "en": "single-layer cicada-wing gauze sleeves, skin beneath a faint milky tint, same tone as bare hands and brighter than the backdrop gauze",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "boudoir_leisure",
+          "travel_water_wind"
+        ],
+        "vibes": [
+          "清冷",
+          "娇柔"
+        ],
+        "families": [
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "arms"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_03",
+      "slot": "sleeve",
+      "name": "长披帛绕臂",
+      "zh": "长披帛自肘弯绕过搭上臂弯，两端垂落随风扬起",
+      "en": "long silk streamer looped around the elbows, both ends rising in the wind",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "travel_water_wind",
+          "battle_aerial"
+        ],
+        "vibes": [
+          "端庄",
+          "娇柔"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "formal_court"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "arms"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_04",
+      "slot": "sleeve",
+      "name": "狐裘羽氅半敞",
+      "zh": "宽大狐裘羽氅半敞半披，衬出里层衣装的利落与肩线",
+      "en": "wide fox-fur feather cloak worn half-open, framing the clean inner layers and shoulder line",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "travel_water_wind",
+          "standoff"
+        ],
+        "vibes": [
+          "华贵",
+          "清冷"
+        ],
+        "families": [
+          "fitted_gown",
+          "ethereal_boudoir",
+          "formal_court"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "shoulders"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_05",
+      "slot": "sleeve",
+      "name": "半褪广袖外衫",
+      "zh": "宽大广袖外衫半褪到肘下，露出里层贴身短衫与一截皓腕",
+      "en": "wide-sleeved outer robe slipping to below the elbows, fitted inner shirt and a strip of pale wrist shown",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "boudoir_leisure",
+          "sect_quiet"
+        ],
+        "vibes": [
+          "妩媚",
+          "娇柔"
+        ],
+        "families": [
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "arms"
+        ],
+        "conflicts": [
+          "waist_trinket_plus_hanging_hand"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_06",
+      "slot": "sleeve",
+      "name": "琵琶袖袄",
+      "zh": "琵琶袖上袄袖管宽大袖口收窄，抬臂时袖内兜风鼓起",
+      "en": "pipa-sleeved jacket, wide sleeve tube tapering at the cuff, billowing when the arm lifts",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet"
+        ],
+        "vibes": [
+          "端庄"
+        ],
+        "families": [
+          "formal_court"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "arms"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_07",
+      "slot": "sleeve",
+      "name": "箭袖束腕",
+      "zh": "箭袖自肘至腕渐窄收口，便于张弓执械，袖口绣一道窄边",
+      "en": "arrow sleeves tapering from elbow to wrist for bow-work, one narrow embroidered band at the cuff",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_aerial"
+        ],
+        "vibes": [
+          "飒爽",
+          "英气"
+        ],
+        "families": [
+          "martial"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "arms"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_08",
+      "slot": "sleeve",
+      "name": "束腕战袖护臂",
+      "zh": "束腕战袖扎紧小臂，外覆轻甲护臂，臂线利落",
+      "en": "combat sleeves bound at the wrist over light vambraces, clean arm lines",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_wuxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "vibes": [
+          "飒爽",
+          "英气"
+        ],
+        "families": [
+          "martial"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "arms"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_09",
+      "slot": "sleeve",
+      "name": "轻甲护肩臂铠",
+      "zh": "轻甲护肩扣在肩头，臂铠顺小臂收窄，甲缘嵌银线",
+      "en": "light pauldrons locked on the shoulders, vambraces narrowing along the forearm, silver-lined edges",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "飒爽",
+          "英气"
+        ],
+        "families": [
+          "martial"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "shoulders",
+          "arms"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_10",
+      "slot": "sleeve",
+      "name": "双层叠纱披肩",
+      "zh": "两层薄纱披肩叠搭肩头，外层透出里层颜色，边缘垂坠",
+      "en": "two gauze shawls layered on the shoulders, the inner color bleeding through, edges draping",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "boudoir_leisure"
+        ],
+        "vibes": [
+          "娇柔",
+          "华贵"
+        ],
+        "families": [
+          "formal_court",
+          "ethereal_boudoir",
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "shoulders"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_11",
+      "slot": "sleeve",
+      "name": "蕾丝网纱拼接长袖",
+      "zh": "长袖以蕾丝与网纱拼接，小臂整段透出肌肤纹理",
+      "en": "sleeves pieced of lace and mesh, the whole forearm's skin faintly visible",
+      "facets": {
+        "worlds": [
+          "western_fantasy",
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "vibes": [
+          "妩媚",
+          "娇柔"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "arms"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_12",
+      "slot": "sleeve",
+      "name": "及肘长手套",
+      "zh": "及肘长手套裹住小臂至肘弯，与低领口形成上露下包的平衡",
+      "en": "opera gloves enclosing the forearms to the elbows, balancing the low neckline above",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "western_society",
+          "palace_court"
+        ],
+        "vibes": [
+          "端庄",
+          "妩媚"
+        ],
+        "families": [
+          "western_formal",
+          "western_combat"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "arms"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_13",
+      "slot": "sleeve",
+      "name": "羊腿袖荷叶边",
+      "zh": "羊腿袖肩头蓬起肘下收窄，袖口缀荷叶边层叠",
+      "en": "leg-of-mutton sleeves poufed at the shoulder, narrowing below the elbow with layered ruffles",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "端庄",
+          "娇柔"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "arms"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_14",
+      "slot": "sleeve",
+      "name": "敞开提花薄纱长外衫",
+      "zh": "敞开不系的提花薄纱长外衫罩在全身之外，行止间纱摆半掩腿侧",
+      "en": "open unfastened jacquard gauze coat over everything, its hem half-veiling the leg in motion and stillness",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "boudoir_leisure",
+          "travel_water_wind"
+        ],
+        "vibes": [
+          "清冷",
+          "妩媚"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "arms",
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_15",
+      "slot": "sleeve",
+      "name": "蝉翼大袖衫",
+      "zh": "蝉翼大袖衫层叠罩在襦裙之外，袖与大身皆透出里层衣色",
+      "en": "cicada-wing wide-sleeved gown layered over the ruqun, sleeves and body translucent with inner color",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "boudoir_leisure"
+        ],
+        "vibes": [
+          "华贵",
+          "妩媚"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "formal_court"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "arms"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_16",
+      "slot": "sleeve",
+      "name": "薄纱披帛滑落肩肘",
+      "zh": "薄纱披帛自肩头滑落到肘弯，单侧垂坠",
+      "en": "gauze streamer sliding from the shoulder to the elbow crook, draping on one side",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "boudoir_leisure"
+        ],
+        "vibes": [
+          "娇柔",
+          "妩媚"
+        ],
+        "families": [
+          "formal_court",
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "shoulders",
+          "arms"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_18",
+      "slot": "sleeve",
+      "name": "白狐裘内黑衣",
+      "zh": "纯白狐裘大衣敞开，内里一身黑衣，黑白两截对比",
+      "en": "pure white fox-fur coat worn open over an all-black inner dress, a two-tone contrast",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "sect_quiet"
+        ],
+        "books": [
+          "yewujiang"
+        ],
+        "vibes": [
+          "华贵",
+          "清冷"
+        ],
+        "families": [
+          "fitted_gown",
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "shoulders"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_19",
+      "slot": "sleeve",
+      "name": "女侠短打束袖",
+      "zh": "短打劲装束袖束腰，袖口以布带扎紧，行动利落",
+      "en": "heroine's short jacket with bound sleeves and waist, cuffs tied with cloth bands, brisk movement",
+      "facets": {
+        "worlds": [
+          "eastern_wuxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff",
+          "travel_water_wind"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "飒爽",
+          "英气"
+        ],
+        "families": [
+          "martial"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "arms",
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_20",
+      "slot": "sleeve",
+      "name": "袖口绘纹广袖",
+      "zh": "广袖袖口绘弯月湖波纹路，垂手时纹样恰好朝外",
+      "en": "wide sleeves with crescent lake-wave patterns painted at the cuffs, facing outward when arms hang",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "formal_court",
+          "ethereal_boudoir",
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "arms"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_21",
+      "slot": "sleeve",
+      "name": "大襟窄袖束口",
+      "zh": "大襟窄袖袍沿绣符文，袖口束紧利落",
+      "en": "wrap-front narrow sleeves with sigils along the placket edge, cuffs bound tight",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "sect_quiet"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "飒爽",
+          "端庄"
+        ],
+        "families": [
+          "martial",
+          "formal_court"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "arms"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_22",
+      "slot": "sleeve",
+      "name": "璎珞绕臂裸臂",
+      "zh": "银白璎珞自肩绕臂垂坠，裸臂衬璎珞银光",
+      "en": "silver-white pearl tassel draped from shoulder along a bare arm, silver against skin",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "boudoir_leisure",
+          "battle_spell"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "妩媚",
+          "妖异"
+        ],
+        "families": [
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "arms",
+          "shoulders"
+        ],
+        "bareArm": true
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_23",
+      "slot": "sleeve",
+      "name": "紧身衣金环腕饰",
+      "zh": "紧身衣料覆身，皓腕与额际各扣一枚金环",
+      "en": "skin-tight fabric with gold rings locked at each pale wrist and at the brow",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "boudoir_leisure"
+        ],
+        "books": [
+          "fanrenxiuxianzhuan"
+        ],
+        "vibes": [
+          "妩媚",
+          "妖异"
+        ],
+        "families": [
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 3
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "arms"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_24",
+      "slot": "sleeve",
+      "name": "半袖褙子",
+      "zh": "半袖褙子袖及上臂，肘下露出内衬长袖",
+      "en": "half-sleeved beizi reaching the upper arm, inner long sleeves shown beneath",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "travel_water_wind"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "formal_court",
+          "ethereal_boudoir",
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "arms"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_25",
+      "slot": "sleeve",
+      "name": "比甲无袖罩衫",
+      "zh": "无袖比甲罩在襦裙外，两侧开衩垂至膝下",
+      "en": "sleeveless bijia vest over the ruqun, slit to below the knees on both sides",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet"
+        ],
+        "vibes": [
+          "端庄"
+        ],
+        "families": [
+          "formal_court"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "shoulders"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_26",
+      "slot": "sleeve",
+      "name": "云肩大袖",
+      "zh": "云肩围颈披挂，四角垂穗，下接大袖衫",
+      "en": "cloud-cape collar around the neck with tasseled corners over a wide-sleeved gown",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court"
+        ],
+        "vibes": [
+          "华贵",
+          "端庄"
+        ],
+        "families": [
+          "formal_court",
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "shoulders"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_28",
+      "slot": "sleeve",
+      "name": "针织小披肩",
+      "zh": "针织小披肩拢住双肩，两端在胸前交叠别针",
+      "en": "knitted shrug gathered over both shoulders, ends crossed and pinned at the chest",
+      "facets": {
+        "worlds": [
+          "edwardian_mystery",
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "vibes": [
+          "端庄",
+          "娇柔"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "shoulders"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_29",
+      "slot": "sleeve",
+      "name": "魔女及肘黑纱手套",
+      "zh": "魔女黑纱长手套及肘，纱网覆臂泛乌光",
+      "en": "witch's black gauze opera gloves to the elbows, mesh over the arms with a dark sheen",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "standoff"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "妖异",
+          "妩媚"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "identity": [
+          "魔女",
+          "魔女途径"
+        ],
+        "bodyFocus": [
+          "arms"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_30",
+      "slot": "sleeve",
+      "name": "收腰猎装外套",
+      "zh": "米色收腰外套多袋利落，领口别白色蕾丝花",
+      "en": "beige waist-cinched field coat with working pockets, white lace bloom at the collar",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "western_combat"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "飒爽",
+          "端庄"
+        ],
+        "families": [
+          "western_combat"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "waist",
+          "arms"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_31",
+      "slot": "sleeve",
+      "name": "白纱手套骑手服",
+      "zh": "白纱手套与收腰骑手服相配，腕线挺直",
+      "en": "white gauze gloves matched to the riding habit, straight wrist line",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "travel_water_wind"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "端庄",
+          "英气"
+        ],
+        "families": [
+          "western_combat",
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "arms"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_32",
+      "slot": "sleeve",
+      "name": "羽衣法衣轻扬",
+      "zh": "缃色羽衣法衣以层叠羽毛织成，行动时羽缘轻扬",
+      "en": "pale-yellow feather-weave ritual robe, feather edges lifting in motion",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "battle_spell",
+          "sect_quiet"
+        ],
+        "books": [
+          "xuanjianxianzu",
+          "yewujiang"
+        ],
+        "vibes": [
+          "妖异",
+          "华贵"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "formal_court"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "arms",
+          "shoulders"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_33",
+      "slot": "sleeve",
+      "name": "合体直袖袖口收窄",
+      "zh": "合体长袖顺臂而下，袖口收窄贴腕，袖面素净无饰",
+      "en": "fitted long sleeves following the arm, cuffs narrowing at the wrist, plain unadorned sleeves",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "western_society",
+          "palace_court",
+          "western_combat"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "western_formal",
+          "western_combat"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "arms"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    },
+    {
+      "id": "fa_slv_34",
+      "slot": "sleeve",
+      "name": "宽短袍袖微挽",
+      "zh": "宽短的袍袖垂至肘下，袖口随意微挽一折露出小臂",
+      "en": "wide short robe sleeves falling below the elbow, cuffs casually rolled once to show the forearms",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "western_combat",
+          "western_society",
+          "sect_quiet"
+        ],
+        "vibes": [
+          "清冷",
+          "飒爽"
+        ],
+        "families": [
+          "western_formal",
+          "western_combat"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "sleeve",
+        "bodyFocus": [
+          "arms"
+        ],
+        "bareArm": true
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#sleeves_layers"
+      }
+    }
+  ]
+}

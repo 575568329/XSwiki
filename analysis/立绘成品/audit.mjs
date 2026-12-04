@@ -183,7 +183,8 @@ const stray = [];
 for (const s of stray) warns.push(`临时产物越界：${s}（规则 35：搬进 _tmp/）`);
 if (!stray.length) ok.push('临时产物全在 _tmp/（仓库其余位置无越界）');
 // 成品目录根只放清单内的长期工具与台账：人物相关进 books/<书id>/<人物id>/，其余进 _tmp/
-const WORK_ROOT_OK = new Set(['audit.mjs', 'gen-batch.mjs', 'ingest-images.py', 'check-design.mjs', 'pick-recipe.mjs', 'lib', 'books', 'style-ref.json', '人工验收.json', '在途豁免.json', '成果台账.md']);
+const WORK_ROOT_OK = new Set(['audit.mjs', 'gen-batch.mjs', 'ingest-images.py', 'check-design.mjs', 'pick-recipe.mjs', 'lib', 'books', 'style-ref.json', '人工验收.json', '在途豁免.json', '成果台账.md',
+  'ser-bank.mjs', 'validate-bank.mjs', 'query-bank.mjs', 'export-legacy.mjs', 'ledger-write.mjs', 'ledger']);   // 积木库步 1 新工具与台账目录（设计稿第十一节）
 for (const e of fs.readdirSync(WORK)) if (!WORK_ROOT_OK.has(e)) warns.push(`成品目录根多了清单外的条目：${e}（规则 35：临时物进 _tmp/；长期工具先登记进 audit §8 的 WORK_ROOT_OK）`);
 {
   const um = path.join(TMP, 'work', '待处置');

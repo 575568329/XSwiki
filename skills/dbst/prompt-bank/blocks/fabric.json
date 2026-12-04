@@ -1,0 +1,923 @@
+{
+  "version": 1,
+  "slot": "fabric",
+  "note": "面料质感",
+  "items": [
+    {
+      "id": "fb_satin_drape",
+      "slot": "fabric",
+      "name": "垂坠光泽软缎",
+      "en": "clinging lustrous soft satin with deep drape following the body line",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "缎面垂坠、随身形起水波状高光，贴身处光泽成片、褶皱处沉暗"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "法 A（藏而显）主力面料：不开衩靠曲线光影赢；玄鉴直襟软缎长衫、束裙利落收腰通用"
+    },
+    {
+      "id": "fb_cicada_gauze",
+      "slot": "fabric",
+      "name": "单层蝉翼薄纱（轻罗/素绡）",
+      "en": "single-layer cicada-wing sheer gauze, near-transparent, one or two tenths of pale mist density",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "薄如蝉翼近乎透明，单层纱只是一层一两成浓度的极淡粉雾，只在褶皱与叠层处加深"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "透纱实证主力（浮香 L 稿、孟灼云 H 系）：必配 ls_backlight_sheer 微逆光；透肤写法按 POSES §九，禁与「抹胸」同现；玄鉴蝉翼薄纱外衫、大奉落地透纱外裙"
+    },
+    {
+      "id": "fb_luo_flower",
+      "slot": "fabric",
+      "name": "花罗（杭罗暗纹罗）",
+      "en": "figured silk luo gauze with subtle tonal lattice weave",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "罗孔细密透气，暗纹提花若隐若现，垂感轻软带哑光"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "cys 汉服_面料工艺词条：宋制雅致外衫、夏季宗门常服"
+    },
+    {
+      "id": "fb_yunjin",
+      "slot": "fabric",
+      "name": "云锦",
+      "en": "Nanjing yunjin brocade with cloud-pattern gold-thread weave",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "dafengdagengren",
+          "xuanjianxianzu"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "重锦厚挺，金线彩绒织出云形团花，光泽沉华贵"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "cys：明制制度华服与帝裔礼服；玄鉴金只作细纹不铺满（banned: 金铺满）"
+    },
+    {
+      "id": "fb_zhijin_brocade",
+      "slot": "fabric",
+      "name": "织金锦",
+      "en": "gold-woven brocade, gold thread as fine line-work not full coverage",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "金线织入锦面成纹，金只作线与点，底色深沉"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "cys：织金裙襕、绛紫织金礼服；织金≠金铺满，各书 banned 检查后用"
+    },
+    {
+      "id": "fb_song_jin",
+      "slot": "fabric",
+      "name": "宋锦暗纹提花",
+      "en": "Song brocade with restrained tone-on-tone jacquard",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "锦面细密平整，同色系经纬提花，光泽内敛"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "cys：宋制雅致（月白+烟柳绿/藕荷+黛蓝）外衣；文人儒雅型"
+    },
+    {
+      "id": "fb_zhuanghua_satin",
+      "slot": "fabric",
+      "name": "妆花缎",
+      "en": "zhuanghua satin with multi-color woven floral medallions",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "dafengdagengren",
+          "xuanjianxianzu"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "缎底挖梭妆花，彩色花头分色织入，缎面莹润"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "cys：明制端庄（沉香+妆花红）；嫁衣/正装礼服级"
+    },
+    {
+      "id": "fb_zhang_velvet_satin",
+      "slot": "fabric",
+      "name": "漳缎（起绒缎）",
+      "en": "Zhang velvet-pile satin",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "缎地起绒成纹，绒面哑光、缎底反光，双质感对照"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "cys：冬装华服，御寒与贵气并存；夜无疆裘皮之外的东方替代"
+    },
+    {
+      "id": "fb_kesi",
+      "slot": "fabric",
+      "name": "缂丝",
+      "en": "kesi slit-tapestry silk with crisp color boundaries",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "通经断纬，图案边界利落如刻，织物细薄坚韧"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "cys：挖梭工艺、团花缂丝披肩；高阶礼器感，一卡一锚"
+    },
+    {
+      "id": "fb_fine_hemp",
+      "slot": "fabric",
+      "name": "素白细麻（夏布）",
+      "en": "plain fine white hemp cloth, matte and airy",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "xuanjianxianzu",
+          "fanrenxiuxianzhuan"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "麻布细密素净，哑光透气，褶皱硬朗"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "玄鉴素白麻衣（55 档主力）、凡人麻衣高冠；凡人「素净无纹」原则"
+    },
+    {
+      "id": "fb_coarse_hemp",
+      "slot": "fabric",
+      "name": "粗布短褐",
+      "en": "coarse woven hemp short tunic, rough homespun",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "xuanjianxianzu",
+          "fanrenxiuxianzhuan"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "粗布织纹粗粝，色泽灰褐发暗，边缝毛糙"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "玄鉴粗布短褐（凡人少年期）、杂役与山村少年"
+    },
+    {
+      "id": "fb_raw_silk_pi",
+      "slot": "fabric",
+      "name": "生绢",
+      "en": "raw silk juan, semi-matte with slight stiffness",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "绢面细腻微挺，光泽弱于缎，垂而不坠"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "cys：内衬、中衣、裙里；与外层纱缎形成层次"
+    },
+    {
+      "id": "fb_xiangyun_sha",
+      "slot": "fabric",
+      "name": "香云纱",
+      "en": "gambiered Canton gauze, lacquered sheen with crackled patina",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "薯莨染涂层乌亮发暗，背面棕红，挺括凉爽"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "cys：南方水乡、东海行舟装；玄鉴东海线可用"
+    },
+    {
+      "id": "fb_zhu_ramie",
+      "slot": "fabric",
+      "name": "苎麻",
+      "en": "ramie linen, crisp matte weave",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "苎麻纤维长而挺，布面爽括，哑白带青"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "cys：平民与修士杂役装；比细麻更粗更挺"
+    },
+    {
+      "id": "fb_crepe_gauze",
+      "slot": "fabric",
+      "name": "绉纱",
+      "en": "silk crepe gauze with fine crinkle texture",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "表面细绉纹，光在绉理上碎成星点，垂坠柔软"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "cys：披帛、舞衣飘带；大奉花魁轻纱叠层"
+    },
+    {
+      "id": "fb_heavy_cloud_satin",
+      "slot": "fabric",
+      "name": "重磅云缎",
+      "en": "heavy-weight duchess satin, deep fold shadows",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "xuanjianxianzu",
+          "dafengdagengren"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "重磅厚缎坠感极强，褶皱阴影深，光泽成面"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "玄鉴直襟软缎长衫重磅变体、大奉正装襦裙；法 A 包臀鱼尾首选"
+    },
+    {
+      "id": "fb_fox_fur_white",
+      "slot": "fabric",
+      "name": "雪白狐裘",
+      "en": "snow-white fox fur mantle, dense soft pile",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "xuanjianxianzu",
+          "dafengdagengren",
+          "zhetian"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "绒毛蓬松细密，霜白近纯白，锋毛带银尖"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "冬日贵气件；斗破全书 0 处禁用（BOOKS §〇.1），跨书严禁带入斗破"
+    },
+    {
+      "id": "fb_feather_cloak",
+      "slot": "fabric",
+      "name": "羽衣绒羽（金德羽衣/羽氅）",
+      "en": "feather cloak with layered down and gilded feather tips",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "xuanjianxianzu",
+          "zhetian"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "层叠羽片疏密有致，绒羽柔软、翎羽挺括，羽尖可点金"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "玄鉴金德羽衣/羽氅（design-lock motif）、帝裔大氅；金羽只归金羽与帝裔"
+    },
+    {
+      "id": "fb_beast_fur_coat",
+      "slot": "fabric",
+      "name": "兽皮大衣/裘皮斗篷",
+      "en": "heavy beast-fur greatcoat, shaggy untamed pelt",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "yewujiang"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "兽皮厚革为底、长毛粗犷，色深褐近黑，毛锋凌乱带风霜感"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "夜无疆冻土城邦御寒装（design-lock costume 锚）；禁白昼青绿淡彩"
+    },
+    {
+      "id": "fb_wujin_iron_scales",
+      "slot": "fabric",
+      "name": "黑铁乌金甲片",
+      "en": "black wujin metal scale plates with dark gold sheen at edges",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "xuanjianxianzu",
+          "zhetian"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "甲片乌黑近铁，片缘磨出乌金流光，冷硬压手"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "玄鉴乌金甲、遮天乌金棍/龙纹黑金同源；武将与帝威"
+    },
+    {
+      "id": "fb_mingguang_steel",
+      "slot": "fabric",
+      "name": "精钢明光甲",
+      "en": "polished mingguang cuirass with chest mirror plates",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "zhetian",
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "精钢打磨如镜，胸前护镜反天光，甲缘錾兽首"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "明光铠原型（chinese-style.md 三国两晋）；反光只写「映天光」不写自发光"
+    },
+    {
+      "id": "fb_shentie_armor",
+      "slot": "fabric",
+      "name": "神铁甲胄",
+      "en": "divine-iron armor, dark and weighty with rune etching",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "zhetian"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "神铁色沉近黑，甲体厚重，錾痕古朴"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "遮天 design-lock costume 锚；配道纹/龙纹黑金"
+    },
+    {
+      "id": "fb_rune_armor",
+      "slot": "fabric",
+      "name": "符文甲（仙篆錾刻）",
+      "en": "armor etched with archaic talisman script, non-luminous",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "yewujiang"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "甲面錾刻古篆符文，刻痕内填暗金或朱砂，哑光不发光"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "夜无疆符文甲（design-lock 锚）；仙篆只錾刻不发光，光路红线"
+    },
+    {
+      "id": "fb_velvet_western",
+      "slot": "fabric",
+      "name": "天鹅绒（维多利亚丝绒）",
+      "en": "Victorian silk velvet, deep pile with shifting light",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "guimizhizhu",
+          "limingzhijian",
+          "wojiazaileshenmixuemianban"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "绒毛致密，光随角度流转，暗部近乎吞光"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "西幻礼服/斗篷/束腰外袍；诡秘暗红丝绒束腰长裙"
+    },
+    {
+      "id": "fb_wool_broadcloth",
+      "slot": "fabric",
+      "name": "厚呢羊毛呢料",
+      "en": "heavy wool broadcloth, dense matte nap",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "limingzhijian",
+          "wojiazaileshenmixuemianban",
+          "guimizhizhu"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "呢面细腻厚实，哑光吃光，剪裁利落不起皱"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "黎明之剑厚呢军大衣、神秘学深蓝校服呢料/粗呢深褐（替换句原文）"
+    },
+    {
+      "id": "fb_victorian_lace",
+      "slot": "fabric",
+      "name": "维多利亚蕾丝（水溶蕾丝/镂空蕾丝）",
+      "en": "Victorian water-soluble lace with floral openwork",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "guimizhizhu",
+          "wojiazaileshenmixuemianban"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "蕾丝花纹镂空细密，边缘扇齿形，半透处只透轮廓不透肤色细节"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "cys 蕾丝系（镂空蕾丝/水溶蕾丝）；诡秘淑女手套、领口胸衣；透肤防跨入东方薄纱写法"
+    },
+    {
+      "id": "fb_mesh_panel",
+      "slot": "fabric",
+      "name": "网纱拼接/薄纱叠层",
+      "en": "sheer mesh panels and layered chiffon inserts",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "shared_eastern",
+          "shared_western"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "网纱细孔半透，叠层处雾感加重，拼接缘以滚边收口"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "BOOKS §〇.7 手法 ⑤（局部透视拼接）通用结构词；必须长在该书世界观服制内（如东方写披帛/外衫拼接、西幻写礼服肩袖拼接）"
+    },
+    {
+      "id": "fb_worn_leather",
+      "slot": "fabric",
+      "name": "做旧牛皮/皮革",
+      "en": "distressed oiled leather with worn creases",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "limingzhijian",
+          "guimizhizhu",
+          "wojiazaileshenmixuemianban",
+          "doupocangqiong"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "皮面磨旧起褶，哑光油润，边角磨白露出底色"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "西幻佣兵/冒险者护具、靴件；斗破佣兵营地/黑角域装束可取（皮衣是斗破原文语汇）"
+    },
+    {
+      "id": "fb_fine_wool_tweed",
+      "slot": "fabric",
+      "name": "细纹花呢",
+      "en": "fine herringbone tweed",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "人字细纹织路清晰，灰蓝杂色纱线，哑光挺括"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "神秘学面板 design-lock motif（细纹花呢）；公学制服/猎装"
+    },
+    {
+      "id": "fb_whalebone_corset_satin",
+      "slot": "fabric",
+      "name": "鲸骨束腰缎面",
+      "en": "whale-bone corset over satin, cinched waist structure",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "guimizhizhu"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "鲸骨撑出硬挺弧线，缎面绷紧反光，系带交叉在后背"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "诡秘鲸骨裙撑/束腰（design-lock 锚）；法 A 西式对应（束腰勒细腰+贴身长礼服+及肘长手套）"
+    },
+    {
+      "id": "fb_jiaoxiao_silk",
+      "slot": "fabric",
+      "name": "蛟绡（鲛绡透纱）",
+      "en": "mermaid-silk jiaoxiao gauze, faint pearl sheen",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "蛟绡轻软带极淡珠光，湿而不沾，透而不廓"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "玄鉴东海海夷/龙宫线（cys 鲛绡透纱裙词条同源）；透纱铁律与透肤写法照旧"
+    },
+    {
+      "id": "fb_grey_coarse_wool",
+      "slot": "fabric",
+      "name": "灰白粗纺毛料",
+      "en": "coarse grey-white homespun wool",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban",
+          "fanrenxiuxianzhuan"
+        ]
+      },
+      "attrs": {
+        "kind": "fabric",
+        "texture": "粗纺毛纱杂色灰白，呢面糙手，保暖厚重"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
+      },
+      "note": "近代底层与山村冬装；与精呢对照出阶层感"
+    }
+  ]
+}

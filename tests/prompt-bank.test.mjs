@@ -55,6 +55,7 @@ test('词表守护：所有 scenes / vibes 原值都在规范集或别名表里�
   const bad = [];
   for (const f of fs.readdirSync(BANK_DIR)) {
     if (f === 'scene-routing.json') continue;
+    if (!f.endsWith('.json')) continue;   // 步 1 后根下有新库子目录（blocks/rules/schema/ensembles），只守护旧条目 JSON
     for (const [, arr] of entryGroups(rawOf(f))) for (const it of arr) {
       for (const s of it.scenes || []) if (!sceneOk.has(s)) bad.push(`${it.id}.scenes=${s}`);
       for (const v of it.vibes || []) if (!vibeOk.has(v)) bad.push(`${it.id}.vibes=${v}`);

@@ -1,0 +1,489 @@
+{
+  "version": 1,
+  "slot": "light",
+  "note": "光影塑形（usage→note、binds 相吸对）",
+  "items": [
+    {
+      "id": "ls_backlight_sheer",
+      "slot": "light",
+      "name": "微逆光透纱轮廓光",
+      "zh": "微逆光自人物身后斜上方来，薄纱衣缘被光打透显出层次，轮廓光勾出发丝与肩线，纱下肌肤与裸手同肤色、比覆在背景上的纱面更亮",
+      "en": "Soft backlight from behind and above shining through single-layer sheer gauze, rim light tracing hair and shoulders, skin beneath gauze the same tone as bare hands and brighter than the gauze over the background",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "boudoir_leisure",
+          "sect_quiet",
+          "travel_water_wind",
+          "palace_court"
+        ]
+      },
+      "attrs": {
+        "kind": "light",
+        "binds": [
+          "fb_cicada_gauze",
+          "fb_jiaoxiao_silk",
+          "fb_mesh_panel"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#lighting_sculpt"
+      },
+      "note": "实证铁律：薄纱/透纱/蝉翼必配微逆光显层次，否则纱成实布（浮香 20 稿、透纱专项实测）；配 fb_cicada_gauze 类面料"
+    },
+    {
+      "id": "ls_cloud_slit_gold",
+      "slot": "light",
+      "name": "云隙一缕清冷暗金天光",
+      "zh": "云隙间一缕清冷暗金天光斜落，只照亮人物半侧衣袍与眉眼，其余沉入青灰调",
+      "en": "A single shaft of cold dark-gold skylight through a cloud gap lighting one side of the robe and the brows, the rest sunk in slate grey",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "standoff",
+          "sect_quiet",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "light"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#lighting_sculpt"
+      },
+      "note": "玄鉴「暗金天光」点睛色专属光路；克制、守成气质；暗部吞噬细节时以光路排除句兜底"
+    },
+    {
+      "id": "ls_sunset_warm_slant",
+      "slot": "light",
+      "name": "夕阳斜照暖光",
+      "zh": "夕阳暖光自画外低角度斜照，衣料受光面起橘暖高光、背光面沉入青灰",
+      "en": "Low warm sunset light slanting in from off-frame, lit side of fabric in amber highlight and shadow side in slate grey",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_melee",
+          "travel_water_wind",
+          "sect_quiet"
+        ]
+      },
+      "attrs": {
+        "kind": "light"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#lighting_sculpt"
+      },
+      "note": "不画发光体红线：太阳本体留画外（正向写「自画外斜照」），只写光的落点；遮天血色残阳可换「血色残阳余晖自天边漫过来染红半幅衣袍」"
+    },
+    {
+      "id": "ls_high_window_figure",
+      "slot": "light",
+      "name": "高窗斜光勾勒锁骨腰线",
+      "zh": "高窗斜光成一道斜切光带，自锁骨掠至腰线，光带之外细节沉入暗部",
+      "en": "A diagonal band of light from a high window sweeping from collarbone to waistline, details outside the band falling into shadow",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "boudoir_leisure",
+          "western_society",
+          "sect_quiet"
+        ]
+      },
+      "attrs": {
+        "kind": "light"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#lighting_sculpt"
+      },
+      "note": "私室/丹阁/书房室内显身段光路；光带只勾不铺，防满幅平光压掉服制轮廓"
+    },
+    {
+      "id": "ls_snow_cold_moon",
+      "slot": "light",
+      "name": "风雪冷月幽光",
+      "zh": "风雪夜里冷月幽光自上洒落，雪地反光自下微亮下颌与衣摆，冷暖两路光夹出人物",
+      "en": "Cold moonlight falling from above in wind and snow, snow-bounce light faintly lifting jaw and hem from below",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "sect_quiet",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "light"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#lighting_sculpt"
+      },
+      "note": "玄鉴冬雪覆杜若、凡人寒雾夜巡；雪景配 vm_snowfield_island；幽光写光路不写月体细节"
+    },
+    {
+      "id": "ls_parchment_hatch",
+      "slot": "light",
+      "name": "暗调羊皮纸侧光排线",
+      "zh": "暗调羊皮纸底色上以侧光排线塑形，人物一侧受光、另一侧用交叉排线压暗，钢版画质感",
+      "en": "Side-light hatching over dark parchment tone, one side of the figure lit, the other deepened with cross-hatching, steel-engraving texture",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "western_society",
+          "western_combat"
+        ]
+      },
+      "attrs": {
+        "kind": "light",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#lighting_sculpt"
+      },
+      "note": "诡秘之主/神秘学面板书房、礼堂、密室专用；把底色压成灰褐冷调防与黎明之剑同底色（诡秘条目冲突点 ②）"
+    },
+    {
+      "id": "ls_dusk_soft_diffuse",
+      "slot": "light",
+      "name": "暮色清润自然漫射光",
+      "zh": "暮色清润的自然漫射光，无硬影，肤色与织物本色温润",
+      "en": "Soft natural dusk diffusion without hard shadows, warm skin tones and true fabric colors",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "boudoir_leisure",
+          "travel_water_wind",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "light"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#lighting_sculpt"
+      },
+      "note": "半遮半掩含蓄表达首选光（不靠明暗反差靠欲遮还休）；大奉市井、宗门日常"
+    },
+    {
+      "id": "ls_ink_blank_contrast",
+      "slot": "light",
+      "name": "水墨留白反差光",
+      "zh": "以宣纸留白本身为光源，人物墨色浓处与四边纸白形成反差，光感来自纸白",
+      "en": "Blank xuan-paper as the light source, the figure's dense ink contrasted against paper white margins",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial",
+          "standoff",
+          "travel_water_wind",
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_combat",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "light",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#lighting_sculpt"
+      },
+      "note": "FE-013 水墨通用底光逻辑；防 CG 化兜底——当术法光与景深光都无处安放时退回纸白反差"
+    },
+    {
+      "id": "ls_fire_spring_upglow",
+      "slot": "light",
+      "name": "火泉橘暖下侧反光",
+      "zh": "橘暖光自画面下侧漫上来映亮下颌、胸线与衣缘，受光衣料染火泉橘红，夜雾底色压暗四周",
+      "en": "Amber glow rising from the lower frame lifting jaw and hem, lit fabric tinted flame-orange, night-mist ground darkened around",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "standoff",
+          "boudoir_leisure",
+          "battle_melee"
+        ]
+      },
+      "attrs": {
+        "kind": "light"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#lighting_sculpt"
+      },
+      "note": "夜无疆永夜冻土专属（火泉是地貌光源非灯具）；永夜底色防白昼漂移（banned: 白昼）"
+    },
+    {
+      "id": "ls_mist_grey_flat",
+      "slot": "light",
+      "name": "灰雾漫射平光",
+      "zh": "灰白雾气漫射平光，远景淡入雾中，人物线条最实，近实远虚",
+      "en": "Grey mist diffusion flattening the scene, distance fading into fog, the figure's lines the densest element",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "western_society",
+          "western_combat",
+          "travel_water_wind",
+          "sect_quiet"
+        ]
+      },
+      "attrs": {
+        "kind": "light"
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#lighting_sculpt"
+      },
+      "note": "诡秘雾都、凡人灰白鬼雾、夜无疆夜雾海；雾只吞远景不吞主角轮廓"
+    },
+    {
+      "id": "ls_moonlight_pillar",
+      "slot": "light",
+      "name": "天窗月光柱",
+      "zh": "天窗月光柱垂直落在人物所立之处，光柱之内清晰、光柱之外沉入暗黑",
+      "en": "A vertical pillar of moonlight from the roof-window falling where the figure stands, clarity inside the pillar and darkness outside",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "light"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#lighting_sculpt"
+      },
+      "note": "玄鉴守镜小屋/天窗月光柱场景锚；洞府石阶、祠堂后院夜戏"
+    },
+    {
+      "id": "ls_spell_ink_wash",
+      "slot": "light",
+      "name": "术法水墨笔意光",
+      "zh": "术法光以干笔飞白与朱砂、矿物淡金晕染表现，光晕如墨在水中散开",
+      "en": "Spell light rendered as dry-brush flying-white with cinnabar and mineral-gold washes, halo blooming like ink in water",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "battle_melee",
+          "battle_aerial",
+          "western_combat"
+        ]
+      },
+      "attrs": {
+        "kind": "light",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#lighting_sculpt"
+      },
+      "note": "战斗防 CG 化配方核心条（2026-12-03）：真火/剑气/法阵全走传统笔墨；异火只取一色（斗破本命异火锚）；现代 CG 词（激光/霓虹/爆炸光柱）零入提示词——正向描述法，禁词只写在本 usage 不写进合同句"
+    },
+    {
+      "id": "ls_rim_silhouette_void",
+      "slot": "light",
+      "name": "强逆光剪影与光路排除",
+      "zh": "强逆光把人物压成剪影，兜帽或帽檐之内没有光线进入、内部纯黑不反光",
+      "en": "Strong backlight reducing the figure to silhouette, the hood or brim interior lightless, pure black and non-reflective",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "western_combat",
+          "sect_quiet",
+          "travel_water_wind",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "light"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#lighting_sculpt"
+      },
+      "note": "隐秘型（刺客/密探/阴郁教士）光路排除写法（赫拉伯根 6 轮眼部先验根除法）；帷帽面纱同理"
+    },
+    {
+      "id": "ls_arcane_cold_glow",
+      "slot": "light",
+      "name": "冷调魔能环境光",
+      "zh": "一处稳定的冷调魔能光自器物或阵纹表面匀匀发亮，蓝白光只在器物表面与近处衣缘晕开",
+      "en": "One stable cold arcane glow glowing evenly from a device or circle surface, blue-white tint blooming across the surface and the nearby hem only",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "western_society",
+          "western_combat",
+          "battle_spell"
+        ],
+        "books": [
+          "limingzhijian"
+        ]
+      },
+      "attrs": {
+        "kind": "light"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#lighting_sculpt"
+      },
+      "note": "黎明之剑「允许一处稳定的冷调魔能光源」（条目冲突点 ③ 解法）；魔晶石光、屏障辉光、全息投影皆走此句，不写灯具本体"
+    },
+    {
+      "id": "ls_rain_gloom_diffuse",
+      "slot": "light",
+      "name": "雨幕阴天灰青光",
+      "zh": "雨幕阴天灰青光均匀铺开，湿衣反光在肩头与袖口提亮一线，地面水光倒影",
+      "en": "Overcast rain gloom spread evenly, wet-fabric highlight tracing shoulders and cuffs, ground water reflections",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "battle_melee",
+          "western_combat"
+        ]
+      },
+      "attrs": {
+        "kind": "light"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#lighting_sculpt"
+      },
+      "note": "东海雨幕（玄鉴）、雨夜长街（大奉夜巡）；湿衣高光只提一线防塑料感"
+    },
+    {
+      "id": "ls_battle_dust_backlight",
+      "slot": "light",
+      "name": "战尘逆光颗粒光",
+      "zh": "交锋扬尘在逆光中显出颗粒层次，光自尘后透过来，人物轮廓被尘光半掩半显",
+      "en": "Battle dust catching backlight in granular layers, light passing through from behind, figure outline half-veiled half-revealed by glowing dust",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "western_combat",
+          "battle_aerial"
+        ]
+      },
+      "attrs": {
+        "kind": "light"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#lighting_sculpt"
+      },
+      "note": "近战厮杀余波层次（fight-prompt-director 受击与结果：保留尘土碎片衣摆余波）；黑角域黑雾同理换灰黑颗粒"
+    },
+    {
+      "id": "ls_gaswarm_sourceonly",
+      "slot": "light",
+      "name": "昏黄光仅作光源",
+      "zh": "煤气灯昏黄仅作光源、不作色块，光线自街面与窗格漫射开来，画面无灯具本体入画",
+      "en": "Gaslight amber as ambient source only and never a color block, light diffusing from street and window panes, no fixture rendered in frame",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society",
+          "western_combat"
+        ]
+      },
+      "attrs": {
+        "kind": "light"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#lighting_sculpt"
+      },
+      "note": "唯一条目合同句授权写法（诡秘之主/神秘学面板替换句原文）；其余任何书禁用灯具名词"
+    }
+  ]
+}

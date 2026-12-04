@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "note": "积木统一骨架（设计稿第四节）。validate-bank 据此校验，ser-bank 据此定键序；step2Pending 列出的字段在迁移步 2 补齐，此前只警告不算错误（--strict 升为错误）。",
+  "upgrade": "新增字段向后兼容直接加；维度值改名走词表 aliases 兼容一轮；删字段先标 deprecated 一个版本再移除；旧 sheet.json 与历史 recipe 引用旧值由词表 aliases 与 renames 兜底解析",
+  "keyOrder": [
+    "id",
+    "slot",
+    "name",
+    "zh",
+    "en",
+    "facets",
+    "attrs",
+    "check",
+    "rev",
+    "status",
+    "provenance",
+    "note",
+    "extends"
+  ],
+  "facetsOrder": [
+    "worlds",
+    "books",
+    "scenes",
+    "vibes",
+    "families",
+    "roleTypes",
+    "gender",
+    "level"
+  ],
+  "attrsOrder": [
+    "kind",
+    "identity",
+    "bodyFocus",
+    "conflicts",
+    "quotaPerBatch",
+    "separationRule",
+    "styleChannel",
+    "binds",
+    "element",
+    "antiCG",
+    "needsType",
+    "bareArm",
+    "texture",
+    "poseClass",
+    "facing",
+    "handUse",
+    "left",
+    "right",
+    "held",
+    "needsSleeves",
+    "highKick",
+    "flexibility",
+    "grip",
+    "hand",
+    "type",
+    "gripText",
+    "handsFree",
+    "safetyNote",
+    "warmth",
+    "formality",
+    "layer",
+    "season",
+    "exposure",
+    "figure",
+    "occasion",
+    "parts",
+    "tags",
+    "covers"
+  ],
+  "required": [
+    "id",
+    "slot",
+    "name",
+    "en",
+    "facets",
+    "rev",
+    "status",
+    "provenance"
+  ],
+  "step2Pending": [
+    "zh",
+    "check",
+    "attrs.warmth",
+    "attrs.formality",
+    "attrs.layer",
+    "attrs.exposure",
+    "attrs.figure"
+  ],
+  "attireSlots": [
+    "garment",
+    "neckline",
+    "sleeve",
+    "hem",
+    "footwear",
+    "outerwear",
+    "waist",
+    "body",
+    "hair",
+    "headwear",
+    "accessories",
+    "fabric"
+  ],
+  "statusValues": [
+    "candidate",
+    "verified",
+    "suspect",
+    "retired"
+  ],
+  "provenanceChannels": [
+    "original",
+    "work",
+    "external"
+  ],
+  "revStart": 1,
+  "facetsRules": {
+    "worldsAny": [
+      "any"
+    ],
+    "scenesAny": [
+      "any"
+    ],
+    "levelRange": [
+      0,
+      3
+    ],
+    "genderValues": [
+      "female",
+      "male"
+    ],
+    "familiesAny": [
+      "any"
+    ]
+  },
+  "extendsNotInherited": [
+    "id",
+    "name",
+    "zh",
+    "en",
+    "check",
+    "rev",
+    "status",
+    "provenance"
+  ],
+  "extendsRules": "子件与模板必须同槽位；合并＝对象深合并、数组与标量整字段覆盖（不做并集）；facets 数组字段整组覆盖；必填字段不受继承豁免，子件必须自带；模板件 status 必须 verified；模板件不被 query-bank 返回、不进轮换池；export-legacy 与校验都基于展开后的结果"
+}

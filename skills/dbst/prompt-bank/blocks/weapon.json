@@ -1,0 +1,2584 @@
+{
+  "version": 1,
+  "slot": "weapon",
+  "note": "兵器·法宝·持握安全规则（safety_rule 随末尾原序回吐）",
+  "items": [
+    {
+      "id": "wp_01",
+      "slot": "weapon",
+      "name": "单手古风直刃长剑",
+      "zh": "单手紧握一柄古风直刃长剑：深色缠绳剑柄、青铜云纹剑格、银灰单锋长剑身笔直完整，整柄剑全部在画面内",
+      "en": "holding a single traditional straight Chinese jian sword in one hand with wrapped hilt, bronze crossguard, and straight steel blade fully inside frame",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "剑",
+        "element": "sword",
+        "gripText": "单手紧握一柄古风直刃长剑",
+        "handsFree": "连鞘斜佩于腰侧或背负于身后，剑柄自肩后露出",
+        "safetyNote": "正向写清剑柄、剑格、单锋剑身与全长入画，避免出现双刃叉尖或剑尖出画"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "wp_02",
+      "slot": "weapon",
+      "name": "连鞘拄地按剑",
+      "zh": "单手按住一柄入鞘长剑的剑柄首端：黑漆木鞘包铜箍、剑格与剑柄清晰可见，鞘尾稳稳点于脚侧地面，整剑笔直完整",
+      "en": "resting one hand on the pommel of a sheathed Chinese straight sword, black lacquered scabbard tip planted cleanly on the ground",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "standoff",
+          "palace_court",
+          "battle_aerial"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "剑",
+        "element": "sword",
+        "gripText": "单手按住一柄入鞘长剑的剑柄首端",
+        "handsFree": "连鞘斜佩于腰际或负于背后，双手完全空出",
+        "safetyNote": "按剑高危先验唯一稳态写法：明确连鞘与鞘尾点地，防剑柄悬空或凭空多出一柄剑"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "wp_03",
+      "slot": "weapon",
+      "name": "拔剑出鞘半截",
+      "zh": "画面一侧手握黑漆剑鞘压于腰侧外沿，另一侧手握剑柄向前上方斜拔出一半银亮剑身，剑刃与剑鞘轴线贯通",
+      "en": "one hand steadying a black lacquered scabbard at the outer hip while the other hand draws half of the gleaming straight blade upward along the same axis",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff",
+          "western_combat"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "two_hands",
+        "hand": 2,
+        "type": "剑",
+        "element": "sword",
+        "gripText": "画面一侧手握黑漆剑鞘压于腰侧外沿",
+        "handsFree": "剑已全数归入黑漆剑鞘斜悬腰侧，不再手握",
+        "safetyNote": "双持剑与鞘保持同一轴线，且握鞘手远离腰间玉佩防三只手分裂"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "wp_04",
+      "slot": "weapon",
+      "name": "白腊木长枪（防双头枪金标准）",
+      "zh": "手持一杆普通长枪：枪杆是一根通直完整无断裂的白腊木杆，整支长枪全部在画面内；只有向上的一端装有金属矛头，矛头下方垂着一束红缨；向下的一端（握把尾端）没有任何金属件，只是用白色布条缠绕收口的木杆",
+      "en": "holding a single straight white-ash wood spear fully in frame, metal spearhead with red tassel on the top end only, plain cloth-wrapped wooden butt on the bottom end with no metal tip",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "two_hands",
+        "hand": 2,
+        "type": "枪",
+        "gripText": "手持一杆普通长枪",
+        "handsFree": "斜插于身侧地面或稳稳斜负于背后，单矛头红缨朝上露出",
+        "safetyNote": "PLAYBOOK §1.1 实测定稿金标准：正向分别定义两端结构，根治双头枪先验"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "wp_05",
+      "slot": "weapon",
+      "name": "玄铁重枪（防双头枪变体）",
+      "zh": "双手斜持一杆乌黑玄铁长枪：通直深灰铁杆完整入画，仅前指一端铸有菱形枪尖与暗红缨穗，握持尾端为圆钝素面木柄收口，整杆笔直无弯折",
+      "en": "holding a straight dark-iron spear in both hands, single diamond-shaped spearhead with dark crimson tassel at the leading end, blunt plain wooden butt at the tail end",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "two_hands",
+        "hand": 2,
+        "type": "枪",
+        "gripText": "双手斜持一杆乌黑玄铁长枪",
+        "handsFree": "斜插于身侧地面或负于身后，仅上端菱形枪尖朝上露出",
+        "safetyNote": "明确前尖后钝木柄收口，防止尾端长出第二矛头"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "wp_06",
+      "slot": "weapon",
+      "name": "青龙偃月刀/长柄大刀",
+      "zh": "双手紧握一柄长柄大刀：通直深木长柄完整入画，仅上端装有宽厚弧背单刃冷铁刀头，刀背有回钩，柄尾为缠布圆钝木端",
+      "en": "wielding a traditional Chinese guandao polearm with a straight dark wood shaft, single heavy curved iron blade at the top end only, cloth-wrapped blunt wooden butt",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "two_hands",
+        "hand": 2,
+        "type": "刀",
+        "gripText": "双手紧握一柄长柄大刀",
+        "handsFree": "长柄斜立插于身侧地面或斜背于身后，宽厚刀头朝上露出",
+        "safetyNote": "大刀同长枪走正向两端定义，整柄入画不裁刀尖"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "wp_07",
+      "slot": "weapon",
+      "name": "方天画戟",
+      "zh": "双手斜握一杆长柄画戟：通直乌木长杆完整入画，仅顶端装有中锋直刺与两侧月牙枝刃的青铁戟头，下端为麻绳缠绕的平头木尾",
+      "en": "wielding a Chinese halberd with a straight ebony shaft, central spear point flanked by crescent side blades at the top end only, hemp-wrapped blunt wooden tail",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "two_hands",
+        "hand": 2,
+        "type": "枪",
+        "gripText": "双手斜握一杆长柄画戟",
+        "handsFree": "画戟斜插于身侧地面稳立，顶端月牙戟头朝上、木尾着地",
+        "safetyNote": "明确顶端戟头与下端平头木尾，避免尾端衍生多余尖刃"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "wp_08",
+      "slot": "weapon",
+      "name": "单手短柄八瓣瓜棱金锤（防穿颈规则）",
+      "zh": "单手握持一柄约六十厘米短柄八瓣瓜棱金锤，挥于身前外侧空白处：深色缠绳短木柄、黄铜锻造八瓣瓜棱圆锤头，锤柄与锤头完全避开人物头颈轮廓",
+      "en": "swinging a single short-handled 60cm eight-lobed gilded melon mace in one hand out into clear open space in front of the body, completely clear of head and neck",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "锤",
+        "gripText": "单手握持一柄约六十厘米短柄八瓣瓜棱金锤",
+        "handsFree": "短柄瓜棱金锤稳稳系挂于腰侧皮扣，锤头朝下避开肩颈",
+        "safetyNote": "严守防穿颈规则：单手挥于身前外侧空白处，绝不扛肩或横过颈后，防锤柄穿透脖子"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "wp_09",
+      "slot": "weapon",
+      "name": "单手环首直刀",
+      "zh": "单手斜握一柄古风环首长刀：黑铁单刃直背刀身、缠麻直柄、柄尾铸有一枚闭合圆铁环，整刀清晰完整",
+      "en": "holding a traditional single-edged straight ring-pommel dao in one hand, iron blade, hemp-wrapped grip, closed circular iron ring at the pommel",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff",
+          "travel_water_wind"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "刀",
+        "gripText": "单手斜握一柄古风环首长刀",
+        "handsFree": "连鞘斜佩于腰侧，圆铁环首自鞘外清晰露出",
+        "safetyNote": "环首直刀结构简洁，单手持握远离腰饰即可稳出"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "wp_10",
+      "slot": "weapon",
+      "name": "单手微弧绣春刀/雁翎刀",
+      "zh": "单手斜持一柄修长微弧雁翎长刀：单刃狭长亮铁刀身、圆盘形青铜护手、黑绳缠绕刀柄，刀锋指向身前外侧",
+      "en": "wielding a slender slightly curved Chinese yanling saber in one hand, circular bronze guard, black cord-wrapped grip, blade angled cleanly outward",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff",
+          "western_combat"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "刀",
+        "gripText": "单手斜持一柄修长微弧雁翎长刀",
+        "handsFree": "入鞘斜佩于腰际一侧，圆盘护手与缠绳刀柄斜向前外",
+        "safetyNote": "刀身指向身前外侧空白处，避免横切身体遮挡胸腹服装锚点"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "wp_11",
+      "slot": "weapon",
+      "name": "反曲长弓搭箭拉满",
+      "zh": "一臂前伸稳握古风反曲木弓弓弣，另一臂后拉弓弦至颊侧，一支白羽铁镞木箭搭于弓弦与箭台之上、箭矢笔直指向画外前方",
+      "en": "drawing a traditional recurve wooden bow to full draw, front arm holding the grip steady, rear hand pulling the string back near the cheek with a single iron-tipped feathered arrow nocked straight",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "two_hands",
+        "hand": 2,
+        "type": "弓",
+        "gripText": "一臂前伸稳握古风反曲木弓弓弣",
+        "handsFree": "反曲长弓斜背于背后、羽箭收入腰侧箭囊",
+        "safetyNote": "写清一臂持弓一臂拉弦与单支箭矢位置，防箭身断裂或凭空多箭"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "wp_12",
+      "slot": "weapon",
+      "name": "单手持弓垂箭蓄势",
+      "zh": "单手握持一柄未拉弦的素木反曲长弓垂于身侧外沿，另一手轻捏两支白羽箭矢箭杆，弓身与箭矢完整入画",
+      "en": "holding an unstrung-tension traditional recurve wooden bow down at the outer side in one hand while the other hand holds two feathered arrows by the shafts",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_aerial",
+          "travel_water_wind"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "two_hands",
+        "hand": 2,
+        "type": "弓",
+        "gripText": "单手握持一柄未拉弦的素木反曲长弓垂于身侧外沿",
+        "handsFree": "素木反曲长弓斜背于背后，白羽箭收束于箭筒",
+        "safetyNote": "适合弓手对峙或行止场面，弓身放于身体外侧空白处不挡衣纹"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "wp_13",
+      "slot": "weapon",
+      "name": "玄色软鞭/龙筋长鞭",
+      "zh": "单手握持一柄缠皮短鞭柄，一条修长乌黑编织软鞭自鞭柄顺势向外侧空白处甩出一道清晰弧线，鞭梢收尖完整入画",
+      "en": "holding a leather-wrapped whip handle in one hand with a long braided black flexible whip curling cleanly outward into open space, tip fully inside frame",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "其他",
+        "gripText": "单手握持一柄缠皮短鞭柄",
+        "handsFree": "乌黑编织软鞭盘卷成环稳稳系挂于腰侧",
+        "safetyNote": "软鞭甩向人物外侧空白处，绝不缠绕身体或颈部，防解剖错乱"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "wp_14",
+      "slot": "weapon",
+      "name": "柔韧软剑",
+      "zh": "单手握持一柄细窄柔韧的古风软剑，青铜短格，狭长银白剑身在挥动中呈轻微弧度指向身前外侧",
+      "en": "wielding a slender flexible Chinese soft sword in one hand, compact bronze guard, narrow silver blade curving gently outward in motion",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "剑",
+        "element": "sword",
+        "gripText": "单手握持一柄细窄柔韧的古风软剑",
+        "handsFree": "柔韧软剑盘绕束作腰带贴合腰际，短格隐于腰侧",
+        "safetyNote": "微弧即可，避免写成大卷蛇形导致剑身扭断"
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "wp_15",
+      "slot": "weapon",
+      "name": "青铜锡杖/禅杖",
+      "zh": "单手竖握一杆古朴青铜禅杖：通直深褐硬木长杆完整入画，仅顶端装有青铜镂空双环锡头、挂着数枚小铜环，下端为圆钝木尾点于地面",
+      "en": "holding a traditional Buddhist monk staff upright in one hand, straight dark hardwood shaft, bronze ringed finial at the top end only, plain blunt wooden butt resting on the ground",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_melee",
+          "battle_aerial"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "杖",
+        "gripText": "单手竖握一杆古朴青铜禅杖",
+        "handsFree": "斜倚于身侧石壁或斜负于背后，铜环锡头自肩后露出",
+        "safetyNote": "同长杆正向两端法，确保下端无金属尖头"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "wp_16",
+      "slot": "weapon",
+      "name": "柏木长杖/龙头拐杖",
+      "zh": "单手扶握一根古朴深褐柏木长杖：杖身天然微曲完整入画，顶端雕有古拙龙头木首，杖尾平头着地承托重心",
+      "en": "leaning on a rustic dark cypress wooden walking staff in one hand, carved archaic dragon-head finial at the top, plain flat wooden tip planted on the ground",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "standoff",
+          "palace_court",
+          "battle_aerial"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "杖",
+        "gripText": "单手扶握一根古朴深褐柏木长杖",
+        "handsFree": "柏木龙头长杖斜靠于身侧廊柱或石畔",
+        "safetyNote": "手位与杖头同句绑定，防杖体悬空或长出多余分叉"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "wp_17",
+      "slot": "weapon",
+      "name": "双短刃/鸳鸯短刀（仅双持角色）",
+      "zh": "双手各紧握一柄形制相同的素铁短刀：缠布短柄、小护手、单刃厚背短刀身，两柄短刀分别向外侧斜展于身前空白处",
+      "en": "dual-wielding a matched pair of short iron blades, cord-wrapped grips, compact guards, single-edged short blades angled cleanly outward on both sides",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "battle_melee",
+          "western_combat",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "two_hands",
+        "hand": 2,
+        "type": "匕首",
+        "gripText": "双手各紧握一柄形制相同的素铁短刀",
+        "handsFree": "双短刀各自入鞘对称斜佩于后腰两侧",
+        "safetyNote": "仅明确双持设定的角色使用；双刃分别朝外侧空白处展开，不交叉遮胸"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "wp_18",
+      "slot": "weapon",
+      "name": "重型玄铁宽刃巨剑",
+      "zh": "双手斜握一柄宽厚古朴的玄铁重剑：长缠绳剑柄、厚重方正青铜剑格、宽阔钝灰剑身斜指地面外侧，整剑完整入画",
+      "en": "gripping a heavy broad-bladed dark iron greatsword with both hands, long wrapped hilt, blocky bronze guard, wide matte-grey blade angled down toward open ground",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "two_hands",
+        "hand": 2,
+        "type": "剑",
+        "gripText": "双手斜握一柄宽厚古朴的玄铁重剑",
+        "handsFree": "玄铁重剑斜背于身后布带固定，长柄自肩后斜出",
+        "safetyNote": "重剑斜指身前外侧地面，避免扛肩穿颈"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "wp_19",
+      "slot": "weapon",
+      "name": "古朴铁骨重锏（稳态短杆）",
+      "zh": "单手斜提一柄深灰四棱铁锏于身前外侧：缠绳短柄、圆盘小护手、四棱直身平头无刃，整锏清晰完整",
+      "en": "holding a single four-sided matte iron Chinese mace angled outward in one hand, wrapped hilt, small disc guard, straight blunt-tipped square iron bar",
+      "facets": {
+        "worlds": [
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "其他",
+        "gripText": "单手斜提一柄深灰四棱铁锏于身前外侧",
+        "handsFree": "四棱铁锏稳稳系挂于腰侧皮套，圆盘护手外露",
+        "safetyNote": "PLAYBOOK §1.1 提示锏易被画成长杆尖锋；若两轮仍画尖即按破局序列换剑/刀或去械"
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "wp_20",
+      "slot": "weapon",
+      "name": "双手横斩长柄陌刀",
+      "zh": "双手横握一柄修长双刃陌刀：乌木长柄完整入画，前端为狭长笔直亮铁刀身，柄尾为缠布平头木端",
+      "en": "holding a long-handled Tang-style modao pole-blade with both hands, straight ebony shaft, slender straight steel blade at the front end only, cloth-wrapped blunt tail",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "two_hands",
+        "hand": 2,
+        "type": "刀",
+        "gripText": "双手横握一柄修长双刃陌刀",
+        "handsFree": "长柄陌刀斜插于身侧地面或斜背于身后，刀刃朝上",
+        "safetyNote": "长柄兵器统一正向定义前刃后木尾，防双头"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "wp_21",
+      "slot": "weapon",
+      "name": "宣花板斧/长柄战斧",
+      "zh": "双手斜持一柄古朴长柄战斧：深褐硬木长柄完整入画，仅顶端一侧装有厚重半月形玄铁斧刃，柄尾为素面圆木收口",
+      "en": "wielding a long-handled dark iron battleaxe in both hands, straight hardwood shaft, single heavy crescent iron axe head on the top end only, plain wooden butt",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "two_hands",
+        "hand": 2,
+        "type": "其他",
+        "gripText": "双手斜持一柄古朴长柄战斧",
+        "handsFree": "长柄战斧斜背于身后皮带固定，单侧斧刃朝外避开颈侧",
+        "safetyNote": "明确单侧斧刃与素木柄尾，防双头斧或穿肩"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "wp_22",
+      "slot": "weapon",
+      "name": "短柄精铁判官笔",
+      "zh": "单手轻捏一枚约尺余长的玄铁判官笔于身前外侧：笔身细长乌黑、末端带圆环、前端尖锥状，清晰独立于衣袖之外",
+      "en": "holding a slender foot-long dark iron judge's brush weapon out in front in one hand, tapered metal tip and small end ring clearly separated from sleeves",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "其他",
+        "gripText": "单手轻捏一枚约尺余长的玄铁判官笔于身前外侧",
+        "handsFree": "玄铁判官笔插于腰带侧袋，末端圆环微露",
+        "safetyNote": "细小兵器必须伸出袖口置于外侧空白处，防与手指融合"
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#eastern_cold_weapons"
+      }
+    },
+    {
+      "id": "art_01",
+      "slot": "weapon",
+      "name": "暗金纹边青灰铜镜",
+      "zh": "单手平托一面古朴圆形青灰铜镜于身前外侧：镜缘铸有细密暗金云雷纹，镜面呈温润灰青古铜哑光，整面铜镜清晰完整",
+      "en": "holding up an antique round grey-bronze Chinese mirror in one hand, rim embossed with subtle dark-gold cloud patterns, matte patina surface",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "镜",
+        "element": "arcane",
+        "gripText": "单手平托一面古朴圆形青灰铜镜于身前外侧",
+        "handsFree": "青灰铜镜悬停于身侧外方半空，与躯干保持清晰间距",
+        "safetyNote": "哑光古铜镜面防现代玻璃强反光，置于身前外侧不遮面"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_02",
+      "slot": "weapon",
+      "name": "琉璃白玉瓶（防双瓶合同）",
+      "zh": "单手托举一只唯一且温润的素面琉璃白玉细颈净瓶，瓶身圆润无字、泛极淡青白玉润；人物腰间不另挂任何瓶状物",
+      "en": "holding a single plain translucent white-jade slender-neck bottle in one hand, smooth unmarked surface, with no other bottle or flask anywhere on the belt or body",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff",
+          "palace_court"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "其他",
+        "element": "water",
+        "gripText": "单手托举一只唯一且温润的素面琉璃白玉细颈净瓶",
+        "handsFree": "唯一一只素面琉璃白玉净瓶以丝绦系挂于腰侧，不占手",
+        "safetyNote": "防双瓶合同：挂腰或手持严格二选一，避免手持一瓶腰间又复制一瓶"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_03",
+      "slot": "weapon",
+      "name": "挂腰琉璃玉瓶（唯一腰饰态）",
+      "zh": "腰带一侧以青丝绦稳稳悬垂一只唯一的小巧素面白玉净瓶，瓶口塞木塞；双手皆空出作其他动作、不再持瓶",
+      "en": "a single small plain white-jade bottle with wooden stopper suspended from the belt by a teal cord, both hands free of any bottle",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "standoff",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society",
+          "battle_aerial"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "waist_only",
+        "hand": 0,
+        "type": "其他",
+        "element": "water",
+        "gripText": "腰带一侧以青丝绦稳稳悬垂一只唯一的小巧素面白玉净瓶",
+        "handsFree": "腰带一侧以青丝绦悬垂唯一素面白玉净瓶，双手完全空出",
+        "safetyNote": "挂腰态下双手绝不再写持瓶，且持物手远离该侧腰饰防三只手"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_04",
+      "slot": "weapon",
+      "name": "素面无字紫玉玄简/玉简",
+      "zh": "单手轻捏一枚窄长素面紫玉玄简于胸前外侧：玉简表面光滑温润、完全素面无字无刻痕，棱角温润清晰",
+      "en": "holding a single narrow smooth purple-jade slip in one hand, completely blank unmarked polished jade surface with no text or glyphs",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "standoff",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "其他",
+        "element": "arcane",
+        "gripText": "单手轻捏一枚窄长素面紫玉玄简于胸前外侧",
+        "handsFree": "素面紫玉玄简悬停于身侧半空或斜插于腰带外侧",
+        "safetyNote": "高频 TOP1 器物（83次）：必写「素面无字无刻痕」，根治伪汉字乱码"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_05",
+      "slot": "weapon",
+      "name": "素面无字青白玉简",
+      "zh": "单手展持一枚狭长素面青白玉简，玉质半透温润，表面光滑无任何文字与图案",
+      "en": "holding a slender pale celadon jade slip in one hand, smooth semi-translucent unmarked surface with no characters",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society",
+          "battle_aerial",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "其他",
+        "element": "arcane",
+        "gripText": "单手展持一枚狭长素面青白玉简",
+        "handsFree": "素面青白玉简悬停于身侧半空或收入腰间玉佩旁插袋",
+        "safetyNote": "素面无字合同，防模型自动在玉简上画乱码小字"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_06",
+      "slot": "weapon",
+      "name": "青铜古朴雷钵",
+      "zh": "单手托举一只厚重古朴的青铜圆钵于身前外侧：钵身暗青铜色带细密浮雕云纹，钵口平圆敞开",
+      "en": "supporting a heavy antique bronze alms bowl in one hand out in front, dark verdigris bronze patina with subtle relief cloud motifs",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff",
+          "battle_melee"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "钵",
+        "element": "lightning",
+        "gripText": "单手托举一只厚重古朴的青铜圆钵于身前外侧",
+        "handsFree": "青铜雷钵悬停于身前外侧半空，与躯干留出清晰间距",
+        "safetyNote": "配雷法使用时钵口可引出淡金干笔飞白雷弧，避免写成现代电球"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_07",
+      "slot": "weapon",
+      "name": "十余枚勾连飞旋寒铁小圈",
+      "zh": "身周外侧半空中悬飞着十余枚大小匀称的乌黑寒铁圆环，彼此错落勾连成一道环链弧影，与人物躯干保持清晰间距",
+      "en": "a dozen small matte dark-iron rings floating and interlinking in a sweeping arc in the open air around the figure, cleanly separated from the body",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff",
+          "battle_melee"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "floating",
+        "hand": 0,
+        "type": "环",
+        "element": "metal",
+        "gripText": "身周外侧半空中悬飞着十余枚大小匀称的乌黑寒铁圆环",
+        "handsFree": "十余枚乌黑寒铁圆环悬飞环绕于身周外侧半空，完全不占手",
+        "safetyNote": "浮空法宝必须与人物躯干、手掌留出清晰空隙，防铁环嵌进手臂或衣袖"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_08",
+      "slot": "weapon",
+      "name": "古朴龟甲盾牌",
+      "zh": "一臂前抬稳持一面古朴暗褐巨龟甲盾于身前外侧：甲面呈天然六角龟纹与岁月裂痕，边缘镶暗铜包边",
+      "en": "raising an antique dark-brown giant tortoise-shell shield on the forearm, natural hexagonal carapace plates with weathered seams and dark bronze rim",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "盾",
+        "element": "earth",
+        "gripText": "一臂前抬稳持一面古朴暗褐巨龟甲盾于身前外侧",
+        "handsFree": "古朴龟甲盾斜背于身后或悬护于身侧半空不占手",
+        "safetyNote": "盾牌置于身前外侧，不遮挡主角正脸与核心衣襟"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_09",
+      "slot": "weapon",
+      "name": "素面抽象墨线纸质符箓",
+      "zh": "指间竖夹两张窄长古旧黄纸符箓，符面仅画极简抽象几何朱砂墨线，无任何可辨文字或汉字笔画",
+      "en": "pinching two narrow aged yellow paper talismans between fingers, marked only with minimal abstract geometric cinnabar brushstrokes and no legible characters or calligraphy",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "其他",
+        "element": "formation",
+        "gripText": "指间竖夹两张窄长古旧黄纸符箓",
+        "handsFree": "两张抽象墨线黄纸符箓浮空悬停于身侧外方半空",
+        "safetyNote": "符箓防伪文字铁律：写「极简抽象几何朱砂墨线、无可辨文字」"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_10",
+      "slot": "weapon",
+      "name": "撑开旋舞素面灵伞（防双伞合同）",
+      "zh": "单手斜举唯一一把完全撑开的古风油纸灵伞于身侧上方：竹骨素绢伞面绘极淡青山水墨晕染，整把伞位于头顶外侧不遮脸，画面中仅有此一把伞",
+      "en": "holding a single open traditional oiled-paper spirit umbrella angled above and to the side in one hand, bamboo ribs, pale ink-wash silk canopy, strictly one umbrella in the entire scene",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_spell",
+          "battle_melee",
+          "battle_aerial",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "伞",
+        "element": "wind",
+        "gripText": "单手斜举唯一一把完全撑开的古风油纸灵伞于身侧上方",
+        "handsFree": "唯一一把撑开素绢灵伞悬停于身侧上方半空，不占手",
+        "safetyNote": "PLAYBOOK §2.3 防双伞合同：撑开态即明确唯一一把，绝不同时提合闭伞"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_11",
+      "slot": "weapon",
+      "name": "合闭收拢竹骨折伞（防双伞合同）",
+      "zh": "单手斜提唯一一把紧紧收拢捆扎的古风细长油纸折伞，竹柄与收拢伞身呈细长棍状垂于身侧外沿，画面中无任何撑开的伞",
+      "en": "carrying a single tightly closed folded traditional paper umbrella down at the outer side like a slender rod, strictly one closed umbrella and no open canopy",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia"
+        ],
+        "scenes": [
+          "standoff",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society",
+          "battle_aerial"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "伞",
+        "element": "wind",
+        "gripText": "单手斜提唯一一把紧紧收拢捆扎的古风细长油纸折伞",
+        "handsFree": "唯一一把收拢油纸折伞斜负于背后，画面中无撑开伞",
+        "safetyNote": "合闭伞高危双伞先验：若两轮仍凭空长出撑开伞，立即按破局序列换器物或改撑开态"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_12",
+      "slot": "weapon",
+      "name": "三足青铜古鼎/悬空小鼎",
+      "zh": "掌心上方数寸悬停一只巴掌大小的古朴三足双耳青铜小鼎，鼎身呈暗青古铜色带浅浮雕饕餮云纹，鼎口微吐淡青灵烟",
+      "en": "a palm-sized antique three-legged two-eared bronze tripod cauldron hovering a few inches above the open palm, matte verdigris bronze with subtle cloud relief and faint pale mist",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "floating",
+        "hand": 0,
+        "type": "其他",
+        "gripText": "掌心上方数寸悬停一只巴掌大小的古朴三足双耳青铜小鼎",
+        "handsFree": "巴掌大小青铜小鼎悬停于身侧外方半空，微吐淡青灵烟",
+        "safetyNote": "明确掌心上方数寸间距，防鼎足与手指粘连"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_13",
+      "slot": "weapon",
+      "name": "素面白玉方印",
+      "zh": "单手平托一方温润古朴的蟠螭钮素面白玉大印于身前外侧，印身方正光滑、四面素净无字",
+      "en": "holding a square carved white-jade seal with archaic coiled-dragon knob in one open palm, smooth blank unmarked sides",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "battle_spell",
+          "palace_court",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "印",
+        "element": "arcane",
+        "gripText": "单手平托一方温润古朴的蟠螭钮素面白玉大印于身前外侧",
+        "handsFree": "素面白玉大印悬停于身前外侧半空，与躯干保持清晰留白",
+        "safetyNote": "印面不朝镜头且四面素净无字，防伪篆文乱码"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_14",
+      "slot": "weapon",
+      "name": "素面无字宗门令牌",
+      "zh": "单手亮出一枚手掌大小的青铜/玄铁长方令牌于身前外侧，牌缘有古拙云纹浮雕、牌心素净无文字",
+      "en": "holding up a palm-sized rectangular dark bronze sect token in one hand, archaic cloud border relief and plain blank center with no text",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "standoff",
+          "battle_aerial"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "其他",
+        "gripText": "单手亮出一枚手掌大小的青铜/玄铁长方令牌于身前外侧",
+        "handsFree": "素面无字长方令牌以丝绦系挂于腰带外侧",
+        "safetyNote": "高频器物（64次）：牌心必须写素净无文字，杜绝乱码汉字"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_15",
+      "slot": "weapon",
+      "name": "悬空温润灵珠/宝珠",
+      "zh": "掌心上方数寸浮空一枚拳头大小的温润青白灵珠，珠体呈半透玉石哑光质感、周遭绕一圈极淡墨青水晕",
+      "en": "a fist-sized translucent pale-jade spirit orb hovering cleanly above the palm, soft mineral sheen ringed by a faint ink-wash halo",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "floating",
+        "hand": 0,
+        "type": "珠",
+        "element": "arcane",
+        "gripText": "掌心上方数寸浮空一枚拳头大小的温润青白灵珠",
+        "handsFree": "青白灵珠浮空悬停于身侧外方半空，绕极淡墨青水晕",
+        "safetyNote": "用半透玉石与极淡水晕替代刺眼发光球，防 CG 化"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_16",
+      "slot": "weapon",
+      "name": "古朴木柄马尾拂尘",
+      "zh": "单手握持一柄古朴深褐紫檀木柄拂尘，雪白修长的细丝拂尘尾顺势垂搭于前臂外侧或随风轻扬",
+      "en": "holding a traditional Daoist horsetail whisk with a dark rosewood handle in one hand, long white strands draping cleanly across the outer forearm",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff",
+          "palace_court"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "拂尘",
+        "element": "wind",
+        "gripText": "单手握持一柄古朴深褐紫檀木柄拂尘",
+        "handsFree": "紫檀木柄拂尘斜插于背后领口或系于腰带一侧，尘丝自然垂顺",
+        "safetyNote": "高频器物（17次）：拂尘丝垂于前臂外侧，避免与人物长发缠混"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_17",
+      "slot": "weapon",
+      "name": "青铜古朴镇魂钟",
+      "zh": "单手轻提或身侧悬停一只古朴青铜古钟，钟身呈深青铜锈色、饰浅浮雕云雷纹，钟口浑厚完整",
+      "en": "a weathered antique bronze bell with dark patina and shallow cloud-pattern relief hovering cleanly to the side of the figure",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff",
+          "battle_melee"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "floating",
+        "hand": 0,
+        "type": "其他",
+        "element": "shadow",
+        "gripText": "单手轻提或身侧悬停一只古朴青铜古钟",
+        "handsFree": "古朴青铜镇魂钟悬停于身侧外方半空，与肩臂保持留白",
+        "safetyNote": "悬停态与人物保持清晰留白，防钟体遮挡肩臂"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_18",
+      "slot": "weapon",
+      "name": "七层青铜/白玉小宝塔",
+      "zh": "单掌平托一座尺余高的古朴多檐青铜小宝塔，塔身飞檐清晰、色泽沉古，塔尖完整入画",
+      "en": "balancing a foot-tall multi-tiered antique bronze miniature pagoda on one open palm, crisp upturned eaves and weathered matte metal",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "其他",
+        "element": "formation",
+        "gripText": "单掌平托一座尺余高的古朴多檐青铜小宝塔",
+        "handsFree": "七层青铜小宝塔悬停于身侧外方半空，塔尖完整入画",
+        "safetyNote": "单掌平托于身前外侧，避免塔尖贴近人脸"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_19",
+      "slot": "weapon",
+      "name": "青白温润玉箫",
+      "zh": "单手轻握一支修长温润的青白玉箫于身侧外沿，箫身笔直光滑、尾端系一缕素色短穗",
+      "en": "holding a slender straight pale-jade vertical flute in one hand at the outer side, smooth polished jade with a simple silk tassel",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia"
+        ],
+        "scenes": [
+          "standoff",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "笛箫",
+        "element": "arcane",
+        "gripText": "单手轻握一支修长温润的青白玉箫于身侧外沿",
+        "handsFree": "青白玉箫斜插于腰带外侧，尾端素色短穗轻垂",
+        "safetyNote": "PLAYBOOK §2.3 提示 FE-013 下勿强求无竹节无音孔，只正向写修长玉箫即可"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_20",
+      "slot": "weapon",
+      "name": "古朴七弦桐木古琴",
+      "zh": "双手怀抱或置于身前石案上一张古朴深栗色漆面七弦古琴，琴身修长、琴弦细直清晰",
+      "en": "cradling or resting an antique dark-chestnut lacquered seven-string guqin zither with slender silhouette and fine straight strings",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society",
+          "battle_spell",
+          "palace_court"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "two_hands",
+        "hand": 2,
+        "type": "其他",
+        "element": "arcane",
+        "gripText": "双手怀抱或置于身前石案上一张古朴深栗色漆面七弦古琴",
+        "handsFree": "七弦古琴以琴囊斜背于身后，或横置于身前石案上",
+        "safetyNote": "坐姿弹琴须连石案与双脚完整入画，防裁脚"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_21",
+      "slot": "weapon",
+      "name": "素雅竹编提梁食盒",
+      "zh": "单手稳提一只古朴双层竹编提梁食盒于身侧外沿，竹篾编纹细致、盒盖严合",
+      "en": "carrying a traditional two-tier woven bamboo food box by its arched handle at the outer side, fine bamboo weave and closed lid",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society",
+          "battle_aerial",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "其他",
+        "gripText": "单手稳提一只古朴双层竹编提梁食盒于身侧外沿",
+        "handsFree": "双层竹编提梁食盒安放于脚畔石台或身侧石案上",
+        "safetyNote": "提物手自然下垂于身侧外沿，与裙摆留出空隙"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_22",
+      "slot": "weapon",
+      "name": "黑云银雀玄瓶",
+      "zh": "单手托举一只唯一且沉古的黑釉玄瓶，瓶身漆黑微泛哑光、颈肩饰极淡银灰云雀暗纹，人物腰间无第二瓶",
+      "en": "holding a single matte black-glazed antique vessel in one hand, subtle silver-grey cloud-sparrow motif on the shoulder, strictly one bottle in frame",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "其他",
+        "element": "water",
+        "gripText": "单手托举一只唯一且沉古的黑釉玄瓶",
+        "handsFree": "唯一一只黑釉玄瓶悬停于身侧半空或系挂腰侧，不占手",
+        "safetyNote": "同防双瓶合同，确保全图仅此一只瓶"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_23",
+      "slot": "weapon",
+      "name": "素白竹骨折扇",
+      "zh": "单手轻展一柄素白宣纸面竹骨折扇于胸前外侧，扇面素净无字、仅边角淡墨晕染几笔远山",
+      "en": "holding a single open bamboo-ribbed folding fan with plain white paper leaf in one hand, unmarked with only faint ink-wash mountain strokes at the corner",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "standoff",
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "扇",
+        "element": "wind",
+        "gripText": "单手轻展一柄素白宣纸面竹骨折扇于胸前外侧",
+        "handsFree": "素白竹骨折扇合拢斜插于腰带外侧",
+        "safetyNote": "扇面素净无字防伪书法，置于胸前外侧不遮脸"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_24",
+      "slot": "weapon",
+      "name": "檀木/菩提佛珠念珠",
+      "zh": "单手轻捻一串温润深褐檀木长念珠，珠粒圆润匀称、垂落于指间与袖口外侧",
+      "en": "telling a strand of smooth dark sandalwood prayer beads in one hand, evenly rounded beads draping cleanly outside the sleeve",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_spell",
+          "palace_court"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "珠",
+        "element": "arcane",
+        "gripText": "单手轻捻一串温润深褐檀木长念珠",
+        "handsFree": "深褐檀木长念珠挂于颈间垂落胸前或绕缠腕际",
+        "safetyNote": "高频器物（20次）：念珠垂于袖外，防与手指缠连"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_25",
+      "slot": "weapon",
+      "name": "青铜古朴法轮/金轮",
+      "zh": "身侧外方半空悬旋一枚尺余宽的古朴青铜八辐法轮，轮缘刻浅云纹、色泽暗金哑光，与人物身体保持清晰间距",
+      "en": "a foot-wide antique matte-bronze eight-spoked dharma wheel hovering cleanly to the side in open air, shallow cloud engravings along the rim",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "floating",
+        "hand": 0,
+        "type": "环",
+        "element": "arcane",
+        "gripText": "身侧外方半空悬旋一枚尺余宽的古朴青铜八辐法轮",
+        "handsFree": "青铜八辐法轮悬旋于身侧外方半空，与躯干留出清晰间距",
+        "safetyNote": "悬停于身侧外方空白处，不紧贴脑后防沦为宗教光环失真"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_26",
+      "slot": "weapon",
+      "name": "古旧素面阵旗/小令旗",
+      "zh": "单手斜持一杆尺余长的素色小阵旗：细竹杆、三角素绢暗青旗面无任何文字，旗角随风轻扬",
+      "en": "holding a small foot-long formation pennant on a slender bamboo rod in one hand, plain dark-teal triangular silk cloth with no text fluttering in the wind",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_spell",
+          "battle_melee"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "其他",
+        "element": "formation",
+        "gripText": "单手斜持一杆尺余长的素色小阵旗",
+        "handsFree": "素色小阵旗斜插于身后背囊或插立于身侧地面阵角",
+        "safetyNote": "旗面素净无字防乱码；若高危去旗化先验复现则改手持玉简/符箓"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "art_27",
+      "slot": "weapon",
+      "name": "古朴青铜丹炉（地置）",
+      "zh": "人物身侧地面稳稳立着一尊半人高的三足双耳青铜古丹炉，炉身暗青带烟熏痕迹，炉盖微启逸出极淡青烟",
+      "en": "a waist-high antique three-legged bronze alchemy furnace standing solidly on the ground beside the figure, dark weathered patina with faint pale smoke rising from the lid",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "waist_only",
+        "hand": 0,
+        "type": "其他",
+        "element": "fire",
+        "gripText": "人物身侧地面稳稳立着一尊半人高的三足双耳青铜古丹炉",
+        "handsFree": "半人高三足青铜古丹炉稳立于身侧地面，不占手",
+        "safetyNote": "大型器物须写明稳立地面并与人物留距，按合并外接框控占幅"
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#xianxia_artifacts"
+      }
+    },
+    {
+      "id": "ww_01",
+      "slot": "weapon",
+      "name": "复古左轮手枪",
+      "zh": "单手平举或斜持一支维多利亚时代复古左轮手枪：胡桃木握把、深蓝钢质转轮与六角枪管结构清晰，枪口指向身前外侧",
+      "en": "holding a Victorian-era antique revolver in one hand, walnut grip, blued-steel cylinder and octagonal barrel angled cleanly outward",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff",
+          "western_combat"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "左轮",
+        "gripText": "单手平举或斜持一支维多利亚时代复古左轮手枪",
+        "handsFree": "复古左轮手枪收入腰间旧皮革枪套，胡桃木握把外露",
+        "safetyNote": "高频器物（10次）：钢笔排线风下写清木握把与钢转轮，避免画成现代战术手枪"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#western_weapons"
+      }
+    },
+    {
+      "id": "ww_02",
+      "slot": "weapon",
+      "name": "银镶黑木手杖",
+      "zh": "单手扶握一根维多利亚黑檀木绅士手杖：杖首镶嵌雕花暗银圆柄，通直黑木杖身完整入画、杖尾铜箍点地",
+      "en": "resting one hand on the engraved tarnished-silver handle of a straight ebony Victorian walking cane, brass ferrule planted cleanly on the ground",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "standoff",
+          "palace_court",
+          "battle_aerial"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "手杖",
+        "gripText": "单手扶握一根维多利亚黑檀木绅士手杖",
+        "handsFree": "黑檀木绅士手杖斜靠于身侧矮桌或椅背旁",
+        "safetyNote": "高频 TOP1 西幻器物（29次）：手位与杖首同句绑定，整杖入画"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#western_weapons"
+      }
+    },
+    {
+      "id": "ww_03",
+      "slot": "weapon",
+      "name": "嵌宝石教廷权杖",
+      "zh": "单手竖握一柄庄重古朴的教廷长权杖：深褐木杆包暗金铜箍，仅顶端镶嵌繁复镂空银金杖首与一枚暗红宝石，下端平头点地",
+      "en": "holding a ceremonial ecclesiastical scepter upright in one hand, dark wood shaft banded with antique gold, ornate filigree finial set with a single dark crimson gem at the top only, blunt base on ground",
+      "facets": {
+        "worlds": [
+          "western_victorian",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "palace_court",
+          "standoff",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "杖",
+        "gripText": "单手竖握一柄庄重古朴的教廷长权杖",
+        "handsFree": "教廷长权杖斜倚于身侧石柱或祭坛边缘",
+        "safetyNote": "高频器物（28次）：同长杆正向两端法，下端平头点地"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#western_weapons"
+      }
+    },
+    {
+      "id": "ww_04",
+      "slot": "weapon",
+      "name": "复古单刃细剑/佩剑",
+      "zh": "单手斜握一柄欧洲复古细剑：镂空暗银护手篮、缠皮直柄、修长笔直钢刃指向身前外侧空白处，整剑完整入画",
+      "en": "wielding a vintage European rapier in one hand, pierced tarnished-silver basket hilt, leather grip, slender straight steel blade pointing outward into clear space",
+      "facets": {
+        "worlds": [
+          "western_victorian",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "剑",
+        "gripText": "单手斜握一柄欧洲复古细剑",
+        "handsFree": "欧洲细剑连鞘斜佩于腰间皮带，暗银护手篮清晰外露",
+        "safetyNote": "剑刃指向外侧空白处，护手篮结构清晰不缠手指"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#western_weapons"
+      }
+    },
+    {
+      "id": "ww_05",
+      "slot": "weapon",
+      "name": "骑士双手重剑",
+      "zh": "双手紧握一柄古朴中世纪骑士双手重剑：深色缠皮长柄、简洁十字钢护手、宽厚直刃斜指地面外侧，整剑完整入画",
+      "en": "gripping a weathered medieval knight's greatsword with both hands, long leather-wrapped hilt, simple steel crossguard, broad straight blade angled down toward open ground",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "two_hands",
+        "hand": 2,
+        "type": "剑",
+        "gripText": "双手紧握一柄古朴中世纪骑士双手重剑",
+        "handsFree": "骑士双手重剑连鞘斜背于身后，十字钢护手自肩后露出",
+        "safetyNote": "十字护手简洁明了，整剑入画不裁剑尖"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#western_weapons"
+      }
+    },
+    {
+      "id": "ww_06",
+      "slot": "weapon",
+      "name": "银质古朴圣徽/十字架",
+      "zh": "单手轻举一枚暗银锻造的古朴圣徽十字架于胸前外侧，金属表面呈旧银哑光、雕细密几何暗纹",
+      "en": "holding up an antique tarnished-silver holy cross emblem in one hand out from the chest, matte silver finish with fine geometric engraving",
+      "facets": {
+        "worlds": [
+          "western_victorian",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff",
+          "palace_court"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "十字架",
+        "gripText": "单手轻举一枚暗银锻造的古朴圣徽十字架于胸前外侧",
+        "handsFree": "暗银圣徽十字架以银链垂挂于胸前外衣之上",
+        "safetyNote": "高频器物（15次）：旧银哑光防过曝反光"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#western_weapons"
+      }
+    },
+    {
+      "id": "ww_07",
+      "slot": "weapon",
+      "name": "羊皮古卷/契约书",
+      "zh": "双手微展一卷泛黄陈旧的羊皮纸古卷于身前，纸面仅画模糊抽象几何线条与古老纹饰、无任何可辨文字",
+      "en": "unrolling a weathered yellowed parchment scroll between both hands, marked only with faint abstract geometric lines and archaic ornaments, no legible text",
+      "facets": {
+        "worlds": [
+          "western_victorian",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "palace_court",
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "two_hands",
+        "hand": 2,
+        "type": "其他",
+        "gripText": "双手微展一卷泛黄陈旧的羊皮纸古卷于身前",
+        "handsFree": "羊皮古卷卷拢系绳斜插于腰侧皮袋或置身旁案几",
+        "safetyNote": "明确无可辨文字，防模型生成乱码拉丁字母"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#western_weapons"
+      }
+    },
+    {
+      "id": "ww_08",
+      "slot": "weapon",
+      "name": "黄铜复古怀表",
+      "zh": "单手轻捏一枚翻盖古旧黄铜怀表，细黄铜表链自然垂落回马甲暗袋，表盘仅以极简指针示意、无清晰数字",
+      "en": "holding an open-lid antique brass pocket watch in one hand with a fine brass chain trailing neatly to the waistcoat pocket, minimal hands and no legible numerals",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "standoff",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society",
+          "palace_court"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "怀表",
+        "gripText": "单手轻捏一枚翻盖古旧黄铜怀表",
+        "handsFree": "黄铜怀表收入马甲暗袋，细黄铜表链垂挂于胸前衣襟外",
+        "safetyNote": "表盘写无清晰数字防畸形乱码，表链自然垂落"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#western_weapons"
+      }
+    },
+    {
+      "id": "ww_09",
+      "slot": "weapon",
+      "name": "黄铜古董星盘",
+      "zh": "单手托持一枚精密古旧的黄铜镂空星盘于身前外侧，同心圆环与指针结构清晰、泛沉旧铜锈光泽",
+      "en": "holding an intricate antique brass astrolabe in one hand, concentric pierced rings and pointer bar with aged matte brass patina",
+      "facets": {
+        "worlds": [
+          "western_victorian",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "battle_spell",
+          "palace_court",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "其他",
+        "gripText": "单手托持一枚精密古旧的黄铜镂空星盘于身前外侧",
+        "handsFree": "黄铜星盘以皮绳系挂于腰间皮带外侧，或置身旁木案",
+        "safetyNote": "置于身前外侧空白处，镂空圆环与钢笔排线风高度契合"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#western_weapons"
+      }
+    },
+    {
+      "id": "ww_10",
+      "slot": "weapon",
+      "name": "复古玻璃炼金药瓶",
+      "zh": "单手轻捏一只小巧的复古厚壁玻璃药瓶，瓶口塞软木塞，瓶内盛着半瓶深琥珀色/暗青色半透明药液",
+      "en": "holding a small thick-walled vintage glass apothecary vial sealed with a cork stopper, half-filled with translucent dark amber elixir",
+      "facets": {
+        "worlds": [
+          "western_victorian",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "battle_spell",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "其他",
+        "gripText": "单手轻捏一只小巧的复古厚壁玻璃药瓶",
+        "handsFree": "复古玻璃药瓶整齐插装于腰间皮质药剂扣带",
+        "safetyNote": "深色调药液防霓虹荧光绿/荧光蓝破坏复古羊皮纸调性"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#western_weapons"
+      }
+    },
+    {
+      "id": "ww_11",
+      "slot": "weapon",
+      "name": "暗调黄铜旧提灯（非强光源道具）",
+      "zh": "单手低提一盏熄灭或仅存微弱暗橙余烬的旧黄铜玻璃提灯于身侧外沿，提灯仅作暗调复古器物、不发出刺眼光柱与过曝光晕",
+      "en": "carrying a weathered dark brass glass lantern low at the outer side as a muted dark-toned prop with no bright glare or overexposed light beam",
+      "facets": {
+        "worlds": [
+          "western_victorian",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "standoff",
+          "battle_melee",
+          "western_combat",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "其他",
+        "gripText": "单手低提一盏暗橙余烬的旧黄铜玻璃提灯于身侧外沿",
+        "handsFree": "暗调旧黄铜提灯稳放于脚侧石阶或挂于身旁铁钩",
+        "safetyNote": "PLAYBOOK §1.2 光源纪律：仅作暗调道具，严禁写强发光/照明，防召出过曝光柱破坏画风"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#western_weapons"
+      }
+    },
+    {
+      "id": "ww_12",
+      "slot": "weapon",
+      "name": "旧皮革精装典籍/祈祷书",
+      "zh": "单手抱持或双手捧着一本厚重的深褐旧皮革精装典籍，书脊压暗金铜扣、封面素净无文字",
+      "en": "holding a thick weathered dark-brown leather-bound tome with brass corner clasps and a plain unmarked cover with no text",
+      "facets": {
+        "worlds": [
+          "western_victorian",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "palace_court",
+          "battle_spell",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "其他",
+        "gripText": "单手抱持或双手捧着一本厚重的深褐旧皮革精装典籍",
+        "handsFree": "旧皮革精装典籍以皮带扣挂于腰侧或安放身旁木案",
+        "safetyNote": "封面素净无文字防乱码书名"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#western_weapons"
+      }
+    },
+    {
+      "id": "ww_13",
+      "slot": "weapon",
+      "name": "复古双管猎枪/火铳",
+      "zh": "双手斜端一支维多利亚时代胡桃木托双管猎枪：深褐木托与乌黑双管枪身清晰完整，枪口斜指身前外侧",
+      "en": "holding a Victorian walnut-stocked double-barreled shotgun diagonally in both hands, dark matte barrels angled cleanly outward",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff",
+          "western_combat"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "two_hands",
+        "hand": 2,
+        "type": "火枪",
+        "gripText": "双手斜端一支维多利亚时代胡桃木托双管猎枪",
+        "handsFree": "双管猎枪以皮革背带斜背于肩后，枪口斜朝下或斜朝上",
+        "safetyNote": "木托与乌黑枪管写实复古，防出现现代瞄准镜或战术导轨"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#western_weapons"
+      }
+    },
+    {
+      "id": "ww_14",
+      "slot": "weapon",
+      "name": "古旧黄铜单筒望远镜",
+      "zh": "单手轻握一具收拢或半展的古旧黄铜包皮单筒望远镜于身侧外沿，铜身泛哑光旧色",
+      "en": "holding an aged brass-and-leather spyglass telescope in one hand at the outer side, matte tarnished brass",
+      "facets": {
+        "worlds": [
+          "western_victorian",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "standoff",
+          "travel_water_wind"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "其他",
+        "gripText": "单手轻握一具古旧黄铜包皮单筒望远镜于身侧外沿",
+        "handsFree": "收拢的黄铜单筒望远镜挂于腰侧皮套或颈间皮带",
+        "safetyNote": "适合航海/侦查角色，置于身侧不挡面"
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#western_weapons"
+      }
+    },
+    {
+      "id": "ww_15",
+      "slot": "weapon",
+      "name": "复古黄铜沙漏",
+      "zh": "单手托持一只小巧的黄铜柱架玻璃沙漏，细沙静静落于下腔，黄铜支架泛沉古哑光",
+      "en": "holding a compact antique brass-framed glass hourglass in one hand, fine sand settling in the lower bulb",
+      "facets": {
+        "worlds": [
+          "western_victorian",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "battle_spell",
+          "palace_court",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "其他",
+        "gripText": "单手托持一只小巧的黄铜柱架玻璃沙漏",
+        "handsFree": "小巧黄铜沙漏置放于身旁案几或挂于腰带皮扣",
+        "safetyNote": "结构简洁，适合学者/时间系非凡者"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#western_weapons"
+      }
+    },
+    {
+      "id": "ww_16",
+      "slot": "weapon",
+      "name": "暗银仪式短匕",
+      "zh": "单手反握或正握一柄暗银雕花仪式短匕于身前外侧：细长单刃银钢匕身、十字小护手、乌木短柄",
+      "en": "holding an ornate tarnished-silver ritual dagger out in front in one hand, slender steel blade, small crossguard, ebony hilt",
+      "facets": {
+        "worlds": [
+          "western_victorian",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "western_combat"
+        ]
+      },
+      "attrs": {
+        "kind": "weapon",
+        "grip": "one_hand",
+        "hand": 1,
+        "type": "匕首",
+        "gripText": "单手反握或正握一柄暗银雕花仪式短匕于身前外侧",
+        "handsFree": "暗银仪式短匕连鞘横插于腰侧皮带，乌木短柄微露",
+        "safetyNote": "短匕置于身前外侧空白处，避免贴近腰带或衣褶"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#western_weapons"
+      }
+    },
+    {
+      "id": "sr_01",
+      "slot": "weapon",
+      "name": "长杆正向两端法（防双头枪/双头戟）",
+      "zh": "长枪/大刀/画戟/禅杖一律正向分别描述两端：向上一端装金属刃头，向下一端没有任何金属件、只是布条缠绕或平头木杆收口，整杆完整入画",
+      "en": "Always define both ends of any polearm positively: metal blade or finial on the top end only, plain cloth-wrapped or blunt wooden butt on the bottom end with no metal tip, full length inside frame",
+      "facets": {
+        "worlds": [
+          "all"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial",
+          "standoff",
+          "travel_water_wind",
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_combat",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "safety_rule",
+        "grip": "two_hands",
+        "safetyNote": "严禁用「另一端不是矛头」等否定句（实测 3/3 反噬失败）"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#holding_safety_rules"
+      }
+    },
+    {
+      "id": "sr_02",
+      "slot": "weapon",
+      "name": "短柄重械防穿颈合同（瓜锤/战斧/重剑）",
+      "zh": "短柄锤、战斧与重剑一律单手或双手挥于身前外侧空白处，柄身与器头完全避开人物头颈与肩背轮廓，绝不扛肩或横过颈后",
+      "en": "Swing short-handled maces, axes, and heavy blades out into clear open space in front of the body, completely clear of the head, neck, and shoulder silhouette",
+      "facets": {
+        "worlds": [
+          "all"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "safety_rule",
+        "grip": "one_hand",
+        "safetyNote": "根治锤柄/剑身穿透脖子或与脑后发髻融合的严重解剖穿帮"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#holding_safety_rules"
+      }
+    },
+    {
+      "id": "sr_03",
+      "slot": "weapon",
+      "name": "唯一道具防复制合同（防双伞/双瓶/双剑）",
+      "zh": "伞、玉瓶、佩剑等唯一标志器物必须明确「唯一一把/一只」并锁定单一位置（手持或挂腰二选一），绝不同时在腰间与手中重复提及同类器物",
+      "en": "Lock unique signature props (umbrella, jade bottle, sword) to strictly one instance and one location (either in hand or at waist, never both)",
+      "facets": {
+        "worlds": [
+          "all"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial",
+          "standoff",
+          "travel_water_wind",
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_combat",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "safety_rule",
+        "grip": "one_hand",
+        "safetyNote": "根治模型在手中画一把伞/瓶、腰间或背后又自动复制第二把的经典先验"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#holding_safety_rules"
+      }
+    },
+    {
+      "id": "sr_04",
+      "slot": "weapon",
+      "name": "符箓/玉简/令牌/典籍防伪文字合同",
+      "zh": "玉简、令牌、折扇、书封一律写「素面无字无刻痕」；纸质符箓与羊皮古卷一律写「仅画极简抽象几何墨线、无任何可辨文字」",
+      "en": "Keep jade slips, tokens, fans, and book covers completely plain and unmarked; describe talismans and scrolls as bearing only minimal abstract geometric brushstrokes with no legible text",
+      "facets": {
+        "worlds": [
+          "all"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial",
+          "standoff",
+          "travel_water_wind",
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_combat",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "safety_rule",
+        "grip": "one_hand",
+        "safetyNote": "根治 Seedream 自动在平面器物上生成畸形伪汉字或乱码拉丁字母"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#holding_safety_rules"
+      }
+    },
+    {
+      "id": "sr_05",
+      "slot": "weapon",
+      "name": "持物手远离腰饰防三只手合同",
+      "zh": "宽袍大袖角色持物时，持物手必须抬离腰际玉佩与储物袋，手臂骨骼轮廓清晰连贯，绝不写成「手垂于腰侧同时紧贴腰间挂饰」",
+      "en": "Keep the weapon-holding hand clearly raised away from belt ornaments and pouches with a continuous readable arm silhouette to prevent extra-hand splitting",
+      "facets": {
+        "worlds": [
+          "all"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial",
+          "standoff",
+          "travel_water_wind",
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_combat",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "safety_rule",
+        "grip": "one_hand",
+        "safetyNote": "孟灼云案 4/4 复现根因：宽袖遮断臂链＋腰饰＋垂手持物必裂出第三只手"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#holding_safety_rules"
+      }
+    },
+    {
+      "id": "sr_06",
+      "slot": "weapon",
+      "name": "手位与器物同句绑定合同",
+      "zh": "凡选拄、扶、捧、按、提、握等动作，手位描述与器物结构必须写在同一句中，明确手掌接触点（握剑柄/扶杖首/托瓶底），杜绝器物悬空错位",
+      "en": "Bind the hand position and prop structure in the exact same sentence with an explicit contact point (gripping hilt, resting on cane pommel, cradling base) so the prop never floats",
+      "facets": {
+        "worlds": [
+          "all"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial",
+          "standoff",
+          "travel_water_wind",
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_combat",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "safety_rule",
+        "grip": "one_hand",
+        "safetyNote": "POSES.md §四.11 铁律：分离描写易导致手做空握动作而器物漂移在旁"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#holding_safety_rules"
+      }
+    },
+    {
+      "id": "sr_07",
+      "slot": "weapon",
+      "name": "左右手严格按观者视角合同",
+      "zh": "提示词中描述持械手位一律使用「画面左侧的手 / 画面右侧的手」，避免混用人物自身左右导致镜像错乱或左右互搏",
+      "en": "Always specify hand positions from the viewer's perspective (hand on the left/right side of the frame) to prevent left-right mirroring errors",
+      "facets": {
+        "worlds": [
+          "all"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial",
+          "standoff",
+          "travel_water_wind",
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_combat",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "safety_rule",
+        "grip": "two_hands",
+        "safetyNote": "POSES.md §一 轴③铁律，Seedream 5.0 Flash 对画面左右方位遵循度达 3.0/3.0"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#holding_safety_rules"
+      }
+    },
+    {
+      "id": "sr_08",
+      "slot": "weapon",
+      "name": "浮空法宝空间留距合同",
+      "zh": "悬空法宝（寒铁小圈、小鼎、灵珠、法轮、古钟）必须明确写「悬停于掌心上方数寸或身侧外方空白处、与人物躯干保持清晰间距」",
+      "en": "Place floating artifacts a few inches above the palm or cleanly in open air to the side with clear separation from the torso and sleeves",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "safety_rule",
+        "grip": "floating",
+        "safetyNote": "防止浮空金属环或鼎足与手指、衣袖、发丝发生像素粘连"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#holding_safety_rules"
+      }
+    },
+    {
+      "id": "sr_09",
+      "slot": "weapon",
+      "name": "大型兵器合并外接框控幅合同",
+      "zh": "持长枪、大刀、画戟、长弓或巨剑时，强调「人物与整件兵器全部在画面内、兵器尖端与尾端均不触及画幅四边」",
+      "en": "Keep both the figure and the entire weapon completely inside the frame with clean xuan-paper margin beyond both tip and butt",
+      "facets": {
+        "worlds": [
+          "all"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "safety_rule",
+        "grip": "two_hands",
+        "safetyNote": "配合 55%-60% 远景控幅句，根治长兵器尖端被画框切断"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#holding_safety_rules"
+      }
+    },
+    {
+      "id": "sr_10",
+      "slot": "weapon",
+      "name": "暗调提灯/发光器物去光源合同",
+      "zh": "提灯、铜镜、灵珠、圣徽等器物一律写哑光材质或暗调外观，严禁写「发出强光/照亮四周/耀眼光芒」，防召出过曝光柱破坏画风",
+      "en": "Render lanterns, mirrors, orbs, and emblems with matte or muted finishes and never as bright glare sources that wash out the ink or engraving style",
+      "facets": {
+        "worlds": [
+          "all"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial",
+          "standoff",
+          "travel_water_wind",
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_combat",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "safety_rule",
+        "grip": "one_hand",
+        "safetyNote": "PLAYBOOK §1.2 实证：写光源名词必召唤过曝光柱或现代发光特效"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#holding_safety_rules"
+      }
+    },
+    {
+      "id": "sr_11",
+      "slot": "weapon",
+      "name": "单件核心器物上限合同",
+      "zh": "单人立绘默认只入画 1 件最具代表性的核心兵器或法宝（明确双持角色除外），次要挂饰不抢手位、不堆叠三四件器物",
+      "en": "Limit each portrait to one signature weapon or artifact (unless explicitly dual-wielding) so hands remain anatomically clean",
+      "facets": {
+        "worlds": [
+          "all"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial",
+          "standoff",
+          "travel_water_wind",
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_combat",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "safety_rule",
+        "grip": "one_hand",
+        "safetyNote": "多器物同时入画是指节畸变与道具融合的首要诱因"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#holding_safety_rules"
+      }
+    },
+    {
+      "id": "sr_12",
+      "slot": "weapon",
+      "name": "高危道具两轮败即降级合同",
+      "zh": "遇收拢折伞（双伞先验）、短锏（长杆化先验）、扛旗（去旗化先验）连续 2 轮结构败点，立即按破局序列改撑开态、换直剑或改为纯手诀施法",
+      "en": "If high-risk props (closed umbrella, short mace, banner) fail structure twice in a row, immediately pivot to an open state, straight sword, or bare-hand spell gesture",
+      "facets": {
+        "worlds": [
+          "all"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial",
+          "standoff",
+          "travel_water_wind",
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_combat",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "safety_rule",
+        "grip": "one_hand",
+        "safetyNote": "PLAYBOOK §2.1 破局纪律：不与顽固道具先验硬烧轮次"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/weapons-artifacts.json#holding_safety_rules"
+      }
+    }
+  ]
+}

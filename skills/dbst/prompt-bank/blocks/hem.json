@@ -1,0 +1,1291 @@
+{
+  "version": 1,
+  "slot": "hem",
+  "note": "裙摆与下装路线",
+  "items": [
+    {
+      "id": "fa_hem_01",
+      "slot": "hem",
+      "name": "整圈无开衩贴身垂坠",
+      "zh": "裙摆整圈无开衩贴身垂坠至脚背，藏而显，靠光影勾出腿线",
+      "en": "hem falling full-circle with no slit, clinging to veil and reveal at once, leg line drawn by light and shadow",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "palace_court",
+          "standoff",
+          "western_society"
+        ],
+        "vibes": [
+          "妩媚",
+          "端庄"
+        ],
+        "families": [
+          "fitted_gown",
+          "ethereal_boudoir",
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs",
+          "hips"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_02",
+      "slot": "hem",
+      "name": "燕尾摆配长靴",
+      "zh": "前短后长燕尾摆撩起处露素白长靴与一段小腿，后摆曳地",
+      "en": "high-low hem lifting to show white long boots and a strip of calf, train trailing behind",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_wuxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_aerial",
+          "standoff"
+        ],
+        "vibes": [
+          "飒爽",
+          "妩媚"
+        ],
+        "families": [
+          "martial"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_03",
+      "slot": "hem",
+      "name": "平口短内裙透纱外裙",
+      "zh": "大腿中段平口直下摆的实色短内裙，外套整圈无开衩落地蝉翼透纱长裙，双腿隔一层极淡雾纱隐现",
+      "en": "solid short inner skirt ending flat at mid-thigh, under a full-circle slitless floor-length cicada-gauze overskirt, legs faint through a whisper of mist gauze",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "boudoir_leisure"
+        ],
+        "vibes": [
+          "妩媚",
+          "娇柔"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "formal_court"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs"
+        ],
+        "conflicts": [
+          "petite_keyword"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_04",
+      "slot": "hem",
+      "name": "平口直下摆短内裙",
+      "zh": "实色缎面短内裙平口直下摆，止于大腿中段，无褶无衩（作透纱外裙内件用）",
+      "en": "plain satin underskirt with a flat straight hem stopping at mid-thigh, no pleats no slits (as the inner piece under a sheer overskirt)",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "boudoir_leisure",
+          "palace_court"
+        ],
+        "vibes": [
+          "妩媚"
+        ],
+        "families": [
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs"
+        ],
+        "conflicts": [
+          "petite_keyword",
+          "standalone_use"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_05",
+      "slot": "hem",
+      "name": "轻甲短战裙护胫",
+      "zh": "轻甲短战裙及胯，下配护胫与长靴，迈步时甲片相叠",
+      "en": "light armored war skirt at the hip with greaves and tall boots, plates overlapping in stride",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff",
+          "battle_aerial"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "飒爽",
+          "英气"
+        ],
+        "families": [
+          "martial"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_06",
+      "slot": "hem",
+      "name": "束腿长裤软靴",
+      "zh": "修身长裤束腿扎紧，软底短靴贴足，裤线勾出腿形",
+      "en": "tailored trousers bound at the shin with soft short boots, seams tracing the legs",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_wuxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_aerial",
+          "travel_water_wind"
+        ],
+        "vibes": [
+          "飒爽",
+          "英气"
+        ],
+        "families": [
+          "martial"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_07",
+      "slot": "hem",
+      "name": "马面裙织金襕",
+      "zh": "明制马面裙褶裥细密，裙襕织金，行走时裙门开合",
+      "en": "Ming mamian skirt with dense knife pleats and gold-woven border bands, panels opening in stride",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet"
+        ],
+        "vibes": [
+          "端庄",
+          "华贵"
+        ],
+        "families": [
+          "formal_court"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_08",
+      "slot": "hem",
+      "name": "百褶月华裙",
+      "zh": "月华裙细密百褶随步微漾，褶光如月色流转",
+      "en": "moonlight skirt's fine pleats rippling with each step, pleat-light shifting like moon wash",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "travel_water_wind"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "formal_court",
+          "ethereal_boudoir",
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_09",
+      "slot": "hem",
+      "name": "凤尾裙",
+      "zh": "凤尾裙以多条狭幅彩条垂坠，条与条之间露出一线里裙",
+      "en": "phoenix-tail skirt of narrow colored panels, a sliver of lining between each panel",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "boudoir_leisure"
+        ],
+        "vibes": [
+          "华贵",
+          "娇柔"
+        ],
+        "families": [
+          "formal_court",
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_11",
+      "slot": "hem",
+      "name": "玉台露足踝",
+      "zh": "白裙垂落玉台边缘，小腿与足踝悬在台沿之外",
+      "en": "white gown pooling at the jade platform's edge, calves and ankles hanging past the rim",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "boudoir_leisure"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "清冷",
+          "娇柔"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "feet",
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_12",
+      "slot": "hem",
+      "name": "单侧高开衩",
+      "zh": "长裙单侧开衩至大腿中段，无内衬，斜侧静立时裙片半掩腿侧，行止时前迈腿顶开裙片偶露一截",
+      "en": "gown slit to mid-thigh on one side, unlined, panel half-veiling the leg in a three-quarter stance, a strip flashing in stride",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_tribal"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_melee",
+          "boudoir_leisure"
+        ],
+        "vibes": [
+          "妩媚",
+          "妖异"
+        ],
+        "families": [
+          "fitted_gown",
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 3
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs"
+        ],
+        "quotaPerBatch": 2
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_13",
+      "slot": "hem",
+      "name": "双侧高开衩",
+      "zh": "长裙两侧对称开衩至大腿，行动时前后裙片翻飞",
+      "en": "gown slit symmetrically to the thigh on both sides, panels flying in motion",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_tribal"
+        ],
+        "scenes": [
+          "battle_melee",
+          "boudoir_leisure"
+        ],
+        "vibes": [
+          "妩媚"
+        ],
+        "families": [
+          "fitted_gown",
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 3
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs"
+        ],
+        "quotaPerBatch": 1
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_17",
+      "slot": "hem",
+      "name": "裙裾贴腿勾曲线",
+      "zh": "长裙裙裾贴着腿线垂坠，行止间勾出双腿修长轮廓",
+      "en": "hem clinging along the leg line, tracing long legs in motion and stillness",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "travel_water_wind"
+        ],
+        "books": [
+          "zhetian"
+        ],
+        "vibes": [
+          "妩媚",
+          "清冷"
+        ],
+        "families": [
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_18",
+      "slot": "hem",
+      "name": "齐腿短裙佩剑",
+      "zh": "学院式齐腿短裙，腰间配长剑，长腿利落",
+      "en": "academy skirt cut at mid-thigh with a long sword at the waist, brisk long legs",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "sect_quiet"
+        ],
+        "books": [
+          "doupocangqiong"
+        ],
+        "vibes": [
+          "飒爽",
+          "英气"
+        ],
+        "families": [
+          "martial"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_19",
+      "slot": "hem",
+      "name": "白丝带白鞋白袜",
+      "zh": "素白长裙腰束白色丝带，白鞋白袜纤尘不染，裙下一截雪白小腿",
+      "en": "plain white gown with a white ribbon sash, white shoes and stockings spotless, a strip of snow-white calf below",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "travel_water_wind"
+        ],
+        "books": [
+          "yewujiang"
+        ],
+        "vibes": [
+          "清冷",
+          "娇柔"
+        ],
+        "families": [
+          "fitted_gown",
+          "ethereal_boudoir",
+          "formal_court"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs",
+          "feet"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_20",
+      "slot": "hem",
+      "name": "南疆短裙露小腿",
+      "zh": "裙摆只到膝盖，衣袖短到手肘，湿热之地裁短的改装",
+      "en": "skirt cut to the knees and sleeves to the elbows, tailoring adapted for the humid south",
+      "facets": {
+        "worlds": [
+          "eastern_tribal"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "battle_melee"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "飒爽",
+          "娇柔"
+        ],
+        "families": [
+          "martial"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs",
+          "arms"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_26",
+      "slot": "hem",
+      "name": "及膝皮靴深色短裙",
+      "zh": "深色及膝裙配棕色及膝皮靴，裙靴之间只余一线",
+      "en": "dark knee skirt with brown knee-high boots, a single line of leg between them",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "western_combat"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "端庄",
+          "飒爽"
+        ],
+        "families": [
+          "western_combat"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_27",
+      "slot": "hem",
+      "name": "蛋糕裙撑层叠",
+      "zh": "裙撑撑起四五层衬裙层叠如蛋糕，裙长及地",
+      "en": "hooped petticoat stacking four or five skirt layers like a cake, hem to the floor",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "palace_court"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "端庄",
+          "华贵"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_28",
+      "slot": "hem",
+      "name": "魔女白袍侧开至腿根",
+      "zh": "白袍两侧开口高至腿根，行走时双腿交替迈出（魔女途径阵营专属）",
+      "en": "white robe's side openings rising to the upper thighs, legs stepping through in alternation (witch-path faction only)",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "standoff"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "妖异",
+          "妩媚"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 3
+      },
+      "attrs": {
+        "kind": "hem",
+        "identity": [
+          "魔女",
+          "魔女途径"
+        ],
+        "bodyFocus": [
+          "legs"
+        ],
+        "quotaPerBatch": 1
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_29",
+      "slot": "hem",
+      "name": "鱼尾裙摆曳地",
+      "zh": "鱼尾裙摆自膝下散开曳地一尺，行走时尾摆扫过地面",
+      "en": "mermaid hem flaring below the knee and trailing a hand-span on the floor",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "western_society",
+          "palace_court"
+        ],
+        "vibes": [
+          "妩媚",
+          "华贵"
+        ],
+        "families": [
+          "western_formal",
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs",
+          "hips"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_30",
+      "slot": "hem",
+      "name": "骑装马裤皮靴",
+      "zh": "合身马裤裹住腿线，配漆黑皮靴与马鞭",
+      "en": "fitted riding breeches wrapping the legs with glossy black boots and a riding crop",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "travel_water_wind"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "飒爽",
+          "英气"
+        ],
+        "families": [
+          "western_combat"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_31",
+      "slot": "hem",
+      "name": "纱裙玉足若隐",
+      "zh": "轻纱裙摆垂地，玉足在纱影里若隐若现",
+      "en": "gauze hem pooling on the ground, jade feet appearing and vanishing in the veil's shadow",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "boudoir_leisure"
+        ],
+        "books": [
+          "zhetian"
+        ],
+        "vibes": [
+          "妩媚",
+          "清冷"
+        ],
+        "families": [
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "feet",
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_32",
+      "slot": "hem",
+      "name": "步步生莲裙摆",
+      "zh": "裙摆绣莲纹层层，迈步时莲纹随褶开合如生莲落地",
+      "en": "lotus-embroidered hem opening and closing with each pleat like lotuses blooming underfoot",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "travel_water_wind"
+        ],
+        "books": [
+          "zhetian"
+        ],
+        "vibes": [
+          "端庄",
+          "妩媚"
+        ],
+        "families": [
+          "formal_court",
+          "fitted_gown",
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_33",
+      "slot": "hem",
+      "name": "锦缎拖尾礼服",
+      "zh": "锦缎礼服裙摆拖后半尺，金线沿摆缘滚边",
+      "en": "brocade gown trailing half a foot behind, gold thread binding the hem edge",
+      "facets": {
+        "worlds": [
+          "western_fantasy",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "western_society"
+        ],
+        "vibes": [
+          "华贵",
+          "端庄"
+        ],
+        "families": [
+          "western_formal",
+          "formal_court"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_34",
+      "slot": "hem",
+      "name": "齐胸裙云头锦履",
+      "zh": "齐胸裙摆垂至脚面，云头锦履只露鞋首一点",
+      "en": "empire skirt falling over the instep, only the cloud-toe tip of brocade shoes showing",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "boudoir_leisure"
+        ],
+        "vibes": [
+          "娇柔",
+          "端庄"
+        ],
+        "families": [
+          "formal_court",
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "feet"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_35",
+      "slot": "hem",
+      "name": "蛇尾化形裙摆",
+      "zh": "化形蛇尾在裙摆后虚影盘绕，裙裾覆住尾鳞一角",
+      "en": "transformed serpent tail coiling as a faint shadow behind the hem, one corner of tail scales beneath the skirt",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_tribal"
+        ],
+        "scenes": [
+          "palace_court",
+          "battle_spell"
+        ],
+        "books": [
+          "doupocangqiong"
+        ],
+        "vibes": [
+          "妖异",
+          "妩媚"
+        ],
+        "families": [
+          "fitted_gown",
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "hem",
+        "identity": [
+          "蛇族",
+          "美杜莎",
+          "蛇尾",
+          "化形"
+        ],
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_36",
+      "slot": "hem",
+      "name": "破裙间色裙",
+      "zh": "两色布幅拼缝的间色破裙，行走间条纹流动",
+      "en": "pieced two-color panels alternating in a striped skirt, bands flowing in stride",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_tribal"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "sect_quiet"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "formal_court",
+          "ethereal_boudoir",
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_37",
+      "slot": "hem",
+      "name": "舞姬纱裙叠层",
+      "zh": "舞姬彩衣薄纱裙层层叠叠，旋身时纱裙散开",
+      "en": "dancer's layered gauze skirts blooming outward in a spin",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "boudoir_leisure"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "妩媚",
+          "娇柔"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "formal_court"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "hem",
+        "identity": [
+          "舞姬",
+          "歌姬"
+        ],
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_38",
+      "slot": "hem",
+      "name": "象牙缎长拖裙",
+      "zh": "象牙色缎裙在身后拖出一长段，裙缘扫过石阶",
+      "en": "ivory satin train drawing a long line behind, hem sweeping the stone steps",
+      "facets": {
+        "worlds": [
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "端庄",
+          "娇柔"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "hem",
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_39",
+      "slot": "hem",
+      "name": "女警及膝裙皮靴",
+      "zh": "黑白格制服裙及膝，配及膝皮靴与软帽",
+      "en": "black-and-white checked uniform skirt at the knee with knee boots and a soft cap",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "western_combat"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "端庄",
+          "英气"
+        ],
+        "families": [
+          "western_combat"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "hem",
+        "identity": [
+          "女警",
+          "警察"
+        ],
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    }
+  ]
+}

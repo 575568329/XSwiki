@@ -1,0 +1,764 @@
+{
+  "version": 1,
+  "slot": "body",
+  "note": "身体呈现",
+  "items": [
+    {
+      "id": "ma_bod_01",
+      "slot": "body",
+      "name": "精悍武人体态",
+      "zh": "精悍宽肩窄腰，筋肉如弓弦绷起，武人骨架",
+      "en": "lean-hard martial frame, broad shoulders narrowing to the waist, muscles strung like bow cords",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_wuxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "vibes": [
+          "飒爽",
+          "英气"
+        ],
+        "roleTypes": [
+          "武修",
+          "武将"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "body"
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#body_bearing"
+      }
+    },
+    {
+      "id": "ma_bod_02",
+      "slot": "body",
+      "name": "清癯仙风老修",
+      "zh": "清癯仙风鹤骨，白须垂胸，眼有精光",
+      "en": "gaunt immortal frame, white beard to the chest, keen light banked in the eyes",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "battle_spell"
+        ],
+        "vibes": [
+          "清冷",
+          "端庄"
+        ],
+        "roleTypes": [
+          "老祖",
+          "道修"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "body",
+        "identity": [
+          "老者",
+          "老修",
+          "长老",
+          "白须"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#body_bearing"
+      }
+    },
+    {
+      "id": "ma_bod_03",
+      "slot": "body",
+      "name": "儒雅世家公子",
+      "zh": "儒雅修长，衣冠楚楚，眉目温润而骨相清贵",
+      "en": "scholarly and tall, immaculate dress, warm features over refined bone structure",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "roleTypes": [
+          "世家公子",
+          "学者"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "body"
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#body_bearing"
+      }
+    },
+    {
+      "id": "ma_bod_04",
+      "slot": "body",
+      "name": "魁梧猛将",
+      "zh": "魁梧雄壮虎背熊腰，甲胄难掩肩宽，气势压人",
+      "en": "towering bear-shouldered bulk, armor barely spanning the shoulders, crushing presence",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "vibes": [
+          "英气"
+        ],
+        "roleTypes": [
+          "武将"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "body"
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#body_bearing"
+      }
+    },
+    {
+      "id": "ma_bod_05",
+      "slot": "body",
+      "name": "阴鸷魔修青年",
+      "zh": "削瘦青年面容苍白，眼底阴鸷，黑袍衬出薄肩",
+      "en": "gaunt pale youth, sinister under the eyes, thin shoulders shaded by a black robe",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_spell"
+        ],
+        "vibes": [
+          "妖异",
+          "清冷"
+        ],
+        "roleTypes": [
+          "散修",
+          "老祖"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "body",
+        "identity": [
+          "魔修",
+          "阴鸷青年"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#body_bearing"
+      }
+    },
+    {
+      "id": "ma_bod_06",
+      "slot": "body",
+      "name": "苍老佝偻老怪",
+      "zh": "苍老佝偻拄杖而立，皱纹深如沟壑，双目却亮",
+      "en": "aged and stooped on a staff, wrinkles deep as furrows, eyes still bright",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "standoff"
+        ],
+        "vibes": [
+          "妖异",
+          "端庄"
+        ],
+        "roleTypes": [
+          "老祖"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "body",
+        "identity": [
+          "老怪",
+          "老者",
+          "苍老"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#body_bearing"
+      }
+    },
+    {
+      "id": "ma_bod_07",
+      "slot": "body",
+      "name": "壮年帝王威仪",
+      "zh": "壮年帝王体态沉稳，肩背厚实，静立自有威仪",
+      "en": "sturdy middle-aged imperial bearing, thick shoulders and back, quiet authority in stillness",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court"
+        ],
+        "vibes": [
+          "端庄",
+          "华贵"
+        ],
+        "roleTypes": [
+          "帝王"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "body",
+        "identity": [
+          "帝王",
+          "皇帝",
+          "君主"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#body_bearing"
+      }
+    },
+    {
+      "id": "ma_bod_08",
+      "slot": "body",
+      "name": "黝黑普通凡人主角",
+      "zh": "皮肤黝黑相貌普通，面容无奇却眼神沉稳",
+      "en": "sun-darkened skin and an ordinary face, unremarkable features with steady eyes",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "travel_water_wind",
+          "battle_melee"
+        ],
+        "books": [
+          "fanrenxiuxianzhuan"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "roleTypes": [
+          "散修"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "body",
+        "identity": [
+          "凡人",
+          "黝黑"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#body_bearing"
+      }
+    },
+    {
+      "id": "ma_bod_09",
+      "slot": "body",
+      "name": "古铜蛮族体魄",
+      "zh": "古铜肌体赤裸一臂，乱发披肩，兽皮缠腰",
+      "en": "bronze body with one arm bared, wild hair loose, beast pelt at the waist",
+      "facets": {
+        "worlds": [
+          "eastern_tribal"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "books": [
+          "zhetian"
+        ],
+        "vibes": [
+          "飒爽",
+          "妖异"
+        ],
+        "roleTypes": [
+          "武修",
+          "平民"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "body",
+        "identity": [
+          "蛮族",
+          "古铜肤色"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#body_bearing"
+      }
+    },
+    {
+      "id": "ma_bod_10",
+      "slot": "body",
+      "name": "白皙如玉贵胄",
+      "zh": "肌肤白皙如玉，眉目清贵，衣冠楚楚",
+      "en": "skin white as jade, refined features, immaculate dress",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet"
+        ],
+        "books": [
+          "zhetian"
+        ],
+        "vibes": [
+          "华贵",
+          "清冷"
+        ],
+        "roleTypes": [
+          "世家公子",
+          "帝王"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "body"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#body_bearing"
+      }
+    },
+    {
+      "id": "ma_bod_11",
+      "slot": "body",
+      "name": "面白无须宦官",
+      "zh": "面白无须，站姿微躬，驼色蟒袍衬出阴柔",
+      "en": "pale beardless face, slightly bowed stance, camel python-robe shading an effeminate frame",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "妖异",
+          "端庄"
+        ],
+        "roleTypes": [
+          "官吏"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "body",
+        "identity": [
+          "宦官",
+          "太监"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#body_bearing"
+      }
+    },
+    {
+      "id": "ma_bod_12",
+      "slot": "body",
+      "name": "两鬓斑白中年武人",
+      "zh": "两鬓斑白面容刚毅，按刀而立",
+      "en": "greying temples over a hard face, standing with a hand resting on the saber",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "standoff",
+          "palace_court"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "英气",
+          "端庄"
+        ],
+        "roleTypes": [
+          "武将",
+          "官吏"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "body",
+        "identity": [
+          "中年",
+          "两鬓斑白"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#body_bearing"
+      }
+    },
+    {
+      "id": "ma_bod_13",
+      "slot": "body",
+      "name": "高鼻深目北地人",
+      "zh": "高鼻深目，轮廓如刀削，墨袍整冠",
+      "en": "deep-set eyes under a high nose, chiseled profile, black robe with adjusted crown",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_tribal"
+        ],
+        "scenes": [
+          "standoff",
+          "travel_water_wind"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "妖异",
+          "英气"
+        ],
+        "roleTypes": [
+          "武将",
+          "世家公子"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "body",
+        "identity": [
+          "北地人"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#body_bearing"
+      }
+    },
+    {
+      "id": "ma_bod_14",
+      "slot": "body",
+      "name": "须发皆白老祖",
+      "zh": "须发皆白捋须而立，仙骨清瘦",
+      "en": "white beard and hair to the chest, stroking his beard, ascetic bones",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court"
+        ],
+        "books": [
+          "xuanjianxianzu",
+          "fanrenxiuxianzhuan"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "roleTypes": [
+          "老祖"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "body",
+        "identity": [
+          "老祖",
+          "老者",
+          "须发皆白"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#body_bearing"
+      }
+    },
+    {
+      "id": "ma_bod_15",
+      "slot": "body",
+      "name": "披肩白发老者",
+      "zh": "白发披肩及腰，眼窝深陷精光内藏",
+      "en": "white hair spilling to the waist, sunken eyes banking a hard light",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "battle_spell"
+        ],
+        "books": [
+          "fanrenxiuxianzhuan"
+        ],
+        "vibes": [
+          "妖异",
+          "清冷"
+        ],
+        "roleTypes": [
+          "老祖",
+          "散修"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "body",
+        "identity": [
+          "老者",
+          "白发"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#body_bearing"
+      }
+    },
+    {
+      "id": "ma_bod_16",
+      "slot": "body",
+      "name": "消瘦棱角绅士",
+      "zh": "黑发整齐斜梳，脸庞消瘦棱角分明，金边眼镜",
+      "en": "black hair combed neat and slanted, gaunt sharply-planed face, gold-rimmed glasses",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "standoff"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "清冷",
+          "端庄"
+        ],
+        "roleTypes": [
+          "绅士",
+          "刺客"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "body",
+        "identity": [
+          "金边眼镜",
+          "眼镜"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#body_bearing"
+      }
+    },
+    {
+      "id": "ma_bod_17",
+      "slot": "body",
+      "name": "络腮胡国字脸骑士",
+      "zh": "国字脸络腮胡，肩宽如门，笑声洪亮",
+      "en": "square jaw and full beard, shoulders wide as a doorway, booming laugh",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "western_combat",
+          "western_society"
+        ],
+        "books": [
+          "limingzhijian"
+        ],
+        "vibes": [
+          "英气"
+        ],
+        "roleTypes": [
+          "武将",
+          "军官"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "body",
+        "identity": [
+          "骑士",
+          "络腮胡"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#body_bearing"
+      }
+    },
+    {
+      "id": "ma_bod_18",
+      "slot": "body",
+      "name": "精壮袒半臂僧侣",
+      "zh": "精壮上身袒半臂，戒疤在顶，肌肉如老树盘根",
+      "en": "sinewy torso with one shoulder bared, ordination scars on the scalp, muscles rooted like old tree coils",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "sect_quiet"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "端庄",
+          "英气"
+        ],
+        "roleTypes": [
+          "僧侣"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "body",
+        "identity": [
+          "僧侣",
+          "和尚",
+          "释门",
+          "佛门"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#body_bearing"
+      }
+    }
+  ]
+}

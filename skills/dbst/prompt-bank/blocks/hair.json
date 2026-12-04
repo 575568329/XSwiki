@@ -1,0 +1,2509 @@
+{
+  "version": 1,
+  "slot": "hair",
+  "note": "发式（男女合并，gender 维度区分）",
+  "items": [
+    {
+      "id": "ha_fem_01",
+      "slot": "hair",
+      "name": "披散长发随风",
+      "zh": "披散长发随风飞扬，发丝拂过肩颈",
+      "en": "long hair unbound flying in the wind, strands sweeping shoulder and neck",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "battle_aerial",
+          "boudoir_leisure"
+        ],
+        "vibes": [
+          "清冷",
+          "妩媚"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_02",
+      "slot": "hair",
+      "name": "半挽仙髻垂青丝",
+      "zh": "半挽仙髻松松绾起，余下青丝垂过腰际",
+      "en": "immortal chignon half-coiled, the rest of the black hair falling past the waist",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "boudoir_leisure",
+          "battle_aerial"
+        ],
+        "vibes": [
+          "清冷",
+          "娇柔"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_03",
+      "slot": "hair",
+      "name": "江南松软低髻",
+      "zh": "松软低髻挽在脑后，几缕碎发垂在颊边",
+      "en": "soft low bun folded behind, loose strands at the cheek",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "travel_water_wind"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "端庄",
+          "娇柔"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_04",
+      "slot": "hair",
+      "name": "高马尾战髻",
+      "zh": "高马尾束得利落露额，发尾随动作甩动",
+      "en": "high ponytail bound crisp baring the brow, tail snapping with each move",
+      "facets": {
+        "worlds": [
+          "eastern_wuxia",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "飒爽",
+          "英气"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_05",
+      "slot": "hair",
+      "name": "单环髻",
+      "zh": "单环髻绾于头顶，髻心插簪",
+      "en": "single-loop chignon on the crown pierced by one pin",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet"
+        ],
+        "vibes": [
+          "端庄"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_06",
+      "slot": "hair",
+      "name": "飞仙髻",
+      "zh": "飞仙髻双鬓分环，环尾垂穗",
+      "en": "flying-immortal chignon split into side loops with tassel tails",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "palace_court"
+        ],
+        "vibes": [
+          "妖异",
+          "娇柔"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_07",
+      "slot": "hair",
+      "name": "堕马髻",
+      "zh": "堕马髻偏坠一侧，鬓发松垂",
+      "en": "fallen-horse chignon tilted to one side, temple hair loose",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "boudoir_leisure"
+        ],
+        "vibes": [
+          "妩媚",
+          "娇柔"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_08",
+      "slot": "hair",
+      "name": "双螺髻",
+      "zh": "双螺髻对称盘在头顶两侧",
+      "en": "twin spiral buns symmetric on the crown",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court"
+        ],
+        "vibes": [
+          "娇柔"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_09",
+      "slot": "hair",
+      "name": "侧编麻花垂发",
+      "zh": "长发侧编麻花辫垂过胸前",
+      "en": "hair braided to one side falling past the chest",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "boudoir_leisure"
+        ],
+        "vibes": [
+          "娇柔",
+          "清冷"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_10",
+      "slot": "hair",
+      "name": "白发长披",
+      "zh": "一头白发长披垂腰，不束不饰",
+      "en": "white hair worn long and loose to the waist, unbound unadorned",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "boudoir_leisure"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "清冷",
+          "妖异"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "identity": [
+          "白发"
+        ],
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_11",
+      "slot": "hair",
+      "name": "西幻盘发波浪卷",
+      "zh": "长发盘起，余下波浪卷披在肩后",
+      "en": "hair swept up with waves left spilling over the shoulders",
+      "facets": {
+        "worlds": [
+          "western_fantasy",
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "palace_court"
+        ],
+        "vibes": [
+          "端庄",
+          "妩媚"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_12",
+      "slot": "hair",
+      "name": "乌发高髻云鬓",
+      "zh": "乌发梳成高耸发鬓，云鬓贴颊",
+      "en": "black hair piled into a tall chignon, cloud-temples at the cheeks",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet"
+        ],
+        "books": [
+          "fanrenxiuxianzhuan"
+        ],
+        "vibes": [
+          "端庄",
+          "妩媚"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_13",
+      "slot": "hair",
+      "name": "青丝披垂轻舞",
+      "zh": "青丝披垂过膝，风过时秀发轻舞",
+      "en": "black silk hair falling past the knees, dancing lightly in the wind",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "battle_aerial"
+        ],
+        "books": [
+          "zhetian"
+        ],
+        "vibes": [
+          "清冷",
+          "妩媚"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "identity": [
+          "发长过膝",
+          "过膝长发"
+        ],
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_14",
+      "slot": "hair",
+      "name": "碎发拢耳后",
+      "zh": "挽发之后碎发拢到耳后，露出耳垂与颈侧",
+      "en": "after coiling, loose strands tucked behind the ear, lobe and neck shown",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "boudoir_leisure"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "端庄",
+          "娇柔"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_15",
+      "slot": "hair",
+      "name": "金发盘束",
+      "zh": "金发盘束成髻，鬓角利落",
+      "en": "golden hair coiled into a chignon, temples neat",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "端庄",
+          "华贵"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "identity": [
+          "金发"
+        ],
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_16",
+      "slot": "hair",
+      "name": "黑长直披垂",
+      "zh": "黑长直发披垂过腰，发面平顺",
+      "en": "black long straight hair past the waist, lying flat",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "sect_quiet"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "清冷",
+          "妖异"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_17",
+      "slot": "hair",
+      "name": "淡金低挽髻压软帽",
+      "zh": "淡金低挽髻压在软帽下，帽纱垂落",
+      "en": "pale-gold low chignon tucked under a soft hat with a falling veil",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "妖异",
+          "端庄"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "identity": [
+          "金发",
+          "淡金发"
+        ],
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_18",
+      "slot": "hair",
+      "name": "高盘黑卷发白头巾",
+      "zh": "乌黑卷发高盘，白头巾缠裹",
+      "en": "black curls wound high and wrapped in a white headscarf",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_combat",
+          "travel_water_wind"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "飒爽",
+          "妩媚"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_19",
+      "slot": "hair",
+      "name": "盘发低髻无饰",
+      "zh": "头发盘得极紧成低髻，通身无饰",
+      "en": "hair coiled very tight into a low bun, utterly plain",
+      "facets": {
+        "worlds": [
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society",
+          "sect_quiet"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_20",
+      "slot": "hair",
+      "name": "粗辫子蝴蝶结",
+      "zh": "两条粗辫子垂在肩前，辫尾系蝴蝶结",
+      "en": "two thick braids over the shoulders, ribbon bows at the ends",
+      "facets": {
+        "worlds": [
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "娇柔"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_21",
+      "slot": "hair",
+      "name": "紫发披散至臀",
+      "zh": "紫色瀑布般的长发披散至臀",
+      "en": "purple hair cascading loose to the hips",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "sect_quiet"
+        ],
+        "books": [
+          "doupocangqiong"
+        ],
+        "vibes": [
+          "妖异",
+          "娇柔"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "identity": [
+          "紫发"
+        ],
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_22",
+      "slot": "hair",
+      "name": "齐腰银发",
+      "zh": "齐腰银发平顺垂落",
+      "en": "silver hair to the waist falling smooth",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_spell",
+          "palace_court"
+        ],
+        "books": [
+          "doupocangqiong",
+          "yewujiang"
+        ],
+        "vibes": [
+          "清冷",
+          "华贵"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "identity": [
+          "银发"
+        ],
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_23",
+      "slot": "hair",
+      "name": "双包子幼髻",
+      "zh": "双包子幼髻缀红绳",
+      "en": "twin dumpling bobs tied with red cords",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "boudoir_leisure"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "娇柔"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "identity": [
+          "幼态",
+          "幼童",
+          "女童",
+          "萝莉"
+        ],
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_24",
+      "slot": "hair",
+      "name": "云鬓高挽翎羽当簪",
+      "zh": "云鬓高挽，一支翎羽斜插当簪",
+      "en": "cloud-temples piled high, a single plume slanted through as the pin",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court"
+        ],
+        "books": [
+          "yewujiang"
+        ],
+        "vibes": [
+          "华贵",
+          "端庄"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_25",
+      "slot": "hair",
+      "name": "银白长发微光",
+      "zh": "银白长发披垂，发丝间泛着淡淡微光",
+      "en": "silver-white hair hanging loose with a faint glow in the strands",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "battle_spell"
+        ],
+        "books": [
+          "yewujiang"
+        ],
+        "vibes": [
+          "清冷",
+          "华贵"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "identity": [
+          "银白发",
+          "银发",
+          "白发"
+        ],
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_26",
+      "slot": "hair",
+      "name": "披发垂腰无饰",
+      "zh": "乌黑长发垂落腰际，不束不扎无发带发冠",
+      "en": "black hair to the waist, unbound with no ribbon or crown",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "travel_water_wind",
+          "sect_quiet"
+        ],
+        "books": [
+          "yewujiang"
+        ],
+        "vibes": [
+          "清冷",
+          "飒爽"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_27",
+      "slot": "hair",
+      "name": "颈后低挽髻无饰",
+      "zh": "头发在颈后挽成松松的低髻，不插任何饰物",
+      "en": "hair gathered into a loose low chignon at the nape, no ornament",
+      "facets": {
+        "worlds": [
+          "western_fantasy",
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society",
+          "sect_quiet",
+          "palace_court"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_28",
+      "slot": "hair",
+      "name": "高盘发露颈线",
+      "zh": "头发高高盘起，颈线与耳后完全露出",
+      "en": "hair piled high, the neckline and the back of the ears fully shown",
+      "facets": {
+        "worlds": [
+          "western_fantasy",
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society",
+          "palace_court",
+          "standoff"
+        ],
+        "vibes": [
+          "端庄",
+          "英气"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_29",
+      "slot": "hair",
+      "name": "长发披背垂腰",
+      "zh": "长发自然披散在背后，发尾垂过腰际",
+      "en": "long hair worn loose down the back, ends past the waist",
+      "facets": {
+        "worlds": [
+          "western_fantasy",
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society",
+          "boudoir_leisure",
+          "travel_water_wind"
+        ],
+        "vibes": [
+          "清冷",
+          "妩媚"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_30",
+      "slot": "hair",
+      "name": "松挽露耳垂缕",
+      "zh": "头发松松挽起，耳后各垂一缕碎发",
+      "en": "hair loosely pinned up, a loose strand falling behind each ear",
+      "facets": {
+        "worlds": [
+          "western_fantasy",
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society",
+          "sect_quiet"
+        ],
+        "vibes": [
+          "娇柔",
+          "端庄"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_31",
+      "slot": "hair",
+      "name": "肩上微卷长发",
+      "zh": "微卷的长发披在肩上，发尾自然内扣",
+      "en": "softly waved hair over the shoulders, ends curling inward",
+      "facets": {
+        "worlds": [
+          "western_fantasy",
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society",
+          "standoff",
+          "boudoir_leisure"
+        ],
+        "vibes": [
+          "妩媚",
+          "端庄"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_32",
+      "slot": "hair",
+      "name": "齐耳短发利落",
+      "zh": "齐耳短发剪得利落，耳垂完全露出",
+      "en": "ear-length bob cut crisp, the earlobes fully shown",
+      "facets": {
+        "worlds": [
+          "western_fantasy",
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_combat",
+          "western_society"
+        ],
+        "vibes": [
+          "飒爽",
+          "英气"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_fem_33",
+      "slot": "hair",
+      "name": "高挽垂两缕",
+      "zh": "头发高挽成髻，耳旁垂下两缕长发",
+      "en": "hair swept up into a high chignon with two long locks left at the ears",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "palace_court",
+          "western_society",
+          "standoff"
+        ],
+        "vibes": [
+          "端庄",
+          "华贵"
+        ],
+        "gender": [
+          "female"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#female_hair"
+      }
+    },
+    {
+      "id": "ha_mal_01",
+      "slot": "hair",
+      "name": "高束玉冠",
+      "zh": "长发高束头顶，玉冠扣住发根",
+      "en": "hair bound high and locked by a jade crown",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_02",
+      "slot": "hair",
+      "name": "道冠插木簪",
+      "zh": "道冠绾发插一支素木簪",
+      "en": "daoist cap over the coiled hair with a plain wooden pin",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "sect_quiet"
+        ],
+        "books": [
+          "xuanjianxianzu",
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_03",
+      "slot": "hair",
+      "name": "素布巾束发",
+      "zh": "素色布巾裹住束发，巾角垂在脑后",
+      "en": "plain cloth band wrapping the bound hair, corners hanging behind",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_wuxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "travel_water_wind"
+        ],
+        "books": [
+          "yewujiang"
+        ],
+        "vibes": [
+          "飒爽"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_04",
+      "slot": "hair",
+      "name": "披头散发妖异",
+      "zh": "披头散发不冠不簪，妖异之气",
+      "en": "hair hanging loose, no crown no pin, uncanny air",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_spell"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "妖异"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_05",
+      "slot": "hair",
+      "name": "北地披发整冠",
+      "zh": "北地人披发间或整冠，高鼻深目衬墨袍",
+      "en": "northerner's loose hair, crown sometimes adjusted, sharp profile in a black robe",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_tribal"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "standoff"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "妖异",
+          "英气"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "identity": [
+          "北地人"
+        ],
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_06",
+      "slot": "hair",
+      "name": "花白长发短须",
+      "zh": "花白长发齐颈，短须杂灰",
+      "en": "greying hair to the neck with a short mixed-grey beard",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "travel_water_wind"
+        ],
+        "vibes": [
+          "端庄"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "identity": [
+          "中年",
+          "花白发",
+          "短须"
+        ],
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_07",
+      "slot": "hair",
+      "name": "霜白长须高髻",
+      "zh": "霜白长须垂胸，白发高髻，捋须而立",
+      "en": "frost-white beard to the chest over a white topknot, stroking his beard",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "identity": [
+          "老者",
+          "老祖",
+          "白发",
+          "长须"
+        ],
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_08",
+      "slot": "hair",
+      "name": "僧侣光头戒疤",
+      "zh": "光头顶戒疤点点",
+      "en": "shaven scalp ringed with ordination scars",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "battle_melee"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "端庄"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "identity": [
+          "僧侣",
+          "和尚",
+          "释门",
+          "佛门"
+        ],
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_09",
+      "slot": "hair",
+      "name": "断发披发纹身",
+      "zh": "山越断发披发，发梢参差",
+      "en": "hill-clan cropped loose hair, ragged ends",
+      "facets": {
+        "worlds": [
+          "eastern_tribal"
+        ],
+        "scenes": [
+          "battle_melee",
+          "sect_quiet"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "妖异",
+          "飒爽"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "identity": [
+          "山越",
+          "断发"
+        ],
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_10",
+      "slot": "hair",
+      "name": "凤翅盔",
+      "zh": "凤翅盔双翅后掠，盔缨垂红",
+      "en": "phoenix-wing helm with swept wings and a red tassel",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee"
+        ],
+        "vibes": [
+          "英气",
+          "华贵"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_11",
+      "slot": "hair",
+      "name": "兜鍪顿项",
+      "zh": "兜鍪扣顶顿项护颈，盔沿压眉",
+      "en": "kettle helm with neck-guard, brim shadowing the brows",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "vibes": [
+          "英气"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_12",
+      "slot": "hair",
+      "name": "高顶礼帽",
+      "zh": "高顶礼帽压得端正，帽檐遮住半额",
+      "en": "tall hat set square, brim shading half the brow",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "guimizhizhu",
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "端庄"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_13",
+      "slot": "hair",
+      "name": "兜帽黑袍",
+      "zh": "兜帽压低遮住上半张脸",
+      "en": "hood pressed low hiding the upper face",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "victorian_gothic",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "standoff",
+          "western_society"
+        ],
+        "vibes": [
+          "妖异"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_14",
+      "slot": "hair",
+      "name": "油亮背头",
+      "zh": "头发油亮齐整向后梳成背头",
+      "en": "hair slicked straight back, glossy and exact",
+      "facets": {
+        "worlds": [
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "端庄",
+          "妖异"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_15",
+      "slot": "hair",
+      "name": "黑发斜梳金边眼镜",
+      "zh": "黑发整齐斜梳，金边眼镜架在鼻梁",
+      "en": "black hair combed neat and slanted, gold-rimmed glasses on the nose",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "清冷",
+          "端庄"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "identity": [
+          "金边眼镜",
+          "眼镜"
+        ],
+        "bodyFocus": [
+          "head",
+          "face"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_16",
+      "slot": "hair",
+      "name": "道髻拂尘",
+      "zh": "道髻绾于顶，手持拂尘",
+      "en": "daoist topknot with a horsetail whisk in hand",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet"
+        ],
+        "books": [
+          "fanrenxiuxianzhuan"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "identity": [
+          "道士",
+          "道门",
+          "拂尘"
+        ],
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_17",
+      "slot": "hair",
+      "name": "紫金冠",
+      "zh": "紫金冠束发，冠前嵌玉",
+      "en": "purple-gold crown binding the hair, jade set at the front",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court"
+        ],
+        "books": [
+          "zhetian"
+        ],
+        "vibes": [
+          "华贵",
+          "妖异"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_18",
+      "slot": "hair",
+      "name": "金冠束发",
+      "zh": "金冠束发贵胄气",
+      "en": "gold crown binding the hair, patrician bearing",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "battle_melee"
+        ],
+        "books": [
+          "zhetian"
+        ],
+        "vibes": [
+          "华贵"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_19",
+      "slot": "hair",
+      "name": "九龙冠",
+      "zh": "九龙冠盘龙九条，冠顶珠光",
+      "en": "nine-dragon crown coiling nine dragons, pearl-light at the peak",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court"
+        ],
+        "books": [
+          "zhetian"
+        ],
+        "vibes": [
+          "华贵",
+          "端庄"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "identity": [
+          "帝王",
+          "皇帝"
+        ],
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_20",
+      "slot": "hair",
+      "name": "白纱长冠",
+      "zh": "白纱长冠罩住束发，纱面半透",
+      "en": "long white gauze crown veiling the bound hair, half-translucent",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "battle_spell"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "清冷",
+          "妖异"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_21",
+      "slot": "hair",
+      "name": "乌冠金簪",
+      "zh": "乌冠扣发金簪横贯",
+      "en": "black crown locked by a gold pin slung through",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "华贵"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_22",
+      "slot": "hair",
+      "name": "披肩白发",
+      "zh": "白发披肩凌乱",
+      "en": "white hair loose on the shoulders, unkempt",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "battle_spell"
+        ],
+        "books": [
+          "fanrenxiuxianzhuan"
+        ],
+        "vibes": [
+          "妖异",
+          "清冷"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "identity": [
+          "白发",
+          "老者"
+        ],
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_23",
+      "slot": "hair",
+      "name": "金冠淡金披发",
+      "zh": "淡金披发衬金冠",
+      "en": "pale-gold loose hair under a gold crown",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court"
+        ],
+        "books": [
+          "yewujiang"
+        ],
+        "vibes": [
+          "华贵",
+          "端庄"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "identity": [
+          "金发",
+          "淡金发",
+          "皇族"
+        ],
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_24",
+      "slot": "hair",
+      "name": "毡帽猎装帽不离身",
+      "zh": "毡帽猎装帽不离头，帽檐或低或正",
+      "en": "felt hunting cap never off, brim low or square",
+      "facets": {
+        "worlds": [
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society",
+          "western_combat"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_25",
+      "slot": "hair",
+      "name": "乌纱高帽",
+      "zh": "乌纱高帽压住发际",
+      "en": "black gauze official cap pressing the hairline",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "端庄"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "identity": [
+          "官员",
+          "文官"
+        ],
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_26",
+      "slot": "hair",
+      "name": "短发无须利落",
+      "zh": "短发剪得利落贴头，面颊干净无须",
+      "en": "short hair cropped close and neat, clean-shaven",
+      "facets": {
+        "worlds": [
+          "western_fantasy",
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society",
+          "western_combat",
+          "standoff"
+        ],
+        "vibes": [
+          "端庄",
+          "英气"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_27",
+      "slot": "hair",
+      "name": "青黑胡茬",
+      "zh": "下颌覆一层青黑胡茬，两鬓连成一线",
+      "en": "dark stubble shadowing the jaw, sideburns running in one line",
+      "facets": {
+        "worlds": [
+          "western_fantasy",
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_combat",
+          "standoff",
+          "travel_water_wind"
+        ],
+        "vibes": [
+          "英气",
+          "飒爽"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_28",
+      "slot": "hair",
+      "name": "络腮胡修剪齐整",
+      "zh": "络腮胡修剪得齐整方正，唇上胡须与下颌连成一片",
+      "en": "full beard trimmed square and neat, moustache joining the jaw",
+      "facets": {
+        "worlds": [
+          "western_fantasy",
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "standoff",
+          "palace_court"
+        ],
+        "vibes": [
+          "端庄",
+          "英气"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_29",
+      "slot": "hair",
+      "name": "乱蓬短发",
+      "zh": "短发蓬乱支棱，像被风吹过没来得及梳",
+      "en": "short hair tousled and sticking up as if wind-blown and uncombed",
+      "facets": {
+        "worlds": [
+          "western_fantasy",
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_combat",
+          "travel_water_wind",
+          "standoff"
+        ],
+        "vibes": [
+          "飒爽",
+          "妖异"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_30",
+      "slot": "hair",
+      "name": "侧分短发贴整",
+      "zh": "短发侧分梳得贴整，发缝与额角清晰",
+      "en": "short hair side-parted and sleek, a clean parting and temple",
+      "facets": {
+        "worlds": [
+          "western_fantasy",
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society",
+          "palace_court",
+          "standoff"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_31",
+      "slot": "hair",
+      "name": "海草般乱长发",
+      "zh": "及颈长发乱蓬如海草，几缕垂在额前",
+      "en": "neck-length hair tangled like seaweed, a few strands over the brow",
+      "facets": {
+        "worlds": [
+          "western_fantasy",
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_combat",
+          "standoff",
+          "travel_water_wind"
+        ],
+        "vibes": [
+          "妖异",
+          "飒爽"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    },
+    {
+      "id": "ha_mal_32",
+      "slot": "hair",
+      "name": "前额卷发翘起",
+      "zh": "额前一撮卷发倔强翘起，其余剪短服帖",
+      "en": "one stubborn curl springing up at the brow, the rest cropped short and flat",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society",
+          "sect_quiet"
+        ],
+        "vibes": [
+          "清冷",
+          "妖异"
+        ],
+        "gender": [
+          "male"
+        ]
+      },
+      "attrs": {
+        "kind": "hair",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
+      }
+    }
+  ]
+}

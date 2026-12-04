@@ -1,0 +1,1217 @@
+{
+  "version": 1,
+  "slot": "headwear",
+  "note": "发饰/头饰/面具/面部印记（kind 归槽）",
+  "items": [
+    {
+      "id": "ha_hed_01",
+      "slot": "headwear",
+      "name": "素玉简簪",
+      "zh": "一支素玉简簪斜插发髻，无雕无饰",
+      "en": "a plain jade hairpin slanted through the bun, no carving no ornament",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court"
+        ],
+        "books": [
+          "xuanjianxianzu",
+          "fanrenxiuxianzhuan"
+        ],
+        "vibes": [
+          "清冷",
+          "端庄"
+        ]
+      },
+      "attrs": {
+        "kind": "hair_ornament",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_02",
+      "slot": "headwear",
+      "name": "素木簪",
+      "zh": "素木簪绾住低髻",
+      "en": "plain wooden pin holding the low bun",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "sect_quiet"
+        ],
+        "books": [
+          "xuanjianxianzu",
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ]
+      },
+      "attrs": {
+        "kind": "hair_ornament",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_03",
+      "slot": "headwear",
+      "name": "暗金素钗",
+      "zh": "暗金素钗低调无光",
+      "en": "dark-gold plain hairpin, light-swallowing",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "standoff"
+        ],
+        "vibes": [
+          "妖异",
+          "清冷"
+        ]
+      },
+      "attrs": {
+        "kind": "hair_ornament",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_04",
+      "slot": "headwear",
+      "name": "青金兰花钗红绳",
+      "zh": "青金兰花钗下坠一缕红绳",
+      "en": "blue-gold orchid pin with a red cord hanging",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "boudoir_leisure"
+        ],
+        "vibes": [
+          "娇柔",
+          "华贵"
+        ]
+      },
+      "attrs": {
+        "kind": "hair_ornament",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_05",
+      "slot": "headwear",
+      "name": "珍珠步摇",
+      "zh": "珍珠步摇垂珠随步轻晃",
+      "en": "pearl buyao swaying its drops with each step",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court"
+        ],
+        "vibes": [
+          "华贵",
+          "端庄"
+        ]
+      },
+      "attrs": {
+        "kind": "hair_ornament",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_06",
+      "slot": "headwear",
+      "name": "七彩金步摇",
+      "zh": "七彩金步摇流光溢彩",
+      "en": "seven-colored gold buyao spilling iridescence",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court"
+        ],
+        "books": [
+          "yewujiang"
+        ],
+        "vibes": [
+          "华贵",
+          "妖异"
+        ]
+      },
+      "attrs": {
+        "kind": "hair_ornament",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_07",
+      "slot": "headwear",
+      "name": "银白璎珞",
+      "zh": "银白璎珞自颈绕肩垂坠",
+      "en": "silver-white pearl tassel looped from neck over the shoulder",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "清冷",
+          "华贵"
+        ]
+      },
+      "attrs": {
+        "kind": "hair_ornament",
+        "bodyFocus": [
+          "neck"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_08",
+      "slot": "headwear",
+      "name": "白色帷帽",
+      "zh": "白色帷帽垂纱至肩，缀珠翠",
+      "en": "white gauze hat with a shoulder-length drape beaded with pearls",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "travel_water_wind"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "清冷",
+          "端庄"
+        ]
+      },
+      "attrs": {
+        "kind": "headwear",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_09",
+      "slot": "headwear",
+      "name": "轻纱面纱",
+      "zh": "面纱轻罩半面，纱下唇色微显",
+      "en": "light gauze veiling half the face, lip color faint beneath",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "sect_quiet"
+        ],
+        "books": [
+          "xuanjianxianzu",
+          "fanrenxiuxianzhuan"
+        ],
+        "vibes": [
+          "清冷",
+          "妩媚"
+        ]
+      },
+      "attrs": {
+        "kind": "headwear",
+        "bodyFocus": [
+          "face"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_10",
+      "slot": "headwear",
+      "name": "眉心一点朱砂",
+      "zh": "眉心一点朱砂如坠未坠",
+      "en": "a single drop of cinnabar between the brows, falling-yet-fallen",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "battle_spell"
+        ],
+        "books": [
+          "xuanjianxianzu",
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "端庄",
+          "妩媚"
+        ]
+      },
+      "attrs": {
+        "kind": "face_mark",
+        "identity": [
+          "眉心朱砂",
+          "朱砂"
+        ],
+        "bodyFocus": [
+          "face"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_11",
+      "slot": "headwear",
+      "name": "眉心暗金圆点",
+      "zh": "眉心一枚暗金圆点天光",
+      "en": "a dark-gold dot of daylight at the brow point",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "华贵",
+          "端庄"
+        ]
+      },
+      "attrs": {
+        "kind": "face_mark",
+        "identity": [
+          "眉心暗金",
+          "明阳"
+        ],
+        "bodyFocus": [
+          "face"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_12",
+      "slot": "headwear",
+      "name": "眉心银彩",
+      "zh": "眉心银彩一抹",
+      "en": "a sweep of silver iridescence at the brow",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "清冷",
+          "妖异"
+        ]
+      },
+      "attrs": {
+        "kind": "face_mark",
+        "identity": [
+          "眉心银彩",
+          "太阴"
+        ],
+        "bodyFocus": [
+          "face"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_13",
+      "slot": "headwear",
+      "name": "眉心雪白竖纹",
+      "zh": "眉心一道雪白竖纹寒炁凝成",
+      "en": "a snow-white vertical streak at the brow, cold-qi congealed",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "battle_spell"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "清冷",
+          "妖异"
+        ]
+      },
+      "attrs": {
+        "kind": "face_mark",
+        "identity": [
+          "眉心竖纹",
+          "寒炁"
+        ],
+        "bodyFocus": [
+          "face"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_14",
+      "slot": "headwear",
+      "name": "眼角青色蝶纹",
+      "zh": "眼角一点青色蝶纹",
+      "en": "a touch of blue butterfly motif at the eye corner",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "妩媚",
+          "妖异"
+        ]
+      },
+      "attrs": {
+        "kind": "face_mark",
+        "identity": [
+          "眼角蝶纹"
+        ],
+        "bodyFocus": [
+          "face"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_15",
+      "slot": "headwear",
+      "name": "眉心红痣",
+      "zh": "眉心红痣一点",
+      "en": "a red beauty-mark between the brows",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "battle_spell"
+        ],
+        "books": [
+          "zhetian"
+        ],
+        "vibes": [
+          "妩媚"
+        ]
+      },
+      "attrs": {
+        "kind": "face_mark",
+        "identity": [
+          "眉心红痣"
+        ],
+        "bodyFocus": [
+          "face"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_16",
+      "slot": "headwear",
+      "name": "青铜鬼脸面具",
+      "zh": "青铜鬼脸面具覆住全脸，纹路狞厉",
+      "en": "bronze demon-face mask covering the whole face, ferocious seams",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_melee"
+        ],
+        "books": [
+          "zhetian"
+        ],
+        "vibes": [
+          "妖异"
+        ]
+      },
+      "attrs": {
+        "kind": "headwear",
+        "identity": [
+          "面具",
+          "青铜面具"
+        ],
+        "bodyFocus": [
+          "face"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_17",
+      "slot": "headwear",
+      "name": "银色恶鬼面具",
+      "zh": "银色恶鬼面具遮面，双目通红",
+      "en": "silver demon mask hiding the face, eyes blood-red",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "standoff",
+          "sect_quiet"
+        ],
+        "books": [
+          "fanrenxiuxianzhuan"
+        ],
+        "vibes": [
+          "妖异"
+        ]
+      },
+      "attrs": {
+        "kind": "headwear",
+        "identity": [
+          "面具",
+          "银色面具"
+        ],
+        "bodyFocus": [
+          "face"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_18",
+      "slot": "headwear",
+      "name": "复古单片眼镜",
+      "zh": "单片眼镜悬一线金链",
+      "en": "monocle hanging on a fine gold chain",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "guimizhizhu",
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "端庄",
+          "妖异"
+        ]
+      },
+      "attrs": {
+        "kind": "headwear",
+        "identity": [
+          "单片眼镜",
+          "眼镜"
+        ],
+        "bodyFocus": [
+          "face"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_19",
+      "slot": "headwear",
+      "name": "金边框架眼镜",
+      "zh": "金边框架眼镜压在鼻梁",
+      "en": "gold-rimmed spectacles on the nose bridge",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society",
+          "sect_quiet"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ]
+      },
+      "attrs": {
+        "kind": "headwear",
+        "identity": [
+          "眼镜",
+          "金边眼镜"
+        ],
+        "bodyFocus": [
+          "face"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_20",
+      "slot": "headwear",
+      "name": "蓝色眼影腮红",
+      "zh": "蓝色眼影与蓝色腮红晕染眼颊",
+      "en": "blue eyeshadow and blue rouge blooming on the lids and cheeks",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "battle_spell"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "妖异",
+          "妩媚"
+        ]
+      },
+      "attrs": {
+        "kind": "face_mark",
+        "identity": [
+          "蓝色眼影",
+          "妆容"
+        ],
+        "bodyFocus": [
+          "face"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_21",
+      "slot": "headwear",
+      "name": "大白玉桂花簪",
+      "zh": "指甲盖大小白玉桂花簪",
+      "en": "white jade osmanthus pin the size of a fingernail",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ]
+      },
+      "attrs": {
+        "kind": "hair_ornament",
+        "bodyFocus": [
+          "head"
+        ],
+        "quotaPerBatch": 1
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_22",
+      "slot": "headwear",
+      "name": "小桃花钗",
+      "zh": "小桃花钗斜簪鬓边",
+      "en": "small peach-blossom pin slanted at the temple",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "boudoir_leisure",
+          "sect_quiet"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "娇柔"
+        ]
+      },
+      "attrs": {
+        "kind": "hair_ornament",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_23",
+      "slot": "headwear",
+      "name": "小白花钗",
+      "zh": "一朵小白花钗别在髻侧",
+      "en": "one small white-flower pin at the bun's side",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "travel_water_wind"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "清冷",
+          "娇柔"
+        ]
+      },
+      "attrs": {
+        "kind": "hair_ornament",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_24",
+      "slot": "headwear",
+      "name": "凤簪凰簪珠串",
+      "zh": "凤簪凰簪垂下珠串流苏",
+      "en": "phoenix pins trailing pearl-strand tassels",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court"
+        ],
+        "books": [
+          "zhetian"
+        ],
+        "vibes": [
+          "华贵"
+        ]
+      },
+      "attrs": {
+        "kind": "hair_ornament",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_25",
+      "slot": "headwear",
+      "name": "骨簪",
+      "zh": "兽骨磨成的骨簪横贯发髻",
+      "en": "bone pin ground from beast bone through the bun",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_tribal"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "battle_melee"
+        ],
+        "books": [
+          "zhetian"
+        ],
+        "vibes": [
+          "妖异",
+          "飒爽"
+        ]
+      },
+      "attrs": {
+        "kind": "hair_ornament",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_26",
+      "slot": "headwear",
+      "name": "凤冠霞帔",
+      "zh": "凤冠缀珠垂旒，霞帔披肩",
+      "en": "phoenix crown with beaded tassels, red cape over the shoulders",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court"
+        ],
+        "books": [
+          "dafengdagengren",
+          "yewujiang"
+        ],
+        "vibes": [
+          "华贵",
+          "端庄"
+        ]
+      },
+      "attrs": {
+        "kind": "headwear",
+        "identity": [
+          "凤冠霞帔",
+          "皇后",
+          "新娘"
+        ],
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_27",
+      "slot": "headwear",
+      "name": "霜纹木钗",
+      "zh": "霜纹木钗素净",
+      "en": "frost-grained wooden hairpin, plain",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet"
+        ],
+        "books": [
+          "yewujiang"
+        ],
+        "vibes": [
+          "清冷"
+        ]
+      },
+      "attrs": {
+        "kind": "hair_ornament",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_28",
+      "slot": "headwear",
+      "name": "神格金面具",
+      "zh": "上半少女下半老妪的金面覆脸",
+      "en": "gold mask half maiden half crone over the face",
+      "facets": {
+        "worlds": [
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "standoff"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "妖异"
+        ]
+      },
+      "attrs": {
+        "kind": "headwear",
+        "identity": [
+          "神格面具",
+          "面具"
+        ],
+        "bodyFocus": [
+          "face"
+        ],
+        "quotaPerBatch": 1
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_29",
+      "slot": "headwear",
+      "name": "纱帽蓝缎带",
+      "zh": "纱帽缀蓝缎带与丝绸花朵",
+      "en": "gauze hat with blue ribbon and silk flowers",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "端庄",
+          "娇柔"
+        ]
+      },
+      "attrs": {
+        "kind": "headwear",
+        "bodyFocus": [
+          "head"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_30",
+      "slot": "headwear",
+      "name": "猫头鹰面具",
+      "zh": "猫头鹰面具覆面",
+      "en": "owl mask over the face",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "standoff",
+          "western_society"
+        ],
+        "books": [
+          "limingzhijian"
+        ],
+        "vibes": [
+          "妖异"
+        ]
+      },
+      "attrs": {
+        "kind": "headwear",
+        "identity": [
+          "猫头鹰面具",
+          "面具"
+        ],
+        "bodyFocus": [
+          "face"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_31",
+      "slot": "headwear",
+      "name": "额间森白火印",
+      "zh": "额间森白火印一点",
+      "en": "a bone-white flame mark on the brow",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ],
+        "books": [
+          "doupocangqiong"
+        ],
+        "vibes": [
+          "妖异",
+          "华贵"
+        ]
+      },
+      "attrs": {
+        "kind": "face_mark",
+        "identity": [
+          "火印",
+          "额印"
+        ],
+        "bodyFocus": [
+          "face"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_32",
+      "slot": "headwear",
+      "name": "古族额纹",
+      "zh": "额头金色族纹浮现",
+      "en": "gold clan sigil surfacing on the forehead",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "standoff"
+        ],
+        "books": [
+          "doupocangqiong"
+        ],
+        "vibes": [
+          "华贵",
+          "妖异"
+        ]
+      },
+      "attrs": {
+        "kind": "face_mark",
+        "identity": [
+          "古族",
+          "额纹"
+        ],
+        "bodyFocus": [
+          "face"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    },
+    {
+      "id": "ha_hed_33",
+      "slot": "headwear",
+      "name": "眉心紫色丹纹",
+      "zh": "眉心紫色丹纹一点",
+      "en": "a purple cinnabar mark at the brow",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "battle_melee",
+          "sect_quiet"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "英气",
+          "端庄"
+        ]
+      },
+      "attrs": {
+        "kind": "face_mark",
+        "identity": [
+          "丹纹",
+          "眉心丹纹"
+        ],
+        "bodyFocus": [
+          "face"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#head_face_marks"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1335 @@
+{
+  "version": 1,
+  "slot": "motif",
+  "note": "纹样",
+  "items": [
+    {
+      "id": "mo_crescent_lakewave",
+      "slot": "motif",
+      "name": "弯月湖波纹",
+      "en": "crescent moon over lake-wave line-work",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "李家袖口绘纹身份锚（design-lock：弯月湖波纹/身份靠袖口绘纹）——去名字辨书的头号锚"
+    },
+    {
+      "id": "mo_crescent_moon",
+      "slot": "motif",
+      "name": "月牙纹",
+      "en": "slim crescent motif",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock motif；裙裾/帷帽垂缘细绣"
+    },
+    {
+      "id": "mo_qilin_leap",
+      "slot": "motif",
+      "name": "麒麟扑跃",
+      "en": "leaping qilin in gold line-work on ink-black robe",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "墨袍麒麟金纹（design-lock）；金只作细纹线稿不铺金底"
+    },
+    {
+      "id": "mo_chilong_dragon",
+      "slot": "motif",
+      "name": "螭龙纹",
+      "en": "hornless chilong dragon scroll on bronze",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "螭龙纹镜架（design-lock）；器物纹，不绣衣身"
+    },
+    {
+      "id": "mo_ink_black_clouds",
+      "slot": "motif",
+      "name": "淡墨黑云玄纹",
+      "en": "pale-ink black cloud bands",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "xuanjianxianzu",
+          "fanrenxiuxianzhuan"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "淡墨基调的暗纹表达；两书共享但笔意不同——玄鉴守成直线、凡人藏锋内敛"
+    },
+    {
+      "id": "mo_butterfly",
+      "slot": "motif",
+      "name": "蝶纹",
+      "en": "fluttering butterfly scatter motif",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "蝶纹裙袍（design-lock costume）；裙面散点蝶纹"
+    },
+    {
+      "id": "mo_bronze_mirror",
+      "slot": "motif",
+      "name": "青灰铜镜纹",
+      "en": "bronze mirror roundel with patina",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "青灰铜镜（design-lock）；手持镜或腰间镜袋，鉴族身份"
+    },
+    {
+      "id": "mo_sleeve_green_flame",
+      "slot": "motif",
+      "name": "袖绣青色火焰（衣领绣树叶）",
+      "en": "azure flame embroidery on cuff, leaf stitch on collar",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "fanrenxiuxianzhuan"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock motif（袖绣青色火焰/衣领绣树叶）：身份靠袖领绣标"
+    },
+    {
+      "id": "mo_suzaku_ring",
+      "slot": "motif",
+      "name": "朱雀环焰纹",
+      "en": "vermilion suzaku flame ring",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "fanrenxiuxianzhuan"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "朱雀环/火凤巾（design-lock）；一点朱红法器原则——朱红只此一处"
+    },
+    {
+      "id": "mo_cinnabar_talisman",
+      "slot": "motif",
+      "name": "朱红符箓符文",
+      "en": "cinnabar talisman script on yellow paper charm",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "fanrenxiuxianzhuan"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "六丁天甲符（design-lock）；符箓贴身或悬腰，朱砂笔意"
+    },
+    {
+      "id": "mo_daowen",
+      "slot": "motif",
+      "name": "道纹",
+      "en": "archaic dao-line scroll pattern",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "zhetian",
+          "yewujiang"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "两书共享母题：遮天帝兵道纹、夜无疆器物道纹；写法上遮天更苍莽、夜无疆更篆刻"
+    },
+    {
+      "id": "mo_yuantianwen",
+      "slot": "motif",
+      "name": "源天纹",
+      "en": "source-heaven veins glowing faintly in stone",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "zhetian"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock motif；源石/神源内里纹路，哑光不发光"
+    },
+    {
+      "id": "mo_dragon_blackgold",
+      "slot": "motif",
+      "name": "龙纹黑金",
+      "en": "dragon scroll in black-gold on dark robe",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "zhetian"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock motif；九龙袍/龙纹鼎同族；帝威专属"
+    },
+    {
+      "id": "mo_bronze_beastface",
+      "slot": "motif",
+      "name": "青铜锈色兽面纹",
+      "en": "verdigris bronze taotie beast mask",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "zhetian"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "青铜古殿/青铜巨棺系；锈青作色不作脏"
+    },
+    {
+      "id": "mo_lihuo_rune",
+      "slot": "motif",
+      "name": "离火符文",
+      "en": "li-flame sigil ring around single-colored flame",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "doupocangqiong"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "本命异火/森白火印（design-lock）：一角色一色一火，符文环随火色"
+    },
+    {
+      "id": "mo_badge_goldstar",
+      "slot": "motif",
+      "name": "徽章金星纹",
+      "en": "guild badge with single gold star inlay",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "doupocangqiong"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "胸前徽章金星（design-lock）：行会气身份锚；银纹变体给无火角色"
+    },
+    {
+      "id": "mo_clan_sigil",
+      "slot": "motif",
+      "name": "族纹符纹",
+      "en": "clan sigil crest, angular unknown script",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "doupocangqiong"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "族纹/诡异行文（design-lock）；不识读的古怪笔画感"
+    },
+    {
+      "id": "mo_douqi_wings",
+      "slot": "motif",
+      "name": "斗气双翼纹",
+      "en": "dou-qi energy wings in single hue",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "doupocangqiong"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "斗气双翼/斗气铠甲（design-lock）；水墨笔意画 energy 轮廓防 CG（ls_spell_ink_wash）"
+    },
+    {
+      "id": "mo_huiyun_clouds",
+      "slot": "motif",
+      "name": "回云纹",
+      "en": "returning-cloud scroll border",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "dafengdagengren"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock motif：补子缘边/袍服滚边；明代官样云纹"
+    },
+    {
+      "id": "mo_buzi_birds",
+      "slot": "motif",
+      "name": "补子禽鸟纹（锦鸡/云雁/白鹇/鹭鸶）",
+      "en": "mandarin-square civil-rank bird panel",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "dafengdagengren"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock motif（锦鸡/云雁/白鹇/鹭鸶按品级）：文官补子，制度浓色不淡彩"
+    },
+    {
+      "id": "mo_python_mang",
+      "slot": "motif",
+      "name": "蟒纹",
+      "en": "four-claw mang python meander",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "dafengdagengren"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "蟒袍（design-lock costume/motif）：权宦与赐服；四爪别写成龙"
+    },
+    {
+      "id": "mo_plum_lotus",
+      "slot": "motif",
+      "name": "梅花纹/荷花纹",
+      "en": "plum blossom and lotus scatter",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "dafengdagengren"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock motif；闺阁与妆楼系女眷纹样"
+    },
+    {
+      "id": "mo_taiji_fish",
+      "slot": "motif",
+      "name": "太极鱼纹",
+      "en": "yin-yang fish swirl roundel",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "dafengdagengren"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock motif（太极鱼/风水盘）：术士与观星楼系"
+    },
+    {
+      "id": "mo_thunder_leiwen",
+      "slot": "motif",
+      "name": "雷纹",
+      "en": "thunder meander angular spiral band",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "xuanjianxianzu",
+          "yewujiang"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "玄鉴雷纹玄瓶（design-lock）、夜无疆雷篆；器物錾纹为主"
+    },
+    {
+      "id": "mo_xianzhuan",
+      "slot": "motif",
+      "name": "仙篆",
+      "en": "immortal seal-script etching",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "yewujiang"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock motif：器物表面古篆；只錾刻填色不发光"
+    },
+    {
+      "id": "mo_youming_silk",
+      "slot": "motif",
+      "name": "幽冥蚕丝纹",
+      "en": "netherworld silk threads with cold sheen",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "yewujiang"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock motif：丝线暗光流转，冷调细线不写发光"
+    },
+    {
+      "id": "mo_baoxiang_flower",
+      "slot": "motif",
+      "name": "卷草宝相花",
+      "en": "scrolling vine and baoxiang floral medallion",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "cys 汉服_纹样（宝相花/卷草纹）：东方礼服通用主花；各书降饱和到该书基调"
+    },
+    {
+      "id": "mo_chanzhi_lian",
+      "slot": "motif",
+      "name": "缠枝莲纹",
+      "en": "interlocking lotus branch scroll",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "cys（缠枝莲/缠枝花）：裙襕滚边、袖口缘饰"
+    },
+    {
+      "id": "mo_haishui_jiangya",
+      "slot": "motif",
+      "name": "海水江崖纹",
+      "en": "sea-water and cliff hem band",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "dafengdagengren",
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "cys：明制袍服底襕；大奉官服下摆标准纹"
+    },
+    {
+      "id": "mo_cloud_dragon",
+      "slot": "motif",
+      "name": "云龙纹",
+      "en": "dragon weaving through cloud scroll",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "zhetian",
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "cys（云龙纹/戏珠龙纹）；遮天九龙袍、大奉蟒袍近亲——龙爪数按书分"
+    },
+    {
+      "id": "mo_xiangyun_four",
+      "slot": "motif",
+      "name": "祥云四合云纹",
+      "en": "four-part auspicious cloud rosette",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "cys（祥云纹/四合云/如意云纹）：披帛、云肩通用"
+    },
+    {
+      "id": "mo_huiwen_wanzi",
+      "slot": "motif",
+      "name": "回纹/万字纹",
+      "en": "fret and swastika-key geometric borders",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "cys：缘边几何带；只作窄滚边不作满铺"
+    },
+    {
+      "id": "mo_crane_clouds",
+      "slot": "motif",
+      "name": "鹤羽飞云纹",
+      "en": "crane feathers drifting on cloud band",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "cys（仙鹤纹）：仙鹤+流云组合；鹤氅、羽衣近亲纹样"
+    },
+    {
+      "id": "mo_babao_dharmacakra",
+      "slot": "motif",
+      "name": "八宝法轮纹（八吉祥）",
+      "en": "eight auspicious treasure emblems ring",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "cys（八吉祥/杂宝纹/暗八仙）：佛道器物纹；僧衣法器系"
+    },
+    {
+      "id": "mo_lianzhu_pearls",
+      "slot": "motif",
+      "name": "联珠纹",
+      "en": "string-of-pearls circular border",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "cys：团窠外环联珠；隋唐锦样，配团花用"
+    },
+    {
+      "id": "mo_guibei_tortoise",
+      "slot": "motif",
+      "name": "龟背纹",
+      "en": "tortoise-shell hexagon lattice",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "shared_eastern"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "cys：几何底纹；作暗底衬托主花"
+    },
+    {
+      "id": "mo_arcane_sigil_ring",
+      "slot": "motif",
+      "name": "奥术符文环",
+      "en": "arcane sigil ring etched on baseplate, non-luminous etching",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "limingzhijian"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock（奥术符文/符文基板）：符文基板刻纹；发光只许一处冷调魔能光（ls_arcane_cold_glow）"
+    },
+    {
+      "id": "mo_sword_plough",
+      "slot": "motif",
+      "name": "剑与犁徽记",
+      "en": "sword-and-plough imperial crest",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "limingzhijian"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock motif：帝国徽记布幔/军装佩章"
+    },
+    {
+      "id": "mo_black_red_banner",
+      "slot": "motif",
+      "name": "黑底红纹徽记",
+      "en": "black field with crimson device banner",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "limingzhijian"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock motif：黑底红纹；骑士团与军团旗记"
+    },
+    {
+      "id": "mo_gear_thorn",
+      "slot": "motif",
+      "name": "齿轮荆棘纹",
+      "en": "gear-and-thorn interlocked emblem",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock motif：机械与神学的复合徽记；西幻蒸汽面"
+    },
+    {
+      "id": "mo_eagle_spread",
+      "slot": "motif",
+      "name": "展翅鹰徽",
+      "en": "spread-wing eagle crest",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock motif：帝国纹章；铜绿旧金双色"
+    },
+    {
+      "id": "mo_laurel_gold_brooch",
+      "slot": "motif",
+      "name": "金质月桂纹",
+      "en": "gold laurel wreath motif",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock motif（金质月桂胸针）：学府荣誉件"
+    },
+    {
+      "id": "mo_seal_wax_grey",
+      "slot": "motif",
+      "name": "灰白封印蜡纹",
+      "en": "grey-white sealing wax stamp impression",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock motif：文书信物件；神秘学侧神秘感锚"
+    },
+    {
+      "id": "mo_dark_holy_sigil",
+      "slot": "motif",
+      "name": "黑暗圣徽（无睫毛之眼）",
+      "en": "dark church holy sigil, lashless eye emblem",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "guimizhizhu"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock motif（黑暗圣徽/无睫毛之眼/全知之眼）：隐秘教会系"
+    },
+    {
+      "id": "mo_crimson_halfmoon",
+      "slot": "motif",
+      "name": "半轮绯红月",
+      "en": "half crimson moon emblem",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "guimizhizhu"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock motif + 点睛色第一（半轮绯红月/红手套）；黎明之剑 banned——严禁跨书带入"
+    },
+    {
+      "id": "mo_tarot_emblem",
+      "slot": "motif",
+      "name": "塔罗牌纹章",
+      "en": "tarot card sigil set",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "guimizhizhu"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock motif：灰雾之上圆桌系；牌面符号化不写文字"
+    },
+    {
+      "id": "mo_brass_sextant",
+      "slot": "motif",
+      "name": "黄铜六分仪/黄铜丝线纹",
+      "en": "brass sextant and brass wire filigree",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "guimizhizhu"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock motif：占卜与机械复合件；黄铜作点睛第二色"
+    },
+    {
+      "id": "mo_storm_sigil",
+      "slot": "motif",
+      "name": "风暴圣徽",
+      "en": "storm church sigil, wave-and-gale device",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "guimizhizhu"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "design-lock motif：七大教会之一；与黑暗圣徽同规格不同形"
+    },
+    {
+      "id": "mo_thorn_rose",
+      "slot": "motif",
+      "name": "荆棘玫瑰暗纹",
+      "en": "thorned rose shadow damask",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "any"
+        ],
+        "books": [
+          "guimizhizhu"
+        ]
+      },
+      "attrs": {
+        "kind": "motif"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+      },
+      "note": "西幻暗黑通用（cys 荆棘玫瑰洛丽塔词系提纯）：诡秘暗黑底色 compatible；同纹样禁入东方书"
+    }
+  ]
+}

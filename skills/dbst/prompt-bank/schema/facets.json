@@ -1,0 +1,577 @@
+{
+  "version": 1,
+  "dimensions": {
+    "world": {
+      "values": [
+        "eastern_xianxia",
+        "eastern_wuxia",
+        "eastern_imperial",
+        "eastern_tribal",
+        "western_fantasy",
+        "victorian_gothic",
+        "edwardian_mystery"
+      ],
+      "aliases": {
+        "xianxia": "eastern_xianxia",
+        "wuxia": "eastern_wuxia",
+        "historical_eastern": "eastern_imperial",
+        "western_victorian": "victorian_gothic"
+      },
+      "note": "\"all\"/\"both\" 为旧库在用的全通用标记（老 pick 语义），步 2 归一时再按设计稿 3.2 收编为别名"
+    },
+    "gender": {
+      "values": [
+        "female",
+        "male"
+      ],
+      "note": "facets.gender 为数组；字段缺省视为 any，不写 \"any\" 元素"
+    },
+    "scene": {
+      "values": [
+        "battle_melee",
+        "battle_spell",
+        "battle_aerial",
+        "standoff",
+        "travel_water_wind",
+        "palace_court",
+        "sect_quiet",
+        "boudoir_leisure",
+        "western_combat",
+        "western_society"
+      ],
+      "aliases": {
+        "combat_melee": [
+          "battle_melee"
+        ],
+        "group_battle": [
+          "battle_melee",
+          "battle_spell"
+        ],
+        "charge": [
+          "battle_melee"
+        ],
+        "ambush": [
+          "battle_melee",
+          "western_combat"
+        ],
+        "ranged": [
+          "battle_melee",
+          "battle_spell"
+        ],
+        "duel": [
+          "standoff"
+        ],
+        "spellcast": [
+          "battle_spell"
+        ],
+        "arrival": [
+          "battle_aerial",
+          "standoff"
+        ],
+        "escort": [
+          "travel_water_wind"
+        ],
+        "scout": [
+          "travel_water_wind"
+        ],
+        "court": [
+          "palace_court"
+        ],
+        "daily": [
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society"
+        ],
+        "all": [
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial",
+          "standoff",
+          "travel_water_wind",
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_combat",
+          "western_society"
+        ],
+        "*": [
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial",
+          "standoff",
+          "travel_water_wind",
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_combat",
+          "western_society"
+        ]
+      }
+    },
+    "vibe": {
+      "values": [
+        "英气",
+        "清冷",
+        "飒爽",
+        "端庄",
+        "妖异",
+        "娇柔",
+        "妩媚",
+        "华贵"
+      ],
+      "aliases": {
+        "骁勇": "英气",
+        "爆发": "英气",
+        "战意": "英气",
+        "凌厉": "英气",
+        "一往无前": "英气",
+        "攻防一体": "英气",
+        "霸道": "英气",
+        "决绝": "英气",
+        "凛冽": "英气",
+        "杀意一瞬": "英气",
+        "爆发力": "英气",
+        "势不可挡": "英气",
+        "军阵气": "英气",
+        "远程压制": "英气",
+        "大开大合": "英气",
+        "横扫千军": "英气",
+        "果决": "英气",
+        "刚猛": "英气",
+        "佛门怒相": "英气",
+        "推进压迫": "英气",
+        "双持绝技": "英气",
+        "压迫感": "英气",
+        "威压": "英气",
+        "法威": "英气",
+        "不言自威": "英气",
+        "锋锐": "英气",
+        "法爆": "英气",
+        "雷法大宗师": "英气",
+        "弦上锋芒": "英气",
+        "一击必杀": "英气",
+        "腿法凌厉": "英气",
+        "双足连击": "英气",
+        "临战": "英气",
+        "内家劲力": "英气",
+        "强修气场": "英气",
+        "不怒自威": "英气",
+        "沉静": "清冷",
+        "战后沉毅": "清冷",
+        "疲惫余威": "清冷",
+        "收势余韵": "清冷",
+        "仙姿": "清冷",
+        "仙家气度": "清冷",
+        "闲云": "清冷",
+        "静谧威能": "清冷",
+        "以乐入道": "清冷",
+        "道骨": "清冷",
+        "剑修孤绝": "清冷",
+        "沉潜": "清冷",
+        "静默威压": "清冷",
+        "松弛": "清冷",
+        "高远": "清冷",
+        "寂寞强大": "清冷",
+        "轻蔑从容": "清冷",
+        "开阔怅然": "清冷",
+        "叙事感": "清冷",
+        "静水深流": "清冷",
+        "江南叙事": "清冷",
+        "观局不动": "清冷",
+        "书卷慵": "清冷",
+        "闲散": "清冷",
+        "迅捷": "飒爽",
+        "蓄势待发": "飒爽",
+        "灵动": "飒爽",
+        "潇洒": "飒爽",
+        "快意": "飒爽",
+        "轻灵": "飒爽",
+        "凌舞": "飒爽",
+        "灵巧": "飒爽",
+        "挥洒": "飒爽",
+        "逍遥": "飒爽",
+        "极速": "飒爽",
+        "破空": "飒爽",
+        "轻扫千军": "飒爽",
+        "挥洒从容": "飒爽",
+        "矫捷": "飒爽",
+        "柔功": "飒爽",
+        "惊险灵巧": "飒爽",
+        "飒": "飒爽",
+        "开阔": "飒爽",
+        "御风": "飒爽",
+        "张力": "飒爽",
+        "利落": "飒爽",
+        "机敏": "飒爽",
+        "身法如燕": "飒爽",
+        "静中有动": "飒爽",
+        "利落飒然": "飒爽",
+        "轻功": "飒爽",
+        "身轻如燕": "飒爽",
+        "毫厘之差": "飒爽",
+        "急切": "飒爽",
+        "动态叙事": "飒爽",
+        "侠气闲趣": "飒爽",
+        "柔中藏刚": "飒爽",
+        "叙事动感": "飒爽",
+        "舒展": "飒爽",
+        "舞者张力": "飒爽",
+        "沉稳": "端庄",
+        "后发制人": "端庄",
+        "专注": "端庄",
+        "坚壁": "端庄",
+        "从容": "端庄",
+        "不动如山": "端庄",
+        "法韵": "端庄",
+        "凝神": "端庄",
+        "临危不乱": "端庄",
+        "守势": "端庄",
+        "高人威仪": "端庄",
+        "肃穆": "端庄",
+        "阵法宗师": "端庄",
+        "丹道": "端庄",
+        "收势优雅": "端庄",
+        "落定": "端庄",
+        "惊而不乱": "端庄",
+        "威仪": "端庄",
+        "恭谨": "端庄",
+        "礼制庄重": "端庄",
+        "长者威望": "端庄",
+        "沉静压场": "端庄",
+        "文吏静气": "端庄",
+        "宗门礼仪": "端庄",
+        "温而有度": "端庄",
+        "引路": "端庄",
+        "恭谨奉物": "端庄",
+        "日常礼数": "端庄",
+        "静雅": "端庄",
+        "杀机": "妖异",
+        "野性": "妖异",
+        "秘法": "妖异",
+        "狠决": "妖异",
+        "奇诡": "妖异",
+        "灵物御使": "妖异",
+        "幻术": "妖异",
+        "遮面留眼": "妖异",
+        "桀骜": "妖异",
+        "暗调叙事": "妖异",
+        "老谋深算": "妖异",
+        "轻盈": "娇柔",
+        "俏皮": "娇柔",
+        "温婉": "娇柔",
+        "日常温柔": "娇柔",
+        "烟火气": "娇柔",
+        "喜气宣堂": "娇柔",
+        "少女娇憨": "娇柔",
+        "随性娇纵": "娇柔",
+        "闲趣慵懒": "娇柔",
+        "生活感": "娇柔",
+        "柔中带杀": "妩媚",
+        "背脊美学": "妩媚",
+        "引人入胜": "妩媚",
+        "飒与媚并存": "妩媚",
+        "伞下回眸": "妩媚",
+        "妩媚经典": "妩媚",
+        "曲线": "妩媚",
+        "慵懒风情": "妩媚",
+        "柔弧": "妩媚",
+        "斜倚风情": "妩媚",
+        "含蓄挑逗": "妩媚",
+        "慵懒": "妩媚",
+        "侧卧风情": "妩媚",
+        "眼波": "妩媚",
+        "明艳张扬": "妩媚",
+        "后仰张力": "妩媚",
+        "压迫美": "妩媚",
+        "倨傲慵懒": "妩媚",
+        "半仰": "妩媚",
+        "衣袂风情": "妩媚",
+        "回眸一瞬": "妩媚",
+        "腰线极致": "妩媚",
+        "明艳自信": "妩媚",
+        "展姿": "妩媚",
+        "倚门风情": "妩媚",
+        "降世": "华贵",
+        "奔月": "华贵",
+        "上位者威仪": "华贵",
+        "居高临下": "华贵"
+      },
+      "synonyms": {
+        "凶悍": "英气",
+        "凶狠": "英气",
+        "威严": "英气",
+        "凌厉": "英气",
+        "冷艳": "清冷",
+        "高冷": "清冷",
+        "淡漠": "清冷",
+        "灵动": "飒爽",
+        "利落": "飒爽",
+        "潇洒": "飒爽",
+        "明艳": "妩媚",
+        "御姐": "妩媚",
+        "风情": "妩媚",
+        "沉稳": "端庄",
+        "老成": "端庄",
+        "儒雅": "端庄",
+        "邪魅": "妖异",
+        "阴鸷": "妖异",
+        "诡谲": "妖异",
+        "可爱": "娇柔",
+        "甜美": "娇柔",
+        "温婉": "娇柔",
+        "高贵": "华贵",
+        "雍容": "华贵",
+        "贵气": "华贵"
+      },
+      "note": "缺省＝不限气质；存量条目保留原值（含别名值），导出原样回吐"
+    },
+    "book": {
+      "values": [
+        "xuanjianxianzu",
+        "fanrenxiuxianzhuan",
+        "zhetian",
+        "doupocangqiong",
+        "dafengdagengren",
+        "yewujiang",
+        "limingzhijian",
+        "guimizhizhu",
+        "wojiazaileshenmixuemianban",
+        "shared_eastern",
+        "shared_western"
+      ],
+      "note": "shared_eastern/shared_western 为库内实测在用的跨书共享标记"
+    },
+    "styleFamily": {
+      "values": [
+        "martial",
+        "robe",
+        "ethereal_boudoir",
+        "fitted_gown",
+        "formal_court",
+        "western_combat",
+        "western_formal"
+      ],
+      "note": "facets.families 另允许元素 \"any\"（实测 2 条）；互斥矩阵本体在 rules/compatibility.json"
+    },
+    "roleType": {
+      "values": [
+        "捕快",
+        "刺客",
+        "道修",
+        "帝王",
+        "官吏",
+        "海盗",
+        "军官",
+        "老祖",
+        "猎人",
+        "平民",
+        "散修",
+        "僧侣",
+        "绅士",
+        "神职",
+        "世家公子",
+        "文修",
+        "巫祝",
+        "武将",
+        "武修",
+        "学者"
+      ],
+      "note": "开放集，初值取自现有条目；准入走 3.3 加值流程"
+    },
+    "layer": {
+      "values": [
+        "whole",
+        "outerwear",
+        "torso",
+        "waist",
+        "hips",
+        "legs",
+        "feet",
+        "head",
+        "neck",
+        "arms",
+        "hands",
+        "face",
+        "hair",
+        "n/a"
+      ],
+      "note": "身体/部件层；面料、纹样、姿势等非穿戴件用 n/a（迁移步 2 补）"
+    },
+    "kind": {
+      "values": [
+        "garment",
+        "neckline",
+        "sleeve",
+        "hem",
+        "footwear",
+        "waist",
+        "hair",
+        "hair_ornament",
+        "headwear",
+        "face_mark",
+        "body",
+        "outerwear",
+        "accessory",
+        "fabric",
+        "motif",
+        "pose",
+        "weapon",
+        "safety_rule",
+        "fx",
+        "crowd",
+        "camera",
+        "light",
+        "vignette",
+        "combat",
+        "presence",
+        "leisure",
+        "environment",
+        "staging",
+        "composition",
+        "narrative"
+      ],
+      "note": "默认与槽位同名；hem/footwear/waist 的拆槽判定用此字段（决策 5）；head_face_marks 组内按 hair_ornament/headwear/face_mark 归槽；combat/presence/leisure 为 pose 组存量 kind 原值；后四者为名场面图预留槽位（第十二节）"
+    },
+    "season": {
+      "values": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "note": "attrs.season 为数组，缺省四季皆宜（迁移步 2 补）"
+    },
+    "climate": {
+      "values": [
+        "cold",
+        "temperate",
+        "hot"
+      ],
+      "note": "场景默认值在 rules/routing.json，sheet.json 可覆盖"
+    },
+    "occasion": {
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "scale": {
+        "1": "私居/闺阁",
+        "2": "宗门/日常",
+        "3": "行旅/野外",
+        "4": "朝会/宫廷",
+        "5": "大典/战阵"
+      },
+      "note": "硬闸 occasion_gap_ge_3 按此刻度"
+    },
+    "ageStage": {
+      "values": [
+        "child",
+        "teen",
+        "young_adult",
+        "adult",
+        "middle_aged",
+        "elderly"
+      ],
+      "note": "sheet.json 用"
+    },
+    "appearance": {
+      "note": "sheet.json appearance 段的受控值",
+      "build": [
+        "slender_tall",
+        "slender",
+        "average",
+        "sturdy",
+        "broad",
+        "plump"
+      ],
+      "skin": [
+        "fair",
+        "fair_warm",
+        "olive",
+        "tan",
+        "bronzed",
+        "dark"
+      ],
+      "hairColor": [
+        "black",
+        "dark_brown",
+        "brown",
+        "chestnut",
+        "auburn",
+        "grey",
+        "silver",
+        "white"
+      ],
+      "hairLength": [
+        "bald",
+        "buzz",
+        "short",
+        "shoulder",
+        "long",
+        "waist"
+      ],
+      "eyeColor": [
+        "black",
+        "dark",
+        "dark_blue",
+        "grey",
+        "amber",
+        "green",
+        "hazel"
+      ]
+    },
+    "colorName": {
+      "note": "衣色色名受控表：实施步 2 从 fabrics-motifs.json 各书色彩谱机械提取初版，新色名走 3.3 加值流程",
+      "values": []
+    },
+    "level": {
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "存量综合档（0 全包无身材词、1 剪裁暗示、2 束腰透纱定点露肤、3 上限）；原值原样保留、export-legacy 直接输出，新积木不填"
+    },
+    "exposure": {
+      "values": [
+        "T0",
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "note": "新增属性维度，键名照 tierScale.exposure，迁移步 2 补齐"
+    },
+    "figure": {
+      "values": [
+        "F0",
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "note": "新增属性维度，键名照 tierScale.figure，迁移步 2 补齐"
+    },
+    "status": {
+      "values": [
+        "candidate",
+        "verified",
+        "suspect",
+        "retired"
+      ]
+    }
+  },
+  "implications": [
+    {
+      "when": {
+        "attrs.tags.contains": "fleece"
+      },
+      "require": {
+        "attrs.warmthAtLeast": 4
+      }
+    }
+  ],
+  "renames": {}
+}

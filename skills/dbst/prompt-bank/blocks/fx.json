@@ -1,0 +1,2019 @@
+{
+  "version": 1,
+  "slot": "fx",
+  "note": "特效与战场氛围",
+  "items": [
+    {
+      "id": "fx_01",
+      "slot": "fx",
+      "name": "离火朱砂真火霞带",
+      "zh": "周身外侧卷起几缕透明朱砂与赭红矿物颜料薄层晕染的真火霞带，火势以干笔飞白拉出流韵，火舌边缘自然化作淡墨余烟消融于宣纸",
+      "en": "translucent cinnabar and ochre mineral-wash flame ribbons curling outward with dry-brush flying-white wisps, fading naturally into faint ink smoke on xuan paper",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff",
+          "battle_melee"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "fire",
+        "antiCG": "以透明朱砂薄彩与干笔飞白表现火势，绝不画现代霓虹火焰、电子发光边缘或厚涂爆炸火球",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_02",
+      "slot": "fx",
+      "name": "赤霞赤雨漫空落点",
+      "zh": "身侧与远方半空飘洒细密透明的赭红赤霞水痕与朱砂细雨墨点，薄彩淡晕、疏密有致",
+      "en": "delicate translucent ochre crimson-mist washes and scattered cinnabar ink-rain droplets drifting through the air",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "battle_aerial",
+          "standoff",
+          "battle_melee"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "fire",
+        "antiCG": "薄层矿物颜料洒点，绝不画现代发光火星粒子或数字光斑",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_03",
+      "slot": "fx",
+      "name": "火泉地涌热雾晕染",
+      "zh": "脚下岩缝间泛起一层极淡的暖赭与朱砂水彩火泉热气，随干笔焦墨石纹向上蒸腾、化入宣纸留白",
+      "en": "faint warm ochre and cinnabar watercolor heat-spring mist rising from dry-ink rock crevices and dissolving into blank paper",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "fire",
+        "antiCG": "以淡彩水痕蒸腾替代现代岩浆高光与霓虹橙光",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_04",
+      "slot": "fx",
+      "name": "掌心丹火孤焰流韵",
+      "zh": "掌心上方数寸浮起一簇寸许高的透明橘赭水墨丹火，火苗以极细朱砂勾染、不照亮周围暗面",
+      "en": "a small translucent amber-cinnabar ink-wash alchemy flame hovering cleanly above the palm without casting harsh digital glare",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "fire",
+        "antiCG": "克制小焰与水墨透明晕染，绝不画刺眼光源或现代镜头光晕",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_05",
+      "slot": "fx",
+      "name": "坎水浅青浪涛水索",
+      "zh": "身周外侧随袖势卷起一道浅花青与淡墨晕染的坎水浪涛水索，浪尖以干笔飞白勾出飞沫，水势通透轻灵",
+      "en": "a flowing band of pale mineral-blue and light ink-wash water waves curling outward with dry-brush flying-white foam crests",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff",
+          "battle_melee"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "water",
+        "antiCG": "传统花青水墨浪纹与飞白水花，绝不画 3D 玻璃水效或荧光蓝光带",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_06",
+      "slot": "fx",
+      "name": "踏波浅青水墨涟漪",
+      "zh": "足下水面以淡墨与极浅石青晕开数圈细密水墨涟漪，水纹向外侧宣纸留白处渐渐淡去",
+      "en": "delicate concentric ink-wash and pale azurite ripples spreading beneath the feet and fading into blank xuan paper",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "standoff",
+          "battle_spell",
+          "battle_melee"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "water",
+        "antiCG": "宣纸晕染水纹，绝不画镜面金属反光或现代水面渲染",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_07",
+      "slot": "fx",
+      "name": "幽蓝水雾潮气弥漫",
+      "zh": "衣摆与脚侧浮动着一层低饱和幽蓝与淡青墨的水雾潮气，边缘柔和化开、保留宣纸呼吸感",
+      "en": "low-saturation muted indigo and pale ink-wash sea mist drifting low around the hem with soft feathered paper edges",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_aerial",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "water",
+        "antiCG": "低饱和传统花青淡雾，绝不画荧光青雾或电子烟雾特效",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_08",
+      "slot": "fx",
+      "name": "庚金干笔飞白剑气",
+      "zh": "剑锋挥出方向在宣纸上拉出一道凌厉迅疾的干笔飞白与淡青墨剑气弧痕，笔触苍劲枯润相生",
+      "en": "a sharp sweeping arc of dry-brush flying-white and pale ink-wash sword aura trailing cleanly from the blade tip",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "sword",
+        "antiCG": "以书法干笔飞白与枯墨拉丝表现剑意，绝不画激光剑光、霓虹刀芒或现代粒子拖尾",
+        "styleChannel": "ink_fe013",
+        "needsType": "剑"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_09",
+      "slot": "fx",
+      "name": "庚金流砂暗金笔意",
+      "zh": "身侧外方随指诀卷起一阵细密哑光淡金矿物颜料与干笔焦墨交织的金砂流韵，沉凝锋锐",
+      "en": "fine matte pale-gold mineral pigment flecks and dry-ink strokes swirling cleanly in the air to the side",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "metal",
+        "antiCG": "哑光矿物金粉点染，绝不画电子发光金属粒子或耀眼星芒",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_10",
+      "slot": "fx",
+      "name": "万剑虚影淡墨齐列",
+      "zh": "人物身后远方半空以极淡青墨虚化勾出七八道细小长剑水墨虚影，剑锋斜指同一方向、与主角保持清晰留白",
+      "en": "several small pale ink-wash spectral sword silhouettes hovering faintly in the distant air behind the figure, clearly separated by blank paper",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff",
+          "battle_melee"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "sword",
+        "antiCG": "极淡墨虚化剑影，绝不画高亮发光光剑阵列",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_11",
+      "slot": "fx",
+      "name": "乙木青雾藤影舒卷",
+      "zh": "身周外侧浮现几缕淡石绿青雾与枯墨勾勒的古藤嫩叶虚影，藤影轻盈舒卷、边缘晕入宣纸",
+      "en": "pale mineral-green mist and delicate dry-ink vine-and-leaf silhouettes unfurling lightly in the open space beside the figure",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "wood",
+        "antiCG": "国画淡绿没骨点叶与墨线藤影，绝不画荧光绿魔法藤蔓",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_12",
+      "slot": "fx",
+      "name": "落英翠叶随风旋舞",
+      "zh": "气势所及卷起十余片淡墨青竹叶与浅绯落瓣，在身侧空白处划出轻灵弧线",
+      "en": "a dozen pale ink-green bamboo leaves and faint blush petals carried in a graceful wind arc across the open space",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_aerial",
+          "standoff",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "wood",
+        "antiCG": "手绘淡彩落叶，绝不画发光魔力花瓣",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_13",
+      "slot": "fx",
+      "name": "戊土飞沙走石墨岩",
+      "zh": "脚下与身侧随发力卷起一阵枯墨皴擦与淡赭黄薄彩交织的飞沙走石，几块碎石虚影随罡风扬起",
+      "en": "dry-brush textured ink dust, muted ochre sand wash, and small sketched stone fragments kicking up around the feet",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "earth",
+        "antiCG": "传统枯墨皴擦与赭石淡染，绝不画 3D 碎石爆破特效",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_14",
+      "slot": "fx",
+      "name": "厚土玄岩古碑气韵",
+      "zh": "脚下石面以苍劲焦墨劈出几道细裂纹，周遭浮起低沉灰赭尘雾水痕",
+      "en": "crisp dry-ink fracture lines spreading across the stone underfoot with muted grey-ochre dust wash",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "earth",
+        "antiCG": "水墨劈裂笔触，绝不画熔岩发光裂缝",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_15",
+      "slot": "fx",
+      "name": "雷道银白淡金飞白雷弧",
+      "zh": "指尖或法器外侧划过两三道极细的银白与淡金干笔飞白折线雷弧，笔触锐利如枯枝裂帛、无刺眼电光球",
+      "en": "two or three razor-thin pale-gold and silver-white dry-brush flying-white lightning arcs crackling outward like jagged ink strokes with no blinding glow",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff",
+          "battle_melee"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "lightning",
+        "antiCG": "以极细干笔飞白折线表达雷意，绝不画现代霓虹蓝紫闪电或电子光晕",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_16",
+      "slot": "fx",
+      "name": "墨云压境淡金雷光",
+      "zh": "远方高空堆叠一层浓淡相宜的泼墨乌云，云隙间隐现一两笔极淡赭金干笔雷纹",
+      "en": "layered ink-wash storm clouds gathering in the upper distance with one or two faint pale-gold dry-brush thunder strokes",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "standoff",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "lightning",
+        "antiCG": "泼墨积云配极淡金笔，绝不画过曝雷暴光柱",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_17",
+      "slot": "fx",
+      "name": "太阴冷白寒雾霜花",
+      "zh": "足下与衣袂周遭漫开一层冷白与极淡灰青的太阴寒雾水痕，地面石棱凝结几笔细碎白粉霜花",
+      "en": "cool white and faint slate-blue lunar frost mist spreading around the hem with delicate white-pigment rime strokes on the stones",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "ice",
+        "antiCG": "宣纸留白与淡灰青寒雾，绝不画 3D 水晶冰锥或荧光蓝冰效",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_18",
+      "slot": "fx",
+      "name": "玄冰碎晶飞雪水墨",
+      "zh": "身侧随袖风掠过一阵细密白粉飞雪与几枚极淡青灰墨线勾勒的薄冰虚影，清冽孤寒",
+      "en": "fine white-pigment snow flecks and a few faint pale-slate ink-outlined frost shards sweeping past in the wind",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "ice",
+        "antiCG": "淡墨线薄冰与白粉飞雪，绝不画玻璃折射反光冰晶",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_19",
+      "slot": "fx",
+      "name": "魔道灰黑魔火卷烟",
+      "zh": "身侧外方升起几缕浓焦墨与灰黑晕染的魔火黑烟，火缘偶带一丝暗紫赭薄彩、如浓墨滴入清水翻卷",
+      "en": "tendrils of dense charred-ink and ash-black demonic flame curling like dark ink bleeding in water with a hint of muted plum-ochre",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff",
+          "battle_melee"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "shadow",
+        "antiCG": "浓淡焦墨晕染表现魔火，绝不画霓虹紫黑光效或荧光粒子",
+        "styleChannel": "ink_fe013",
+        "identity": [
+          "魔道",
+          "魔修"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_20",
+      "slot": "fx",
+      "name": "幽冥淡墨鬼雾阴风",
+      "zh": "脚下与身后地面贴地漫开一层湿润冷灰的淡墨鬼雾，几道虚化灰烟顺风向画外曳去",
+      "en": "low-lying cool grey ink-wash spectral fog drifting across the ground with trailing wisps of pale smoke",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_aerial",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "shadow",
+        "antiCG": "传统冷灰水墨雾气，绝不画荧光幽绿鬼火",
+        "styleChannel": "ink_fe013",
+        "identity": [
+          "阴司",
+          "鬼修"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_21",
+      "slot": "fx",
+      "name": "黑烟魔云翻涌余烬",
+      "zh": "中远景战阵间升起几道浓淡交错的枯墨黑烟，烟缕随风斜散入宣纸空白",
+      "en": "ribbons of textured dry-ink black smoke rising from the mid-distance and dispersing into blank paper",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "standoff",
+          "battle_aerial"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "shadow",
+        "antiCG": "枯墨烟缕，绝不画厚涂浓烟爆炸",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_22",
+      "slot": "fx",
+      "name": "血月残霞暗红水晕",
+      "zh": "远方高空云气间隐约透出一轮暗朱砂薄彩晕染的残红月影，边缘柔和化入淡墨夜雾",
+      "en": "a muted dark-cinnabar wash crescent moon faintly veiled behind pale ink-wash night clouds in the far distance",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_aerial",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "shadow",
+        "antiCG": "低饱和暗朱砂薄彩，绝不画刺眼血红发光球",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_23",
+      "slot": "fx",
+      "name": "极淡青阵纹微光（无字几何）",
+      "zh": "脚下地面以极细的淡青与哑光淡金墨线勾出一圈残缺素雅的几何阵纹，仅由圆弧与直线构成、无任何文字",
+      "en": "a faint delicate geometric formation circle drawn on the ground in fine pale-teal and matte-gold ink lines, purely abstract arcs and lines with no characters",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "formation",
+        "antiCG": "极淡细墨线几何阵图，绝不画霓虹发光魔法阵或现代科技光环",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_24",
+      "slot": "fx",
+      "name": "紫气东来淡彩流云",
+      "zh": "身周外侧与肩后浮绕两三缕极淡藕荷紫与青灰水墨晕染的祥瑞流云，轻薄通透、不抢主体",
+      "en": "two or three translucent wisps of pale dusty-violet and cool-grey ink-wash auspicious clouds drifting lightly behind the figure",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "standoff",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "arcane",
+        "antiCG": "低饱和藕荷紫薄彩，绝不画荧光紫烟雾",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_25",
+      "slot": "fx",
+      "name": "悬空无字金篆流韵",
+      "zh": "指诀前方半空浮现两三道极细的哑光淡金抽象几何线条流韵，如古画泥金游丝般轻灵、无任何可辨文字",
+      "en": "two or three ultra-fine matte pale-gold abstract geometric line flourishes floating in the air before the hand gesture like antique gold-ink filigree, no legible text",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "formation",
+        "antiCG": "泥金游丝细线，绝不画发光符文弹窗或现代金色光柱",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_26",
+      "slot": "fx",
+      "name": "天光破云淡赭斜洒",
+      "zh": "上方淡墨流云缝隙间柔和漫出几缕极浅暖赭与米白宣纸留白的天光层次，不画锐利硬边光柱",
+      "en": "soft warm ochre and blank-paper daylight filtering gently through pale ink-wash cloud breaks with no harsh hard-edged light beams",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "standoff",
+          "palace_court"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "arcane",
+        "antiCG": "高频 TOP1 意象（381次）：靠宣纸留白与淡赭层次表现天光，绝不画丁达尔激光柱",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_27",
+      "slot": "fx",
+      "name": "星辉墨点微芒流散",
+      "zh": "身侧夜色淡墨雾气间零星点染十余粒极细的白粉与淡金星辉墨点，清雅疏朗",
+      "en": "a sparse scattering of tiny white-pigment and matte-gold starlight flecks dotted across cool pale-ink evening mist",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "battle_aerial",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "arcane",
+        "antiCG": "国画白粉弹点技法，绝不画现代散景光斑或高饱和发光星云",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_28",
+      "slot": "fx",
+      "name": "羽衣遁光淡墨残影",
+      "zh": "人物疾掠方向身后拉出两三道极淡灰墨与飞白笔触的身法遁光残影，显出极速破空之势",
+      "en": "two or three faint pale-ink and flying-white brushstroke speed-trail wisps trailing behind the figure to convey swift aerial flight",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "battle_melee",
+          "battle_aerial",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "wind",
+        "antiCG": "水墨飞白速度意象，绝不画现代动态模糊重影或霓虹拖尾",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_29",
+      "slot": "fx",
+      "name": "佛门淡金禅韵微晕",
+      "zh": "禅杖或合十手印周遭晕开一层极薄的哑光古金与暖赭水彩禅韵，庄重沉静、边界自然化入纸面",
+      "en": "a paper-thin matte antique-gold and warm-ochre watercolor aura fading softly around the staff or mudra",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff",
+          "battle_aerial"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "arcane",
+        "antiCG": "古画泥金薄晕，绝不画刺眼金色佛光圆环",
+        "styleChannel": "ink_fe013",
+        "identity": [
+          "佛门",
+          "僧侣",
+          "禅"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_30",
+      "slot": "fx",
+      "name": "青烟灵气袅袅升腾",
+      "zh": "法器口沿或指尖袅袅升起一缕极细的淡青墨灵烟，如古画香篆般婉转轻盈",
+      "en": "a slender ribbon of pale teal-ink spirit smoke curling gracefully upward from the artifact like antique incense",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society",
+          "palace_court"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "arcane",
+        "antiCG": "淡墨香烟笔意，绝不画厚重白雾粒子",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_31",
+      "slot": "fx",
+      "name": "罡风干笔裂空弧纹",
+      "zh": "身周外侧以大笔干枯飞白扫出两道苍劲弧形罡风笔痕，带动衣袂与发丝同向飞扬",
+      "en": "two bold sweeping arcs of dry-brush flying-white gale strokes curving around the outer silhouette, driving hair and robes in the same direction",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "wind",
+        "antiCG": "书法飞白气势线，绝不画现代漫画速度线或白色光带",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_32",
+      "slot": "fx",
+      "name": "墨竹剑意泼墨挥洒",
+      "zh": "出招轨迹旁顺势飞洒几滴浓淡错落的墨点与干笔竹影剑意，富有传统写意笔墨张力",
+      "en": "expressive scattered ink droplets and dry-brush bamboo-stroke sword energy trailing along the strike path",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "sword",
+        "antiCG": "纯正水墨飞溅笔意，绝不混入现代数字光效",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_33",
+      "slot": "fx",
+      "name": "金光破邪淡赭水痕",
+      "zh": "法宝前方展开一层极淡的暖金赭透明水彩薄晕，边缘以细干笔收束、克制典雅",
+      "en": "a restrained translucent wash of warm antique-gold watercolor unfolding before the artifact with fine dry-ink edges",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff",
+          "battle_melee"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "arcane",
+        "antiCG": "高频意象（85次）：用暖金赭薄彩替代刺眼纯白/霓虹金光",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_34",
+      "slot": "fx",
+      "name": "毒瘴暗青灰墨薄雾",
+      "zh": "脚下与画侧低空浮动着一层低饱和暗苔绿与灰墨晕染的瘴气薄雾，沉郁阴冷",
+      "en": "a low-lying muted moss-green and grey ink-wash miasma drifting near the ground",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff",
+          "battle_melee",
+          "western_combat"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "wood",
+        "antiCG": "暗苔绿水墨淡染，绝不画荧光毒绿烟雾",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_35",
+      "slot": "fx",
+      "name": "音律琴音淡墨水波",
+      "zh": "琴弦或玉箫外侧荡开两三道极细的淡青墨同心弧线波纹，如水墨轻涟般雅致",
+      "en": "two or three delicate concentric pale-ink ripple arcs radiating softly from the instrument",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "arcane",
+        "antiCG": "细墨水波纹，绝不画发光音符或声波光环",
+        "styleChannel": "ink_fe013",
+        "identity": [
+          "琴",
+          "音律",
+          "抚琴"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "fx_36",
+      "slot": "fx",
+      "name": "剑罡破云淡墨长虹",
+      "zh": "一道狭长凌厉的淡青墨与留白交织的剑罡长虹自剑尖斜贯向画外高空，笔意简练孤绝",
+      "en": "a long crisp ink-wash and blank-paper sword-aura arc shooting diagonally from the blade tip toward the upper sky",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "sword",
+        "antiCG": "留白与淡青墨线构成剑罡，绝不画现代激光束",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#eastern_ink_fx"
+      }
+    },
+    {
+      "id": "wfx_01",
+      "slot": "fx",
+      "name": "猩红血月铜版微晕",
+      "zh": "远方暗云间高悬一轮暗猩红水彩薄染的血月，周遭以细密钢笔排线过渡出低饱和暗红微晕",
+      "en": "a muted dark-crimson watercolor blood moon veiled in cross-hatched clouds with fine pen-engraving shadows",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "standoff",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "shadow",
+        "antiCG": "暗调铜版排线配薄水彩，绝不画现代霓虹红光",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#western_engraving_fx"
+      }
+    },
+    {
+      "id": "wfx_02",
+      "slot": "fx",
+      "name": "星界深空灵性星尘",
+      "zh": "身侧暗调羊皮纸背景间点缀几缕极细的暗银钢笔点描与淡靛蓝水彩星尘薄雾",
+      "en": "fine stippled dark-silver pen dots and muted indigo watercolor astral dust drifting against aged parchment",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "arcane",
+        "antiCG": "钢笔点描与淡靛蓝水彩，绝不画高饱和科幻星云",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#western_engraving_fx"
+      }
+    },
+    {
+      "id": "wfx_03",
+      "slot": "fx",
+      "name": "暗影触须钢笔排线",
+      "zh": "人物脚下阴影处顺势延展出几条以密集钢笔交叉排线勾勒的漆黑暗影触须虚影，贴地盘绕",
+      "en": "several dark shadow tendrils rendered in dense cross-hatched pen ink curling low out of the cast shadow underfoot",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff",
+          "battle_melee",
+          "western_combat"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "shadow",
+        "antiCG": "纯钢笔交叉排线表现阴影触须，绝不画粘液3D特效或紫黑发光边缘",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#western_engraving_fx"
+      }
+    },
+    {
+      "id": "wfx_04",
+      "slot": "fx",
+      "name": "古老封印铜环刻线",
+      "zh": "身周外侧半空浮现一圈以细密棕黑钢笔线勾勒的古旧黄铜几何封印环，仅由同心圆与星芒折线组成、无文字",
+      "en": "a delicate antique-brass geometric seal ring drawn in fine sepia ink lines hovering in the air, purely concentric arcs and star lines with no text",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "formation",
+        "antiCG": "羊皮纸古籍插图铜版刻线风格，绝不画发光魔导圆环",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#western_engraving_fx"
+      }
+    },
+    {
+      "id": "wfx_05",
+      "slot": "fx",
+      "name": "灰雾灵界帷幕薄染",
+      "zh": "中远景弥漫着一层沉静灰褐与冷灰水彩晕染的灵界灰雾帷幕，以轻柔钢笔排线压出层次",
+      "en": "a quiet veil of muted grey-taupe watercolor spirit fog layered with delicate pen hatching in the mid-distance",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "standoff",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "shadow",
+        "antiCG": "水彩灰雾配钢笔排线，绝不画现代体积雾过曝",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#western_engraving_fx"
+      }
+    },
+    {
+      "id": "wfx_06",
+      "slot": "fx",
+      "name": "圣光斜束排线留白",
+      "zh": "画幅上方斜落两道以稀疏平行钢笔排线与羊皮纸本色留白构成的柔和圣光斜束，克制庄严",
+      "en": "two restrained diagonal shafts of muted sanctuary light formed by sparse parallel pen hatching and pale parchment reserve",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "palace_court",
+          "battle_aerial",
+          "standoff",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "arcane",
+        "antiCG": "靠羊皮纸留白与排线疏密表现光线，绝不画刺眼纯白过曝光束",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#western_engraving_fx"
+      }
+    },
+    {
+      "id": "wfx_07",
+      "slot": "fx",
+      "name": "秘银符印微光细线",
+      "zh": "指尖或典籍上方浮现一枚极简的暗银灰几何秘银符印，以极细铜版线条勾勒、无任何字母",
+      "en": "a minimal matte silver-grey geometric sigil rendered in fine engraving lines above the fingers with no letters",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "palace_court"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "formation",
+        "antiCG": "哑光细线刻绘，绝不画荧光银白弹窗",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#western_engraving_fx"
+      }
+    },
+    {
+      "id": "wfx_08",
+      "slot": "fx",
+      "name": "幽绿死灵寒气薄彩",
+      "zh": "脚下石板缝隙间渗出几缕低饱和暗灰绿与冷褐水彩寒气，以细碎点描表现阴冷死气",
+      "en": "low-saturation muted sage-grey and cold umber watercolor chill mist seeping from stone crevices with fine stippling",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "battle_melee",
+          "western_combat",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "ice",
+        "antiCG": "低饱和暗灰绿薄彩，绝不画荧光绿毒光",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#western_engraving_fx"
+      }
+    },
+    {
+      "id": "wfx_09",
+      "slot": "fx",
+      "name": "蒸汽黄铜细碎火花",
+      "zh": "左轮枪口或机械器物外侧溅起几粒细小的暗赭橙钢笔点染火花与一缕淡灰硝烟",
+      "en": "a few tiny muted burnt-orange pen-stippled sparks and a wisp of pale grey gunpowder smoke trailing from the muzzle",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff",
+          "western_combat"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "fire",
+        "antiCG": "克制硝烟与小点火花，绝不画现代大片爆炸火光",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#western_engraving_fx"
+      }
+    },
+    {
+      "id": "wfx_10",
+      "slot": "fx",
+      "name": "梦境破碎镜影线条",
+      "zh": "身侧外方半空悬浮三四片以极细棕黑钢笔线勾勒的不规则薄镜碎片轮廓，镜面仅作淡灰水彩反差、不映杂乱人脸",
+      "en": "three or four irregular thin mirror-shard outlines sketched in fine sepia pen lines floating cleanly to the side with muted grey watercolor facets",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "arcane",
+        "antiCG": "钢笔线稿镜片轮廓，绝不画现代玻璃折射特效",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#western_engraving_fx"
+      }
+    },
+    {
+      "id": "wfx_11",
+      "slot": "fx",
+      "name": "深红绯雾暗调流转",
+      "zh": "衣摆周遭浮动着一层低饱和暗铁锈红水彩绯雾，与棕黑排线暗影自然交融",
+      "en": "a muted rust-crimson watercolor mist drifting low around the coat hem, blending naturally into dark sepia cross-hatching",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "fire",
+        "antiCG": "暗铁锈红水彩薄染，绝不画高饱和鲜红发光雾",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#western_engraving_fx"
+      }
+    },
+    {
+      "id": "wfx_12",
+      "slot": "fx",
+      "name": "苍白雷电铜版折线",
+      "zh": "手杖或权杖顶端划出一两道细锐的羊皮纸留白与暗金棕钢笔折线电弧，古朴凌厉",
+      "en": "one or two crisp jagged lightning strokes carved in parchment white and dark ochre pen lines from the staff tip",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff",
+          "battle_melee"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "lightning",
+        "antiCG": "铜版留白折线，绝不画现代蓝白霓虹闪电",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#western_engraving_fx"
+      }
+    },
+    {
+      "id": "wfx_13",
+      "slot": "fx",
+      "name": "深海狂潮暗蓝排线",
+      "zh": "足下与画侧卷起以深靛蓝水彩与密集波浪钢笔排线绘成的暗海浪花，复古航海版画质感",
+      "en": "dark indigo watercolor sea spray and dense vintage nautical-engraving wave hatching surging at the feet",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_aerial",
+          "standoff",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "water",
+        "antiCG": "复古航海铜版画浪花，绝不画 3D 水体渲染",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#western_engraving_fx"
+      }
+    },
+    {
+      "id": "wfx_14",
+      "slot": "fx",
+      "name": "黑鸦群羽墨线飞散",
+      "zh": "身侧外方空白处掠过七八片以浓黑钢笔细密排线绘成的乌鸦黑羽，随风斜落",
+      "en": "seven or eight black raven feathers drawn in crisp dark pen hatching drifting diagonally across the open parchment space",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "standoff",
+          "battle_melee",
+          "western_combat",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "shadow",
+        "antiCG": "钢笔细线黑羽，绝不画黑色发光粒子",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#western_engraving_fx"
+      }
+    },
+    {
+      "id": "wfx_15",
+      "slot": "fx",
+      "name": "玫瑰荆棘钢笔缠影",
+      "zh": "地面石阶边缘攀附几缕以细密黑棕钢笔线勾勒的干枯荆棘与暗红水彩野玫瑰虚影",
+      "en": "fine dark-sepia pen-drawn thorny briars and muted dark-crimson watercolor rose silhouettes trailing along the stone edge",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_spell",
+          "palace_court"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "wood",
+        "antiCG": "维多利亚植物版画质感，绝不画发光魔植",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#western_engraving_fx"
+      }
+    },
+    {
+      "id": "wfx_16",
+      "slot": "fx",
+      "name": "时间齿轮淡褐线稿虚影",
+      "zh": "身后远方羊皮纸底色上以极淡褐棕细线勾出半枚残缺复古黄铜齿轮虚影，如手绘机械手稿",
+      "en": "a faint partial silhouette of an antique brass clockwork gear drafted in pale sepia ink lines on the parchment behind the figure",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "metal",
+        "antiCG": "达芬奇式淡线机械手稿感，绝不画 3D 金属发光齿轮",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#western_engraving_fx"
+      }
+    },
+    {
+      "id": "wfx_17",
+      "slot": "fx",
+      "name": "寒霜冰晶钢笔细纹",
+      "zh": "脚下石面与斗篷下摆凝结几笔冷灰蓝水彩与白色高光细线的霜纹，冷峻克制",
+      "en": "crisp cold slate-blue watercolor frost patterns and fine pale pen lines spreading across the flagstones",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "ice",
+        "antiCG": "冷灰水彩霜纹，绝不画透明 3D 冰块",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#western_engraving_fx"
+      }
+    },
+    {
+      "id": "wfx_18",
+      "slot": "fx",
+      "name": "燃烬纸灰飘浮点描",
+      "zh": "身周暗调空气中飘落十余片细碎的焦黑钢笔燃烬纸灰与暗赭余屑",
+      "en": "a dozen tiny charred pen-ink ash flakes and muted ochre embers drifting quietly through the air",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "fire",
+        "antiCG": "哑光焦黑纸灰，绝不画明亮橙红光点",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#western_engraving_fx"
+      }
+    },
+    {
+      "id": "wfx_19",
+      "slot": "fx",
+      "name": "蒸汽白雾水彩淡晕",
+      "zh": "脚下鹅卵石路侧漫出一缕柔和的暖灰水彩蒸汽薄雾，边缘消融于羊皮纸留白",
+      "en": "a soft wisp of warm-grey watercolor steam mist curling low beside the cobblestones and fading into parchment margin",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "standoff",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society",
+          "battle_melee",
+          "western_combat"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "wind",
+        "antiCG": "柔和暖灰水彩薄雾，绝不画厚重白烟遮挡双脚",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#western_engraving_fx"
+      }
+    },
+    {
+      "id": "wfx_20",
+      "slot": "fx",
+      "name": "灵性丝线极细银灰游丝",
+      "zh": "指尖向前外侧轻轻牵出三四根几近透明的极细暗灰钢笔灵性游丝，笔触轻若蛛丝",
+      "en": "three or four hair-thin pale-grey ink spirit threads extending delicately outward from the fingertips like cobwebs",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "arcane",
+        "antiCG": "极细蛛丝钢笔线，绝不画发光激光细线",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#western_engraving_fx"
+      }
+    },
+    {
+      "id": "atm_01",
+      "slot": "fx",
+      "name": "衣袂发丝随疾风猎猎翻卷",
+      "zh": "宽大衣摆、披帛与长发顺着同一风向猎猎向画幅一侧翻卷舒展，衣褶线条流畅富有劲道",
+      "en": "wide robe hems, ribbons, and long hair billowing briskly in the same wind direction with crisp flowing linework",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "wind",
+        "antiCG": "保持手绘衣褶线稿感，不加现代动态模糊滤镜",
+        "styleChannel": "both"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#dynamic_atmosphere"
+      }
+    },
+    {
+      "id": "atm_02",
+      "slot": "fx",
+      "name": "踏波激起细密水墨水花",
+      "zh": "双足轻点水面激起一圈细密轻盈的飞白水花与淡墨涟漪，水珠向四周自然飞散",
+      "en": "feet skimming the water surface to kick up crisp flying-white spray and delicate ink-wash ripples",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "water",
+        "antiCG": "飞白点染水花，绝不画高清摄影水滴高光",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#dynamic_atmosphere"
+      }
+    },
+    {
+      "id": "atm_03",
+      "slot": "fx",
+      "name": "落雪纷飞斜掠纸面",
+      "zh": "身周空白处斜掠着疏密有致的细小白粉雪片，肩头与地面孤岛覆一层极淡冷白雪痕",
+      "en": "sparse slanted flecks of fine white-pigment snow drifting across the open margins with light snow traces on the ground vignette",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_aerial"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "ice",
+        "antiCG": "手绘白粉雪点，绝不画散景大白圆斑",
+        "styleChannel": "both"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#dynamic_atmosphere"
+      }
+    },
+    {
+      "id": "atm_04",
+      "slot": "fx",
+      "name": "战烟残尘飞白卷地",
+      "zh": "脚下战场孤岛随疾步卷起一阵枯墨飞白尘烟，向画幅边缘渐淡消融于空白纸面",
+      "en": "dry-brush dust and battle smoke kicking up from the ground vignette underfoot and fading cleanly into blank paper margins",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "earth",
+        "antiCG": "枯墨干擦尘烟，绝不画厚涂写实烟雾",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#dynamic_atmosphere"
+      }
+    },
+    {
+      "id": "atm_05",
+      "slot": "fx",
+      "name": "落花枯叶随气浪旋卷",
+      "zh": "身侧气浪带起十余片淡彩枯叶或落瓣在半空斜旋飞舞，增强动势与纵深感",
+      "en": "a dozen muted autumn leaves or petals spiraling through the air in the wake of the movement",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff",
+          "battle_aerial"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "wood",
+        "antiCG": "淡彩手绘落叶，疏朗不遮脸",
+        "styleChannel": "both"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#dynamic_atmosphere"
+      }
+    },
+    {
+      "id": "atm_06",
+      "slot": "fx",
+      "name": "细雨斜丝淡墨润湿",
+      "zh": "画幅斜向掠过数笔极细的淡灰墨雨丝，脚下青石孤岛泛起湿润淡墨水痕",
+      "en": "a few delicate slanted pale-ink rain streaks sweeping across the scene with damp ink-wash sheen on the stone vignette",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_melee",
+          "western_combat"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "water",
+        "antiCG": "极细斜雨笔触，不画密集白线遮挡人物面部",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#dynamic_atmosphere"
+      }
+    },
+    {
+      "id": "atm_07",
+      "slot": "fx",
+      "name": "风沙漫卷大漠孤烟",
+      "zh": "低饱和淡赭黄风沙随劲风横向掠过脚下沙丘孤岛，边缘以干笔飞白拉出苍茫感",
+      "en": "muted ochre windblown sand sweeping laterally across the dune vignette underfoot with dry-brush flying-white streaks",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_aerial",
+          "battle_melee",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "earth",
+        "antiCG": "高频意象（137次）：淡赭薄染配飞白，绝不画写实沙尘暴遮糊全图",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#dynamic_atmosphere"
+      }
+    },
+    {
+      "id": "atm_08",
+      "slot": "fx",
+      "name": "云海翻涌脚下微澜",
+      "zh": "足下与中远景翻涌着层层浓淡相宜的淡墨流云，云絮向四边宣纸留白自然散开",
+      "en": "layered pale ink-wash sea of clouds billowing beneath and behind the figure, dissolving cleanly into empty xuan-paper borders",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_spell",
+          "battle_aerial",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "wind",
+        "antiCG": "传统水墨留白云海，绝不画 3D 厚涂积云",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#dynamic_atmosphere"
+      }
+    },
+    {
+      "id": "atm_09",
+      "slot": "fx",
+      "name": "山岚晨雾轻绕孤石",
+      "zh": "脚下青石孤岛边缘轻绕一缕极淡灰青水墨山岚晨雾，清雅通透",
+      "en": "a wisp of pale cool-grey morning mountain mist curling lightly around the base of the stone vignette",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society",
+          "standoff",
+          "battle_aerial"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "wind",
+        "antiCG": "淡墨湿染山岚，保持四角纯净宣纸留白",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#dynamic_atmosphere"
+      }
+    },
+    {
+      "id": "atm_10",
+      "slot": "fx",
+      "name": "暗巷寒雾冷风掀摆",
+      "zh": "维多利亚石板孤岛漫起一层低矮冷灰水彩寒雾，夜风掀动长风衣下摆与围巾尾端",
+      "en": "low cold-grey watercolor alley fog hugging the cobblestones as a chill gust lifts the long coat hem and scarf",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "battle_melee",
+          "western_combat",
+          "battle_aerial",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "wind",
+        "antiCG": "暗调水彩寒雾与钢笔衣褶，绝不画路灯强光晕",
+        "styleChannel": "pen_fh040_fd012"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#dynamic_atmosphere"
+      }
+    },
+    {
+      "id": "atm_11",
+      "slot": "fx",
+      "name": "竹影摇曳清风拂袖",
+      "zh": "脚下孤岛一侧斜出两三枝淡墨清竹随风微弯，清风拂动人物宽袖与发带",
+      "en": "two or three pale ink-wash bamboo stalks swaying gently at the edge of the ground vignette as a breeze lifts sleeves and hair ribbons",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society",
+          "palace_court",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "wood",
+        "antiCG": "写意淡墨竹枝，绝不画满屏实景森林压死留白",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#dynamic_atmosphere"
+      }
+    },
+    {
+      "id": "atm_12",
+      "slot": "fx",
+      "name": "战后余烬黑灰飘散",
+      "zh": "交锋余波中几缕极细焦墨余烟与零星暗灰纸烬随风斜散入画幅上方留白",
+      "en": "slender trails of charred-ink residual smoke and sparse dark ash flecks drifting upward into the blank upper margin",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_melee",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "fx",
+        "element": "fire",
+        "antiCG": "克制枯墨余烟，保留画面呼吸感与主角清晰度",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/spell-fx.json#dynamic_atmosphere"
+      }
+    }
+  ]
+}

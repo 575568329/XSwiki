@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "note": "槽位表（设计稿第五节）：order 为提示词槽位顺序（进库顺序）；fixed 由原文/档案与机器锁决定，引擎不抽；wildcard 按轮换范围（rotate: book＝同书 least-used，global＝全库 least-used）自动轮换。outerwear/accessories 为可选槽；body 单列（决策 6）。",
+  "order": [
+    "identity",
+    "scene_fact",
+    "book_lock",
+    "hand_contract",
+    "safety",
+    "garment",
+    "neckline",
+    "sleeve",
+    "hem",
+    "footwear",
+    "outerwear",
+    "hair",
+    "headwear",
+    "waist",
+    "body",
+    "accessories",
+    "fabric",
+    "motif",
+    "pose",
+    "weapon",
+    "fx",
+    "crowd",
+    "camera",
+    "light",
+    "vignette"
+  ],
+  "fixed": {
+    "identity": {
+      "source": "sheet.json 事实层"
+    },
+    "scene_fact": {
+      "source": "sheet.json 事实层（原文明写）"
+    },
+    "book_lock": {
+      "source": "rules/routing.json"
+    },
+    "hand_contract": {
+      "source": "引擎合并 pose.attrs 与 weapon.attrs 的手位唯一解"
+    },
+    "safety": {
+      "source": "rules/compatibility.json"
+    }
+  },
+  "wildcard": {
+    "garment": {
+      "rotate": "book"
+    },
+    "neckline": {
+      "rotate": "book"
+    },
+    "sleeve": {
+      "rotate": "book"
+    },
+    "hem": {
+      "rotate": "book"
+    },
+    "footwear": {
+      "rotate": "book"
+    },
+    "outerwear": {
+      "rotate": "book",
+      "optional": true
+    },
+    "hair": {
+      "rotate": "book"
+    },
+    "headwear": {
+      "rotate": "book"
+    },
+    "waist": {
+      "rotate": "book"
+    },
+    "body": {
+      "rotate": "book"
+    },
+    "accessories": {
+      "rotate": "book",
+      "optional": true
+    },
+    "fabric": {
+      "rotate": "book"
+    },
+    "motif": {
+      "rotate": "book"
+    },
+    "pose": {
+      "rotate": "global"
+    },
+    "weapon": {
+      "rotate": "book"
+    },
+    "fx": {
+      "rotate": "global"
+    },
+    "crowd": {
+      "rotate": "global"
+    },
+    "camera": {
+      "rotate": "global"
+    },
+    "light": {
+      "rotate": "global"
+    },
+    "vignette": {
+      "rotate": "global"
+    }
+  }
+}

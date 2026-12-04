@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "slot": "accessories",
+  "note": "围巾手套等随身配饰（可选槽，id 不变）",
+  "items": [
+    {
+      "id": "ha_wai_18",
+      "slot": "accessories",
+      "name": "金链怀表手杖",
+      "zh": "金链怀表横在胸前，手杖包铜头",
+      "en": "gold watch chain across the chest, cane with a brass-capped head",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "guimizhizhu",
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "端庄"
+        ]
+      },
+      "attrs": {
+        "kind": "accessory",
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_28",
+      "slot": "accessories",
+      "name": "薄围巾绕颈",
+      "zh": "薄围巾绕颈一圈，尾端垂在胸前",
+      "en": "a thin scarf wound once around the neck, the end hanging over the chest",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society",
+          "travel_water_wind"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ]
+      },
+      "attrs": {
+        "kind": "accessory",
+        "bodyFocus": [
+          "neck"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_29",
+      "slot": "accessories",
+      "name": "薄皮手套",
+      "zh": "一双薄皮手套包住双手，指节处磨得泛白",
+      "en": "thin leather gloves on both hands, whitened at the knuckles",
+      "facets": {
+        "worlds": [
+          "western_fantasy",
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society",
+          "western_combat",
+          "standoff"
+        ],
+        "vibes": [
+          "端庄",
+          "飒爽"
+        ]
+      },
+      "attrs": {
+        "kind": "accessory",
+        "bodyFocus": [
+          "hands"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ma_wes_32",
+      "slot": "accessories",
+      "name": "海盗将军三角帽",
+      "zh": "绣白骷髅插羽毛的三角帽，花边白衬衣外披棕短外套，白紧身裤牛皮腰带细刺剑",
+      "en": "tricorn feathered with a white skull emblem, lace-trimmed shirt under a brown short coat, white breeches with a leather belt and slim rapier",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_combat",
+          "travel_water_wind"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "华贵",
+          "飒爽"
+        ],
+        "families": [
+          "western_combat"
+        ],
+        "roleTypes": [
+          "海盗"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "accessory",
+        "identity": [
+          "海盗",
+          "船长"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    }
+  ]
+}

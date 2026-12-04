@@ -1,0 +1,828 @@
+{
+  "version": 1,
+  "slot": "footwear",
+  "note": "鞋靴·袜类·足部（自 hems_legs 与 waist_footwear 拆槽，决策 5）",
+  "items": [
+    {
+      "id": "fa_hem_10",
+      "slot": "footwear",
+      "name": "赤足踏波",
+      "zh": "裙裾下双足赤裸，足尖点在水面波光之上",
+      "en": "bare feet beneath the hem, toes touching the shimmering water surface",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "battle_aerial",
+          "boudoir_leisure"
+        ],
+        "books": [
+          "zhetian",
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "清冷",
+          "妩媚"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "feet",
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_14",
+      "slot": "footwear",
+      "name": "过膝袜绑带",
+      "zh": "长裙下过膝袜以细绑带缠至膝上，袜缘与裙摆之间露一段腿白",
+      "en": "over-knee stockings laced thin to above the knee, a strip of pale leg between sock edge and hem",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "western_combat",
+          "western_society"
+        ],
+        "vibes": [
+          "娇柔",
+          "妩媚"
+        ],
+        "families": [
+          "western_combat",
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_15",
+      "slot": "footwear",
+      "name": "吊袜带长袜",
+      "zh": "吊袜带扣住黑色长袜顶端，袜带一线在裙摆撩起时可见",
+      "en": "garter belt fastening black stocking tops, the strap line visible when the hem lifts",
+      "facets": {
+        "worlds": [
+          "western_fantasy",
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "boudoir_leisure"
+        ],
+        "vibes": [
+          "妩媚"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 3
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_16",
+      "slot": "footwear",
+      "name": "绝对领域过膝袜",
+      "zh": "过膝袜与短裙之间留出一段腿白绝对领域",
+      "en": "band of bare thigh between over-knee stockings and a short skirt",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "western_combat",
+          "western_society"
+        ],
+        "vibes": [
+          "娇柔",
+          "妩媚"
+        ],
+        "families": [
+          "western_combat"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 3
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_21",
+      "slot": "footwear",
+      "name": "脚环铜铃赤足",
+      "zh": "赤足踝上系一对黄铜铃铛，行走时轻响",
+      "en": "bare ankles ringed with yellow-brass bells chiming in stride",
+      "facets": {
+        "worlds": [
+          "eastern_tribal",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "battle_aerial"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "妖异",
+          "娇柔"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "martial"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "feet"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_22",
+      "slot": "footwear",
+      "name": "绣鞋莲步",
+      "zh": "裙下绣花鞋尖微露，莲步轻移间若隐若现",
+      "en": "embroidered shoe tips glimpsed beneath the hem as small steps glide",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet"
+        ],
+        "vibes": [
+          "端庄",
+          "娇柔"
+        ],
+        "families": [
+          "formal_court",
+          "fitted_gown",
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "feet"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_23",
+      "slot": "footwear",
+      "name": "云头翘头履",
+      "zh": "云头翘头履鞋首上翘缀珠，裙摆开处履头一点",
+      "en": "cloud-toe upturned shoes beaded at the tip, one glint where the hem parts",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet"
+        ],
+        "vibes": [
+          "端庄"
+        ],
+        "families": [
+          "formal_court",
+          "fitted_gown",
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "feet"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_24",
+      "slot": "footwear",
+      "name": "白绒鹿皮靴",
+      "zh": "白绒镶口鹿皮长靴裹住小腿，靴口绒毛翻出",
+      "en": "deerskin boots lined with white fleece at the cuff, fur folding over",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "battle_melee"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "清冷",
+          "飒爽"
+        ],
+        "families": [
+          "martial",
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "feet",
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "fa_hem_25",
+      "slot": "footwear",
+      "name": "乌金战靴",
+      "zh": "乌金战靴裹胫至膝，靴面暗纹兽首",
+      "en": "dark-gold war boots wrapping shins to the knees, beast-head motif on the vamps",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "飒爽",
+          "英气"
+        ],
+        "families": [
+          "martial"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "feet",
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
+      }
+    },
+    {
+      "id": "ha_wai_08",
+      "slot": "footwear",
+      "name": "素白软底绣履",
+      "zh": "素白软底绣履贴合足形",
+      "en": "plain white soft-soled embroidered shoes fitting the foot",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court"
+        ],
+        "vibes": [
+          "端庄",
+          "娇柔"
+        ]
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "feet"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_09",
+      "slot": "footwear",
+      "name": "白绒鹿皮靴",
+      "zh": "白绒鹿皮靴裹住小腿",
+      "en": "deerskin boots lined with white fleece wrapping the shins",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "battle_melee"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "清冷",
+          "飒爽"
+        ]
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "feet"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_10",
+      "slot": "footwear",
+      "name": "乌金战靴",
+      "zh": "乌金战靴护胫",
+      "en": "dark-gold war boots guarding the shins",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "英气",
+          "飒爽"
+        ]
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "feet"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_11",
+      "slot": "footwear",
+      "name": "赤足踏波",
+      "zh": "赤足踏在水面波光之上",
+      "en": "bare feet treading the water's shimmer",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "travel_water_wind",
+          "boudoir_leisure"
+        ],
+        "books": [
+          "zhetian"
+        ],
+        "vibes": [
+          "清冷",
+          "妩媚"
+        ]
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "feet"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_12",
+      "slot": "footwear",
+      "name": "及膝长皮靴",
+      "zh": "及膝长皮靴靴口翻边",
+      "en": "knee-high leather boots with folded cuffs",
+      "facets": {
+        "worlds": [
+          "western_fantasy",
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_combat",
+          "western_society",
+          "travel_water_wind"
+        ],
+        "vibes": [
+          "飒爽",
+          "端庄"
+        ]
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "feet"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_13",
+      "slot": "footwear",
+      "name": "云头翘头履",
+      "zh": "云头翘头履鞋首上翘缀珠",
+      "en": "cloud-toe upturned shoes beaded at the tip",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet"
+        ],
+        "vibes": [
+          "端庄"
+        ]
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "feet"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_14",
+      "slot": "footwear",
+      "name": "登云履",
+      "zh": "登云履薄底轻软",
+      "en": "cloud-treading shoes thin-soled and supple",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "battle_aerial"
+        ],
+        "vibes": [
+          "清冷",
+          "端庄"
+        ]
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "feet"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_17",
+      "slot": "footwear",
+      "name": "脚环铜铃",
+      "zh": "脚踝环着黄铜铃铛",
+      "en": "brass bells ringed at the ankle",
+      "facets": {
+        "worlds": [
+          "eastern_tribal",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "travel_water_wind"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "妖异",
+          "娇柔"
+        ]
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "feet"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_23",
+      "slot": "footwear",
+      "name": "鲛绡水鞋",
+      "zh": "鲛绡织成的水鞋贴足",
+      "en": "water shoes woven of mermaid gauze hugging the feet",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "boudoir_leisure"
+        ],
+        "vibes": [
+          "清冷",
+          "妖异"
+        ]
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "feet"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_24",
+      "slot": "footwear",
+      "name": "织金锦履",
+      "zh": "织金锦履履面金线盘花",
+      "en": "gold-woven brocade shoes with gold-thread flowers on the vamp",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court"
+        ],
+        "vibes": [
+          "华贵",
+          "端庄"
+        ]
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "feet"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_25",
+      "slot": "footwear",
+      "name": "麻鞋草履",
+      "zh": "麻鞋草履粗朴",
+      "en": "hemp sandals rough and plain",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_tribal"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "sect_quiet"
+        ],
+        "books": [
+          "fanrenxiuxianzhuan",
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "端庄"
+        ]
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "feet"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_26",
+      "slot": "footwear",
+      "name": "木屐",
+      "zh": "木屐踏地有声",
+      "en": "wooden clogs tapping the ground",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "travel_water_wind"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "端庄",
+          "飒爽"
+        ]
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "feet"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    },
+    {
+      "id": "ha_wai_27",
+      "slot": "footwear",
+      "name": "无扣皮鞋擦亮",
+      "zh": "黑色无扣皮鞋擦得发亮，鞋头狭长",
+      "en": "black slip-on shoes polished bright with long narrow toes",
+      "facets": {
+        "worlds": [
+          "western_fantasy",
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society",
+          "palace_court"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ]
+      },
+      "attrs": {
+        "kind": "footwear",
+        "bodyFocus": [
+          "feet"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
+      }
+    }
+  ]
+}

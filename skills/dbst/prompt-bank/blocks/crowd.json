@@ -1,0 +1,1111 @@
+{
+  "version": 1,
+  "slot": "crowd",
+  "note": "远景配角与战阵调度",
+  "items": [
+    {
+      "id": "cs_01",
+      "slot": "crowd",
+      "name": "云海远方持刀焰气对手背影",
+      "zh": "中远景云海深处画一道极淡墨虚化的持刀对手小背影，周身绕一缕极淡赭红焰气，与前景主角拉开清晰留白距离",
+      "en": "a small faint ink-wash silhouette of a blade-wielding rival seen from behind deep in the distant cloud sea, trailing muted ochre flame, cleanly separated from the foreground protagonist",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia"
+        ],
+        "scenes": [
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "对手仅居远景、纯背影且笔墨浓度低于主角三成，中间留出大片空白云气，绝不与主角并排或重叠肢体"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#duel_standoff"
+      }
+    },
+    {
+      "id": "cs_02",
+      "slot": "crowd",
+      "name": "山巅金甲敌修携长戟寒芒远影",
+      "zh": "远方孤峰石沿立着一道极淡墨勾勒的金甲敌修小远影，斜持长戟遥指主角方向、仅见轮廓不见五官",
+      "en": "a tiny pale ink-wash distant figure of a golden-armored rival cultivator standing on a far peak holding a halberd diagonally, silhouette only with no facial detail",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "远景缩至主角身高的三分之一以下，仅作淡墨轮廓剪影，无清晰五官不抢焦点"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#duel_standoff"
+      }
+    },
+    {
+      "id": "cs_03",
+      "slot": "crowd",
+      "name": "荒山孤峰持剑背影剑客对峙",
+      "zh": "画幅另一侧中远景荒石之上，画一道极淡青墨虚化的持剑背影剑客剪影，衣袂随风与主角遥相对峙",
+      "en": "on distant bare rocks across the opposite side of the frame, a faint pale-ink back silhouette of a rival swordsman facing the protagonist across open space",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia"
+        ],
+        "scenes": [
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "居于画幅对侧中远景，纯背影虚化处理，与主角之间保留完整空白走廊"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#duel_standoff"
+      }
+    },
+    {
+      "id": "cs_04",
+      "slot": "crowd",
+      "name": "海面远方御浪魔修侧影",
+      "zh": "远方海雾深处隐现一道极淡灰墨的御浪魔修小侧影，脚踏浅墨黑潮与前景主角隔水相望",
+      "en": "deep in the distant sea mist, a small faded grey-ink side silhouette of a demonic cultivator riding dark ink waves across the water",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "融入远景海雾之中，笔墨极淡且体量微小，不与主角衣袂产生任何交叠"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#duel_standoff"
+      }
+    },
+    {
+      "id": "cs_05",
+      "slot": "crowd",
+      "name": "高空浮云间持镜法修剪影",
+      "zh": "高空远方淡墨云层间悬停一道极小的法修淡墨剪影，身侧微现淡金虚光，与下方前景主角形成高低对峙",
+      "en": "a tiny pale-ink hovering silhouette of a rival spellcaster high in the distant clouds, forming a high-low standoff with the foreground protagonist",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "置于画幅远景高处，极淡墨虚化无正脸，与前景主角拉开垂直留白"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#duel_standoff"
+      }
+    },
+    {
+      "id": "cs_06",
+      "slot": "crowd",
+      "name": "荒原远影巨兽低伏轮廓",
+      "zh": "中远景风沙里隐约伏着一头庞大异兽的极淡虚化背脊轮廓，与前景主角形成人兽体量对峙",
+      "en": "a huge faint silhouette of a crouched giant beast half-veiled in distant sand haze, creating man-versus-beast scale contrast",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "巨兽仅露极淡虚化远景轮廓、绝不抢占前景清晰度，与主角保持清晰地面间隔"
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#duel_standoff"
+      }
+    },
+    {
+      "id": "cs_07",
+      "slot": "crowd",
+      "name": "维多利亚暗巷远景持枪对手背影",
+      "zh": "暗巷远景薄雾尽头立着一道极淡褐黑钢笔虚化的长风衣礼帽对手小背影，与前景主角隔街对峙",
+      "en": "at the misty far end of the Victorian alley, a small lightly hatched sepia silhouette of a trench-coated rival seen from behind",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_melee",
+          "western_combat"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "纯远景背影剪影，钢笔排线极稀疏虚化，与前景主角隔开大片空白石板路"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#duel_standoff"
+      }
+    },
+    {
+      "id": "cs_08",
+      "slot": "crowd",
+      "name": "竹林深处隐现刺客虚影",
+      "zh": "中远景淡墨竹影间半隐着一道极淡灰墨的斗笠刺客侧背小剪影，蓄势待发",
+      "en": "half-hidden among distant pale-ink bamboo stalks, a faint grey-ink silhouette of a bamboo-hatted assassin poised to strike",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_melee",
+          "western_combat"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "半隐于中远景竹影中，仅以淡灰墨勾出轮廓，绝不靠近前景主角肢体"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#duel_standoff"
+      }
+    },
+    {
+      "id": "cs_09",
+      "slot": "crowd",
+      "name": "大殿阶下对峙长老背影",
+      "zh": "画幅一侧中景石阶下方立着一道极淡墨虚化的宽袍长老小背影，与前景主角分立高下对峙",
+      "en": "below the stone steps on the far side, a faint ink-wash back silhouette of a robed elder locked in a quiet standoff",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "standoff",
+          "palace_court"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "纯背影居画侧低位、笔墨虚淡，绝不与主角并排或抢夺正脸焦点"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#duel_standoff"
+      }
+    },
+    {
+      "id": "cs_10",
+      "slot": "crowd",
+      "name": "左侧横刃格挡敌修＋右侧后撤同门剪影",
+      "zh": "画面左侧中远景画一道极淡墨虚化的横刃格挡敌修侧影，右侧远方画一道后撤同门小背影，烘托前景主角居中破阵之势",
+      "en": "on the distant left a faint ink-wash silhouette of an enemy parrying, on the distant right a retreating ally silhouette, framing the sharp foreground protagonist",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "左右配角均退至中远景、体量缩小并极淡墨虚化，与居中前景主角保持清晰安全留白"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#group_battle"
+      }
+    },
+    {
+      "id": "cs_11",
+      "slot": "crowd",
+      "name": "攻来的一两名敌修冲杀虚影",
+      "zh": "画幅一侧中远景风沙里画一两道持械冲杀而来的极淡墨敌修小剪影，动势指向主角方向但相距甚远",
+      "en": "one or two small faint ink-wash silhouettes of charging enemy cultivators emerging from distant dust wash toward the protagonist",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "敌修剪影仅作极淡墨远景动势填充，与主角武器尖端保持清晰空隙防肢体融合"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#group_battle"
+      }
+    },
+    {
+      "id": "cs_12",
+      "slot": "crowd",
+      "name": "并肩作战的持枪玄衣同袍背影",
+      "zh": "中远景稍后方画一两道极淡墨虚化的持枪玄衣同袍小背影，与前景主角同向迎敌、形成战阵纵深",
+      "en": "further back in the mid-distance, one or two small faded ink silhouettes of spear-bearing allies seen from behind advancing in the same direction",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "同袍纯背影退居后景中远端，绝不与主角并肩同平面，防抢正脸与多手粘连"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#group_battle"
+      }
+    },
+    {
+      "id": "cs_13",
+      "slot": "crowd",
+      "name": "海雾远方三道斗法修士剪影配黑烟",
+      "zh": "海雾远景深处点缀三道极小的斗法修士淡墨剪影，其间升起两缕极淡枯墨黑烟，衬出大战余波",
+      "en": "three tiny distant ink-wash silhouettes of dueling cultivators veiled in sea mist with thin wisps of dry-ink black smoke",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "缩为远景极小墨影并融入海雾，与前景主角完全隔离"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#group_battle"
+      }
+    },
+    {
+      "id": "cs_14",
+      "slot": "crowd",
+      "name": "阵外围攻的三道法修淡影",
+      "zh": "中远景四周外围错落分布两三道极淡灰墨的围攻法修小剪影，手势遥指主角方向、身形虚淡如雾",
+      "en": "two or three faint grey-ink silhouettes of encircling enemy spellcasters spaced far apart in the background",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "分散于外围远景、笔墨极淡无清晰五官，与前景主角保持宽阔留白圈"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#group_battle"
+      }
+    },
+    {
+      "id": "cs_15",
+      "slot": "crowd",
+      "name": "战阵远景倾倒兵卒与断旗虚影",
+      "zh": "战场远景尘烟中以极淡枯墨勾出两道退却兵卒背影与一杆歪斜素面残旗，强化主角一骑当千的压迫感",
+      "en": "in the distant battle dust, two retreating soldier silhouettes and a leaning plain tattered banner sketched in pale dry ink",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "远景尘烟虚化处理，素面残旗无文字，绝不触及主角脚下前景轮廓"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#group_battle"
+      }
+    },
+    {
+      "id": "cs_16",
+      "slot": "crowd",
+      "name": "高空御剑驰援的两道同门远影",
+      "zh": "画幅上方远景淡云间掠过两道极小的御剑驰援同门淡墨剪影，斜向俯冲增厚战场纵深",
+      "en": "two tiny faint ink-wash silhouettes of allied sword cultivators streaking down from distant upper clouds",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "极小剪影置于高空远景云间，不遮挡主角头顶留白"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#group_battle"
+      }
+    },
+    {
+      "id": "cs_17",
+      "slot": "crowd",
+      "name": "中远景扑来的妖兽群虚影",
+      "zh": "中远景山石荒草间隐现两三头极淡虚化的低伏异兽小剪影，朝前景方向蓄势扑来",
+      "en": "two or three small faded silhouettes of prowling beasts crouched among distant rocks",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "异兽缩至中远景极淡虚影，与主角四肢及兵器保持清晰空隙"
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#group_battle"
+      }
+    },
+    {
+      "id": "cs_18",
+      "slot": "crowd",
+      "name": "西幻战阵远景圣堂骑士/怪物剪影",
+      "zh": "暗调远景硝烟中以稀疏钢笔排线虚化画两三道持剑骑士或暗影怪物小剪影，烘托激烈战况",
+      "en": "two or three small sparsely hatched silhouettes of knights or shadow monsters veiled in distant smoke",
+      "facets": {
+        "worlds": [
+          "western_victorian",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "远景极淡排线剪影，无清晰五官，与前景主角保持清晰羊皮纸呼吸间距"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#group_battle"
+      }
+    },
+    {
+      "id": "cs_19",
+      "slot": "crowd",
+      "name": "画侧被震退的敌修残影",
+      "zh": "画幅一侧中远景气浪边缘画一道向后仰退的极淡墨敌修小侧影，交代主角刚出招的击退因果",
+      "en": "at the far edge of the wind arc in the mid-distance, a faint pale-ink silhouette of a rival stumbling backward from the shockwave",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "居于画幅远侧边缘、体量缩小并极淡墨虚化，绝不与主角接触"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#group_battle"
+      }
+    },
+    {
+      "id": "cs_20",
+      "slot": "crowd",
+      "name": "护阵同门结印远影",
+      "zh": "后方中远景石台边画两道盘坐结印的极淡墨同门小背影，衬托前景主角独自迎敌护阵的叙事",
+      "en": "two small faded ink back silhouettes of seated allies channeling a formation on a distant stone platform behind the protagonist",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "纯背影退居后方远景，笔墨极淡，不干扰前景主角主轮廓"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#group_battle"
+      }
+    },
+    {
+      "id": "cs_39",
+      "slot": "crowd",
+      "name": "西幻远景持盾列阵士兵剪影",
+      "zh": "中远景以稀疏钢笔排线虚化画两三道持盾列阵士兵的小背影剪影，甲面只余一片灰调，不抢主角",
+      "en": "two or three small sparsely hatched back silhouettes of shield-bearing soldiers in formation at mid-distance, armour reduced to a flat grey tone",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "远景极淡排线背影，无清晰五官与甲片细节，绝不抢占前景主角焦点"
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#group_battle"
+      }
+    },
+    {
+      "id": "cs_21",
+      "slot": "crowd",
+      "name": "白玉阶前两三道守殿仰望修士背影",
+      "zh": "下方或远侧白玉阶前画两三道极淡墨虚化的守殿修士小背影，微微仰首望向前景降临的主角",
+      "en": "two or three small pale-ink back silhouettes of temple-guard cultivators looking up from distant white-jade steps toward the arriving protagonist",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "纯背影且缩至远景低位，笔墨极淡，绝不与主角脚部或衣摆重叠"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#escort_arrival"
+      }
+    },
+    {
+      "id": "cs_22",
+      "slot": "crowd",
+      "name": "远方随行青衫大修背影",
+      "zh": "中远景山道后方画一道极淡青墨虚化的随行青衫大修小背影，步履沉稳遥遥相随",
+      "en": "a single small faint teal-ink back silhouette of an accompanying robed cultivator walking calmly further back on the mountain path",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "退居后方中远景、纯背影虚化，与前景主角拉开显著前后纵深"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#escort_arrival"
+      }
+    },
+    {
+      "id": "cs_23",
+      "slot": "crowd",
+      "name": "灵舟船尾随行宗门修士剪影",
+      "zh": "远景灵舟船尾甲板处画两三道极淡墨虚化的随行宗门弟子小背影，衣袂随风衬出主角立于船首之姿",
+      "en": "two or three small pale-ink silhouettes of sect disciples standing far back at the stern of the spirit boat",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "standoff",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "缩至远景船尾、极淡墨轮廓，与前景船首主角完全分离"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#escort_arrival"
+      }
+    },
+    {
+      "id": "cs_24",
+      "slot": "crowd",
+      "name": "大阵外侧目而望的两位修士远影",
+      "zh": "中远景山门大阵光雾外画两位侧目而望的极淡墨修士小剪影，交头接耳状却不见五官",
+      "en": "two small faded ink silhouettes of onlookers watching from afar outside the faint formation mist, no facial detail",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "远景淡墨虚化、无正脸五官，与前景主角留出宽阔空白"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#escort_arrival"
+      }
+    },
+    {
+      "id": "cs_25",
+      "slot": "crowd",
+      "name": "山门迎候执礼弟子远影",
+      "zh": "远方山门石阶两侧各立一道拱手迎候的极淡墨弟子小剪影，勾勒宗门气象",
+      "en": "one tiny faded ink silhouette of a greeting disciple bowing on each side of the distant mountain gate steps",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "standoff",
+          "palace_court"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "极小剪影退居远景山门处，绝不侵入前景人物范围"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#escort_arrival"
+      }
+    },
+    {
+      "id": "cs_26",
+      "slot": "crowd",
+      "name": "马队/仪仗远景模糊旗影",
+      "zh": "中远景官道尘烟里隐现两三道随行侍卫极淡墨背影与素面仪仗伞盖虚影，交代主角出行排场",
+      "en": "two or three faint ink silhouettes of escort guards and a plain canopy veiled in distant road dust",
+      "facets": {
+        "worlds": [
+          "historical_eastern",
+          "wuxia",
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "standoff",
+          "palace_court"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "远景尘烟虚化、素面无字，与前景主角保持清晰间距"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#escort_arrival"
+      }
+    },
+    {
+      "id": "cs_27",
+      "slot": "crowd",
+      "name": "渡口舟子撑篙远影",
+      "zh": "远方水雾间画一叶极淡墨扁舟与撑篙舟子微小剪影，烘托前景主角临水而立的江湖意境",
+      "en": "a tiny pale-ink skiff and punting boatman silhouette drifting in the distant river mist",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "standoff",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "远景水雾微小剪影，完全不抢主角视觉权重"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#escort_arrival"
+      }
+    },
+    {
+      "id": "cs_28",
+      "slot": "crowd",
+      "name": "西幻码头/车站远景随从剪影",
+      "zh": "远景灰雾中以稀疏钢笔线勾出两道提箱随从或船员的小背影剪影，衬出维多利亚出行氛围",
+      "en": "two small sparsely sketched back silhouettes of attendants or dockhands in the distant grey mist",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "standoff",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "远景稀疏排线剪影、无清晰五官，与前景主角留白隔离"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#escort_arrival"
+      }
+    },
+    {
+      "id": "cs_29",
+      "slot": "crowd",
+      "name": "云端随侍仙鹤与远影童子",
+      "zh": "远方流云间点缀一只极淡墨飞鹤与一道微小捧匣童子背影，增色仙家降临气度",
+      "en": "a faint ink-wash flying crane and a tiny back silhouette of a box-bearing attendant veiled in distant clouds",
+      "facets": {
+        "worlds": [
+          "xianxia"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "standoff",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "远景淡墨微小点缀，不与主角衣带发生重叠",
+        "identity": [
+          "仙鹤",
+          "童子",
+          "高人"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#escort_arrival"
+      }
+    },
+    {
+      "id": "cs_30",
+      "slot": "crowd",
+      "name": "正堂画侧垂首请安族人剪影",
+      "zh": "正堂画侧中远景画两道垂首恭谨请安的极淡墨族人小背影，衬托前景主角坐镇堂中的威严",
+      "en": "two small faint ink-wash back silhouettes of clan members bowing respectfully at the far side of the hall",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "palace_court",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "退居画侧中远景、纯背影垂首且笔墨极淡，绝不与主角并排抢正脸"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#court_daily"
+      }
+    },
+    {
+      "id": "cs_31",
+      "slot": "crowd",
+      "name": "同僚执笔录册背影",
+      "zh": "画幅远侧案几旁画一道极淡墨虚化的同僚执笔录册小背影，交代衙署/宗门议事语境",
+      "en": "a small pale-ink back silhouette of a clerk seated at a distant side desk recording notes",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "historical_eastern",
+          "wuxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "纯背影居画幅远侧、极淡墨虚化，与前景主角保持清晰间距"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#court_daily"
+      }
+    },
+    {
+      "id": "cs_32",
+      "slot": "crowd",
+      "name": "院落远方炊烟与晚辈劳作剪影",
+      "zh": "院落远方竹篱旁升起一缕极淡青墨炊烟，间或画一两道极小的晚辈浇花或晒药背影剪影，添一分烟火气",
+      "en": "a wisp of faint cooking smoke and one or two tiny back silhouettes of younger kin tending herbs near a distant bamboo fence",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "historical_eastern"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "极小远景剪影、笔墨轻淡，不干扰前景主角清晰度"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#court_daily"
+      }
+    },
+    {
+      "id": "cs_33",
+      "slot": "crowd",
+      "name": "西幻暗巷远景巡逻卫兵/马车剪影",
+      "zh": "维多利亚暗巷远景薄雾尽头以极淡褐黑钢笔线勾出一道巡逻卫兵背影或模糊马车剪影，无清晰车灯光柱",
+      "en": "at the far misty end of the street, a tiny lightly hatched silhouette of a patrolling constable or distant carriage with no bright headlights",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society",
+          "battle_melee",
+          "western_combat",
+          "battle_aerial",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "远景极淡钢笔剪影、绝不画强光车灯，与前景主角隔开大片空白路面"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#court_daily"
+      }
+    },
+    {
+      "id": "cs_34",
+      "slot": "crowd",
+      "name": "茶楼/酒肆远侧斟茶小二背影",
+      "zh": "画幅远侧木栏后画一道极淡墨虚化的提壶小二小背影，点染市井江湖气息",
+      "en": "behind a distant wooden railing on the far side, a faint ink-wash back silhouette of a tea-house attendant carrying a kettle",
+      "facets": {
+        "worlds": [
+          "wuxia",
+          "historical_eastern",
+          "xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "远侧虚化背影、无正脸，与前景主角保持宽阔留白"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#court_daily"
+      }
+    },
+    {
+      "id": "cs_35",
+      "slot": "crowd",
+      "name": "回廊远端捧盏侍女剪影",
+      "zh": "回廊远端淡墨柱影间画一道捧盏缓行的极淡墨侍女小侧影，衬出府邸深邃层次",
+      "en": "far down the corridor between pale ink pillars, a tiny faded silhouette of a maidservant carrying a tray",
+      "facets": {
+        "worlds": [
+          "historical_eastern",
+          "xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "缩至远端柱影中、极淡墨轮廓，不与前景主角产生遮挡"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#court_daily"
+      }
+    },
+    {
+      "id": "cs_36",
+      "slot": "crowd",
+      "name": "西幻教堂/书库远景祈祷者背影",
+      "zh": "宏伟穹顶远景长椅间以极淡排线画两三道垂首祈祷或阅卷的小背影，营造静谧神秘氛围",
+      "en": "two or three tiny sparsely hatched back silhouettes of worshippers or scholars seated far back in the cathedral or archive",
+      "facets": {
+        "worlds": [
+          "western_victorian",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "远景极淡排线背影，绝不抢占前景主角焦点"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#court_daily"
+      }
+    },
+    {
+      "id": "cs_37",
+      "slot": "crowd",
+      "name": "演武场远侧观战弟子虚影",
+      "zh": "演武场远侧石栏外画三两道极淡墨虚化的观战弟子小背影，衬托前景主角演武或切磋的气场",
+      "en": "three or four tiny faint ink-wash back silhouettes of spectating disciples beyond the distant courtyard railing",
+      "facets": {
+        "worlds": [
+          "xianxia",
+          "wuxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "battle_melee"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "退居远侧石栏之外、极淡墨剪影，与前景主角完全隔离"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#court_daily"
+      }
+    },
+    {
+      "id": "cs_38",
+      "slot": "crowd",
+      "name": "西幻沙龙远侧低语宾客剪影",
+      "zh": "维多利亚沙龙远侧帷幔边以极淡钢笔排线勾出两道举杯低语的礼服宾客小背影，点出社交语境",
+      "en": "two small lightly hatched back silhouettes of evening-dressed guests conversing quietly near a distant salon curtain",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "远侧极淡排线背影、无清晰五官，与前景主角保留充足留白"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#court_daily"
+      }
+    },
+    {
+      "id": "cs_40",
+      "slot": "crowd",
+      "name": "西幻远景侍从与随员剪影",
+      "zh": "远景廊柱或门洞边以极淡钢笔线勾出两道侍立侍从或随员的小背影，衬出主角身份",
+      "en": "two tiny faint-penned back silhouettes of attendants or retainers standing by a distant colonnade or doorway, underscoring the central figure",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "palace_court",
+          "battle_aerial",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "crowd",
+        "separationRule": "远景极淡排线背影，绝不抢占前景主角焦点"
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/crowd-staging.json#court_daily"
+      }
+    }
+  ]
+}

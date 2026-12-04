@@ -1,0 +1,1314 @@
+{
+  "version": 1,
+  "slot": "neckline",
+  "note": "领口·肩颈·露背焦点",
+  "items": [
+    {
+      "id": "fa_nec_01",
+      "slot": "neckline",
+      "name": "一字露肩领",
+      "zh": "一字露肩领口横过肩头，微露锁骨与圆肩，颈线全露，配及地修身长裙",
+      "en": "straight off-shoulder neckline across the shoulders, collarbones and rounded shoulders bared, over a floor-length fitted gown",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "palace_court",
+          "boudoir_leisure",
+          "western_society"
+        ],
+        "vibes": [
+          "妩媚",
+          "清冷"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "fitted_gown",
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "shoulders",
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_02",
+      "slot": "neckline",
+      "name": "挂脖露肩背",
+      "zh": "挂脖系带绕过颈后，肩头全露，肩背线条与锁骨窝一同呈现",
+      "en": "halter straps crossing behind the neck, shoulders fully bared, shoulder line and collarbone hollows together",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "boudoir_leisure",
+          "western_society",
+          "palace_court"
+        ],
+        "vibes": [
+          "妩媚"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "fitted_gown",
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "shoulders",
+          "back",
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_03",
+      "slot": "neckline",
+      "name": "方领细绳交叉系带",
+      "zh": "敞开立领薄纱外衫内配方领内搭，胸口细绳交叉系带，一缕垂发斜掠其上，欲遮还休",
+      "en": "opened standing-collar gauze coat over a square-neck inner layer, laced crossover cords at the chest, one loose hair strand slanting across",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "boudoir_leisure",
+          "standoff"
+        ],
+        "vibes": [
+          "清冷",
+          "娇柔"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "fitted_gown",
+          "formal_court"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_04",
+      "slot": "neckline",
+      "name": "水滴锁骨镂空",
+      "zh": "及地无开衩长裙在锁骨下方开一枚水滴形镂空，垂发半掩镂空边缘",
+      "en": "floor-length slitless gown with a teardrop keyhole below the collarbones, loose hair half-covering its edge",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet",
+          "western_society"
+        ],
+        "vibes": [
+          "端庄",
+          "妩媚"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "fitted_gown",
+          "formal_court",
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_05",
+      "slot": "neckline",
+      "name": "菱形胸口镂空",
+      "zh": "高领长裙在胸口开一枚菱形镂空，其余全部包裹，端庄里一点锋芒",
+      "en": "high-neck gown with a single diamond cutout at the chest, everything else wrapped, one edge of daring inside dignity",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "fitted_gown",
+          "formal_court",
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_06",
+      "slot": "neckline",
+      "name": "云纹锁骨镂空",
+      "zh": "交领长裙领缘绣云纹，锁骨下方开一枚云边镂空",
+      "en": "cross-collared gown with cloud embroidery along the collar and one cloud-edged cutout below the collarbones",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "boudoir_leisure"
+        ],
+        "vibes": [
+          "端庄",
+          "妩媚"
+        ],
+        "families": [
+          "formal_court",
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_07",
+      "slot": "neckline",
+      "name": "单肩罗衫微滑",
+      "zh": "宽大罗衫滑落一肩，露出肩头与里层抹胸线，半褪未落",
+      "en": "loose silk shirt slipping off one shoulder, baring the shoulder and the inner bandeau line, half-fallen but caught",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "boudoir_leisure",
+          "palace_court"
+        ],
+        "vibes": [
+          "妩媚",
+          "娇柔"
+        ],
+        "families": [
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "shoulders"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_08",
+      "slot": "neckline",
+      "name": "背侧大露背",
+      "zh": "正面素雅端庄，3/4背侧回眸视角里长裙整个后背敞开至腰窝（须配背侧回眸机位）",
+      "en": "demure from the front, the gown's whole back opened to the waist dimples in a 3/4 back-glance view (bind to back-glance camera)",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "standoff",
+          "western_society",
+          "palace_court"
+        ],
+        "vibes": [
+          "妩媚",
+          "清冷"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "fitted_gown",
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "back"
+        ],
+        "conflicts": [
+          "front_or_profile_view"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_09",
+      "slot": "neckline",
+      "name": "交叉系带露背",
+      "zh": "后背以细绳交叉系带收拢，露出蝴蝶骨与腰窝，正面完好端庄（须配背侧视角）",
+      "en": "lace-up crossover cords closing the back, shoulder blades and waist dimples exposed, front intact (bind to back-glance view)",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "standoff",
+          "western_society",
+          "sect_quiet"
+        ],
+        "vibes": [
+          "妩媚",
+          "飒爽"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "fitted_gown",
+          "martial",
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "back"
+        ],
+        "conflicts": [
+          "front_or_profile_view"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_10",
+      "slot": "neckline",
+      "name": "蝴蝶骨镂空",
+      "zh": "后背肩胛处开两枚对称镂空，蝴蝶骨若隐若现（须配背侧视角）",
+      "en": "two symmetric cutouts over the shoulder blades, wing bones half-glimpsed (bind to back view)",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "boudoir_leisure",
+          "western_society"
+        ],
+        "vibes": [
+          "妩媚"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "fitted_gown",
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "back"
+        ],
+        "conflicts": [
+          "front_or_profile_view"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_11",
+      "slot": "neckline",
+      "name": "微阔交领露锁骨",
+      "zh": "微阔交领自然敞开，露出一线锁骨与颈窝，领缘滚素边",
+      "en": "slightly wide cross-collar falling open, a line of collarbone and throat hollow shown, plain-bound edge",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "travel_water_wind"
+        ],
+        "vibes": [
+          "清冷",
+          "端庄"
+        ],
+        "families": [
+          "any"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_12",
+      "slot": "neckline",
+      "name": "宋抹薄纱外衫",
+      "zh": "宋抹齐胸围裹，外罩透明薄纱衫，抹胸线在纱下隐现",
+      "en": "Song-style chest wrap under a translucent gauze coat, the wrap line faint beneath the gauze",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "boudoir_leisure",
+          "sect_quiet"
+        ],
+        "vibes": [
+          "娇柔",
+          "清冷"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "formal_court"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_13",
+      "slot": "neckline",
+      "name": "坦领半臂",
+      "zh": "唐制坦领襦裙配半臂，领口开得低而平，锁骨与上胸一线袒露",
+      "en": "Tang open-u-collar ruqun with a half-arms jacket, collar low and even, collarbone line bared",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "travel_water_wind"
+        ],
+        "vibes": [
+          "娇柔",
+          "妩媚"
+        ],
+        "families": [
+          "formal_court",
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "collarbone",
+          "shoulders"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_14",
+      "slot": "neckline",
+      "name": "袒领襦裙",
+      "zh": "袒领短襦领口开阔，锁骨与肩颈大面积袒露，裙头齐胸",
+      "en": "open-collar short ru with a wide neckline, collarbone and shoulder-neck broadly exposed, skirt rising to the bust",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "boudoir_leisure",
+          "palace_court"
+        ],
+        "vibes": [
+          "妩媚",
+          "娇柔"
+        ],
+        "families": [
+          "formal_court",
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "shoulders",
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_15",
+      "slot": "neckline",
+      "name": "斜肩不对称领",
+      "zh": "一侧肩头完整一侧斜裁敞露，斜肩不对称领线勾出单侧肩窝",
+      "en": "one shoulder covered, the other bias-cut open, asymmetric neckline tracing a single shoulder hollow",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "boudoir_leisure",
+          "western_society"
+        ],
+        "vibes": [
+          "妩媚"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "fitted_gown",
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "shoulders",
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_16",
+      "slot": "neckline",
+      "name": "高领立领微隙",
+      "zh": "立领高领包住颈项，仅在锁骨正上方留一线细隙，衣身其余全包",
+      "en": "standing high collar wrapping the neck, only a thin slit left above the collarbones, the rest fully covered",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "western_society"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "any"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_17",
+      "slot": "neckline",
+      "name": "深V交领",
+      "zh": "交领敞成深V直到胸下，锁骨与胸骨线全露，垂发掩住半边",
+      "en": "cross-collar opened into a deep V below the chest, collarbone and sternum lines bare, loose hair covering half",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_tribal"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "boudoir_leisure",
+          "battle_aerial"
+        ],
+        "vibes": [
+          "妩媚",
+          "妖异"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "collarbone"
+        ],
+        "conflicts": [
+          "bare_thigh_root_words"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_18",
+      "slot": "neckline",
+      "name": "低胸晚礼服领",
+      "zh": "低胸方领晚礼服衬出胸口曲线，及肘长手套与颈间细链收束",
+      "en": "low square-neck evening gown framing the chest line, opera gloves and a fine neck chain closing the look",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "western_society",
+          "palace_court"
+        ],
+        "vibes": [
+          "妩媚",
+          "华贵"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_19",
+      "slot": "neckline",
+      "name": "挖肩冷肩领",
+      "zh": "双肩各开一枚挖肩圆洞，肩头露出，长袖仍包裹手臂",
+      "en": "cold-shoulder circular cutouts on both shoulders, shoulder caps exposed while long sleeves keep the arms",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "western_society"
+        ],
+        "vibes": [
+          "端庄",
+          "妩媚"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "fitted_gown",
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "shoulders"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_20",
+      "slot": "neckline",
+      "name": "侧腰镂空",
+      "zh": "腰侧开两条竖向镂空，勾出腰窝曲线，衣身其余完整",
+      "en": "twin vertical cutouts at the waist sides tracing the waist dimples, rest of the garment intact",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "boudoir_leisure",
+          "western_society",
+          "battle_spell"
+        ],
+        "vibes": [
+          "妩媚"
+        ],
+        "families": [
+          "fitted_gown",
+          "ethereal_boudoir",
+          "martial"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_21",
+      "slot": "neckline",
+      "name": "深V晚礼服",
+      "zh": "深V晚礼服开至胸下，颈线锁骨与胸骨一线拉长",
+      "en": "deep-V evening gown opened below the chest, neck-collarbone-sternum line stretched long",
+      "facets": {
+        "worlds": [
+          "western_fantasy",
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "vibes": [
+          "妩媚",
+          "华贵"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_22",
+      "slot": "neckline",
+      "name": "抹胸线分离袖套",
+      "zh": "抹胸式领口线横过胸口，肩头裸露，配分离式广袖袖套",
+      "en": "strapless neckline line across the chest, bare shoulders paired with detached wide sleeve cuffs",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "palace_court",
+          "boudoir_leisure",
+          "western_society"
+        ],
+        "vibes": [
+          "妩媚",
+          "端庄"
+        ],
+        "families": [
+          "ethereal_boudoir",
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "shoulders",
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_23",
+      "slot": "neckline",
+      "name": "对襟褙子内抹胸",
+      "zh": "直领对襟褙子敞开不系，内衬抹胸，领口两侧衣片垂落",
+      "en": "parallel-collar beizi worn open over a chest wrap, front panels hanging loose",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "boudoir_leisure"
+        ],
+        "vibes": [
+          "清冷",
+          "娇柔"
+        ],
+        "families": [
+          "formal_court",
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_24",
+      "slot": "neckline",
+      "name": "诃子裙胸线",
+      "zh": "诃子裙胸线高束，上胸与抹胸线之间留一线过渡，外罩薄纱",
+      "en": "hezi skirt binding high at the bust line, a strip of transition above the wrap under a gauze layer",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "boudoir_leisure"
+        ],
+        "vibes": [
+          "妩媚",
+          "娇柔"
+        ],
+        "families": [
+          "formal_court",
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_25",
+      "slot": "neckline",
+      "name": "斜襟立领水滴镂空",
+      "zh": "斜襟立领长裙在领侧锁骨下方开水滴镂空，襟前仅一枚暗扣",
+      "en": "bias-placket standing-collar gown with a teardrop cutout below the side collarbone, a single hidden clasp on the placket",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court"
+        ],
+        "vibes": [
+          "端庄",
+          "妩媚"
+        ],
+        "families": [
+          "fitted_gown",
+          "formal_court",
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_26",
+      "slot": "neckline",
+      "name": "领缘银线对襟",
+      "zh": "对襟领缘以银线勾勒纹理，领口微敞露颈窝",
+      "en": "parallel collar edged with silver-thread tracing, collar slightly open at the throat hollow",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court"
+        ],
+        "books": [
+          "yewujiang"
+        ],
+        "vibes": [
+          "清冷",
+          "妖异"
+        ],
+        "families": [
+          "fitted_gown",
+          "formal_court",
+          "ethereal_boudoir",
+          "martial"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_27",
+      "slot": "neckline",
+      "name": "一字带露肩夜宴裙",
+      "zh": "夜宴晚礼服以一根一字肩带横过锁骨下，双肩全露",
+      "en": "evening gown with a single straight strap below the collarbones, both shoulders bare",
+      "facets": {
+        "worlds": [
+          "western_fantasy",
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "vibes": [
+          "妩媚",
+          "华贵"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "shoulders",
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_28",
+      "slot": "neckline",
+      "name": "蕾丝荷叶边领口",
+      "zh": "高领口镶蕾丝荷叶边一圈，衬出颈线的精致",
+      "en": "high collar ringed with a lace ruffle, refinement framing the neck line",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "端庄",
+          "娇柔"
+        ],
+        "families": [
+          "western_formal",
+          "western_combat"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_29",
+      "slot": "neckline",
+      "name": "神官高领圣徽扣",
+      "zh": "纯黑高领长袍领口以黄铜圣徽扣收拢，颈线严整",
+      "en": "black high-collared clerical robe closed by a brass holy-emblem clasp, severe neck line",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "端庄",
+          "妖异"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "neckline",
+        "identity": [
+          "神官",
+          "教士",
+          "教会"
+        ],
+        "bodyFocus": [
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_30",
+      "slot": "neckline",
+      "name": "高领羊腿袖细链",
+      "zh": "高领羊腿袖长裙，颈间一条细金链垂入领口",
+      "en": "high-collar leg-of-mutton gown, a fine gold chain slipping into the collar",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "vibes": [
+          "端庄"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    },
+    {
+      "id": "fa_nec_31",
+      "slot": "neckline",
+      "name": "海盗衬衣敞领",
+      "zh": "花边白衬衣领口大敞，锁骨与胸口上缘袒露，外披短外套",
+      "en": "lace-trimmed white shirt worn wide open, collarbone and upper chest bared under a short coat",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_combat",
+          "western_society",
+          "travel_water_wind"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "飒爽",
+          "妩媚"
+        ],
+        "families": [
+          "western_combat",
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "neckline",
+        "bodyFocus": [
+          "collarbone"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#necklines_back"
+      }
+    }
+  ]
+}

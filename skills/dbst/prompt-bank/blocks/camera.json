@@ -1,0 +1,499 @@
+{
+  "version": 1,
+  "slot": "camera",
+  "note": "镜头机位（usage→note）",
+  "items": [
+    {
+      "id": "ca_fullbody_distant_island",
+      "slot": "camera",
+      "name": "远景全身孤岛留白金标",
+      "zh": "远景全身立绘，人物缩小居中约占竖幅五成半至六成高度，头顶与双脚完整入画，脚下仅一小片孤岛景致向四周晕散消融，画幅四边与四角保留大片纯白生宣纸留白",
+      "en": "Wide distant full-body shot, figure zoomed out centered at 55-60% of canvas height, head and feet fully inside the frame, small vignette ground fading cleanly into huge empty blank xuan-paper margins on all four sides and corners",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial",
+          "standoff",
+          "travel_water_wind",
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_combat",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "camera",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#camera_angles"
+      },
+      "note": "5.0 Flash 全角色默认开机位：根治 93-97% 满幅压角、坐姿裁家具裁裙摆（PLAYBOOK 防裁切三件套）；站/坐/跪/卧/悬通用，卧姿按人物+承托物合并外接框计占幅"
+    },
+    {
+      "id": "ca_low_angle_legs",
+      "slot": "camera",
+      "name": "低机位微仰视全身",
+      "zh": "低机位自膝部高度略向上仰拍全身，腿部比例自然拉长，身姿显挺拔与压迫气场",
+      "en": "Low camera angle slightly below knee level looking up at the full body, leg proportions elongated, imposing heroic stance",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_aerial",
+          "standoff",
+          "western_combat",
+          "palace_court"
+        ]
+      },
+      "attrs": {
+        "kind": "camera"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#camera_angles"
+      },
+      "note": "战斗压迫感、神祇/王者/武将威仪；配远景占幅防 CG 化（仰视+大占幅易 CG，慎用，POSES §三）"
+    },
+    {
+      "id": "ca_back_34_glance",
+      "slot": "camera",
+      "name": "3/4 侧背回眸机位",
+      "zh": "3/4 侧背机位，人物背向镜头约四分之三侧身、首回望观者，背部剪裁与腰臀曲线在轮廓光下成型",
+      "en": "Three-quarter rear view with over-shoulder glance back at the viewer, back cutout and waist-hip curve shaped against rim light",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "boudoir_leisure",
+          "palace_court",
+          "sect_quiet",
+          "western_society",
+          "standoff"
+        ]
+      },
+      "attrs": {
+        "kind": "camera"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#camera_angles"
+      },
+      "note": "open_back / lace-up back / 大露背 / 系带露背的唯一可用机位（正侧与正向画不出露背）；绑定规则由 scene-routing.json 的 gc_open_back_bind_glance 强制执行；兼配腰臀曲线表达（BOOKS §〇.7 法 C）"
+    },
+    {
+      "id": "ca_slight_high_railing",
+      "slot": "camera",
+      "name": "微俯视凭栏/坐姿机位",
+      "zh": "机位略高于人物视线微俯，凭栏或坐姿人物与前景栏杆、案几形成两层景深，裙摆铺陈完整可见",
+      "en": "Camera slightly above eye level looking gently down past a railing or desk, two-layer depth, skirt spread fully visible",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "boudoir_leisure",
+          "palace_court",
+          "sect_quiet",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "camera"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#camera_angles"
+      },
+      "note": "贵女型凭栏/侧坐、贵妇凭栏轻搭；坐姿必联「裙裾下缘完整入画」条款（裁脚双重灾区）"
+    },
+    {
+      "id": "ca_dutch_hint_combat",
+      "slot": "camera",
+      "name": "斜侧动感轻倾构图",
+      "zh": "斜侧全身构图，画幅带极轻的荷兰角倾侧（两三度以内），出招侧前方留冲刺空间，衣袂披帛顺动势方向翻卷",
+      "en": "Dynamic three-quarter full-body composition with a subtle 2-3 degree dutch tilt, leading space ahead of the strike, sleeves and ribbons sweeping along the motion",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_wuxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "western_combat"
+        ]
+      },
+      "attrs": {
+        "kind": "camera"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#camera_angles"
+      },
+      "note": "combat dutch-hint：近战/斗法增张力但不过度（过度倾角破坏立绘识别）；中远景对手填充时保持屏幕方向一致（fight-prompt-director 连续性规则）"
+    },
+    {
+      "id": "ca_high_omen_overlook",
+      "slot": "camera",
+      "name": "高机位远景异象俯瞰",
+      "zh": "高机位远景俯瞰，人物立于画面下三分之一，头顶大面积画面留给异象（血月、云隙天光、星河、法阵天穹）",
+      "en": "High vantage wide overlook, figure placed in the lower third, upper frame reserved for omen phenomena such as blood moon, sky cleft light or star river",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "standoff",
+          "battle_spell"
+        ]
+      },
+      "attrs": {
+        "kind": "camera"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#camera_angles"
+      },
+      "note": "仅异象构图（POSES §三、SKILL 规则 25）：九龙拉棺/血色残阳/灰色雾之上的巨人王殿级场面；非异象场景禁用"
+    },
+    {
+      "id": "ca_frontal_centered",
+      "slot": "camera",
+      "name": "正向居中平视全身",
+      "zh": "平视正向全身居中构图，双肩对称，脚下留白，锚点在面容者默认机位",
+      "en": "Frontal eye-level full-body centered composition, symmetric shoulders, ground margin preserved",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "battle_aerial",
+          "standoff",
+          "travel_water_wind",
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_combat",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "camera"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#camera_angles"
+      },
+      "note": "识别锚在正脸/眼睛的角色默认（锚点让位规则：锚在正脸者禁背身回眸）；端庄档案与朝会主母适用"
+    },
+    {
+      "id": "ca_34_walk_stride",
+      "slot": "camera",
+      "name": "3/4 斜侧行止步态机位",
+      "zh": "3/4 斜侧行走瞬间，前迈腿顶开裙片偶露一截、后腿藏于裙内，衣摆披帛向后飘送",
+      "en": "Three-quarter mid-stride moment, front leg pressing the skirt panel open to show a glimpse, back leg hidden inside the skirt, hem and ribbons trailing behind",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_wuxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "travel_water_wind",
+          "palace_court",
+          "western_society",
+          "boudoir_leisure"
+        ]
+      },
+      "attrs": {
+        "kind": "camera"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#camera_angles"
+      },
+      "note": "半遮半掩行止通用（H 系实测）：露而不直白；法 A-G 剪裁路线的动态呈现；比静立更能显身段"
+    },
+    {
+      "id": "ca_side_profile_still",
+      "slot": "camera",
+      "name": "正侧身静立剪影机位",
+      "zh": "正侧身全身静立，身段剪影与服制轮廓为主要表达，面容转 3/4 保识别锚",
+      "en": "Full side-profile standing still, silhouette of figure and costume dominant, face turned three-quarter toward viewer",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "standoff",
+          "boudoir_leisure",
+          "western_combat"
+        ]
+      },
+      "attrs": {
+        "kind": "camera"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#camera_angles"
+      },
+      "note": "宽袍内身段剪影（凡人「媚」表达）、隐秘型高竖领侧身；面容锚在眼睛的角色面必须转 3/4"
+    },
+    {
+      "id": "ca_seated_low_island",
+      "slot": "camera",
+      "name": "低机位坐姿防裁切全身",
+      "zh": "低机位坐姿或跪坐全身，座具与裙摆完整入画，人物与座具按合并外接框计算占幅，坐姿下缘完整",
+      "en": "Low-angle seated or kneeling full-body, seat and skirt fully framed as one combined bounding box, lower edge intact",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet",
+          "boudoir_leisure",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "camera"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#camera_angles"
+      },
+      "note": "坐姿裁脚双重灾区专用防裁机位（莎伦案）；高座端坐/侧坐/盘坐通用；配 vm 孤岛收边"
+    },
+    {
+      "id": "ca_over_shoulder_foe",
+      "slot": "camera",
+      "name": "过肩对手景机位",
+      "zh": "过肩机位自虚化对手肩后看主角，主角前景居中笔墨最实、面部与器物最清晰，对手只余淡墨背影不入正脸",
+      "en": "Over-shoulder shot past a blurred foe silhouette toward the protagonist, protagonist foreground sharpest with clearest face and weapon",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "standoff",
+          "western_combat"
+        ]
+      },
+      "attrs": {
+        "kind": "camera",
+        "styleChannel": "ink_fe013"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#camera_angles"
+      },
+      "note": "对峙/厮杀建立双方相对位置与轴线（fight-prompt-director 展示弹道/反制职责）；对手绝不并排抢正脸（战斗配方 ②）"
+    },
+    {
+      "id": "ca_leap_low_to_high",
+      "slot": "camera",
+      "name": "起跳仰接落点俯机位",
+      "zh": "低机位仰拍起跳瞬间、动势承接高机位落点，御器凌空时镜头自下而上追随遁光轨迹",
+      "en": "Low-angle launch matched by high-angle landing momentum, camera chasing upward along the flight-light trail",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_wuxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "battle_spell",
+          "travel_water_wind"
+        ]
+      },
+      "attrs": {
+        "kind": "camera"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#camera_angles"
+      },
+      "note": "凌空御器/腾跃破阵的高度变化专用（fight-prompt-director 高度变化条款）；遁光写单色（凡人锚）"
+    },
+    {
+      "id": "ca_wide_arena_scale",
+      "slot": "camera",
+      "name": "大远景环境比例锚机位",
+      "zh": "大远景全身，人物仅占竖幅四成上下，环境母题（大殿立柱、青铜巨棺、断崖、城门）作体量参照衬人物渺小或场面宏大",
+      "en": "Extreme wide full-body at around 40% canvas height, environment motif such as pillar, bronze coffin or cliff as scale anchor",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "standoff",
+          "sect_quiet",
+          "palace_court",
+          "battle_aerial"
+        ]
+      },
+      "attrs": {
+        "kind": "camera"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#camera_angles"
+      },
+      "note": "宗门朝会/荒古禁地/大漠孤烟级场面；占幅低于金标时须重申头顶双脚完整条款"
+    },
+    {
+      "id": "ca_medium_half_guarded",
+      "slot": "camera",
+      "name": "中近景半身构图（慎用）",
+      "zh": "中近景半身构图，显式重申头顶留白与画框完整；全身四轴姿势合同不叠加",
+      "en": "Medium close-up half-body composition with explicit headroom and intact frame; full-body pose contract not stacked",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "boudoir_leisure",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "camera"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#camera_angles"
+      },
+      "note": "非本项目主流（POSES §三）：仅当档案硬性要求半身时用；裁切硬条款由本条自带保护"
+    },
+    {
+      "id": "ca_water_level_glide",
+      "slot": "camera",
+      "name": "贴水水平视机位",
+      "zh": "镜头贴水面高度平视，踏波或舟行人物足下波纹与倒影入画，波光灵动",
+      "en": "Water-level camera gliding at surface height, ripples and reflection beneath the feet in frame",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "battle_aerial"
+        ]
+      },
+      "attrs": {
+        "kind": "camera"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#camera_angles"
+      },
+      "note": "赤足踏波（遮天）、东海雨幕、灵舟水面（外部参考 camera.md 水面贴镜平移句式）"
+    },
+    {
+      "id": "ca_rise_reveal_heroic",
+      "slot": "camera",
+      "name": "缓升仰拍收尾机位",
+      "zh": "缓升运镜自衣摆升至全身的定格构图，仰角收束显威严气场",
+      "en": "Slow rising reveal settling into a low-angle full body, majestic final framing",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "palace_court",
+          "standoff",
+          "sect_quiet"
+        ]
+      },
+      "attrs": {
+        "kind": "camera"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#camera_angles"
+      },
+      "note": "威仪型/主母威慑收束镜头（外部参考 camera.md 情绪化运镜：缓升衬庄重）；静态立绘中转译为微仰定格"
+    },
+    {
+      "id": "ca_turn_backlit_flair",
+      "slot": "camera",
+      "name": "侧逆光转身定格机位",
+      "zh": "人物转身瞬间定格，披帛裙摆甩出最大弧线，镜头取正面 3/4 捕捉面部与飞旋衣缘",
+      "en": "Frozen mid-turn moment, cape and skirt at maximum arc, camera at three-quarter front catching face and flying hem",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_wuxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "boudoir_leisure",
+          "battle_melee",
+          "travel_water_wind"
+        ]
+      },
+      "attrs": {
+        "kind": "camera"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#camera_angles"
+      },
+      "note": "舞姬/花魁风情与战斗闪身共用；转势方向与披帛飘向须同句写明防肢体错位"
+    }
+  ]
+}

@@ -1,0 +1,5493 @@
+{
+  "version": 1,
+  "slot": "garment",
+  "note": "主装束（男女合并，gender 维度区分；对应旧 female-attire.silhouettes ＋ male-attire 三组）",
+  "items": [
+    {
+      "id": "fa_sil_01",
+      "slot": "garment",
+      "name": "软缎鱼尾包臀长裙",
+      "zh": "垂坠光泽软缎紧身鱼尾长裙整圈无开衩，裙身自胸腹贴至臀腿、膝下才微微散开，衬出沙漏曲线",
+      "en": "floor-length fitted mermaid skirt in glossy draped satin, full-circle no slit, hugging chest and hips and flaring only below the knees",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "western_fantasy"
+        ],
+        "scenes": [
+          "palace_court",
+          "standoff",
+          "western_society"
+        ],
+        "vibes": [
+          "妩媚",
+          "端庄"
+        ],
+        "families": [
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist",
+          "hips",
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_02",
+      "slot": "garment",
+      "name": "宽腰封沙漏束裙",
+      "zh": "及地束裙以宽腰封紧束盈盈一握的细腰，剪裁利落贴身，胸腰臀沙漏曲线全靠轮廓光影呈现",
+      "en": "ankle-length fitted skirt with a wide waist cincher binding a hand-span waist, clean sharp tailoring, hourglass built by drape and light",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court",
+          "standoff"
+        ],
+        "vibes": [
+          "清冷",
+          "端庄"
+        ],
+        "families": [
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist",
+          "hips"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_03",
+      "slot": "garment",
+      "name": "高腰齐胸褶裙",
+      "zh": "唐制高腰齐胸褶裙，裙头束在胸线之上，上短襦下宽裙曳地，衬出胸下最细处与修长身段",
+      "en": "Tang-style empire-waist pleated skirt rising above the bust, short jacket above a wide trailing skirt, slimmest under-bust line stressed",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "boudoir_leisure",
+          "travel_water_wind"
+        ],
+        "vibes": [
+          "娇柔",
+          "端庄"
+        ],
+        "families": [
+          "formal_court"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist",
+          "hips"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_04",
+      "slot": "garment",
+      "name": "前短后长燕尾摆",
+      "zh": "前短后长水浪燕尾裙摆，前片撩起露长腿与靴筒，后片曳地如浪，转身时前摆翻飞",
+      "en": "high-low wave hem, front panels lifted to show long legs and boot shafts, back panel trailing like water",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_wuxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_aerial",
+          "standoff"
+        ],
+        "vibes": [
+          "飒爽",
+          "英气"
+        ],
+        "families": [
+          "martial"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "legs",
+          "hips"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_05",
+      "slot": "garment",
+      "name": "贴身束腿劲装",
+      "zh": "贴身束腿劲装窄袖收口，腰间束带，裤脚扎紧，全身剪裁勾出肩腰腿线条",
+      "en": "tight martial outfit with narrow cuffed sleeves, cinched waist and ankle-bound trouser legs, tailoring tracing shoulder-waist-leg lines",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_wuxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "standoff"
+        ],
+        "vibes": [
+          "飒爽",
+          "英气"
+        ],
+        "families": [
+          "martial"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist",
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_06",
+      "slot": "garment",
+      "name": "风贴裙袍显身段",
+      "zh": "裙袍被风贴体，垂坠衣料顺凹凸有致的身段勾出腰臀曲线，静立时也有风的走向",
+      "en": "robe-dress clinging in the wind, draped fabric tracing waist and hips of a statuesque figure, wind direction frozen in stillness",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_aerial",
+          "travel_water_wind"
+        ],
+        "books": [
+          "doupocangqiong"
+        ],
+        "vibes": [
+          "清冷",
+          "妩媚"
+        ],
+        "families": [
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist",
+          "hips"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_07",
+      "slot": "garment",
+      "name": "收腰轻甲战裙",
+      "zh": "玉甲轻甲收腰剪裁配短战裙，甲片贴合腰身，脚踏长靴，武修身段利落高挑",
+      "en": "light jade armor cut in at the waist with a short war skirt, plates hugging the waistline, tall swift figure in long boots",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "standoff"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "飒爽",
+          "英气"
+        ],
+        "families": [
+          "martial"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist",
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_08",
+      "slot": "garment",
+      "name": "外松内紧大氅反差",
+      "zh": "宽松裘皮斗篷半掩全身，难掩里面束身衣物勾出的美好曲线，外松内紧的反差张力",
+      "en": "loose fur cloak draped over everything, barely concealing the curve-hugging fitted layers beneath, loose-out-tight-in contrast",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "standoff",
+          "sect_quiet"
+        ],
+        "books": [
+          "yewujiang"
+        ],
+        "vibes": [
+          "清冷",
+          "妩媚"
+        ],
+        "families": [
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist",
+          "hips"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_09",
+      "slot": "garment",
+      "name": "维多利亚鲸骨束腰礼服",
+      "zh": "鲸骨束腰勒出极细腰身，羊腿袖长裙上身紧束，下由裙撑撑起层叠蛋糕剪裁，高腰线",
+      "en": "Victorian whalebone corset cinching an extreme waist, leg-of-mutton sleeves, tightly laced bodice over a hooped layered cake skirt",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "palace_court"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "端庄",
+          "妩媚"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist",
+          "hips"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_10",
+      "slot": "garment",
+      "name": "收腰骑装裙",
+      "zh": "收腰外套长裙剪裁贴出腰线，深色及膝裙配棕皮靴，英气利落便于行动",
+      "en": "waist-cinched coat over a skirt tracing the waistline, dark knee-length skirt with brown leather boots, brisk equestrian tailoring",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "travel_water_wind"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "飒爽",
+          "英气"
+        ],
+        "families": [
+          "western_combat"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist",
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_11",
+      "slot": "garment",
+      "name": "玄黑束裙利落",
+      "zh": "简简单单一身玄黑束裙，剪裁利落贴身，衬出高挑身段与干练腰线",
+      "en": "simple black fitted skirt in clean sharp cut, tall figure with a crisp capable waistline",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "standoff"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "清冷",
+          "端庄"
+        ],
+        "families": [
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_12",
+      "slot": "garment",
+      "name": "白绸系腰盈盈一握",
+      "zh": "一袭素白长裙，腰上系着纤细白绸，勾出盈盈一握的腰肢，裙身垂坠不露",
+      "en": "plain white long gown with a slender white silk sash at the waist, waist slim as to encircle in one hand, skirt falling in straight drape",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "清冷",
+          "娇柔"
+        ],
+        "families": [
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_13",
+      "slot": "garment",
+      "name": "低腰贴身长裙",
+      "zh": "低腰贴身长裙垂在胯骨上，上配短襦微露一段腰腹，裙身顺腿线贴垂",
+      "en": "low-rise body-hugging skirt sitting on the hip bones, short jacket baring a strip of waist, skirt clinging down the leg line",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_tribal"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "boudoir_leisure",
+          "battle_aerial"
+        ],
+        "vibes": [
+          "妩媚",
+          "妖异"
+        ],
+        "families": [
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist",
+          "hips",
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_14",
+      "slot": "garment",
+      "name": "齐腰襦裙收腰",
+      "zh": "齐腰襦裙上襦下裙，裙腰正束在腰肢最细处，裙褶自腰散开垂坠",
+      "en": "waist-high ruqun joined exactly at the slimmest waist, pleats spreading and draping from the waistband",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court",
+          "boudoir_leisure"
+        ],
+        "vibes": [
+          "端庄",
+          "娇柔"
+        ],
+        "families": [
+          "formal_court"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_15",
+      "slot": "garment",
+      "name": "宋制褙子直筒修长",
+      "zh": "直领对襟褙子两侧开衩垂至膝下，内长裙直筒修长，整体轮廓清瘦挺拔",
+      "en": "Song-style parallel-collar beizi slit at both sides below the knee over a straight slender dress, lean upright outline",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court"
+        ],
+        "vibes": [
+          "清冷",
+          "端庄"
+        ],
+        "families": [
+          "formal_court"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist",
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_16",
+      "slot": "garment",
+      "name": "明制袄裙端庄",
+      "zh": "交领袄裙琵琶袖，上袄及胯下配马面裙，身形端庄含蓄只显高挑",
+      "en": "Ming cross-collar jacket and mamian skirt with pipa sleeves, hip-length top, dignified reserved silhouette showing only height",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet"
+        ],
+        "vibes": [
+          "端庄"
+        ],
+        "families": [
+          "formal_court"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_17",
+      "slot": "garment",
+      "name": "紧身锦袍雪白蛮腰",
+      "zh": "淡紫锦袍紧身剪裁敞露一段雪白蛮腰，衣料贴出妖艳腰线",
+      "en": "pale-purple brocade jacket cut tight, baring a strip of snow-white waist, the fabric pressing an exotic waistline",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_tribal"
+        ],
+        "scenes": [
+          "palace_court",
+          "standoff"
+        ],
+        "books": [
+          "doupocangqiong"
+        ],
+        "vibes": [
+          "妖异",
+          "妩媚"
+        ],
+        "families": [
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist",
+          "hips"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_18",
+      "slot": "garment",
+      "name": "紧身皮衣露腰",
+      "zh": "紧身皮衣短至腰际露出一截腰，配短裙与古铜肤色，荒漠佣兵的野性身段",
+      "en": "tight leather outfit cropped at the waist baring a midriff strip, short skirt over bronzed skin, desert-mercenary wildness",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_tribal"
+        ],
+        "scenes": [
+          "battle_melee",
+          "travel_water_wind"
+        ],
+        "books": [
+          "doupocangqiong"
+        ],
+        "vibes": [
+          "飒爽",
+          "妩媚"
+        ],
+        "families": [
+          "martial"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist",
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_19",
+      "slot": "garment",
+      "name": "束身红裙玲珑",
+      "zh": "一袭红裙曳地束紧腰身，勾勒出修长玲珑的身段，裙色如神莲覆体",
+      "en": "floor-length red dress binding the waist, tracing a tall exquisite figure, red like a sacred lotus mantle",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "boudoir_leisure"
+        ],
+        "books": [
+          "yewujiang"
+        ],
+        "vibes": [
+          "妩媚",
+          "华贵"
+        ],
+        "families": [
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist",
+          "hips"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_20",
+      "slot": "garment",
+      "name": "合体银色裙袍",
+      "zh": "合体银色裙袍自肩顺腰贴垂，齐腰银发与裙色相映，身段在实色裙袍里隐现",
+      "en": "well-fitted silver robe-dress falling from shoulder along the waist, matched by waist-length silver hair, figure glimpsed through solid tailoring",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "standoff"
+        ],
+        "books": [
+          "doupocangqiong"
+        ],
+        "vibes": [
+          "清冷",
+          "端庄"
+        ],
+        "families": [
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "银发"
+        ],
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_21",
+      "slot": "garment",
+      "name": "呢料套裙收腰",
+      "zh": "深色呢料套裙腰身收得合体，高领长袖及踝裙摆，靠腰线与哑光呢料质感暗示身段",
+      "en": "dark wool suit-dress with a neatly nipped waist, high collar and long sleeves to an ankle hem, figure implied by waistline and matte wool",
+      "facets": {
+        "worlds": [
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_22",
+      "slot": "garment",
+      "name": "宫廷长裙合体剪裁",
+      "zh": "红底金边宫廷长裙合体剪裁承托身段，凹凸有致全在合体剪裁里",
+      "en": "court gown in gold-edged red, fitted tailoring carrying a statuesque figure, curves conveyed by the fit itself",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "palace_court",
+          "western_society"
+        ],
+        "books": [
+          "limingzhijian"
+        ],
+        "vibes": [
+          "端庄",
+          "华贵"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist",
+          "hips"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_23",
+      "slot": "garment",
+      "name": "旗袍式贴身高衩裙",
+      "zh": "类似旗袍的贴身长裙下摆开衩至大腿，行动间露一截雪白小腿，曲线贴身",
+      "en": "qipao-like clinging long dress slit to the thigh at the hem, a flash of snow-white calf in motion, body-hugging curves",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "boudoir_leisure",
+          "palace_court"
+        ],
+        "books": [
+          "doupocangqiong"
+        ],
+        "vibes": [
+          "妩媚"
+        ],
+        "families": [
+          "fitted_gown"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 3
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "legs",
+          "hips"
+        ],
+        "quotaPerBatch": 2
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_24",
+      "slot": "garment",
+      "name": "鳞片法衣贴身",
+      "zh": "鳞片法衣贴合身形如流水覆体，甲片随呼吸起伏，显腰身而不露",
+      "en": "scale-pattern ritual robe clinging like flowing water, scales rising with each breath, waistline shown not bared",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff",
+          "sect_quiet"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "妖异",
+          "清冷"
+        ],
+        "families": [
+          "martial"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist",
+          "hips"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_25",
+      "slot": "garment",
+      "name": "鲸骨束腰骑手服",
+      "zh": "收腰黑骑手服勒紧腰线，白衬衣长裤及膝皮靴外罩黑夹克，飒然利落",
+      "en": "black riding habit corseted at the waist, white shirt and trousers with knee-high boots under a black jacket, crisp and dashing",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "travel_water_wind"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "飒爽",
+          "英气"
+        ],
+        "families": [
+          "western_combat"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist",
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_26",
+      "slot": "garment",
+      "name": "蛮腰纱裙玉带",
+      "zh": "轻纱长裙曳地腰束玉带，蛮腰纤细裙裾贴出婀娜轮廓，玉足在裙下若隐若现",
+      "en": "gauze skirt trailing the ground with a jade belt at a slender waist, hem tracing a graceful outline, jade feet glimpsed beneath",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "travel_water_wind",
+          "boudoir_leisure"
+        ],
+        "books": [
+          "zhetian"
+        ],
+        "vibes": [
+          "妩媚",
+          "清冷"
+        ],
+        "families": [
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist",
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_27",
+      "slot": "garment",
+      "name": "竖纹束腰长裙",
+      "zh": "竖条纹锦缎长裙收腰剪裁，腰线以上紧束以下垂坠，显高挑沙漏身形",
+      "en": "vertically striped brocade gown cinched at the waist, laced above and draping below the waistline, elongated hourglass frame",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "western_society",
+          "palace_court"
+        ],
+        "vibes": [
+          "端庄",
+          "华贵"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist",
+          "hips"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_28",
+      "slot": "garment",
+      "name": "五色纱衣层叠",
+      "zh": "五色轻纱层叠罩体若隐若现，纱层随风开合，身段在薄纱之下朦胧可辨",
+      "en": "five-colored gauze layered over the body, translucent layers opening in the wind, figure half-legible beneath the veils",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_tribal"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "boudoir_leisure",
+          "battle_aerial"
+        ],
+        "books": [
+          "zhetian"
+        ],
+        "vibes": [
+          "妖异",
+          "妩媚"
+        ],
+        "families": [
+          "ethereal_boudoir"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 2
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist",
+          "hips",
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_29",
+      "slot": "garment",
+      "name": "魔女白袍高叉",
+      "zh": "白袍两侧开口很高，行走时露出笔直双腿，甜美皮相配阴暗底色",
+      "en": "white robe with very high side openings baring straight legs in motion, sweet face over a dark undercurrent",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "standoff"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "妖异",
+          "妩媚"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 3
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "魔女",
+          "魔女途径"
+        ],
+        "bodyFocus": [
+          "legs"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_30",
+      "slot": "garment",
+      "name": "象牙缎婚纱长拖裙",
+      "zh": "象牙色缎子婚纱长拖裙贴束上身，裙裾在身后拖出一长段，腰线高挺",
+      "en": "ivory satin wedding gown laced through the bodice, long train drawing behind, upright high waistline",
+      "facets": {
+        "worlds": [
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "端庄",
+          "娇柔"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "婚纱",
+          "新娘",
+          "婚礼"
+        ],
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_31",
+      "slot": "garment",
+      "name": "素色套裙无饰",
+      "zh": "素色羊毛套裙收腰合体，裙长及地，领口袖口素净无饰",
+      "en": "plain wool suit-dress with a neatly nipped waist, hem to the ground, collar and cuffs unadorned",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "western_society",
+          "sect_quiet"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_32",
+      "slot": "garment",
+      "name": "柱状长裙毛皮披风",
+      "zh": "及地长裙自肩直筒垂坠如柱，肩上覆一层毛皮短披风",
+      "en": "floor-length gown falling column-straight from the shoulders, a short fur cape over the shoulders",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "palace_court",
+          "western_society"
+        ],
+        "vibes": [
+          "端庄",
+          "华贵"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "shoulders"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "fa_sil_33",
+      "slot": "garment",
+      "name": "羊腿袖长裙荷叶边",
+      "zh": "羊腿袖长裙上身收束，领口衣襟镶一圈薄纱荷叶边，裙长及地",
+      "en": "leg-of-mutton-sleeve gown fitted through the bodice, a sheer ruffle edging collar and placket, hem to the ground",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "palace_court"
+        ],
+        "vibes": [
+          "端庄",
+          "娇柔"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "gender": [
+          "female"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "bodyFocus": [
+          "waist"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#silhouettes"
+      }
+    },
+    {
+      "id": "ma_rob_01",
+      "slot": "garment",
+      "name": "玄鉴双层褶衣小袍",
+      "zh": "内外两层褶衣小袍，外罩素白袍，大袖，衣摆利落，绀色大袖边纹墨色叶纹",
+      "en": "two-layer pleated short robe with a white outer robe, wide sleeves, clean hem, ink leaf-pattern on the indigo sleeve border",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "文修",
+          "世家公子"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_02",
+      "slot": "garment",
+      "name": "直襟广袖道袍",
+      "zh": "雪白直襟长袍广袖垂落，衣袂无纹，腰间垂一缕宫绦",
+      "en": "snow-white straight-lapel robe with wide plain sleeves, a palace-knot cord hanging at the waist",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "travel_water_wind"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "清冷",
+          "端庄"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "道修",
+          "文修"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_03",
+      "slot": "garment",
+      "name": "对襟直领玄衣鹤羽",
+      "zh": "对襟直领白纹玄衣，肩头缀鹤羽，礼服端庄",
+      "en": "parallel-collar straight-neck dark robe with white patterning, crane feathers at the shoulders, ceremonial dignity",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "standoff"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "端庄",
+          "华贵"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "帝王",
+          "世家公子"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_04",
+      "slot": "garment",
+      "name": "鹤氅羽氅",
+      "zh": "鹤氅披身羽氅垂坠，以羽饰为贵",
+      "en": "crane cloak draped over the shoulders, feather mantle prized above all vestments",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "清冷",
+          "华贵"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "道修",
+          "老祖"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_05",
+      "slot": "garment",
+      "name": "观化道玄纹道袍",
+      "zh": "白底金边玄纹黑云道袍，腰系紫丝绦，头戴白纱长冠",
+      "en": "black-cloud daoist robe on a white base with gold trim, purple silk sash, long white gauze crown",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "standoff"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "清冷",
+          "妖异"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "道修",
+          "老祖"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "观化道"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_06",
+      "slot": "garment",
+      "name": "明阳墨袍麒麟金纹",
+      "zh": "墨袍绣麒麟金纹，两袖边缘带金，帝裔贵气内敛",
+      "en": "ink robe embroidered with a gold qilin, gold edging both sleeves, restrained imperial lineage",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "standoff"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "华贵",
+          "端庄"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "帝王",
+          "世家公子"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "明阳",
+          "帝裔"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_07",
+      "slot": "garment",
+      "name": "帝王玄衣衮服",
+      "zh": "白罗中单外罩玄衣衮服，黻领青缘，头戴前圆后方无旒帝冠",
+      "en": "dark ceremonial emperor's robe over a white silk under-robe, patterned collar with blue-green trim, round-front flat-back crown without tassels",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "端庄",
+          "华贵"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "帝王"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "帝王",
+          "皇帝",
+          "君主"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_08",
+      "slot": "garment",
+      "name": "月白儒衫云纹",
+      "zh": "月白儒衫布浅灰云纹，两袖飘飘衣袂翻飞，头戴儒冠",
+      "en": "moon-white scholar's robe with pale grey cloud patterning, sleeves flying, scholar's cap",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "eastern_wuxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "学者",
+          "文修"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_09",
+      "slot": "garment",
+      "name": "青衫书生",
+      "zh": "青衫儒生长袍直筒，袖口整洁，书卷气清瘦",
+      "en": "blue-gowned scholar in a straight robe, tidy cuffs, lean bookish air",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "eastern_wuxia",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "travel_water_wind"
+        ],
+        "vibes": [
+          "清冷",
+          "端庄"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "学者",
+          "文修"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_10",
+      "slot": "garment",
+      "name": "释门棕袍宽袖",
+      "zh": "棕袍袖口宽大，头顶戒疤，手持青铜禅杖",
+      "en": "brown monk's robe with wide cuffs, ordination scars on the scalp, bronze staff in hand",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "travel_water_wind"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "僧侣"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "僧侣",
+          "和尚",
+          "释门",
+          "佛门"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_11",
+      "slot": "garment",
+      "name": "金纹袈裟袒半臂",
+      "zh": "淡棕禅衣披金纹袈裟，袒半臂精壮，赤足腰系青绸",
+      "en": "pale-brown robe under a gold-patterned kasaya, one sinewy shoulder bared, bare feet with a blue sash",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "battle_melee"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "端庄",
+          "妖异"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "僧侣"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "僧侣",
+          "和尚",
+          "释门",
+          "佛门"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_12",
+      "slot": "garment",
+      "name": "江湖青衫长袍",
+      "zh": "江湖客青衫长袍洗得发旧，袖口挽起，腰悬长剑",
+      "en": "wanderer's worn blue robe with rolled cuffs and a long sword at the waist",
+      "facets": {
+        "worlds": [
+          "eastern_wuxia",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "travel_water_wind",
+          "standoff",
+          "battle_melee"
+        ],
+        "books": [
+          "fanrenxiuxianzhuan"
+        ],
+        "vibes": [
+          "飒爽",
+          "清冷"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "散修",
+          "文修"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_13",
+      "slot": "garment",
+      "name": "散修洗旧灰袍",
+      "zh": "散修灰袍洗旧泛白，通身无饰，藏锋饰拙",
+      "en": "rogue cultivator's washed-out grey robe, utterly unadorned, edge concealed in plainness",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "travel_water_wind",
+          "standoff"
+        ],
+        "books": [
+          "fanrenxiuxianzhuan"
+        ],
+        "vibes": [
+          "清冷",
+          "端庄"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "散修"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_14",
+      "slot": "garment",
+      "name": "单色大袖长衣",
+      "zh": "单色大袖长衣素净无纹，下裳及地，不系腰带不佩饰",
+      "en": "single-color wide-sleeved robe, patternless, hem to the ground, no belt no ornaments",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "battle_aerial"
+        ],
+        "books": [
+          "yewujiang"
+        ],
+        "vibes": [
+          "清冷",
+          "端庄"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "文修",
+          "武修"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_15",
+      "slot": "garment",
+      "name": "羽衣白鞋白袜",
+      "zh": "羽衣宽袍大袖飘逸若仙，白鞋白袜纤尘不染",
+      "en": "feathered robe drifting like an immortal, white shoes and stockings immaculate",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_aerial",
+          "sect_quiet"
+        ],
+        "books": [
+          "yewujiang"
+        ],
+        "vibes": [
+          "清冷",
+          "华贵"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "道修",
+          "文修"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_16",
+      "slot": "garment",
+      "name": "冕旒玉圭帝装",
+      "zh": "金色珠冠冕旒垂面前，一手执玉圭，玺印悬浮身侧",
+      "en": "gold-bead tasselled crown before the face, jade scepter in hand, seal hovering at his side",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court"
+        ],
+        "books": [
+          "yewujiang",
+          "zhetian"
+        ],
+        "vibes": [
+          "华贵",
+          "端庄"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "帝王"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "帝王",
+          "皇帝",
+          "君主"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_17",
+      "slot": "garment",
+      "name": "妖庭银线龟纹黑衣",
+      "zh": "单色黑衣上以银线勾勒龟纹如星河，披发",
+      "en": "single-color black robe traced with silver tortoise patterns like a star river, hair unbound",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "standoff"
+        ],
+        "books": [
+          "yewujiang"
+        ],
+        "vibes": [
+          "妖异",
+          "清冷"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "文修",
+          "世家公子"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "妖庭"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_18",
+      "slot": "garment",
+      "name": "襕衫世家公子",
+      "zh": "襕衫及膝下摆接一道横襕，腰束大带，世家公子清雅",
+      "en": "knee-length lan robe with a horizontal hem band and wide sash, elegant young patrician",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "世家公子",
+          "学者"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_19",
+      "slot": "garment",
+      "name": "曲裾深衣",
+      "zh": "曲裾深衣绕襟层层缠裹，玄色纁边，佩玉垂腰",
+      "en": "curved-hem deep robe wrapped in coiling layers, black with red trim, jade pendants at the waist",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "palace_court",
+          "sect_quiet"
+        ],
+        "vibes": [
+          "端庄",
+          "华贵"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "官吏",
+          "世家公子"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_20",
+      "slot": "garment",
+      "name": "直裰中单",
+      "zh": "直裰通身直缝对襟，内衬中单，儒道皆宜",
+      "en": "straight-seamed robe worn open over an under-robe, fit for scholar or daoist alike",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "travel_water_wind"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "文修",
+          "道修",
+          "学者"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_21",
+      "slot": "garment",
+      "name": "圆领襕袍革带",
+      "zh": "圆领襕袍窄袖及膝，腰束革带，官常服制",
+      "en": "round-collared knee-length robe with narrow sleeves and a leather belt, official court wear",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "standoff"
+        ],
+        "vibes": [
+          "端庄"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "官吏",
+          "武将"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_22",
+      "slot": "garment",
+      "name": "阴司黑袍",
+      "zh": "一身黑衣暗沉无光，衣料里蒙着阴世晦气",
+      "en": "all-black robe dull and lightless, the cloth tinged with netherworld gloom",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "standoff",
+          "sect_quiet"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "妖异",
+          "清冷"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "文修",
+          "官吏"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "阴司",
+          "鬼修"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_23",
+      "slot": "garment",
+      "name": "巫神教兜帽黑袍",
+      "zh": "黑袍兜帽压低遮住半张脸，披麻布长袍垂坠",
+      "en": "hooded black robe shading half the face, hemp cloth falling straight",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "standoff",
+          "sect_quiet"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "妖异"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "巫祝",
+          "刺客"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "巫神教"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_24",
+      "slot": "garment",
+      "name": "司天监白衣",
+      "zh": "一袭白衣宽袍大袖，发须披散，素净如炼金术师",
+      "en": "plain white wide-sleeved robe, hair and beard loose, alchemist plainness",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "palace_court"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "清冷",
+          "妖异"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "学者",
+          "官吏"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "司天监"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_25",
+      "slot": "garment",
+      "name": "紫袍玉带排场",
+      "zh": "紫蟒锦袍配碧玉高冠与玉带，排场贵气逼人",
+      "en": "purple python-pattern brocade with a jade crown and belt, full pomp",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "standoff"
+        ],
+        "books": [
+          "fanrenxiuxianzhuan"
+        ],
+        "vibes": [
+          "华贵",
+          "端庄"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "官吏",
+          "老祖"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_26",
+      "slot": "garment",
+      "name": "麻衣高冠赤足",
+      "zh": "麻衣高冠赤足，苦修士的清贫相",
+      "en": "hemp robe, tall crown, bare feet, an ascetic's poverty",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "travel_water_wind"
+        ],
+        "books": [
+          "fanrenxiuxianzhuan"
+        ],
+        "vibes": [
+          "清冷",
+          "端庄"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "散修",
+          "僧侣"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "苦修士",
+          "苦修"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_27",
+      "slot": "garment",
+      "name": "魔道黑袍金纹",
+      "zh": "黑袍暗金纹若隐若现，袖口与襟缘金线收边",
+      "en": "black robe with dim gold sigils surfacing, cuffs and placket bound in gold thread",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_spell"
+        ],
+        "books": [
+          "fanrenxiuxianzhuan",
+          "zhetian"
+        ],
+        "vibes": [
+          "妖异",
+          "清冷"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "老祖",
+          "散修"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "魔道",
+          "魔修"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_28",
+      "slot": "garment",
+      "name": "素纱禅衣",
+      "zh": "素纱禅衣轻薄如雾罩在里衣之外，若隐若现",
+      "en": "plain gauze robe hanging like mist over the inner garment",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "boudoir_leisure"
+        ],
+        "vibes": [
+          "清冷",
+          "端庄"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "道修",
+          "文修"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "禅衣",
+          "佛门",
+          "僧侣"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_29",
+      "slot": "garment",
+      "name": "大袖衫披发",
+      "zh": "大袖衫衣袂曳地，黑发披散如瀑，气度随性",
+      "en": "wide-sleeved gown sweeping the ground, black hair loose as a waterfall, easy grandeur",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "standoff",
+          "battle_aerial"
+        ],
+        "books": [
+          "zhetian"
+        ],
+        "vibes": [
+          "飒爽",
+          "清冷"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "文修",
+          "世家公子"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_rob_30",
+      "slot": "garment",
+      "name": "文官品袍补子",
+      "zh": "圆领品袍胸前织补子禽鸟，乌纱帽在顶，腰束玉带",
+      "en": "round-collared rank robe with a bird rank-badge woven at the chest, black gauze cap, jade belt",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "standoff"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "端庄",
+          "华贵"
+        ],
+        "families": [
+          "robe"
+        ],
+        "roleTypes": [
+          "官吏"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "文官",
+          "官员",
+          "朝臣"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#robes_literati"
+      }
+    },
+    {
+      "id": "ma_arm_01",
+      "slot": "garment",
+      "name": "明光铠",
+      "zh": "明光铠胸前护镜圆亮如月，兽首吞肩，甲片层叠，战袍衬里",
+      "en": "bright-mirror armor with round polished breast-mirrors, beast-head pauldrons swallowing the shoulders, layered plates over a war-robe lining",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "vibes": [
+          "英气",
+          "华贵"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "武将"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_02",
+      "slot": "garment",
+      "name": "山文甲",
+      "zh": "山文甲甲片如山字互锁，护肩护腕俱全，金银饰件点缀",
+      "en": "mountain-pattern armor of interlocked plates with full pauldrons and bracers, gold-silver fittings",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "vibes": [
+          "英气",
+          "华贵"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "武将"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_03",
+      "slot": "garment",
+      "name": "细鳞甲",
+      "zh": "细鳞甲甲片细密如鱼鳞，随体起伏泛冷光",
+      "en": "fine-scale armor dense as fish scales, cold light shifting with the body",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_aerial"
+        ],
+        "vibes": [
+          "英气",
+          "清冷"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "武将",
+          "武修"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_04",
+      "slot": "garment",
+      "name": "乌金甲披袍",
+      "zh": "乌金甲外披玄色披袍，甲身乌沉嵌金兽眸，武人气",
+      "en": "dark-gold armor under a black mantle, beast eyes set in gold on the dark plates, a warrior's menace",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "英气",
+          "妖异"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "武将",
+          "武修"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_05",
+      "slot": "garment",
+      "name": "宋步人甲",
+      "zh": "步人甲头盔面甲披膊腿甲俱全，重重甲片防护周全",
+      "en": "foot-soldier armor with helmet face-guard pauldrons and leg armor complete, plates layered head to foot",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "vibes": [
+          "英气",
+          "端庄"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "武将"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_06",
+      "slot": "garment",
+      "name": "明布面甲",
+      "zh": "布面甲外罩厚布面钉甲泡，铜钉成行，内衬铁片",
+      "en": "cloth-faced armor studded with brass bosses in rows, iron plates beneath",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "vibes": [
+          "英气",
+          "端庄"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "武将",
+          "军官"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_07",
+      "slot": "garment",
+      "name": "曳撒贴里战袍",
+      "zh": "曳撒贴里圆领窄袖，下摆分裙便于骑乘",
+      "en": "yisan under-robe round-collar narrow sleeves with a split skirt hem built for the saddle",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "battle_melee",
+          "travel_water_wind"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "飒爽",
+          "英气"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "军官",
+          "武将"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_08",
+      "slot": "garment",
+      "name": "飞鱼服劲装",
+      "zh": "飞鱼服锦缎劲装，腰悬制式佩刀，窄袖收口",
+      "en": "flying-fish brocade uniform, regulation saber at the waist, narrow bound cuffs",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff",
+          "palace_court"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "英气",
+          "华贵"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "捕快",
+          "军官"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "锦衣卫",
+          "打更人",
+          "飞鱼服"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_09",
+      "slot": "garment",
+      "name": "束腕护臂战裙",
+      "zh": "战袍束腕护臂，下着甲片重叠战裙，腰悬长刀",
+      "en": "war robe with bound wrists and vambraces, plated war-skirt below, long saber at the waist",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "vibes": [
+          "英气",
+          "飒爽"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "武将",
+          "武修"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_10",
+      "slot": "garment",
+      "name": "山越皮甲兽皮",
+      "zh": "山越武士皮甲兽皮披身，兽骨长矛在手，断发纹身",
+      "en": "hill-clan warrior in hide armor and beast pelts, bone spear in hand, cropped hair and tattoos",
+      "facets": {
+        "worlds": [
+          "eastern_tribal"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "飒爽",
+          "妖异"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "武修",
+          "巫祝"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "山越",
+          "蛮族"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_11",
+      "slot": "garment",
+      "name": "秦甲方甲片",
+      "zh": "秦甲方甲片层层编缀，玄黑甲身，头盔护颈",
+      "en": "Qin armor of square plates laced in rows, black shell with a neck-guarded helmet",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "vibes": [
+          "英气",
+          "端庄"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "武将"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_12",
+      "slot": "garment",
+      "name": "汉玄甲绛战袍",
+      "zh": "汉军玄甲衬绛色战袍，长剑在手",
+      "en": "Han black armor over a crimson war robe, long sword drawn",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "vibes": [
+          "英气",
+          "飒爽"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "武将",
+          "军官"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_13",
+      "slot": "garment",
+      "name": "黑差服短披风绑锣",
+      "zh": "玄黑制式差服外罩短披风，胸前绑一面铜锣，腰牌佩刀齐悬",
+      "en": "regulation black constable garb with short cape, a bronze gong strapped to the chest, waist tablet and saber",
+      "facets": {
+        "worlds": [
+          "eastern_imperial",
+          "eastern_wuxia"
+        ],
+        "scenes": [
+          "standoff",
+          "battle_melee"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "端庄",
+          "英气"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "捕快"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "打更人",
+          "差役"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_14",
+      "slot": "garment",
+      "name": "捕快红滚边狴犴",
+      "zh": "捕快玄色为底领口袖口红滚边，胸口绣狴犴",
+      "en": "constable black with red-bound collar and cuffs, bixi beast embroidered on the chest",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "standoff",
+          "sect_quiet"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "端庄"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "捕快"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "捕快",
+          "衙役"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_15",
+      "slot": "garment",
+      "name": "军伍铠甲腰刀",
+      "zh": "军伍铠甲头盔俱全，腰刀悬侧，戎装整肃",
+      "en": "full field armor and helmet, saber slung at the side, martial bearing",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "books": [
+          "dafengdagengren"
+        ],
+        "vibes": [
+          "英气",
+          "端庄"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "军官",
+          "武将"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_16",
+      "slot": "garment",
+      "name": "龙袍九龙冠",
+      "zh": "九龙袍金线绣龙盘身，头戴九龙冠，帝威迫人",
+      "en": "nine-dragon robe in gold thread, nine-dragon crown, imperial pressure",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "palace_court",
+          "battle_aerial"
+        ],
+        "books": [
+          "zhetian"
+        ],
+        "vibes": [
+          "华贵",
+          "端庄"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "帝王"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "帝王",
+          "皇帝",
+          "君主"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_17",
+      "slot": "garment",
+      "name": "神铁甲胄只露双眼",
+      "zh": "神铁甲胄覆全身只留一双眼睛在外",
+      "en": "god-iron armor covering all but a pair of eyes",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_aerial",
+          "standoff"
+        ],
+        "books": [
+          "zhetian"
+        ],
+        "vibes": [
+          "妖异",
+          "英气"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "武将",
+          "武修"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_18",
+      "slot": "garment",
+      "name": "乌眸虎灵甲",
+      "zh": "乌金灵甲甲身浮出乌眸虎纹，灵甲随真炁流转",
+      "en": "dark-gold spirit armor with dark-eyed tiger motifs surfacing, aura flowing through the plates",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "妖异",
+          "英气"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "武修"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_19",
+      "slot": "garment",
+      "name": "银白软甲毛发间隙",
+      "zh": "银白色软甲，甲衣间隙梳理出长长的灰白色毛发",
+      "en": "silver-white soft armor with long grey-white fur combed through the gaps between plates",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "palace_court"
+        ],
+        "books": [
+          "xuanjianxianzu"
+        ],
+        "vibes": [
+          "妖异",
+          "华贵"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "帝王",
+          "武修"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_20",
+      "slot": "garment",
+      "name": "内金衣外银甲",
+      "zh": "内着薄金衣外罩银甲，黄金面罩覆面",
+      "en": "thin gold garment within, silver armor without, gold face-mask covering the face",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "palace_court"
+        ],
+        "books": [
+          "yewujiang"
+        ],
+        "vibes": [
+          "华贵",
+          "英气"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "武将"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "黄金面罩",
+          "面罩"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_21",
+      "slot": "garment",
+      "name": "符文轻甲罩素衣",
+      "zh": "素衣之外罩一层符文流转的轻甲，甲面符光明灭",
+      "en": "plain robe under light armor with flowing sigils, glyph-light flickering on the plates",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_spell",
+          "standoff"
+        ],
+        "books": [
+          "yewujiang"
+        ],
+        "vibes": [
+          "清冷",
+          "英气"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "武修"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_22",
+      "slot": "garment",
+      "name": "制式甲胄黑巾蒙面",
+      "zh": "制式甲胄连面部覆盖，以黑巾将面孔也遮住",
+      "en": "standard-issue armor with the face wrapped and hidden in black cloth",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "books": [
+          "yewujiang"
+        ],
+        "vibes": [
+          "妖异",
+          "英气"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "武修",
+          "刺客"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_23",
+      "slot": "garment",
+      "name": "护卫军铁甲长枪",
+      "zh": "护卫军铁甲持长枪列阵，甲面反光",
+      "en": "guard troops in iron armor with long spears ranked, light glancing off the plates",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "books": [
+          "doupocangqiong"
+        ],
+        "vibes": [
+          "英气",
+          "端庄"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "军官"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "护卫军",
+          "护卫"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_24",
+      "slot": "garment",
+      "name": "妖族鳞甲宝衣",
+      "zh": "鳞甲炼成的宝衣贴身泛虹光",
+      "en": "treasure robe refined from scales, iridescent against the body",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_spell",
+          "palace_court"
+        ],
+        "books": [
+          "zhetian"
+        ],
+        "vibes": [
+          "妖异",
+          "华贵"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "文修",
+          "帝王"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "妖族"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_25",
+      "slot": "garment",
+      "name": "血修罗血袍重剑",
+      "zh": "宽大血袍如凝血垂坠，血红重剑负背",
+      "en": "blood-red robe hanging like clotted gore, blood-red greatsword slung on the back",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "books": [
+          "doupocangqiong"
+        ],
+        "vibes": [
+          "妖异"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "武修"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "血修罗"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_26",
+      "slot": "garment",
+      "name": "黑角域黑衣劲装",
+      "zh": "黑衣劲装腰佩武器，黑雾缠身",
+      "en": "black garb bound tight, weapon at the waist, black mist clinging",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "books": [
+          "doupocangqiong"
+        ],
+        "vibes": [
+          "妖异"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "武修",
+          "刺客"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "黑角域"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_27",
+      "slot": "garment",
+      "name": "唐圆领窄袖战袍",
+      "zh": "唐制圆领窄袖战袍便于骑射，绯黑二色",
+      "en": "Tang round-collar narrow-sleeved war robe built for mounted archery, crimson or black",
+      "facets": {
+        "worlds": [
+          "eastern_imperial"
+        ],
+        "scenes": [
+          "battle_melee",
+          "battle_aerial"
+        ],
+        "vibes": [
+          "飒爽",
+          "英气"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "武将"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_28",
+      "slot": "garment",
+      "name": "魔焰门红衣魔火",
+      "zh": "红衣披身青黑魔火缠袖",
+      "en": "red robes with blue-black devil fire winding the sleeves",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ],
+        "books": [
+          "fanrenxiuxianzhuan"
+        ],
+        "vibes": [
+          "妖异"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "老祖",
+          "散修"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "魔焰门"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_29",
+      "slot": "garment",
+      "name": "佣兵皮衣裸臂",
+      "zh": "粗糙皮衣裸露一条臂膀，胸口佣兵团徽章，腰佩武器",
+      "en": "rough leather gear baring one arm, mercenary company badge on the chest, weapon at the waist",
+      "facets": {
+        "worlds": [
+          "eastern_xianxia",
+          "eastern_tribal"
+        ],
+        "scenes": [
+          "battle_melee",
+          "travel_water_wind"
+        ],
+        "books": [
+          "doupocangqiong"
+        ],
+        "vibes": [
+          "飒爽"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "武修",
+          "平民"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "佣兵"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_arm_30",
+      "slot": "garment",
+      "name": "蛮族兽皮衣",
+      "zh": "兽皮衣裹身赤裸一条臂膀，古铜肌体，乱发披肩",
+      "en": "beast-pelt garb with one arm bared, bronze body, wild hair loose on the shoulders",
+      "facets": {
+        "worlds": [
+          "eastern_tribal"
+        ],
+        "scenes": [
+          "battle_melee",
+          "standoff"
+        ],
+        "books": [
+          "zhetian"
+        ],
+        "vibes": [
+          "飒爽",
+          "妖异"
+        ],
+        "families": [
+          "martial"
+        ],
+        "roleTypes": [
+          "武修",
+          "平民"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "蛮族",
+          "野蛮人"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
+      }
+    },
+    {
+      "id": "ma_wes_01",
+      "slot": "garment",
+      "name": "双排扣礼服大衣",
+      "zh": "黑色双排扣礼服大衣扣至顶，内白衬衣黑马甲",
+      "en": "black double-breasted frock coat buttoned high, white shirt and black waistcoat within",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "端庄"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "绅士"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_02",
+      "slot": "garment",
+      "name": "燕尾服马甲怀表",
+      "zh": "燕尾服配黑马甲，金链怀表横过胸前，领结利落",
+      "en": "tailcoat with black waistcoat, gold watch chain across the chest, crisp bow tie",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "端庄",
+          "华贵"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "绅士"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_03",
+      "slot": "garment",
+      "name": "神职教士长袍",
+      "zh": "纯黑双排扣长袍垂至脚踝，黑色软帽崭亮皮靴",
+      "en": "pure black double-breasted clerical robe to the ankles, black soft hat, polished boots",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "端庄",
+          "妖异"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "神职"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "神职",
+          "教士",
+          "牧师",
+          "主教"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_04",
+      "slot": "garment",
+      "name": "高领风衣刺客装",
+      "zh": "高领黑风衣掩住颈线，暗袋贴身，靴底无声",
+      "en": "high-collared black coat hiding the neck line, concealed pockets, silent soles",
+      "facets": {
+        "worlds": [
+          "victorian_gothic",
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_combat",
+          "standoff"
+        ],
+        "vibes": [
+          "妖异",
+          "清冷"
+        ],
+        "families": [
+          "western_combat"
+        ],
+        "roleTypes": [
+          "刺客"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "刺客",
+          "杀手"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_05",
+      "slot": "garment",
+      "name": "圆顶硬礼帽雨伞",
+      "zh": "圆顶硬礼帽压得端正，手边一卷直的雨伞",
+      "en": "bowler hat set square, a furled umbrella at hand",
+      "facets": {
+        "worlds": [
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "端庄"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "绅士",
+          "学者"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_06",
+      "slot": "garment",
+      "name": "领主素色大氅",
+      "zh": "金色镶边黑色外套几乎朴素，绶带符印挂身，领主气度",
+      "en": "gold-edged black coat of almost plain cut, sash and sigil hanging, a lord's measure",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "palace_court",
+          "western_society"
+        ],
+        "books": [
+          "limingzhijian"
+        ],
+        "vibes": [
+          "华贵",
+          "端庄"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "绅士",
+          "帝王"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "领主"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_07",
+      "slot": "garment",
+      "name": "秘仪学者长袍",
+      "zh": "深色学者长袍袖口磨旧，怀表细链垂出袋外",
+      "en": "dark scholar's robe with worn cuffs, fine watch chain trailing from the pocket",
+      "facets": {
+        "worlds": [
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "western_society"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "学者"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "学者",
+          "秘仪"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_08",
+      "slot": "garment",
+      "name": "蒸汽工装皮大衣",
+      "zh": "蒸汽时代工装皮大衣油亮耐磨，口袋钉满铜扣",
+      "en": "steam-era leather work coat, oiled and hard-worn, brass buttons studding the pockets",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "western_combat"
+        ],
+        "vibes": [
+          "端庄"
+        ],
+        "families": [
+          "western_combat"
+        ],
+        "roleTypes": [
+          "平民"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "工装",
+          "工程师",
+          "工人"
+        ]
+      },
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_09",
+      "slot": "garment",
+      "name": "半高丝绸礼帽绅士",
+      "zh": "半高丝绸礼帽压额，白衬衣黑领结，手杖怀表齐备",
+      "en": "half-high silk hat shading the brow, white shirt with black bow tie, cane and pocket watch complete",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "端庄"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "绅士"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_10",
+      "slot": "garment",
+      "name": "平民工人制服",
+      "zh": "灰蓝工人制服配浅棕鸭舌帽，袖口磨白",
+      "en": "grey-blue workman's uniform with a pale-brown flat cap, whitened cuffs",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "端庄"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "平民"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "平民",
+          "工人"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_11",
+      "slot": "garment",
+      "name": "管家长燕尾服",
+      "zh": "长款燕尾服一丝不苟，白手套交叠身前",
+      "en": "full-length tailcoat immaculate, white gloves folded before him",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "端庄"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "绅士",
+          "平民"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "管家"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_12",
+      "slot": "garment",
+      "name": "船长制服厚呢大衣",
+      "zh": "船长制服外披厚呢军大衣，烟斗在手，袖口盐渍",
+      "en": "captain's uniform under a heavy wool greatcoat, pipe in hand, salt-stained cuffs",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "western_society",
+          "travel_water_wind"
+        ],
+        "books": [
+          "limingzhijian"
+        ],
+        "vibes": [
+          "英气",
+          "端庄"
+        ],
+        "families": [
+          "western_combat"
+        ],
+        "roleTypes": [
+          "军官",
+          "绅士"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "船长",
+          "水手"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_13",
+      "slot": "garment",
+      "name": "海军将军服红绶带",
+      "zh": "深蓝海军将军服缀红绶带，肩章金星",
+      "en": "deep-blue navy general's coat with a red sash and starred epaulettes",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "华贵",
+          "英气"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "军官"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "海军",
+          "将军"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_14",
+      "slot": "garment",
+      "name": "警察黑白格制服",
+      "zh": "黑底白格制服软帽镶徽，肩章银星",
+      "en": "black-and-white checked constable uniform, emblem-bound soft hat, starred shoulder boards",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "western_combat"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "端庄"
+        ],
+        "families": [
+          "western_combat"
+        ],
+        "roleTypes": [
+          "捕快",
+          "军官"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "警察",
+          "治安官"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_15",
+      "slot": "garment",
+      "name": "血族绅士燕尾服",
+      "zh": "血族绅士燕尾服丝绸礼帽，无扣无绑带皮鞋，苍白肤色",
+      "en": "vampire gentleman in tailcoat and silk hat, laceless slip-on shoes, pallid complexion",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "妖异",
+          "华贵"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "绅士"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "血族",
+          "吸血鬼"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_16",
+      "slot": "garment",
+      "name": "白银城黑色紧身衣",
+      "zh": "不同于北大陆风格的黑色紧身衣勾出瘦削身形",
+      "en": "body-hugging black garb unlike any northern-mainland cut, tracing a gaunt frame",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_combat",
+          "standoff"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "妖异"
+        ],
+        "families": [
+          "western_combat"
+        ],
+        "roleTypes": [
+          "文修",
+          "刺客"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "白银城"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_17",
+      "slot": "garment",
+      "name": "公学深蓝校服",
+      "zh": "深蓝公学校服金纽扣成排，长裤笔挺",
+      "en": "deep-blue public-school uniform with ranked gold buttons, crisp trousers",
+      "facets": {
+        "worlds": [
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society",
+          "sect_quiet"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "学者",
+          "平民"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "学生",
+          "公学",
+          "校服"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_18",
+      "slot": "garment",
+      "name": "教授黑呢立领礼服",
+      "zh": "六十年前款黑呢立领礼服剪裁讲究，杖头乌黑",
+      "en": "decades-old black wool high-collared frock coat finely cut, ebony cane head",
+      "facets": {
+        "worlds": [
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society",
+          "sect_quiet"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "学者"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "教授"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_19",
+      "slot": "garment",
+      "name": "深绿院袍",
+      "zh": "深绿院袍垂坠，辩论场上的学袍气",
+      "en": "deep-green university gown hanging heavy, debating-hall academia",
+      "facets": {
+        "worlds": [
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society",
+          "standoff"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "端庄"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "学者"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "院袍",
+          "学生"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_20",
+      "slot": "garment",
+      "name": "黑教士袍银十字",
+      "zh": "黑色教士袍垂地，胸前银十字一枚",
+      "en": "black clerical gown to the floor, a single silver cross at the chest",
+      "facets": {
+        "worlds": [
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "神职"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "神职",
+          "教士",
+          "牧师"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_21",
+      "slot": "garment",
+      "name": "牛角扣粗花呢大衣",
+      "zh": "粗花呢短大衣四颗黑牛角扣，浅灰格纹裤薄围巾",
+      "en": "tweed short coat with four black duffle toggles, pale-grey checked trousers, thin scarf",
+      "facets": {
+        "worlds": [
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society",
+          "travel_water_wind"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "学者",
+          "平民"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_22",
+      "slot": "garment",
+      "name": "猎装帽檐压低",
+      "zh": "深灰猎装短上衣多袋，帽檐压得很低，外勤短大衣袖口磨白，腰侧皮鞘",
+      "en": "grey hunting jacket with working pockets, cap brim pressed very low, service coat cuffs worn white, leather scabbard at the hip",
+      "facets": {
+        "worlds": [
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_combat",
+          "travel_water_wind"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "飒爽",
+          "清冷"
+        ],
+        "families": [
+          "western_combat"
+        ],
+        "roleTypes": [
+          "猎人",
+          "刺客"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment"
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_23",
+      "slot": "garment",
+      "name": "灰绿军装钢盔",
+      "zh": "灰绿军装配步枪钢盔，卡其臂章绣小红王冠",
+      "en": "grey-green field uniform with rifle-steel helmet, khaki armband stitched with a small red crown",
+      "facets": {
+        "worlds": [
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_combat"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "端庄",
+          "英气"
+        ],
+        "families": [
+          "western_combat"
+        ],
+        "roleTypes": [
+          "军官"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "士兵",
+          "军人"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_24",
+      "slot": "garment",
+      "name": "督察灰风衣",
+      "zh": "督察灰风衣领子翻高，内衬铜扣制服，怀揣委任文书",
+      "en": "inspector's grey trench coat with turned-up collar over a brass-buttoned uniform, warrant papers inside",
+      "facets": {
+        "worlds": [
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society",
+          "standoff"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "western_combat"
+        ],
+        "roleTypes": [
+          "捕快",
+          "官吏"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "督察",
+          "侦探",
+          "警察"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_25",
+      "slot": "garment",
+      "name": "帝国将军呢大衣披肩",
+      "zh": "深蓝帝国将军制服带金色流苏绶带，厚呢军大衣披挂双肩当大氅",
+      "en": "deep-blue imperial general's uniform with gold tassel sash, heavy wool greatcoat draped cape-like over both shoulders",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "palace_court",
+          "western_combat"
+        ],
+        "books": [
+          "limingzhijian"
+        ],
+        "vibes": [
+          "华贵",
+          "英气"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "军官"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "将军",
+          "军官"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_26",
+      "slot": "garment",
+      "name": "白色技师短袍",
+      "zh": "白色及膝短袍形似法袍，胸前佩帝国徽记，袖口微挽",
+      "en": "white knee-length technician's robe like a vestment, imperial insignia on the chest, cuffs rolled",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "sect_quiet",
+          "western_society"
+        ],
+        "books": [
+          "limingzhijian"
+        ],
+        "vibes": [
+          "端庄",
+          "清冷"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "学者"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "技师",
+          "工匠"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_27",
+      "slot": "garment",
+      "name": "法袍尖顶帽",
+      "zh": "暗蓝星辉法袍华贵垂坠，头戴尖顶帽，法杖为身份核心",
+      "en": "arcane-blue starlit robe falling rich and heavy, pointed hat, staff as the core of identity",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "battle_spell",
+          "sect_quiet"
+        ],
+        "books": [
+          "limingzhijian"
+        ],
+        "vibes": [
+          "华贵",
+          "妖异"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "文修",
+          "学者"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "法师",
+          "魔法师",
+          "巫师"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_28",
+      "slot": "garment",
+      "name": "白骑士甲祷文胸甲",
+      "zh": "厚重白骑士甲胸甲铭刻祷文，全覆盖式头盔",
+      "en": "heavy white knight's armor, breastplate engraved with liturgy, full-cover helm",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "western_combat"
+        ],
+        "books": [
+          "limingzhijian"
+        ],
+        "vibes": [
+          "端庄",
+          "英气"
+        ],
+        "families": [
+          "western_combat"
+        ],
+        "roleTypes": [
+          "武将"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "骑士",
+          "圣堂"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_29",
+      "slot": "garment",
+      "name": "猫头鹰面具黑袍",
+      "zh": "黑色厚重长袍连兜帽，脸上戴猫头鹰面具",
+      "en": "heavy black robe and hood, owl mask over the face",
+      "facets": {
+        "worlds": [
+          "western_fantasy"
+        ],
+        "scenes": [
+          "standoff",
+          "western_society"
+        ],
+        "books": [
+          "limingzhijian"
+        ],
+        "vibes": [
+          "妖异"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "神职"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "猫头鹰面具"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_30",
+      "slot": "garment",
+      "name": "值夜者黑风衣礼帽",
+      "zh": "黑薄风衣配同色礼帽，皮靴干净，暗夜行走的装束",
+      "en": "thin black trench coat with a matched hat, clean boots, a night-walker's kit",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "western_combat"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "清冷",
+          "妖异"
+        ],
+        "families": [
+          "western_combat"
+        ],
+        "roleTypes": [
+          "刺客",
+          "绅士"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "值夜者"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_31",
+      "slot": "garment",
+      "name": "风暴教会深蓝长袍",
+      "zh": "深蓝近黑长袍绣闪电花纹，主教袍缀风暴符号",
+      "en": "deep-blue near-black robe embroidered with lightning, bishop's robe marked with storm sigils",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "western_society",
+          "battle_spell"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "端庄",
+          "妖异"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "神职"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "风暴教会"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    },
+    {
+      "id": "ma_wes_33",
+      "slot": "garment",
+      "name": "巫师袍十星之眼",
+      "zh": "巫师袍满绘象征符号，主徽记为十颗星辰环绕的无睫毛之眼",
+      "en": "witch's robe covered in symbolic sigils, chief emblem an eye without lashes ringed by ten stars",
+      "facets": {
+        "worlds": [
+          "victorian_gothic"
+        ],
+        "scenes": [
+          "battle_spell",
+          "standoff"
+        ],
+        "books": [
+          "guimizhizhu"
+        ],
+        "vibes": [
+          "妖异",
+          "华贵"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "神职",
+          "学者"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 1
+      },
+      "attrs": {
+        "kind": "garment",
+        "identity": [
+          "巫师",
+          "法师"
+        ]
+      },
+      "rev": 1,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      }
+    }
+  ]
+}
