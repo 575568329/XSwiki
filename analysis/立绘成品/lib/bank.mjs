@@ -56,6 +56,14 @@ export function foldScenes(values, facets) {
   return out;
 }
 
+// 场合区间推导（步 2 试点第二轮，2026-12-04）：attrs.occasion 不再手打，由 facets.scenes 经
+// routing.sceneOccasion.tiers 折成 1–5 档后取最小到最大。scenes 只有 any（或为空、键不在表里）时推不出，返回 null＝不限场合。
+export function deriveOccasion(item, routing) {
+  const table = routing?.sceneOccasion?.tiers || {};
+  const tiers = (item?.facets?.scenes || []).map(s => table[s]).filter(n => Number.isInteger(n));
+  return tiers.length ? { min: Math.min(...tiers), max: Math.max(...tiers) } : null;
+}
+
 // extends 展开（设计稿第十四节合并语义）：同槽位才可继承；对象深合并、数组与标量整字段覆盖；
 // 必填字段不受豁免（子件必须自带）；模板件 status 必须 verified。返回 { items, errors }，errors 元素带 条目id:字段路径。
 export function expandExtends(bank) {

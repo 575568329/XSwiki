@@ -432,6 +432,49 @@
       ],
       "note": "默认与槽位同名；hem/footwear/waist 的拆槽判定用此字段（决策 5）；head_face_marks 组内按 hair_ornament/headwear/face_mark 归槽；combat/presence/leisure 为 pose 组存量 kind 原值；后四者为名场面图预留槽位（第十二节）"
     },
+    "warmth": {
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "note": "attrs.warmth＝这件东西本身有多保暖（0–5），只看覆盖与衬里，不写季节词、不看场景；同槽位内可比，各槽位的暖窗与上限在 rules/compatibility.json warmthWindows。步 2 试点第二轮（2026-12-04）：本维度原先只有数值域没有定义，两位起草人 22 条鞋履 12 条各差一档，故补锚点。判档只看本条 name/zh/en",
+      "footwear": {
+        "note": "鞋履与袜类的保暖锚点：由覆盖面积与衬里决定，取两者中较高的一档。同一件东西拆成的多条积木（如白绒鹿皮靴的 fa_hem_24 与 ha_wai_09、脚环铜铃的 fa_hem_21 与 ha_wai_17）六项取值必须相同（同件同值）",
+        "tiers": {
+          "0": "无覆盖：赤足，或只有贴身饰物（脚环、铃铛、踝链）",
+          "1": "薄而浅口、不包踝的单层件：布鞋、麻鞋、草履、木屐、绣履、织锦履、皮鞋、薄纱水鞋、各式单层袜",
+          "2": "包住脚踝的单层件：短靴、及踝靴、高帮履",
+          "3": "有衬里或厚料的长靴：厚皮长靴、骑士靴、及膝长靴、裹胫的战靴（进寒冷暖窗的最低档）",
+          "4": "加绒或毛衬、绒毛不外露：内里加绒的长靴",
+          "5": "绒毛或裘皮明显外露的极寒靴：白绒鹿皮靴"
+        },
+        "rule": "拿不准 1 还是 2 时取 1：两者之间不过任何闸（炎热上限 2、寒冷下限 3 都不落在 1 与 2 之间），差这一档不影响配方；4 与 5 同理（只有寒冷暖窗放行两者）"
+      }
+    },
+    "formality": {
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "note": "attrs.formality＝这件东西穿出去有多隆重（1–5），看用料、工艺与制式，不看场合编号（occasion 的 5 档是「大典／战阵」合档，战阵件不等于隆重）。步 2 试点第二轮（2026-12-04）：本维度原先只有数值域没有定义，两位起草人 22 条鞋履 5 条不一致，故补锚点。判档只看本条 name/zh/en 里的 cue 词",
+      "footwear": {
+        "note": "鞋履与袜类的正式度锚点：从高往低找第一个命中的档（5→4→3→1），都不命中记 2。例词按字面匹配（同一词的不同写法算，如绣履／绣花鞋；同义改写不算，如「裹住小腿」不等于「裹胫」），不靠自己的知识推断（登云履在史实里是道履，文案没写「道」就不算制式词）。料子名贵本身不升档（鲛绡水鞋按 2），只认各档的例词。同一件东西拆成的多条积木（如白绒鹿皮靴的 fa_hem_24 与 ha_wai_09、脚环铜铃的 fa_hem_21 与 ha_wai_17）六项取值必须相同（同件同值）",
+        "tiers": {
+          "1": "无履或粗鄙：赤足、足饰（脚环、铃铛、踝链）、草履麻鞋",
+          "2": "一般鞋履与袜类：文案没有制式词也没有工艺词（布履、皮靴、皮鞋、木屐、水鞋、各式袜）",
+          "3": "带制式或职业词（道履、僧鞋、官靴、战靴、宗门制式）、带一般工艺词（绣、绣花），或及膝长靴（骑士与军官靴语汇）；武装件一律记 3——战靴是制服不是礼服",
+          "4": "带礼制用料或缀饰词（织金、锦、缎、缀珠、宫廷、擦得发亮的正装皮鞋）",
+          "5": "文案写明大典、祭祀、仪卫、帝后专用"
+        }
+      }
+    },
     "season": {
       "values": [
         "spring",
@@ -440,7 +483,38 @@
         "winter",
         "any"
       ],
-      "note": "attrs.season 为数组，缺省四季皆宜（迁移步 2 补）；\"any\"＝不限季节/无季节属性，求交规则：any 视为全集，与任何季节相交都成立——season 数组含 any 即与场景季节有交集（仅 any＝四季皆宜；any 与具体季节混写不收窄交集，建议单写 any）"
+      "note": "attrs.season 为数组（迁移步 2 补）。只记料子自带的季节属性，按 markers 子串匹配本条 name/zh 判：命中 winter 词 → [\"winter\"]；命中 summer 词 → [\"summer\"]；两类都命中取 winter；都没命中 → [\"any\"]。命中还得是料子词（修罗、罗汉、麻花辫里的字不算）。不按露肤多少、不按穿着体感判——露肤交给 exposure，保暖交给 warmth：赤足、脚环、单层袜、皮靴这类不自带季节料子的，按 any，寒冷场景由暖窗挡（步 2 试点第二轮 2026-12-04：两位起草人 22 条鞋履 9 条不一致，全是「裸足、凉鞋算夏还是算不限」，一方记夏、一方记不限）。any 不得与具体季节混写（validate 报错）。求交规则：any 视为全集，与任何场景季节相交都成立。同一件东西拆成的多条积木（如白绒鹿皮靴的 fa_hem_24 与 ha_wai_09、脚环铜铃的 fa_hem_21 与 ha_wai_17）六项取值必须相同（同件同值）",
+      "markers": {
+        "winter": [
+          "绒",
+          "裘",
+          "毡",
+          "棉",
+          "皮草",
+          "羽绒",
+          "毛领",
+          "毛料",
+          "羊毛",
+          "兔毛",
+          "狐毛",
+          "貂毛",
+          "驼绒"
+        ],
+        "summer": [
+          "纱",
+          "绡",
+          "罗",
+          "葛",
+          "蕉",
+          "藤",
+          "竹",
+          "草",
+          "麻",
+          "屐",
+          "凉"
+        ],
+        "note": "子串匹配本条 name/zh；单字词会撞到非料子用法（乌纱帽、修罗、麻花辫），命中后要看它是不是在说料子"
+      }
     },
     "climate": {
       "values": [
@@ -465,7 +539,7 @@
         "4": "朝会/宫廷",
         "5": "大典/战阵"
       },
-      "note": "attrs.occasion 为 {min,max} 区间（适用范围，含端点，min/max 都取本表值），单点写 {min:n,max:n}；表示该件能穿的场合段。引擎判「场合差」照这一句实现：两区间相交（a.min ≤ b.max 且 b.min ≤ a.max）则场合差＝0；不相交则场合差＝最近端点差 max(a.min,b.min) − min(a.max,b.max)；硬闸 occasion_gap_ge_3 在场合差 ≥3 时拒绝。步 2 试点修订（2026-12-04）：原单值装不下「日常和社交都能穿」的鞋履，两位起草人曾被逼取居中值硬套 occasion_gap 闸"
+      "note": "attrs.occasion 不再手打（步 2 试点第二轮，2026-12-04）：场合区间由 facets.scenes 经 rules/routing.json sceneOccasion 推导——各场景折成 1–5 档后取最小到最大（analysis/立绘成品/lib/bank.mjs 的 deriveOccasion；如 scenes＝[boudoir_leisure, travel_water_wind, battle_aerial] → {min:1,max:5}），scenes 只有 any 时推不出＝不限场合。依据：两位起草人 22 条手打值 20 条相同，这 20 条与推导值全部一致；分歧的 2 条（赤足踏波）一方取覆盖全程的 1–5（＝推导值），另一方收窄成 1–3——既然能从已有数据算出来，就不该再让人打。validate 对手写值做一致性校验：写了就必须与推导值相同。引擎判「场合差」照旧：两区间相交（a.min ≤ b.max 且 b.min ≤ a.max）则场合差＝0；不相交则场合差＝最近端点差 max(a.min,b.min) − min(a.max,b.max)；硬闸 occasion_gap_ge_3 在场合差 ≥3 时拒绝"
     },
     "ageStage": {
       "values": [
@@ -698,8 +772,8 @@
             "id": "ha_wai_26",
             "name": "木屐",
             "exposure": "T1",
-            "figure": "F0",
-            "why": "带绊露足背"
+            "figure": "F1",
+            "why": "带绊露足背（T1）；「踏地有声」是步态动态词，与「行走铃响」同构，记 F1（第三轮起草人指出原表 F0 与 F1 定义打架，改表就定义）"
           },
           {
             "id": "ha_wai_27",
@@ -728,6 +802,95 @@
           "F3": "腿足成媚点主体或体态词：文案带双腿体态词（双腿修长＝tierScale F3 原文），或把腿足写成风情焦点（撩裙见袜带、绝对领域腿白为卖点）；F3 与 exposure T3 的鞋袜件照 POSES §七.6 入库前留用户过目"
         }
       }
+    },
+    "statusTier": {
+      "values": [
+        "commoner",
+        "merchant",
+        "noble",
+        "royal",
+        "n/a"
+      ],
+      "rank": {
+        "commoner": 0,
+        "merchant": 1,
+        "noble": 2,
+        "royal": 3
+      },
+      "note": "身份档（用户 2026-12-04 定；依据 docs/服饰纹理与身份-资料汇集-20261204.md 六）：commoner 凡人平民；merchant 富户商贾（独立一档——料子按贵族算、权力纹样按平民算）；noble 贵族官吏将门；royal 帝王皇室；n/a 其它（零形体的神祇、兽形）。修士不单设档：世俗身份照本表记，修为境界另存人物档案的 identity.realm。衣料与纹样积木用 attrs.minStatusTier 记「最低身份」（取值不含 n/a；缺省＝commoner，即不限）。境界对应衣着只有玄鉴仙族有原著明文，按书开关见 rules/routing.json realmDressGate"
+    },
+    "wealth": {
+      "values": [
+        "poor",
+        "modest",
+        "wealthy",
+        "lavish"
+      ],
+      "note": "贫富四档（人物档案的 identity.wealth 与衣料积木的 attrs.wealthMin 共用）：poor 穷、modest 温饱、wealthy 富裕、lavish 豪富。都是可选字段，原著没写贫富的留空不推"
+    },
+    "materialClass": {
+      "values": [
+        "gilded_silk",
+        "silk",
+        "gauze_sheer",
+        "hemp_cotton",
+        "wool",
+        "fur_leather",
+        "lace",
+        "armor_metal",
+        "special"
+      ],
+      "scale": {
+        "gilded_silk": "织金类：云锦、织金锦、妆花缎",
+        "silk": "缎罗绢绉：软缎、花罗、宋锦、绢",
+        "gauze_sheer": "薄纱类：蝉翼纱、网纱、绡",
+        "hemp_cotton": "麻布棉布类",
+        "wool": "呢料毛料",
+        "fur_leather": "裘皮皮革",
+        "lace": "蕾丝",
+        "armor_metal": "甲料：乌金甲、明光甲、神铁",
+        "special": "世界观特有料：符文甲、幽冥蚕丝等"
+      },
+      "note": "衣料积木的料子类别（attrs.materialClass，衣料必填）。两条用户已定的规则靠它落地：原著什么都没写的角色只给到类别、不配具体料子；原著没写料子的修士默认素色丝织物（silk 类，单色无纹），不配织金锦缎也不配麻布，玄鉴的练气按书里明文走粗布青袍"
+    },
+    "meaningClass": {
+      "values": [
+        "power_reserved",
+        "auspice_wealth",
+        "scholar_elegant",
+        "religion_ward",
+        "sect_identity",
+        "heraldry",
+        "undetermined"
+      ],
+      "scale": {
+        "power_reserved": "权力专用：龙、十二章、海水江崖、补子禽兽、凤之于后；蟒、飞鱼、斗牛、麒麟同属此类",
+        "auspice_wealth": "富贵吉祥：牡丹、蝙蝠、鱼、缠枝莲、万字曲水（各阶层通用，料子分贵贱）",
+        "scholar_elegant": "文人清雅：梅兰竹菊、松鹤、如意（不表权力）",
+        "religion_ward": "宗教辟邪：八宝、符箓、卍字、戒疤系",
+        "sect_identity": "宗门与组织标识：袖口绘纹、袖绣、锣牌、徽章、圣徽",
+        "heraldry": "纹章与家族徽记（西幻）",
+        "undetermined": "寓意未定：没读到可靠正文（云纹、回纹、暗八仙这类）；必须同时 status=suspect"
+      },
+      "note": "纹样积木的寓意类别（attrs.meaningClass，纹样必填）。权力纹样的等级（用户 2026-12-04 定，依据《明史·舆服志》卷 67，原文见资料汇集文档 6.8）：五爪龙、明黄、十二章只给 royal；蟒、飞鱼、斗牛、麒麟是赐服，一律 noble 起，四者内部不分高低。没读到可靠正文的纹样记 undetermined，并且 status 必须是 suspect（用户 2026-12-04 晚定：复核前不进配方，不猜寓意）"
+    },
+    "scope": {
+      "values": [
+        "book_exclusive",
+        "generic_prototype",
+        "shared_eastern",
+        "shared_western"
+      ],
+      "note": "纹样积木的适用范围（attrs.scope，纹样必填）：book_exclusive 本书专属（有原著或书目出处）；generic_prototype 通用原型（无原著支撑，只作风格通用）；shared_eastern、shared_western 跨书共享。用户已定：generic_prototype 只配 noble 及以上的人物，每人最多一条，人物有本书专属纹样时让位"
+    },
+    "sourceKind": {
+      "values": [
+        "original",
+        "bibliography",
+        "external",
+        "convention"
+      ],
+      "note": "积木内容的来源（attrs.sourceKind，纹样必填、其它槽位可选）：original 原著（出处带章号）；bibliography 书目条目（有原文引用，但 576 份档案零命中）；external 外部资料（provenance.channel 须为 external）；convention 类型惯例（标明不是原著）。external 与 convention 两类不得写成某书明文。资料汇集文档里标「存疑」「未归类」的 14 条，复核前 status 记 suspect、不进配方（用户 2026-12-04 定）"
     },
     "status": {
       "values": [

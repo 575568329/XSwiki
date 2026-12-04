@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "note": "积木统一骨架（设计稿第四节）。validate-bank 据此校验，ser-bank 据此定键序；step2Pending 列出的字段在迁移步 2 补齐，此前只警告不算错误（--strict 升为错误）。步 2 试点修订（2026-12-04）：attrs.parts/attrs.tags 无受控词表、本步不要求且可不填（字段本身保留在 attrsOrder），故不列入 required 与 step2Pending；attrs.exposure/attrs.figure 对鞋履槽（含袜类）仍是必填（判据与 22 条参考值见 facets.json exposure/figure 的 footwearSocks）；attrs.occasion 为 {min,max} 区间（含端点，单点写 {min:n,max:n}）；attrs.season 数组可含 \"any\"（不限季节，求交规则见 facets.json）；attrs.layer 袜类记 legs、鞋靴记 feet（依据见 facets.json layer 注）",
+  "note": "积木统一骨架（设计稿第四节）。validate-bank 据此校验，ser-bank 据此定键序；step2Pending 列出的字段在迁移步 2 补齐，此前只警告不算错误（--strict 升为错误）。步 2 试点修订（2026-12-04）：attrs.parts/attrs.tags 无受控词表、本步不要求且可不填（字段本身保留在 attrsOrder），故不列入 required 与 step2Pending；attrs.exposure/attrs.figure 对鞋履槽（含袜类）仍是必填（判据与 22 条参考值见 facets.json exposure/figure 的 footwearSocks）；attrs.occasion 为 {min,max} 区间（含端点，单点写 {min:n,max:n}）；attrs.season 数组可含 \"any\"（不限季节，求交规则见 facets.json）；attrs.layer 袜类记 legs、鞋靴记 feet（依据见 facets.json layer 注）。铺开修订（2026-12-04 晚，用户同意铺开方案）：属性不再对 12 个衣饰槽位一刀切，改看 slotAttrs——每个槽位列 required 与 optional；required 缺失计入「待第二步补」，optional 可空，两样都不是的属性写上去算错误（该槽位不适用，如发型的 warmth）。step2Pending 只剩顶层字段 zh 与 check；attrs.season 对主衣、外披、鞋履、衣料必填；attrs.minStatusTier、materialClass（衣料）与 meaningClass、scope、sourceKind（纹样）按服饰纹理与身份的规则必填",
   "upgrade": "新增字段向后兼容直接加；维度值改名走词表 aliases 兼容一轮；删字段先标 deprecated 一个版本再移除；旧 sheet.json 与历史 recipe 引用旧值由词表 aliases 与 renames 兜底解析",
   "keyOrder": [
     "id",
@@ -65,7 +65,14 @@
     "occasion",
     "parts",
     "tags",
-    "covers"
+    "covers",
+    "minStatusTier",
+    "materialClass",
+    "meaningClass",
+    "scope",
+    "sourceKind",
+    "wealthMin",
+    "realmNote"
   ],
   "required": [
     "id",
@@ -79,12 +86,7 @@
   ],
   "step2Pending": [
     "zh",
-    "check",
-    "attrs.warmth",
-    "attrs.formality",
-    "attrs.layer",
-    "attrs.exposure",
-    "attrs.figure"
+    "check"
   ],
   "attireSlots": [
     "garment",
@@ -141,5 +143,158 @@
     "status",
     "provenance"
   ],
-  "extendsRules": "子件与模板必须同槽位；合并＝对象深合并、数组与标量整字段覆盖（不做并集）；facets 数组字段整组覆盖；必填字段不受继承豁免，子件必须自带；模板件 status 必须 verified；模板件不被 query-bank 返回、不进轮换池；export-legacy 与校验都基于展开后的结果"
+  "extendsRules": "子件与模板必须同槽位；合并＝对象深合并、数组与标量整字段覆盖（不做并集）；facets 数组字段整组覆盖；必填字段不受继承豁免，子件必须自带；模板件 status 必须 verified；模板件不被 query-bank 返回、不进轮换池；export-legacy 与校验都基于展开后的结果",
+  "slotAttrs": {
+    "garment": {
+      "required": [
+        "warmth",
+        "formality",
+        "layer",
+        "exposure",
+        "figure",
+        "season"
+      ],
+      "optional": [
+        "minStatusTier"
+      ],
+      "note": "主衣：五项加季节全要；最低身份待锚点"
+    },
+    "outerwear": {
+      "required": [
+        "warmth",
+        "formality",
+        "layer",
+        "exposure",
+        "figure",
+        "season"
+      ],
+      "optional": [
+        "minStatusTier"
+      ]
+    },
+    "footwear": {
+      "required": [
+        "warmth",
+        "formality",
+        "layer",
+        "exposure",
+        "figure",
+        "season"
+      ],
+      "optional": []
+    },
+    "fabric": {
+      "required": [
+        "warmth",
+        "formality",
+        "exposure",
+        "figure",
+        "season",
+        "minStatusTier",
+        "materialClass"
+      ],
+      "optional": [
+        "layer",
+        "wealthMin",
+        "realmNote"
+      ],
+      "note": "衣料：料子本身透不透（exposure）、贴不贴身（figure）；最低身份与料子类别按服饰纹理与身份的规则"
+    },
+    "neckline": {
+      "required": [
+        "formality",
+        "layer",
+        "exposure"
+      ],
+      "optional": [
+        "warmth",
+        "figure",
+        "season"
+      ]
+    },
+    "sleeve": {
+      "required": [
+        "formality",
+        "layer",
+        "exposure"
+      ],
+      "optional": [
+        "warmth",
+        "figure",
+        "season"
+      ]
+    },
+    "hem": {
+      "required": [
+        "formality",
+        "layer",
+        "exposure",
+        "figure"
+      ],
+      "optional": [
+        "warmth",
+        "season"
+      ]
+    },
+    "waist": {
+      "required": [
+        "formality",
+        "layer"
+      ],
+      "optional": [
+        "exposure",
+        "figure"
+      ]
+    },
+    "hair": {
+      "required": [
+        "formality",
+        "layer"
+      ],
+      "optional": [],
+      "note": "发型只看正式度（披发、日常束发、制式发髻、礼制发髻）"
+    },
+    "headwear": {
+      "required": [
+        "formality",
+        "layer"
+      ],
+      "optional": [
+        "warmth",
+        "exposure",
+        "season"
+      ]
+    },
+    "accessories": {
+      "required": [
+        "formality",
+        "layer"
+      ],
+      "optional": [
+        "warmth",
+        "exposure",
+        "season"
+      ]
+    },
+    "body": {
+      "required": [
+        "layer",
+        "figure"
+      ],
+      "optional": [
+        "exposure"
+      ],
+      "note": "体态只要身材强调；袒露类的可记 exposure"
+    },
+    "motif": {
+      "required": [
+        "meaningClass",
+        "minStatusTier",
+        "scope",
+        "sourceKind"
+      ],
+      "optional": [],
+      "note": "纹样：四项按服饰纹理与身份的规则，另补 zh 与 check"
+    }
+  }
 }

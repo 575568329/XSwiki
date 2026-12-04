@@ -10,7 +10,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { loadBank, foldScenes, BANK_DIR } from '../analysis/立绘成品/lib/bank.mjs';
+import { loadBank, foldScenes, deriveOccasion, BANK_DIR } from '../analysis/立绘成品/lib/bank.mjs';
 import { serializeLegacy } from '../analysis/立绘成品/export-legacy.mjs';
 import { serialize } from '../analysis/立绘成品/ser-bank.mjs';
 
@@ -235,13 +235,14 @@ test('ser-bank 按骨架定义序排列条目键，未定义键按字母序排�
 
 // ---------- 2026-12-04 步 2 试点词表修订（场合区间/季节 any/鞋袜判据/保暖上限/时代闸） ----------
 
-const setHemAttr = (mut, label) => {   // 临时库 hem.json 首条注入 attrs 字段，返回校验结果的 E 行
+const setHemAttr = (mut, label, mutFacets) => {   // 临时库 hem.json 首条注入 attrs 字段（可顺带改 facets），返回校验结果的 E 行
   const tmp = inTemp('bank-vocab-');
   try {
     copyDir(BANK_DIR, tmp);
     const f = path.join(tmp, 'blocks', 'hem.json');
     const hem = JSON.parse(fs.readFileSync(f, 'utf8'));
     hem.items[0].attrs = mut({ ...hem.items[0].attrs });
+    if (mutFacets) hem.items[0].facets = mutFacets({ ...hem.items[0].facets });
     fs.writeFileSync(f, JSON.stringify(hem, null, 2), 'utf8');
     const r = runTool('validate-bank.mjs', ['--bank', tmp]);
     const lines = r.stderr.split('\n').filter(l => l.startsWith('E: '));
@@ -251,7 +252,9 @@ const setHemAttr = (mut, label) => {   // 临时库 hem.json 首条注入 attrs 
 const errLineFor = (lines, field) => lines.find(l => l.includes(`:${field} `));
 
 test('词表修订：场合改 {min,max} 区间——合法区间零错误、逆序与越值按 词表越值 报错', () => {
-  const ok = setHemAttr(a => ({ ...a, occasion: { min: 1, max: 4 } }), 'min1max4');
+  // 第二轮起场合由 scenes 推导，合法区间要把 scenes 一并对上（私居 1 ＋ 宫廷 4 → 1–4）
+  const boudoirCourt = f => ({ ...f, scenes: ['boudoir_leisure', 'palace_court'] });
+  const ok = setHemAttr(a => ({ ...a, occasion: { min: 1, max: 4 } }), 'min1max4', boudoirCourt);
   assert.equal(ok.r.status, 0, `合法区间不该报错：${ok.lines.join(' | ')}`);
   assert.ok(!errLineFor(ok.lines, 'attrs.occasion'), '不应有 attrs.occasion 错误行');
   const inv = setHemAttr(a => ({ ...a, occasion: { min: 4, max: 1 } }), 'min4max1');
@@ -264,7 +267,7 @@ test('词表修订：场合改 {min,max} 区间——合法区间零错误、逆
 
 test('词表修订：季节加「any」不限档——词表有值、条目写 any 零错误、any 之外混入非法值仍报错', () => {
   assert.ok(bank.facets.dimensions.season.values.includes('any'), 'season 词表应含 any');
-  assert.ok(bank.facets.dimensions.season.note.includes('任何季节'), '词表应写明 any 与任何季节求交成立');
+  assert.ok(bank.facets.dimensions.season.note.includes('与任何场景季节相交都成立'), '词表应写明 any 与任何场景季节求交成立');
   const ok = setHemAttr(a => ({ ...a, season: ['any'] }), 'any');
   assert.ok(!errLineFor(ok.lines, 'attrs.season'), `season=["any"] 不该报错：${ok.lines.join(' | ')}`);
   const bad = setHemAttr(a => ({ ...a, season: ['any', '雨季'] }), 'any+雨季');
@@ -276,8 +279,95 @@ test('词表修订：tags/parts 不再列入待补与必填，鞋履的 exposure
   assert.ok(!bank.schema.step2Pending.includes('attrs.tags') && !bank.schema.step2Pending.includes('attrs.parts'), 'tags/parts 不应在 step2Pending');
   assert.ok(!bank.schema.required.includes('tags') && !bank.schema.required.includes('parts'), 'tags/parts 不应在 required');
   assert.ok(bank.schema.attrsOrder.includes('parts') && bank.schema.attrsOrder.includes('tags'), '字段本身保留在 attrsOrder');
-  assert.ok(bank.schema.step2Pending.includes('attrs.exposure') && bank.schema.step2Pending.includes('attrs.figure'), 'exposure/figure 仍是待补必填');
-  assert.ok(bank.schema.attireSlots.includes('footwear'), 'footwear 在 attireSlots 里→鞋履缺 exposure/figure 会计入待第二步补（--strict 升错误）');
+  // 铺开修订（2026-12-04 晚）：属性的必填改由 slotAttrs 按槽位管，step2Pending 只剩顶层字段
+  assert.ok(['exposure', 'figure'].every(k => bank.schema.slotAttrs.footwear.required.includes(k)), 'exposure/figure 对鞋履仍是必填（slotAttrs）');
+  assert.ok(!bank.schema.step2Pending.some(f => f.startsWith('attrs.')), 'step2Pending 不该再列属性');
+  assert.ok(bank.schema.attireSlots.includes('footwear'), 'footwear 仍在 attireSlots 里');
+});
+
+// 临时库：改一个槽位文件后跑校验，返回 { r, lines(E 行), wlines(W 行) }
+const withTmpBlock = (slot, mutate, label) => {
+  const tmp = inTemp('bank-slot-');
+  try {
+    copyDir(BANK_DIR, tmp);
+    const f = path.join(tmp, 'blocks', `${slot}.json`);
+    const data = JSON.parse(fs.readFileSync(f, 'utf8'));
+    mutate(data);
+    fs.writeFileSync(f, JSON.stringify(data, null, 2), 'utf8');
+    const r = runTool('validate-bank.mjs', ['--bank', tmp]);
+    return { r, label, lines: r.stderr.split('\n').filter(l => l.startsWith('E: ')), wlines: r.stdout.split('\n').filter(l => l.startsWith('  W ')) };
+  } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
+};
+
+// ---------- 2026-12-04 晚 铺开修订与服饰纹理规则（按槽位定必填、身份档、境界不落衣、体纹不得 any） ----------
+
+test('铺开修订：属性按槽位定必填——鞋履六项全必填、发型只要正式度与层位、下摆重点是露肤；给发型填保暖算错误', () => {
+  const sa = bank.schema.slotAttrs;
+  assert.deepEqual(sa.footwear.required, ['warmth', 'formality', 'layer', 'exposure', 'figure', 'season'], '鞋履六项全必填');
+  assert.deepEqual(sa.hair.required, ['formality', 'layer'], '发型只要正式度与层位');
+  assert.ok(sa.hem.required.includes('exposure') && sa.neckline.required.includes('exposure') && sa.sleeve.required.includes('exposure'), '领口、袖、下摆必填露肤');
+  assert.ok(sa.hem.required.includes('figure') && !sa.hem.required.includes('formality') === false, '下摆必填身材与正式度');
+  assert.ok(!sa.waist.required.includes('warmth') && !sa.body.required.includes('warmth'), '腰饰、体态不要保暖');
+  assert.deepEqual(sa.fabric.required.filter(k => ['minStatusTier', 'materialClass'].includes(k)), ['minStatusTier', 'materialClass'], '衣料必填最低身份与料子类别');
+  assert.deepEqual(sa.motif.required, ['meaningClass', 'minStatusTier', 'scope', 'sourceKind'], '纹样四项必填');
+  const bad = withTmpBlock('hair', (d) => { d.items[0].attrs = { ...d.items[0].attrs, warmth: 3 }; }, 'hair+warmth');
+  assert.equal(bad.r.status, 1, '给发型填保暖应报错');
+  assert.ok(bad.lines.some(l => l.includes('hair 槽位不适用 attrs.warmth')), `错误行应说明该槽位不适用：${bad.lines.join(' | ')}`);
+  // 真库的报告：主衣缺季节计入待补，发型不缺保暖
+  const real = runTool('validate-bank.mjs', []);
+  const garmentLine = real.stdout.split('\n').find(l => l.includes('blocks/garment.json 待第二步补'));
+  const hairLine = real.stdout.split('\n').find(l => l.includes('blocks/hair.json 待第二步补'));
+  assert.ok(garmentLine?.includes('attrs.season×125'), `主衣应把季节计入待补：${garmentLine}`);
+  assert.ok(hairLine && !hairLine.includes('attrs.warmth') && hairLine.includes('attrs.formality×65') && hairLine.includes('attrs.layer×65'), `发型只缺正式度与层位：${hairLine}`);
+});
+
+test('服饰纹理规则：身份档、料子类别、寓意类别、范围、来源六个维度进词表；越值与来源渠道不符报错', () => {
+  const d = bank.facets.dimensions;
+  assert.deepEqual(d.statusTier.values, ['commoner', 'merchant', 'noble', 'royal', 'n/a'], '身份档五值（富户独立一档）');
+  assert.deepEqual(d.wealth.values, ['poor', 'modest', 'wealthy', 'lavish'], '贫富四档');
+  assert.ok(d.materialClass.values.includes('silk') && d.materialClass.values.includes('gilded_silk'), '料子类别含素色丝织物与织金类');
+  assert.ok(d.meaningClass.values.includes('power_reserved') && d.meaningClass.scale.power_reserved.includes('蟒、飞鱼、斗牛、麒麟同属此类'), '权力纹样四者同类不分高低');
+  const badTier = withTmpBlock('motif', (d) => { d.items[0].attrs = { ...d.items[0].attrs, minStatusTier: 'king' }; }, 'tier=king');
+  assert.ok(badTier.lines.some(l => l.includes('attrs.minStatusTier') && l.includes('词表越值')), `身份档越值应报错：${badTier.lines.join(' | ')}`);
+  const badSrc = withTmpBlock('motif', (d) => { d.items[0].attrs = { ...d.items[0].attrs, sourceKind: 'external' }; }, 'external+work');
+  assert.ok(badSrc.lines.some(l => l.includes('attrs.sourceKind') && l.includes('provenance.channel 须为 external')), `来源记外部资料而出处渠道不是 external 应报错：${badSrc.lines.join(' | ')}`);
+  const okSrc = withTmpBlock('motif', (d) => { d.items[0].attrs = { ...d.items[0].attrs, sourceKind: 'bibliography' }; }, 'bibliography');
+  assert.ok(!okSrc.lines.some(l => l.includes('attrs.sourceKind')), `书目来源不该报错：${okSrc.lines.join(' | ')}`);
+  // 寓意未定必须同时 suspect
+  const undecided = withTmpBlock('motif', (d) => { d.items[0].attrs = { ...d.items[0].attrs, meaningClass: 'undetermined' }; }, 'undetermined+verified');
+  assert.ok(undecided.lines.some(l => l.includes('attrs.meaningClass') && l.includes('必须是 suspect')), `寓意未定而 status 不是 suspect 应报错：${undecided.lines.join(' | ')}`);
+  const suspectOk = withTmpBlock('motif', (d) => { d.items[0].attrs = { ...d.items[0].attrs, meaningClass: 'undetermined' }; d.items[0].status = 'suspect'; }, 'undetermined+suspect');
+  assert.ok(!suspectOk.lines.some(l => l.includes('attrs.meaningClass')), `寓意未定且 suspect 不该报错：${suspectOk.lines.join(' | ')}`);
+});
+
+test('境界不落衣（按书开关）：境界词写进未限书目的积木报错；限玄鉴的不报错；玄鉴的服色对不上只提醒；真库零命中', () => {
+  const rg = bank.routing.realmDressGate;
+  assert.equal(Object.keys(rg.books).length, 9, '九本书都有开关');
+  assert.deepEqual(Object.entries(rg.books).filter(([, b]) => b.gate).map(([id]) => id), ['xuanjianxianzu'], '只有玄鉴仙族开着');
+  const mk = (id, zh, books) => (d) => d.items.push({
+    id, slot: 'garment', name: '境界闸测试', zh, en: 'a robe', facets: { worlds: ['eastern_xianxia'], scenes: ['sect_quiet'], books },
+    rev: 1, status: 'candidate', provenance: { channel: 'work', source: '境界闸测试条目（临时目录，非真实积木）' },
+  });
+  const off = withTmpBlock('garment', mk('zz_test_realm_01', '筑基修士常穿的青色道袍', []), '未限书目');
+  assert.ok(off.lines.some(l => l.includes('zz_test_realm_01') && l.includes('境界不落衣')), `未限书目带境界词应报错：${off.lines.join(' | ')}`);
+  const fanren = withTmpBlock('garment', mk('zz_test_realm_02', '筑基修士常穿的青色道袍', ['fanrenxiuxianzhuan']), '限凡人');
+  assert.ok(fanren.lines.some(l => l.includes('zz_test_realm_02') && l.includes('境界不落衣') && l.includes('凡人修仙传')), `限凡人带境界词应报错并点名书：${fanren.lines.join(' | ')}`);
+  const xjOk = withTmpBlock('garment', mk('zz_test_realm_03', '筑基修士常穿的青色道袍', ['xuanjianxianzu']), '限玄鉴·青');
+  assert.ok(!xjOk.lines.some(l => l.includes('zz_test_realm_03')), `限玄鉴且服色对得上不该报错：${xjOk.lines.join(' | ')}`);
+  assert.ok(!xjOk.wlines.some(l => l.includes('zz_test_realm_03')), `服色对得上不该提醒：${xjOk.wlines.join(' | ')}`);
+  const xjWarn = withTmpBlock('garment', mk('zz_test_realm_04', '紫府真人的青袍', ['xuanjianxianzu']), '限玄鉴·服色不符');
+  assert.ok(!xjWarn.lines.some(l => l.includes('zz_test_realm_04')), `限玄鉴不报错：${xjWarn.lines.join(' | ')}`);
+  assert.ok(xjWarn.wlines.some(l => l.includes('zz_test_realm_04') && l.includes('境界服色核对')), `紫府写了青袍应提醒服色：${xjWarn.wlines.join(' | ')}`);
+  const real = runTool('validate-bank.mjs', []);
+  assert.ok(!real.stderr.includes('境界不落衣') && !real.stdout.includes('境界不落衣'), '真库不该有境界不落衣（「合体剪裁」不算境界词）');
+});
+
+test('体纹积木不得 any：把眉心朱砂的 worlds 改成 any 应报错；真库体纹都写明了世界', () => {
+  const bad = withTmpBlock('headwear', (d) => { d.items.find(it => it.id === 'ha_hed_10').facets.worlds = ['any']; }, 'face_mark any');
+  assert.ok(bad.lines.some(l => l.includes('ha_hed_10') && l.includes('体纹积木的 worlds 不得是 any')), `体纹 worlds=any 应报错：${bad.lines.join(' | ')}`);
+  const marks = [...bank.byId.values()].filter(it => it.slot === 'headwear' && it.attrs?.kind === 'face_mark');
+  assert.ok(marks.length >= 8, `真库应有体纹积木：${marks.length}`);
+  assert.ok(marks.every(it => !(it.facets.worlds || []).some(w => ['any', 'all', 'both'].includes(w))), '真库体纹积木都写明了世界');
 });
 
 test('鞋履保暖上限闸：白绒鹿皮靴（warmth 5）喂常温默认气候应被转正条款 reject，example- 条款已不存在', () => {
@@ -328,4 +418,67 @@ test('时代闸：仓库存量积木按正式词表零命中（否则 validate �
   const r = runTool('validate-bank.mjs', []);
   assert.equal(r.status, 0, `存量库应零命中：${r.stderr.slice(0, 300)}`);
   assert.ok(!r.stderr.includes('时代不符') && !r.stdout.includes('时代不符'), '存量库不应有任何时代不符记录');
+});
+
+// ---------- 2026-12-04 步 2 试点第二轮词表修订（保暖/正式度锚点、季节按料子词、场合改推导、蕴含规则接进校验器） ----------
+
+test('词表修订二：warmth 与 formality 不再只有数值域——有定义、有鞋履锚点；season 有料子词表；occasion 写明改推导', () => {
+  const d = bank.facets.dimensions;
+  assert.deepEqual(d.warmth.values, [0, 1, 2, 3, 4, 5], 'warmth 词表 0–5');
+  assert.deepEqual(Object.keys(d.warmth.footwear.tiers).map(Number), [0, 1, 2, 3, 4, 5], 'warmth 鞋履锚点六档齐全');
+  assert.deepEqual(d.formality.values, [1, 2, 3, 4, 5], 'formality 词表 1–5');
+  assert.deepEqual(Object.keys(d.formality.footwear.tiers).map(Number), [1, 2, 3, 4, 5], 'formality 鞋履锚点五档齐全');
+  assert.ok(Array.isArray(d.season.markers.winter) && d.season.markers.winter.includes('绒'), 'season 冬季料子词（白绒鹿皮靴靠它判 winter）');
+  assert.ok(Array.isArray(d.season.markers.summer) && d.season.markers.summer.includes('草'), 'season 夏季料子词');
+  assert.ok(d.occasion.note.includes('推导') && d.occasion.note.includes('不再手打'), 'occasion 应写明不再手打、由 scenes 推导');
+});
+
+test('词表修订二：季节 any 与具体季节混写报错，单写 any 或单写具体季节不报', () => {
+  const mixed = setHemAttr(a => ({ ...a, season: ['any', 'winter'] }), 'any+winter');
+  assert.equal(mixed.r.status, 1, '混写应报错');
+  assert.ok(errLineFor(mixed.lines, 'attrs.season')?.includes('混写'), `混写错误行应写明原因：${mixed.lines.join(' | ')}`);
+  for (const okVal of [['any'], ['winter'], ['spring', 'autumn']]) {
+    const ok = setHemAttr(a => ({ ...a, season: okVal }), JSON.stringify(okVal));
+    assert.ok(!errLineFor(ok.lines, 'attrs.season'), `season=${JSON.stringify(okVal)} 不该报错：${ok.lines.join(' | ')}`);
+  }
+});
+
+test('词表修订二：场合由 facets.scenes 推导——推导表覆盖 10 个场景键；手写值与推导一致零错误、不一致报错', () => {
+  const table = bank.routing.sceneOccasion.tiers;
+  for (const s of Object.keys(bank.routing.scenes)) assert.ok(Number.isInteger(table[s]), `场景 ${s} 应有场合档`);
+  assert.deepEqual(deriveOccasion(bank.byId.get('fa_hem_10'), bank.routing), { min: 1, max: 5 }, '赤足踏波：私居 1、行旅 3、空战 5 → 1–5');
+  assert.deepEqual(deriveOccasion(bank.byId.get('ha_wai_24'), bank.routing), { min: 4, max: 4 }, '织金锦履：只宫廷 → 4–4');
+  const anyOnly = [...bank.byId.values()].find(it => (it.facets?.scenes || []).every(s => s === 'any'));
+  assert.ok(anyOnly && deriveOccasion(anyOnly, bank.routing) === null, 'scenes 只有 any 的积木推不出场合（null＝不限）');
+  // 临时库把 hem 首条的 scenes 定成 宗门 2 ＋ 宫廷 4，手写 2–4 应零错误，手写 1–5 应报不一致
+  const tryOcc = (occasion, label) => {
+    const tmp = inTemp('bank-occ-');
+    try {
+      copyDir(BANK_DIR, tmp);
+      const f = path.join(tmp, 'blocks', 'hem.json');
+      const hem = JSON.parse(fs.readFileSync(f, 'utf8'));
+      hem.items[0].facets.scenes = ['sect_quiet', 'palace_court'];
+      hem.items[0].attrs = { ...(hem.items[0].attrs || {}), occasion };
+      fs.writeFileSync(f, JSON.stringify(hem, null, 2), 'utf8');
+      const r = runTool('validate-bank.mjs', ['--bank', tmp]);
+      const lines = r.stderr.split('\n').filter(l => l.startsWith('E: '));
+      return { r, lines, label };
+    } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
+  };
+  const same = tryOcc({ min: 2, max: 4 }, '2-4');
+  assert.ok(!errLineFor(same.lines, 'attrs.occasion'), `与推导一致不该报错：${same.lines.join(' | ')}`);
+  const wide = tryOcc({ min: 1, max: 5 }, '1-5');
+  assert.equal(wide.r.status, 1, '与推导不一致应报错');
+  assert.ok(errLineFor(wide.lines, 'attrs.occasion')?.includes('推导的区间 2–4 不一致'), `错误行应给出推导值：${wide.lines.join(' | ')}`);
+});
+
+test('词表修订二：蕴含规则接进校验器——tags 含 fleece 而 warmth 低于 4 报错；≥4 或还没打 warmth 不报', () => {
+  assert.ok(bank.facets.implications.length >= 1, '词表里应有蕴含规则');
+  const bad = setHemAttr(a => ({ ...a, tags: ['fleece'], warmth: 1 }), 'fleece+warmth1');
+  assert.equal(bad.r.status, 1, '含绒而保暖 1 应报错');
+  assert.ok(errLineFor(bad.lines, 'attrs')?.includes('蕴含规则'), `应有蕴含规则错误行：${bad.lines.join(' | ')}`);
+  const good = setHemAttr(a => ({ ...a, tags: ['fleece'], warmth: 4 }), 'fleece+warmth4');
+  assert.ok(!good.lines.some(l => l.includes('蕴含规则')), `保暖 4 不该报蕴含：${good.lines.join(' | ')}`);
+  const pending = setHemAttr(a => ({ ...a, tags: ['fleece'] }), 'fleece 未打 warmth');
+  assert.ok(!pending.lines.some(l => l.includes('蕴含规则')), `warmth 还没打不算违反（归待第二步补管）：${pending.lines.join(' | ')}`);
 });

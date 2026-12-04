@@ -15,6 +15,21 @@
       "F3": "贴身贴体+体态词（身段高挑丰满/腰肢纤细/双腿修长）：B 档身材强调一律侧向或背向 3/4 取景"
     }
   },
+  "sceneOccasion": {
+    "tiers": {
+      "boudoir_leisure": 1,
+      "sect_quiet": 2,
+      "travel_water_wind": 3,
+      "palace_court": 4,
+      "western_society": 4,
+      "battle_melee": 5,
+      "battle_spell": 5,
+      "battle_aerial": 5,
+      "standoff": 5,
+      "western_combat": 5
+    },
+    "note": "场合区间推导表（步 2 试点第二轮，2026-12-04）：10 个场景规范键各对一个场合档，档名见 facets.dimensions.occasion.scale（1 私居/闺阁、2 宗门/日常、3 行旅/野外、4 朝会/宫廷、5 大典/战阵）。attrs.occasion 由它从 facets.scenes 推导（lib/bank.mjs deriveOccasion），不再手打；表必须覆盖全部场景键，validate-bank 与 tests 都会查。依据：两版手打草稿里两人相同的 20 条，全部等于按本表推导的结果"
+  },
   "scenes": {
     "battle_melee": {
       "label": "近战兵器厮杀",
@@ -939,6 +954,92 @@
         ]
       }
     }
+  },
+  "realmDressGate": {
+    "books": {
+      "xuanjianxianzu": {
+        "title": "玄鉴仙族",
+        "gate": true
+      },
+      "fanrenxiuxianzhuan": {
+        "title": "凡人修仙传",
+        "gate": false
+      },
+      "zhetian": {
+        "title": "遮天",
+        "gate": false
+      },
+      "doupocangqiong": {
+        "title": "斗破苍穹",
+        "gate": false
+      },
+      "dafengdagengren": {
+        "title": "大奉打更人",
+        "gate": false
+      },
+      "yewujiang": {
+        "title": "夜无疆",
+        "gate": false
+      },
+      "limingzhijian": {
+        "title": "黎明之剑",
+        "gate": false
+      },
+      "guimizhizhu": {
+        "title": "诡秘之主",
+        "gate": false
+      },
+      "wojiazaileshenmixuemianban": {
+        "title": "我加载了神秘学面板",
+        "gate": false
+      }
+    },
+    "patterns": [
+      "练气",
+      "筑基",
+      "紫府",
+      "胎息",
+      "金丹",
+      "结丹",
+      "元婴",
+      "化神",
+      "炼虚",
+      "合体期",
+      "大乘期",
+      "渡劫期",
+      "Foundation Establishment",
+      "Core Formation",
+      "Nascent Soul",
+      "Soul Formation",
+      "Void Refinement",
+      "Body Integration",
+      "Tribulation Transcendence"
+    ],
+    "colorRules": [
+      {
+        "book": "xuanjianxianzu",
+        "patterns": [
+          "练气",
+          "筑基"
+        ],
+        "colors": [
+          "青"
+        ],
+        "basis": "书目 #49／#266：练气-筑基青"
+      },
+      {
+        "book": "xuanjianxianzu",
+        "patterns": [
+          "紫府"
+        ],
+        "colors": [
+          "白",
+          "素"
+        ],
+        "basis": "书目 #49／#266：紫府素白"
+      }
+    ],
+    "note": "境界对应衣着，按书开关（用户 2026-12-04 定）：九本书里只有玄鉴仙族有「境界→服色」的原著明文（练气-筑基青、紫府素白，另有山越脸纹记胎息层数、袖口绘纹记宗门），其余八本原著未见规定——大奉的品袍、斗破的徽章是官阶与职业等级，不是修行境界。validate-bank 对 name/zh/en 做子串匹配：文案出现境界词、而该积木能被开关关着的书抽到（facets.books 含关着的书，或没限定书目）就报错；只限玄鉴的积木再按 colorRules 核对服色，对不上只提醒。「合体」不收（「合体剪裁」是常用词，试扫 5 条全是剪裁义），收「合体期」。依据：资料汇集文档 1.7、四（internal.md）；外部查证也找不到境界与服色对应的可靠来源，类型惯例不入规则（用户定）"
   },
   "worldAnachronisms": {
     "note": "时代闸（用户 2026-12-04：「像高跟鞋这种，古代修仙文里是不能出现的，类似的情况要注意」）：每个世界一份不该出现的文本匹配表，挡「时代/世界观不符的东西漏进这个世界的人物」。validate-bank 逐条积木按 facets.worlds（\"any\"＝全部世界）对其中每个世界拿 name/zh/en 做子串匹配，命中默认报错（时代不符：<世界> 不该出现「<词>」），--era-warn 可降为警告（存量 worlds 打标未完成前用）。只收有据项，不凭空编——高跟/细跟＝用户原话；丝袜/长筒袜/过膝袜/吊袜带/绝对领域＝旧库袜类 3 条全部已划西幻世界（fa_hem_14/15/16 worlds=western_fantasy）＋BOOKS §〇.6 现代感红线（夜无疆「白鞋白袜」有原文据，故不收裸「袜」字防误伤）；皮鞋＝东方各书服制语汇零皮鞋、西式擦亮皮鞋是近代西幻物件（ha_wai_27 已划 western；皮履/皮靴/战靴不含「皮鞋」二字不受影响）；T恤/牛仔/露脐/网游＝female-attire redLines「严禁现代 T 恤/牛仔裤/露脐短衫/网游挖肩等出戏现代款」＋BOOKS §〇.6。英文词不收进闸表：lace/stocking 有 place、laced、「白鞋白袜 white stockings」类误报（试扫实测 10 条全为误报），改由步 2 补 worlds 打标解决。BOOKS §〇.7 法 F 路线名里的「过膝袜」在东方按本闸被挡，东方落地写法是长靴（东方款示例原文），过膝袜变体留给西幻世界；generic_banned 的书目级禁词（交领/玉簪等）是防趋同不是时代错位，仍归 check-design 按书管，不进本表。西幻三世界的近代物件本身是时代内物件（礼帽/裙撑/鲸骨束腰/乐福鞋均书目锚），来源里无可禁项，先空表。2026-12-04 加宽：东方四世界在原 12 词外再加 10 词（蕾丝、鲸骨、胸衣、维多利亚、领带、礼帽、墨镜、眼镜、怀表、手表），四表保持相同。加宽前试扫（_tmp/probes/bank-vocab-fix/vocab-widen-scan.mjs，与本校验闸同款语义：facets.worlds 按 any/all/both 与别名归一后对 name/zh/en 大小写不敏感子串匹配）全库 788 条 0 命中——唯一带这些特征词的 3 条面料（fb_victorian_lace、fb_whalebone_corset_satin、fb_velvet_western）已先经台账 edit 收窄为三个西幻世界，其余 29 条含词条目 worlds 均已限西幻不命中。用户 2026-12-04 说明：东方四世界都是古代背景，东方古代没有这些东西，东方近代现代是有的；以后如果收录近代或现代背景的东方书，要新建一个世界、配它自己的禁用表，不受这张表约束。",

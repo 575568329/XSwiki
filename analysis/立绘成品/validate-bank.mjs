@@ -8,13 +8,20 @@
 // 时代闸（2026-12-04 步 2 试点新增）：按 rules/routing.json worldAnachronisms 逐世界子串匹配
 // name/zh/en（facets.worlds 的 any/all/both＝全部世界），命中默认算错误；--era-warn 降为警告
 // （存量 worlds 打标未完成前可先用警告跑；当前库按正式词表 0 命中，故默认错误不碍事）。
+// 步 2 试点第二轮（2026-12-04）新增四查：季节 any 不得与具体季节混写；attrs.occasion 手写值须与按 facets.scenes
+// 推导的区间一致（场合不再手打，推导表 rules/routing.json sceneOccasion，必须覆盖 10 个场景键）；
+// facets.implications 蕴含规则此前没有代码查，现接进来；warmth/formality 按词表取值。
+// 铺开修订与服饰纹理规则（2026-12-04 晚）：属性必填改看 item.schema.json slotAttrs（按槽位，不再对衣饰槽位一刀切）；
+// 身份档、料子类别、寓意类别、范围、来源过词表；境界不落衣按书开关（rules/routing.json realmDressGate）；体纹积木不得 any。
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { loadBank, expandExtends, SCENES } from './lib/bank.mjs';
+import { loadBank, expandExtends, deriveOccasion, SCENES } from './lib/bank.mjs';
 
 const USAGE = '用法：node validate-bank.mjs [--bank <dir>] [--strict] [--era-warn]';
 const THIS_FILE = fileURLToPath(import.meta.url);
+// 步 2 打的属性全家（slotAttrs 按，槽位列必填与选填；没列的槽位写了算错）
+const ATTR_FAMILY = ['warmth', 'formality', 'layer', 'season', 'exposure', 'figure', 'minStatusTier', 'materialClass', 'meaningClass', 'scope', 'sourceKind', 'wealthMin', 'realmNote'];
 
 export function validateBank(bankDir, opts = {}) {
   const errors = [];    // { file, id, path, msg }
@@ -46,6 +53,9 @@ export function validateBank(bankDir, opts = {}) {
     for (const x of rule.excludes || []) if (!fams.includes(x)) err('rules/compatibility.json', '-', `styleFamilies.${f}.excludes`, `互斥对象 ${x} 不在流派表`);
   }
   for (const w of Object.keys(bank.routing.worldAnachronisms?.worlds || {})) if (!dim.world.values.includes(w)) err('rules/routing.json', '-', `worldAnachronisms.worlds.${w}`, '世界键不在词表');
+  // 场合推导表（步 2 试点第二轮）：必须恰好覆盖 10 个场景规范键，档值取 occasion 词表值
+  for (const s of SCENES) if (!dim.occasion.values.includes(bank.routing.sceneOccasion?.tiers?.[s])) err('rules/routing.json', '-', `sceneOccasion.tiers.${s}`, `场景 ${s} 没有场合档（或不在 ${dim.occasion.values.join('/')}）`);
+  for (const s of Object.keys(bank.routing.sceneOccasion?.tiers || {})) if (!SCENES.includes(s)) err('rules/routing.json', '-', `sceneOccasion.tiers.${s}`, '不是场景规范键');
   if (bank.compatibility.globalConflicts?.length !== 14) err('rules/compatibility.json', '-', 'globalConflicts', `应为 14 条，实际 ${bank.compatibility.globalConflicts?.length}`);
   // 回吐登记完整性：legacyGroups 每组原索引并集恰为 0..N-1，segments 指向存在的文件区间
   // （segments 也可指向 rules/compatibility.json——globalConflicts 14 条随 compatibility 原文回吐）
@@ -100,11 +110,15 @@ export function validateBank(bankDir, opts = {}) {
       const at = it.attrs || {};
       if (at.kind !== undefined && !inVocab(at.kind, dim.kind.values)) err(rel, it.id, 'attrs.kind', `词表越值：${at.kind}`);
       if (at.layer !== undefined && !inVocab(at.layer, dim.layer.values)) err(rel, it.id, 'attrs.layer', `词表越值：${at.layer}`);
-      if (at.season !== undefined) for (const v of at.season) if (!inVocab(v, dim.season.values)) err(rel, it.id, 'attrs.season', `词表越值：${v}`);
+      if (at.season !== undefined) {
+        for (const v of at.season) if (!inVocab(v, dim.season.values)) err(rel, it.id, 'attrs.season', `词表越值：${v}`);
+        // 步 2 试点第二轮（2026-12-04）：any 与具体季节混写没有意义（any 视为全集，混写不收窄交集），直接报错
+        if (Array.isArray(at.season) && at.season.includes('any') && at.season.length > 1) err(rel, it.id, 'attrs.season', `any 不得与具体季节混写（料子自带季节属性就单写具体季节，否则单写 any）：${JSON.stringify(at.season)}`);
+      }
       if (at.exposure !== undefined && !inVocab(at.exposure, dim.exposure.values)) err(rel, it.id, 'attrs.exposure', `词表越值：${at.exposure}`);
       if (at.figure !== undefined && !inVocab(at.figure, dim.figure.values)) err(rel, it.id, 'attrs.figure', `词表越值：${at.figure}`);
-      if (at.warmth !== undefined && !(at.warmth >= 0 && at.warmth <= 5)) err(rel, it.id, 'attrs.warmth', '须在 0–5');
-      if (at.formality !== undefined && !(at.formality >= 1 && at.formality <= 5)) err(rel, it.id, 'attrs.formality', '须在 1–5');
+      if (at.warmth !== undefined && !dim.warmth.values.includes(at.warmth)) err(rel, it.id, 'attrs.warmth', `须在 0–5：${at.warmth}`);
+      if (at.formality !== undefined && !dim.formality.values.includes(at.formality)) err(rel, it.id, 'attrs.formality', `须在 1–5：${at.formality}`);
       if (at.occasion !== undefined) {
         // 步 2 试点（2026-12-04）：occasion 为 {min,max} 区间（含端点，min≤max），单值仍兼容
         const occ = at.occasion;
@@ -113,6 +127,12 @@ export function validateBank(bankDir, opts = {}) {
           ? isInt(occ.min) && isInt(occ.max) && occ.min <= occ.max
           : inVocab(occ, dim.occasion.values);
         if (!occOk) err(rel, it.id, 'attrs.occasion', `词表越值：${JSON.stringify(occ)}（应为 {min,max} 区间，端点取 ${dim.occasion.values.join('/')}，min≤max）`);
+        else {
+          // 步 2 试点第二轮（2026-12-04）：场合不再手打，由 facets.scenes 推导；手写值写了就必须与推导值一致（推不出时随它）
+          const dv = deriveOccasion(it, bank.routing);
+          const [lo, hi] = occ && typeof occ === 'object' ? [occ.min, occ.max] : [occ, occ];
+          if (dv && (lo !== dv.min || hi !== dv.max)) err(rel, it.id, 'attrs.occasion', `与按 facets.scenes 推导的区间 ${dv.min}–${dv.max} 不一致（场合不手打：删掉手写值，或改 scenes）`);
+        }
       }
       for (const b of at.binds || []) if (!bank.byId.has(b)) err(rel, it.id, 'attrs.binds', `引用不存在的积木 ${b}`);
       // 时代闸（2026-12-04 步 2 试点）：worlds 里每个世界的禁用表对 name/zh/en 子串匹配；any/all/both＝全部世界
@@ -135,16 +155,75 @@ export function validateBank(bankDir, opts = {}) {
           }
         }
       }
-      // 步 2 待补字段：按文件计数，一条警告汇总（保暖/正式度等只对衣饰类要求）
+      // 蕴含规则（facets.implications；步 2 试点第二轮 2026-12-04 接进校验器——此前只有数据，没有代码查它）：
+      // when 全部成立时 require 必须全部成立。条件键＝字段路径＋算子后缀：以 .contains 结尾的是「数组含值」（attrs.tags.contains），
+      // 以 AtLeast 结尾的是「数值下限」（attrs.warmthAtLeast＝attrs.warmth ≥ 值）。
+      // require 指的字段还没打（undefined）时不算违反——缺字段归「待第二步补」警告管。
+      const condHolds = (cond, missingOk) => {
+        for (const [key, val] of Object.entries(cond || {})) {
+          let fieldPath, op;
+          if (key.endsWith('.contains')) { fieldPath = key.slice(0, -'.contains'.length); op = 'contains'; }
+          else if (key.endsWith('AtLeast')) { fieldPath = key.slice(0, -'AtLeast'.length); op = 'AtLeast'; }
+          else { err(rel, it.id, 'implications', `算子不认识：${key}`); return false; }
+          const cur = fieldPath.split('.').reduce((o, k) => (o == null ? undefined : o[k]), it);
+          if (cur === undefined && missingOk) continue;
+          const ok = op === 'contains' ? Array.isArray(cur) && cur.includes(val) : typeof cur === 'number' && cur >= val;
+          if (!ok) return false;
+        }
+        return true;
+      };
+      for (const rule of facets.implications || []) {
+        if (condHolds(rule.when, false) && !condHolds(rule.require, true)) err(rel, it.id, 'attrs', `违反蕴含规则：${JSON.stringify(rule.when)} 时须 ${JSON.stringify(rule.require)}`);
+      }
+      // 步 2 待补字段：按文件计数，一条警告汇总。顶层字段（zh、check）看 step2Pending；属性看 slotAttrs（铺开修订 2026-12-04）：
+      // required 缺失计入待补，optional 可空，两样都不是的属性写上去算错误（该槽位不适用）；没有 slotAttrs 条目的槽位一律不适用
       const miss = f => {
         const [top, sub] = f.split('.');
         return sub === undefined ? it[top] === undefined : it[top]?.[sub] === undefined;
       };
       for (const f of schema.step2Pending) {
-        if (!miss(f)) continue;
-        if (f.startsWith('attrs.') && ['warmth', 'formality', 'layer', 'exposure', 'figure'].includes(f.slice(6)) && !schema.attireSlots.includes(slot)) continue;
-        step2[rel][f] = (step2[rel][f] || 0) + 1;
+        if (f.startsWith('attrs.')) err(rel, it.id, '-', `step2Pending 不该再列属性（${f}）：属性的必填改由 slotAttrs 管`);
+        else if (miss(f)) step2[rel][f] = (step2[rel][f] || 0) + 1;
       }
+      const sa = schema.slotAttrs?.[slot];
+      const applicable = new Set(sa ? [...(sa.required || []), ...(sa.optional || [])] : []);
+      for (const k of ATTR_FAMILY) {
+        if (!applicable.has(k)) {
+          if (at[k] !== undefined) err(rel, it.id, `attrs.${k}`, sa ? `${slot} 槽位不适用 attrs.${k}（必填与选填见 item.schema.json 的 slotAttrs）` : `${slot} 不是衣饰类槽位，不适用 attrs.${k}`);
+        } else if (at[k] === undefined && (sa.required || []).includes(k)) {
+          step2[rel][`attrs.${k}`] = (step2[rel][`attrs.${k}`] || 0) + 1;
+        }
+      }
+      // 服饰纹理与身份（用户 2026-12-04 定）：身份档、料子类别、寓意类别、范围、来源的取值过词表
+      const TIER = dim.statusTier.values.filter(v => v !== 'n/a');
+      if (at.minStatusTier !== undefined && !TIER.includes(at.minStatusTier)) err(rel, it.id, 'attrs.minStatusTier', `词表越值：${at.minStatusTier}（${TIER.join('/')}）`);
+      for (const [k, dimName] of [['wealthMin', 'wealth'], ['materialClass', 'materialClass'], ['meaningClass', 'meaningClass'], ['scope', 'scope'], ['sourceKind', 'sourceKind']]) {
+        if (at[k] !== undefined && !dim[dimName].values.includes(at[k])) err(rel, it.id, `attrs.${k}`, `词表越值：${at[k]}`);
+      }
+      if (at.sourceKind !== undefined && ['external', 'convention'].includes(at.sourceKind) && it.provenance?.channel !== 'external') err(rel, it.id, 'attrs.sourceKind', `来源记 external 或 convention 时，provenance.channel 须为 external（现在是 ${it.provenance?.channel ?? '缺'}）`);
+      // 寓意未定（没读到可靠正文）的纹样必须同时是 suspect：复核前不进配方，不猜寓意（用户 2026-12-04 晚定）
+      if (at.meaningClass === 'undetermined' && it.status !== 'suspect') err(rel, it.id, 'attrs.meaningClass', `寓意记 undetermined 的纹样 status 必须是 suspect（现在是 ${it.status ?? '缺'}）`);
+      // 境界不落衣（按书开关，用户 2026-12-04 定）：只有玄鉴仙族有「境界→服色」的原著明文；文案出现境界词而积木能被关着开关的书抽到就报错
+      const rg = bank.routing.realmDressGate;
+      if (Array.isArray(rg?.patterns) && rg.patterns.length) {
+        const low = [['name', it.name], ['zh', it.zh], ['en', it.en]].filter(([, t]) => typeof t === 'string' && t).map(([f, t]) => [f, t.toLowerCase()]);
+        const hit = rg.patterns.filter(w => low.some(([, t]) => t.includes(String(w).toLowerCase())));
+        if (hit.length) {
+          const books = Array.isArray(fa.books) ? fa.books : [];
+          const off = books.length ? books.filter(b => rg.books?.[b]?.gate !== true) : ['(未限定书目)'];
+          if (off.length) {
+            const who = books.length ? off.map(b => rg.books?.[b]?.title ?? b).join('、') : '任何一本书（未限定书目）';
+            err(rel, it.id, 'facets.books', `境界不落衣：文案带「${hit.join('、')}」，但 ${who} 没有境界对应衣着的原著明文（只有玄鉴仙族有）；要去掉境界词，或把书目限到玄鉴（rules/routing.json realmDressGate）`);
+          } else if (books.length && fa.books.every(b => rg.books?.[b]?.gate === true)) {
+            const cn = `${it.name ?? ''}${it.zh ?? ''}`;
+            for (const rule of rg.colorRules || []) {
+              if (fa.books.includes(rule.book) && rule.patterns.some(w => hit.includes(w)) && !rule.colors.some(c => cn.includes(c))) warn(rel, it.id, 'zh', `境界服色核对：${rule.basis}，本条写了「${rule.patterns.filter(w => hit.includes(w)).join('、')}」却没见 ${rule.colors.join('/')}（${rule.book}）`);
+            }
+          }
+        }
+      }
+      // 体纹按世界观呈现（闸 8 的块级部分）：体纹积木必须写明世界，不得 any
+      if (at.kind === 'face_mark' && Array.isArray(fa.worlds) && fa.worlds.some(v => ['any', 'all', 'both'].includes(v))) err(rel, it.id, 'facets.worlds', '体纹积木的 worlds 不得是 any：体纹按世界观呈现（东方点印、西幻戴铸、维多利亚不配），必须写明世界');
     }
   }
   return { errors, warns, step2, stats: { items: bank.byId.size, files: Object.keys(bank.files).length } };
