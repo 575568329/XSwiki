@@ -32,8 +32,15 @@
         "level": 0
       },
       "attrs": {
-        "kind": "body"
+        "kind": "body",
+        "layer": "n/a",
+        "figure": "F2"
       },
+      "check": [
+        "肩宽而腰窄、肩腰对比明显",
+        "筋肉紧绷隆起",
+        "体格精悍结实"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -75,8 +82,15 @@
           "老修",
           "长老",
           "白须"
-        ]
+        ],
+        "layer": "n/a",
+        "figure": "F1"
       },
+      "check": [
+        "身形清瘦",
+        "白色长须垂到胸前",
+        "眼中有亮光"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -113,8 +127,15 @@
         "level": 0
       },
       "attrs": {
-        "kind": "body"
+        "kind": "body",
+        "layer": "n/a",
+        "figure": "F1"
       },
+      "check": [
+        "身形修长",
+        "衣冠整齐讲究",
+        "眉目温和"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -149,8 +170,15 @@
         "level": 0
       },
       "attrs": {
-        "kind": "body"
+        "kind": "body",
+        "layer": "n/a",
+        "figure": "F2"
       },
+      "check": [
+        "体格魁梧雄壮",
+        "背阔腰粗",
+        "身着甲胄仍遮不住宽肩"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -190,8 +218,16 @@
         "identity": [
           "魔修",
           "阴鸷青年"
-        ]
+        ],
+        "layer": "n/a",
+        "figure": "F1"
       },
+      "check": [
+        "体形削瘦的青年",
+        "面容苍白",
+        "黑袍下双肩单薄",
+        "眼神阴沉"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -231,8 +267,16 @@
           "老怪",
           "老者",
           "苍老"
-        ]
+        ],
+        "layer": "n/a",
+        "figure": "F1"
       },
+      "check": [
+        "面部皱纹深刻",
+        "年迈苍老、背驼身佝",
+        "手拄杖而立",
+        "双目明亮有神"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -272,8 +316,15 @@
           "帝王",
           "皇帝",
           "君主"
-        ]
+        ],
+        "layer": "n/a",
+        "figure": "F1"
       },
+      "check": [
+        "壮年男子",
+        "肩背厚实宽平",
+        "静立沉稳不动"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -316,8 +367,15 @@
         "identity": [
           "凡人",
           "黝黑"
-        ]
+        ],
+        "layer": "n/a",
+        "figure": "F0"
       },
+      "check": [
+        "肤色黝黑",
+        "相貌普通无奇",
+        "目光沉稳"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -360,8 +418,17 @@
         "identity": [
           "蛮族",
           "古铜肤色"
-        ]
+        ],
+        "layer": "n/a",
+        "figure": "F1",
+        "exposure": "T1"
       },
+      "check": [
+        "肌体呈古铜色",
+        "一臂赤裸无衣",
+        "乱发披散在肩",
+        "腰间缠着兽皮"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -400,8 +467,15 @@
         "level": 0
       },
       "attrs": {
-        "kind": "body"
+        "kind": "body",
+        "layer": "n/a",
+        "figure": "F0"
       },
+      "check": [
+        "肌肤白皙",
+        "眉目清贵",
+        "衣冠整齐讲究"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -442,8 +516,16 @@
         "identity": [
           "宦官",
           "太监"
-        ]
+        ],
+        "layer": "n/a",
+        "figure": "F1"
       },
+      "check": [
+        "面色白皙",
+        "面上无须",
+        "站立时身子微躬",
+        "身着驼色蟒袍"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -486,8 +568,15 @@
         "identity": [
           "中年",
           "两鬓斑白"
-        ]
+        ],
+        "layer": "n/a",
+        "figure": "F0"
       },
+      "check": [
+        "两鬓斑白",
+        "面容刚毅",
+        "一手按在刀上而立"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -530,8 +619,16 @@
         "kind": "body",
         "identity": [
           "北地人"
-        ]
+        ],
+        "layer": "n/a",
+        "figure": "F0"
       },
+      "check": [
+        "鼻梁高挺",
+        "眼窝深陷",
+        "面部轮廓棱角分明",
+        "头冠戴得端正"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -575,8 +672,15 @@
           "老祖",
           "老者",
           "须发皆白"
-        ]
+        ],
+        "layer": "n/a",
+        "figure": "F1"
       },
+      "check": [
+        "胡须与头发皆白",
+        "手捋胡须而立",
+        "身形清瘦"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -619,8 +723,15 @@
         "identity": [
           "老者",
           "白发"
-        ]
+        ],
+        "layer": "n/a",
+        "figure": "F0"
       },
+      "check": [
+        "白发披肩长及腰",
+        "眼窝深陷",
+        "眼中有亮光"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -663,8 +774,16 @@
         "identity": [
           "金边眼镜",
           "眼镜"
-        ]
+        ],
+        "layer": "n/a",
+        "figure": "F0"
       },
+      "check": [
+        "黑发梳理整齐、斜向一侧",
+        "脸庞消瘦",
+        "面部棱角分明",
+        "佩戴金边眼镜"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -706,8 +825,15 @@
         "identity": [
           "骑士",
           "络腮胡"
-        ]
+        ],
+        "layer": "n/a",
+        "figure": "F2"
       },
+      "check": [
+        "方形国字脸",
+        "留着络腮胡",
+        "双肩极宽"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -751,8 +877,17 @@
           "和尚",
           "释门",
           "佛门"
-        ]
+        ],
+        "layer": "n/a",
+        "figure": "F2",
+        "exposure": "T1"
       },
+      "check": [
+        "体格精壮",
+        "上身袒露一侧肩臂",
+        "头顶有戒疤",
+        "肌肉虬结盘曲隆起"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {

@@ -30,6 +30,11 @@
         "kind": "vignette",
         "styleChannel": "ink_fe013"
       },
+      "check": [
+        "全图水墨手绘、生宣纸肌理",
+        "画幅四边与四角保留大片纯白留白",
+        "人物与孤岛景致不被任何一边切断"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -58,6 +63,11 @@
         "kind": "vignette",
         "styleChannel": "ink_fe013"
       },
+      "check": [
+        "脚下仅数级青石阶、以淡墨画出",
+        "石阶向四周晕散消融",
+        "台阶之外归于纯白宣纸留白"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -85,6 +95,11 @@
       "attrs": {
         "kind": "vignette"
       },
+      "check": [
+        "脚下浅青色水波涟漪一圈圈向外晕散",
+        "涟漪愈远愈淡",
+        "四边留白、波纹不达画幅边缘"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -112,6 +127,11 @@
         "kind": "vignette",
         "styleChannel": "ink_fe013"
       },
+      "check": [
+        "一方覆霜青石台作孤岛",
+        "霜白以留白点出",
+        "台缘以淡墨消融、外接留白"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -140,6 +160,11 @@
         "kind": "vignette",
         "styleChannel": "ink_fe013"
       },
+      "check": [
+        "荒山青坡以干笔飞白收边",
+        "坡石轮廓未画完即散",
+        "四角大片留白"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -168,6 +193,11 @@
       "attrs": {
         "kind": "vignette"
       },
+      "check": [
+        "只取一角灵舟船头作孤岛立足点",
+        "立足点立于云海之上",
+        "船身其余部分不入画、船外云海与留白相接"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -194,6 +224,11 @@
       "attrs": {
         "kind": "vignette"
       },
+      "check": [
+        "复古石阶以暗调墨染收边",
+        "阶面向暗部晕开",
+        "仅人物立足处保持清晰"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -222,6 +257,11 @@
         "kind": "vignette",
         "styleChannel": "ink_fe013"
       },
+      "check": [
+        "雪原以留白为底",
+        "人物脚下只余一小片淡墨雪坡孤岛",
+        "四边纯白"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -251,6 +291,11 @@
       "attrs": {
         "kind": "vignette"
       },
+      "check": [
+        "木廊地板与仅一根廊柱入画一角",
+        "木质呈暖褐淡墨",
+        "木廊向画外消融"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -280,6 +325,11 @@
       "attrs": {
         "kind": "vignette"
       },
+      "check": [
+        "一角凭栏入画",
+        "小亭檐角入画",
+        "栏外为留白、呈雾状虚淡"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -308,6 +358,11 @@
         "kind": "vignette",
         "styleChannel": "ink_fe013"
       },
+      "check": [
+        "沙丘脊线以赭石色飞白扫出",
+        "丘体即止于留白",
+        "画面不画天地交界线"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -335,6 +390,11 @@
       "attrs": {
         "kind": "vignette"
       },
+      "check": [
+        "石板街一角以灰褐暗调收边",
+        "雾气吞没街景其余部分",
+        "人物立足处为全画最实"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -362,6 +422,11 @@
       "attrs": {
         "kind": "vignette"
       },
+      "check": [
+        "矿渣巷红砖墙一角入画",
+        "四角以暗调收束压暗",
+        "仅人物居中清晰"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -391,6 +456,11 @@
       "attrs": {
         "kind": "vignette"
       },
+      "check": [
+        "法坛石台与阵纹一角作孤岛",
+        "阵纹以淡金描线",
+        "台外草原虚化、归于留白"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -419,6 +489,11 @@
         "kind": "vignette",
         "styleChannel": "ink_fe013"
       },
+      "check": [
+        "脚下残甲、断刃与碎石以淡墨散点",
+        "散点向四周晕散消融",
+        "战尘以飞白收边"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -447,6 +522,11 @@
       "attrs": {
         "kind": "vignette"
       },
+      "check": [
+        "一角妆台、屏风与垂落纱幔作孤岛",
+        "织物边缘淡墨晕散",
+        "四边留白"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -482,6 +562,11 @@
         "kind": "vignette",
         "styleChannel": "pen_fh040_fd012"
       },
+      "check": [
+        "暗调羊皮纸底",
+        "画幅四边与四角保留大片纸面本色留白",
+        "人物与脚下小景不被任何一边切断"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -511,6 +596,11 @@
       "attrs": {
         "kind": "vignette"
       },
+      "check": [
+        "脚下一小片石板地面作孤岛",
+        "石缝线条向外渐稀",
+        "石板地消融入四周空白"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -540,6 +630,11 @@
       "attrs": {
         "kind": "vignette"
       },
+      "check": [
+        "一小片荒草坡地作孤岛立足点",
+        "草叶向外渐疏",
+        "四边留白"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -567,6 +662,11 @@
       "attrs": {
         "kind": "vignette"
       },
+      "check": [
+        "石殿地面一方作孤岛",
+        "石板接缝向外渐淡",
+        "仅人物立足处最实"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -598,6 +698,11 @@
         "kind": "vignette",
         "styleChannel": "ink_fe013"
       },
+      "check": [
+        "脚下两三朵淡墨流云作孤岛立足点",
+        "云缘向外晕散消融",
+        "四边留白"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {

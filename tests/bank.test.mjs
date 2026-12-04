@@ -40,13 +40,35 @@ const foldEntryScenes = x => {
   return x;
 };
 
-test('validate-bank：仓库里的新库退出码 0（待第二步补字段只警告），--strict 时升为错误退出码 1', () => {
+test('validate-bank：仓库里的新库退出码 0，第二步打标已完成、不再有待补字段，--strict 也过；「待补只警告、--strict 升为错误」在临时副本上测', () => {
   const r = runTool('validate-bank.mjs', []);
   assert.equal(r.status, 0, `退出码 ${r.status}，stderr：${r.stderr.slice(0, 400)}`);
   assert.ok(r.stdout.includes('✅ 校验通过'), '应有校验通过结论');
-  assert.ok(r.stdout.includes('待第二步补'), '第二步才补的字段应以警告列出（实施口径）');
+  assert.ok(r.stdout.includes('待第二步补'), '报告里应有待第二步补这一节（实施口径）');
+  // 2026-12-04 晚第二步打标完成（788 条属性与条款齐全）。此前这里断言真库 --strict 退出码 1，那是打标进行到一半时的状态；
+  // 现在反过来：真库不该再有待第二步补的字段，--strict 必须过——新增积木要带齐属性与条款。
+  const pending = r.stdout.split('\n').filter(l => l.includes('待第二步补：'));
   const strict = runTool('validate-bank.mjs', ['--strict']);
-  assert.equal(strict.status, 1, '--strict 应把待第二步补的缺失升为错误');
+  assert.equal(strict.status, pending.length ? 1 : 0, `--strict 的退出码应随有无待补字段而定（现有待补 ${pending.length} 行），stderr：${strict.stderr.slice(0, 400)}`);
+  assert.deepEqual(pending, [], `第二步打标已完成，真库不该再有待第二步补的字段：${pending.join(' | ')}`);
+  // 临时副本：追加一条剥掉必填属性与条款的探针 → 默认只警告（退出码 0、列出待补），--strict 升为错误（退出码 1）
+  const tmp = inTemp('bank-strict-');
+  try {
+    copyDir(BANK_DIR, tmp);
+    const f = path.join(tmp, 'blocks', 'garment.json');
+    const data = JSON.parse(fs.readFileSync(f, 'utf8'));
+    const it = JSON.parse(JSON.stringify(data.items[0]));
+    it.id = 'zz_strict_probe';
+    for (const k of ['warmth', 'formality', 'layer', 'season', 'exposure', 'figure']) delete it.attrs?.[k];
+    delete it.check;
+    data.items.push(it);
+    fs.writeFileSync(f, JSON.stringify(data, null, 2), 'utf8');
+    const warn = runTool('validate-bank.mjs', ['--bank', tmp]);
+    assert.equal(warn.status, 0, `待补只是警告，默认应退出码 0：${warn.stderr.slice(0, 400)}`);
+    assert.ok(warn.stdout.includes('blocks/garment.json 待第二步补'), '应把探针缺的字段列进待补');
+    const strictT = runTool('validate-bank.mjs', ['--bank', tmp, '--strict']);
+    assert.equal(strictT.status, 1, '--strict 应把待第二步补的缺失升为错误');
+  } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
 });
 
 test('新库积木 id 集合与旧 10 文件条目 id 集合完全相同（788 条积木 + 14 条 globalConflicts，一条不多一条不少）', () => {
@@ -313,12 +335,30 @@ test('铺开修订：属性按槽位定必填——鞋履六项全必填、发�
   const bad = withTmpBlock('hair', (d) => { d.items[0].attrs = { ...d.items[0].attrs, warmth: 3 }; }, 'hair+warmth');
   assert.equal(bad.r.status, 1, '给发型填保暖应报错');
   assert.ok(bad.lines.some(l => l.includes('hair 槽位不适用 attrs.warmth')), `错误行应说明该槽位不适用：${bad.lines.join(' | ')}`);
-  // 真库的报告：主衣缺季节计入待补，发型不缺保暖
+  // 待补清单按槽位只列该槽位的必填属性。铺开在推进，真库的条数会变（原先写死的 ×65、×125 在打标中途就过时了，2026-12-04 晚改）：
+  // 语义在临时副本上测死，真库只断言不变量。
+  const counts = line => Object.fromEntries([...line.matchAll(/([\w.]+)×(\d+)/g)].map(m => [m[1], Number(m[2])]));
+  const pendingLine = (r, slot) => r.stdout.split('\n').find(l => l.includes(`blocks/${slot}.json 待第二步补`)) || '';
   const real = runTool('validate-bank.mjs', []);
-  const garmentLine = real.stdout.split('\n').find(l => l.includes('blocks/garment.json 待第二步补'));
-  const hairLine = real.stdout.split('\n').find(l => l.includes('blocks/hair.json 待第二步补'));
-  assert.ok(garmentLine?.includes('attrs.season×125'), `主衣应把季节计入待补：${garmentLine}`);
-  assert.ok(hairLine && !hairLine.includes('attrs.warmth') && hairLine.includes('attrs.formality×65') && hairLine.includes('attrs.layer×65'), `发型只缺正式度与层位：${hairLine}`);
+  const hairBase = counts(pendingLine(real, 'hair'));
+  const garBase = counts(pendingLine(real, 'garment'));
+  // 临时副本：追加一条剥掉必填属性与条款的探针条目（不管真库打到哪一步，待补都会各多 1）——发型只多正式度、层位、check，不出现保暖
+  const probe = (d, stripKeys) => { const it = JSON.parse(JSON.stringify(d.items[0])); it.id = `zz_pending_probe_${Math.random().toString(36).slice(2, 8)}`; for (const k of stripKeys) delete it.attrs?.[k]; delete it.check; d.items.push(it); };
+  const hairT = withTmpBlock('hair', (d) => probe(d, ['formality', 'layer']), 'hair 待补');
+  {
+    const c = counts(pendingLine(hairT.r, 'hair'));
+    assert.equal(hairT.r.status, 0, '待补只是警告，不升错误');
+    assert.ok(c['attrs.formality'] === (hairBase['attrs.formality'] || 0) + 1 && c['attrs.layer'] === (hairBase['attrs.layer'] || 0) + 1 && c.check === (hairBase.check || 0) + 1 && !('attrs.warmth' in c), `发型待补只列正式度与层位：${JSON.stringify(c)}`);
+  }
+  // 临时副本：探针条目抹掉季节 → 主衣那行季节多 1
+  const garT = withTmpBlock('garment', (d) => probe(d, ['season']), '主衣待补季节');
+  {
+    const c = counts(pendingLine(garT.r, 'garment'));
+    assert.ok(c['attrs.season'] === (garBase['attrs.season'] || 0) + 1, `主衣应把季节计入待补：${JSON.stringify(c)}`);
+  }
+  // 真库：发型若还有待补，不得出现保暖且正式度与层位同数；主衣若还有待补，季节与保暖同数
+  if (Object.keys(hairBase).length) assert.ok(!('attrs.warmth' in hairBase) && hairBase['attrs.formality'] === hairBase['attrs.layer'], `发型待补只列正式度与层位且同数：${JSON.stringify(hairBase)}`);
+  if (Object.keys(garBase).length) assert.ok(garBase['attrs.season'] === garBase['attrs.warmth'], `主衣待补里季节与保暖同数：${JSON.stringify(garBase)}`);
 });
 
 test('服饰纹理规则：身份档、料子类别、寓意类别、范围、来源六个维度进词表；越值与来源渠道不符报错', () => {

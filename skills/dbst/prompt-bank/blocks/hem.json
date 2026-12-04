@@ -38,8 +38,16 @@
         "bodyFocus": [
           "legs",
           "hips"
-        ]
+        ],
+        "layer": "legs",
+        "formality": 2,
+        "exposure": "T0",
+        "figure": "F2"
       },
+      "check": [
+        "裙摆整圈无开衩，垂坠至脚背",
+        "裙料贴身，腿线自裙下显出"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -79,8 +87,17 @@
         "kind": "hem",
         "bodyFocus": [
           "legs"
-        ]
+        ],
+        "layer": "legs",
+        "formality": 2,
+        "exposure": "T2",
+        "figure": "F1"
       },
+      "check": [
+        "裙摆前短后长，呈燕尾形",
+        "前摆撩起处露出素白长靴与一段小腿",
+        "后摆曳地"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -123,8 +140,20 @@
         ],
         "conflicts": [
           "petite_keyword"
+        ],
+        "layer": "legs",
+        "formality": 2,
+        "exposure": "T1",
+        "figure": "F1",
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "实色短内裙平口直下摆，止于大腿中段",
+        "外罩整圈无开衩的落地蝉翼透纱长裙",
+        "双腿隔着极淡雾纱隐现"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -165,8 +194,17 @@
         "conflicts": [
           "petite_keyword",
           "standalone_use"
-        ]
+        ],
+        "layer": "legs",
+        "formality": 4,
+        "exposure": "T3",
+        "figure": "F0"
       },
+      "check": [
+        "实色缎面短内裙，平口直下摆",
+        "下摆止于大腿中段",
+        "裙身无褶无开衩"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -208,8 +246,18 @@
         "kind": "hem",
         "bodyFocus": [
           "legs"
-        ]
+        ],
+        "layer": "legs",
+        "formality": 3,
+        "exposure": "T3",
+        "figure": "F0",
+        "warmth": 3
       },
+      "check": [
+        "轻甲短战裙，裙长及胯",
+        "裙下配护胫与长靴",
+        "裙甲甲片层叠相覆"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -249,8 +297,17 @@
         "kind": "hem",
         "bodyFocus": [
           "legs"
-        ]
+        ],
+        "layer": "legs",
+        "formality": 2,
+        "exposure": "T0",
+        "figure": "F2"
       },
+      "check": [
+        "修身长裤束腿扎紧",
+        "软底短靴贴足",
+        "裤线勾出腿形"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -288,8 +345,17 @@
         "kind": "hem",
         "bodyFocus": [
           "legs"
-        ]
+        ],
+        "formality": 4,
+        "layer": "legs",
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "明制马面裙，裙面细褶密集",
+        "裙身有横向织金襕（织金纹带）",
+        "迈步时裙门被前迈的腿顶开一道缝"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -330,8 +396,17 @@
         "kind": "hem",
         "bodyFocus": [
           "legs"
-        ]
+        ],
+        "formality": 2,
+        "layer": "legs",
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "裙面细密百褶",
+        "行走时褶皱随步伐摆动",
+        "褶面光泽随褶皱摆动明暗交替"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -371,8 +446,17 @@
         "kind": "hem",
         "bodyFocus": [
           "legs"
-        ]
+        ],
+        "formality": 2,
+        "layer": "legs",
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "裙由多条狭幅彩色裙条组成",
+        "各条裙条各自垂坠",
+        "相邻裙条之间露出一线里裙"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -414,8 +498,16 @@
         "bodyFocus": [
           "feet",
           "legs"
-        ]
+        ],
+        "formality": 2,
+        "layer": "legs",
+        "exposure": "T2",
+        "figure": "F0"
       },
+      "check": [
+        "白色长裙垂落到台沿",
+        "小腿与足踝悬在台沿之外，未被裙料遮住"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -457,8 +549,18 @@
         "bodyFocus": [
           "legs"
         ],
-        "quotaPerBatch": 2
+        "quotaPerBatch": 2,
+        "formality": 2,
+        "layer": "legs",
+        "exposure": "T3",
+        "figure": "F1"
       },
+      "check": [
+        "长裙单侧开衩至大腿中段",
+        "开衩处无内衬",
+        "静立时裙片半掩腿侧",
+        "迈步时前腿顶开裙片、露出一截腿"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -498,8 +600,17 @@
         "bodyFocus": [
           "legs"
         ],
-        "quotaPerBatch": 1
+        "quotaPerBatch": 1,
+        "formality": 2,
+        "layer": "legs",
+        "exposure": "T3",
+        "figure": "F1"
       },
+      "check": [
+        "长裙两侧对称开衩",
+        "衩口上端到大腿",
+        "行进中前后裙片分开扬起"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -540,8 +651,16 @@
         "kind": "hem",
         "bodyFocus": [
           "legs"
-        ]
+        ],
+        "layer": "legs",
+        "formality": 2,
+        "exposure": "T0",
+        "figure": "F3"
       },
+      "check": [
+        "长裙裙裾贴着腿线垂坠",
+        "裙下勾出双腿修长轮廓"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -582,8 +701,16 @@
         "kind": "hem",
         "bodyFocus": [
           "legs"
-        ]
+        ],
+        "layer": "legs",
+        "formality": 3,
+        "exposure": "T3",
+        "figure": "F1"
       },
+      "check": [
+        "学院式短裙，下摆止于大腿中段",
+        "腰间配一柄长剑"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -627,8 +754,17 @@
         "bodyFocus": [
           "legs",
           "feet"
-        ]
+        ],
+        "layer": "legs",
+        "formality": 2,
+        "exposure": "T2",
+        "figure": "F0"
       },
+      "check": [
+        "素白长裙，腰束白色丝带",
+        "足穿白鞋白袜",
+        "裙摆下露出一截雪白小腿"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -670,8 +806,16 @@
         "bodyFocus": [
           "legs",
           "arms"
-        ]
+        ],
+        "layer": "legs",
+        "formality": 2,
+        "exposure": "T2",
+        "figure": "F0"
       },
+      "check": [
+        "裙摆只到膝盖",
+        "衣袖短到手肘"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -712,8 +856,16 @@
         "kind": "hem",
         "bodyFocus": [
           "legs"
-        ]
+        ],
+        "layer": "legs",
+        "formality": 2,
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "深色及膝裙配棕色及膝皮靴",
+        "裙摆与靴口之间只余一线"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -754,8 +906,17 @@
         "kind": "hem",
         "bodyFocus": [
           "legs"
-        ]
+        ],
+        "layer": "legs",
+        "formality": 2,
+        "exposure": "T0",
+        "figure": "F0",
+        "warmth": 2
       },
+      "check": [
+        "裙撑撑起四五层衬裙，层叠如蛋糕",
+        "裙长及地"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -801,8 +962,17 @@
         "bodyFocus": [
           "legs"
         ],
-        "quotaPerBatch": 1
+        "quotaPerBatch": 1,
+        "formality": 3,
+        "layer": "legs",
+        "exposure": "T3",
+        "figure": "F1"
       },
+      "check": [
+        "白色长袍两侧开衩",
+        "开口上端高至腿根",
+        "迈步时双腿从两侧开口交替迈出"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -842,8 +1012,17 @@
         "bodyFocus": [
           "legs",
           "hips"
-        ]
+        ],
+        "formality": 2,
+        "layer": "legs",
+        "exposure": "T0",
+        "figure": "F2"
       },
+      "check": [
+        "裙为鱼尾形：膝上贴身、膝下散开",
+        "裙摆曳地，身后拖出约一尺",
+        "裙摆后缘触及地面"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -884,8 +1063,16 @@
         "kind": "hem",
         "bodyFocus": [
           "legs"
-        ]
+        ],
+        "layer": "legs",
+        "formality": 3,
+        "exposure": "T0",
+        "figure": "F2"
       },
+      "check": [
+        "合身马裤裹住腿线",
+        "配漆黑皮靴与马鞭"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -927,8 +1114,19 @@
         "bodyFocus": [
           "feet",
           "legs"
+        ],
+        "layer": "legs",
+        "formality": 2,
+        "exposure": "T1",
+        "figure": "F1",
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "轻纱裙摆垂地",
+        "双足隔着纱影若隐若现"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -971,8 +1169,17 @@
         "kind": "hem",
         "bodyFocus": [
           "legs"
-        ]
+        ],
+        "formality": 3,
+        "layer": "legs",
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "裙摆层层绣有莲纹",
+        "莲纹沿裙褶分布",
+        "迈步时裙褶开合，莲纹随之分开又合拢"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1012,8 +1219,17 @@
         "kind": "hem",
         "bodyFocus": [
           "legs"
-        ]
+        ],
+        "formality": 4,
+        "layer": "legs",
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "锦缎质地的礼服裙",
+        "裙摆在身后拖后半尺",
+        "摆缘沿边滚一道金线"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -1052,8 +1268,16 @@
         "kind": "hem",
         "bodyFocus": [
           "feet"
-        ]
+        ],
+        "layer": "legs",
+        "formality": 2,
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "齐胸裙裙摆垂至脚面",
+        "云头锦履只露出鞋首一点"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1102,8 +1326,16 @@
         ],
         "bodyFocus": [
           "legs"
-        ]
+        ],
+        "layer": "legs",
+        "formality": 2,
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "化形蛇尾在裙摆后呈虚影盘绕",
+        "裙裾覆住一角尾鳞"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1144,8 +1376,16 @@
         "kind": "hem",
         "bodyFocus": [
           "legs"
-        ]
+        ],
+        "layer": "legs",
+        "formality": 2,
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "破裙以两色布幅拼缝",
+        "裙身条纹两色相间"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1191,8 +1431,19 @@
         ],
         "bodyFocus": [
           "legs"
+        ],
+        "layer": "legs",
+        "formality": 3,
+        "exposure": "T1",
+        "figure": "F1",
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "舞姬彩衣下薄纱裙层层叠叠",
+        "旋身时纱裙向外散开"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1232,8 +1483,17 @@
         "kind": "hem",
         "bodyFocus": [
           "legs"
-        ]
+        ],
+        "formality": 4,
+        "layer": "legs",
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "象牙色缎面长裙",
+        "身后拖出一长段裙摆",
+        "裙缘触及地面的石阶"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1278,8 +1538,17 @@
         ],
         "bodyFocus": [
           "legs"
-        ]
+        ],
+        "formality": 3,
+        "layer": "legs",
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "黑白格纹的制服裙",
+        "裙摆下缘止于膝盖",
+        "下配及膝皮靴"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {

@@ -40,8 +40,20 @@
         "bodyFocus": [
           "feet",
           "legs"
-        ]
+        ],
+        "warmth": 0,
+        "formality": 1,
+        "layer": "feet",
+        "season": [
+          "any"
+        ],
+        "exposure": "T2",
+        "figure": "F1"
       },
+      "check": [
+        "裙裾之下露出双足,双足赤裸不穿鞋袜",
+        "足尖点在水面波光之上"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -80,8 +92,21 @@
         "kind": "footwear",
         "bodyFocus": [
           "legs"
-        ]
+        ],
+        "warmth": 1,
+        "formality": 2,
+        "layer": "legs",
+        "season": [
+          "any"
+        ],
+        "exposure": "T2",
+        "figure": "F2"
       },
+      "check": [
+        "长裙之下着过膝袜",
+        "细绑带缠绕袜身直至膝上",
+        "袜缘与裙摆之间露出一段腿白"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -119,8 +144,21 @@
         "kind": "footwear",
         "bodyFocus": [
           "legs"
-        ]
+        ],
+        "warmth": 1,
+        "formality": 2,
+        "layer": "legs",
+        "season": [
+          "any"
+        ],
+        "exposure": "T3",
+        "figure": "F3"
       },
+      "check": [
+        "黑色长袜",
+        "吊袜带扣住长袜顶端",
+        "袜带一线可见"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -158,8 +196,21 @@
         "kind": "footwear",
         "bodyFocus": [
           "legs"
-        ]
+        ],
+        "warmth": 1,
+        "formality": 2,
+        "layer": "legs",
+        "season": [
+          "any"
+        ],
+        "exposure": "T3",
+        "figure": "F3"
       },
+      "check": [
+        "过膝袜袜口过膝",
+        "下着短裙",
+        "袜口与裙摆之间留出一段裸腿"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -202,8 +253,20 @@
         "kind": "footwear",
         "bodyFocus": [
           "feet"
-        ]
+        ],
+        "warmth": 0,
+        "formality": 1,
+        "layer": "feet",
+        "season": [
+          "any"
+        ],
+        "exposure": "T2",
+        "figure": "F1"
       },
+      "check": [
+        "双足赤裸",
+        "脚踝上系一对黄铜铃铛"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -244,8 +307,20 @@
         "kind": "footwear",
         "bodyFocus": [
           "feet"
-        ]
+        ],
+        "warmth": 1,
+        "formality": 3,
+        "layer": "feet",
+        "season": [
+          "any"
+        ],
+        "exposure": "T0",
+        "figure": "F1"
       },
+      "check": [
+        "绣花鞋鞋面绣有花饰",
+        "鞋尖自裙摆下微微露出"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -285,8 +360,21 @@
         "kind": "footwear",
         "bodyFocus": [
           "feet"
-        ]
+        ],
+        "warmth": 1,
+        "formality": 4,
+        "layer": "feet",
+        "season": [
+          "any"
+        ],
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "翘头履鞋首上翘",
+        "云头形鞋头缀珠",
+        "裙摆开衩处露出履头"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -329,8 +417,21 @@
         "bodyFocus": [
           "feet",
           "legs"
-        ]
+        ],
+        "warmth": 5,
+        "formality": 2,
+        "layer": "feet",
+        "season": [
+          "winter"
+        ],
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "鹿皮长靴",
+        "靴筒裹住小腿",
+        "靴口镶白绒、绒毛翻出"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -372,8 +473,21 @@
         "bodyFocus": [
           "feet",
           "legs"
-        ]
+        ],
+        "warmth": 3,
+        "formality": 3,
+        "layer": "feet",
+        "season": [
+          "any"
+        ],
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "乌金色战靴",
+        "靴筒裹胫至膝",
+        "靴面有兽首暗纹"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -405,8 +519,21 @@
         "kind": "footwear",
         "bodyFocus": [
           "feet"
-        ]
+        ],
+        "warmth": 1,
+        "formality": 3,
+        "layer": "feet",
+        "season": [
+          "any"
+        ],
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "素白色的绣履",
+        "软底",
+        "鞋形贴合足型"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -440,8 +567,21 @@
         "kind": "footwear",
         "bodyFocus": [
           "feet"
-        ]
+        ],
+        "warmth": 5,
+        "formality": 2,
+        "layer": "feet",
+        "season": [
+          "winter"
+        ],
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "鹿皮长靴",
+        "靴口镶白绒",
+        "靴筒裹住小腿"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -475,8 +615,20 @@
         "kind": "footwear",
         "bodyFocus": [
           "feet"
-        ]
+        ],
+        "warmth": 3,
+        "formality": 3,
+        "layer": "feet",
+        "season": [
+          "any"
+        ],
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "乌金色战靴",
+        "靴帮上延护住小腿胫部"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -511,8 +663,20 @@
         "kind": "footwear",
         "bodyFocus": [
           "feet"
-        ]
+        ],
+        "warmth": 0,
+        "formality": 1,
+        "layer": "feet",
+        "season": [
+          "any"
+        ],
+        "exposure": "T2",
+        "figure": "F1"
       },
+      "check": [
+        "双足赤裸",
+        "足踏在水面波光之上"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -546,8 +710,21 @@
         "kind": "footwear",
         "bodyFocus": [
           "feet"
-        ]
+        ],
+        "warmth": 3,
+        "formality": 3,
+        "layer": "feet",
+        "season": [
+          "any"
+        ],
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "皮革长靴",
+        "靴筒高及膝部",
+        "靴口翻边"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -578,8 +755,20 @@
         "kind": "footwear",
         "bodyFocus": [
           "feet"
-        ]
+        ],
+        "warmth": 1,
+        "formality": 4,
+        "layer": "feet",
+        "season": [
+          "any"
+        ],
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "翘头履鞋首上翘",
+        "云头形鞋头缀珠"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -610,8 +799,20 @@
         "kind": "footwear",
         "bodyFocus": [
           "feet"
-        ]
+        ],
+        "warmth": 1,
+        "formality": 2,
+        "layer": "feet",
+        "season": [
+          "any"
+        ],
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "登云履",
+        "鞋底极薄"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -646,8 +847,20 @@
         "kind": "footwear",
         "bodyFocus": [
           "feet"
-        ]
+        ],
+        "warmth": 0,
+        "formality": 1,
+        "layer": "feet",
+        "season": [
+          "any"
+        ],
+        "exposure": "T2",
+        "figure": "F1"
       },
+      "check": [
+        "脚踝上环着铃铛",
+        "铃铛为黄铜色"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -678,8 +891,20 @@
         "kind": "footwear",
         "bodyFocus": [
           "feet"
-        ]
+        ],
+        "warmth": 1,
+        "formality": 2,
+        "layer": "feet",
+        "season": [
+          "summer"
+        ],
+        "exposure": "T1",
+        "figure": "F1"
       },
+      "check": [
+        "鲛绡薄纱织成的水鞋",
+        "鞋形贴合足面"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -710,8 +935,20 @@
         "kind": "footwear",
         "bodyFocus": [
           "feet"
-        ]
+        ],
+        "warmth": 1,
+        "formality": 4,
+        "layer": "feet",
+        "season": [
+          "any"
+        ],
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "织金锦缎鞋履",
+        "履面金线盘花"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -746,8 +983,20 @@
         "kind": "footwear",
         "bodyFocus": [
           "feet"
-        ]
+        ],
+        "warmth": 1,
+        "formality": 1,
+        "layer": "feet",
+        "season": [
+          "summer"
+        ],
+        "exposure": "T1",
+        "figure": "F0"
       },
+      "check": [
+        "足蹬麻编或草编的鞋履",
+        "编织线粗大、清晰可见"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -781,8 +1030,20 @@
         "kind": "footwear",
         "bodyFocus": [
           "feet"
-        ]
+        ],
+        "warmth": 1,
+        "formality": 2,
+        "layer": "feet",
+        "season": [
+          "summer"
+        ],
+        "exposure": "T1",
+        "figure": "F0"
       },
+      "check": [
+        "脚穿木屐",
+        "木质屐底着地可见"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -815,8 +1076,22 @@
         "kind": "footwear",
         "bodyFocus": [
           "feet"
-        ]
+        ],
+        "warmth": 1,
+        "formality": 4,
+        "layer": "feet",
+        "season": [
+          "any"
+        ],
+        "exposure": "T0",
+        "figure": "F0"
       },
+      "check": [
+        "黑色皮鞋",
+        "鞋面无扣无绑带、为套脚款式",
+        "皮面擦得发亮",
+        "鞋头狭长"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {

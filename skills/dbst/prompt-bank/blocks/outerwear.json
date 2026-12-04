@@ -38,8 +38,22 @@
         "kind": "outerwear",
         "bodyFocus": [
           "shoulders"
+        ],
+        "warmth": 5,
+        "formality": 4,
+        "layer": "outerwear",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "winter"
         ]
       },
+      "check": [
+        "身着黑色斗篷",
+        "斗篷为裘皮质地、绒毛外露",
+        "斗篷裹住全身",
+        "颈部也被裘皮遮住"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -82,8 +96,22 @@
         "kind": "outerwear",
         "bodyFocus": [
           "shoulders"
+        ],
+        "warmth": 3,
+        "formality": 4,
+        "layer": "outerwear",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "藏青色披风带刻丝织纹",
+        "披风半敞未合拢",
+        "单手插在兜中",
+        "里衬长裙与披风同色系"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "note": "积木统一骨架（设计稿第四节）。validate-bank 据此校验，ser-bank 据此定键序；step2Pending 列出的字段在迁移步 2 补齐，此前只警告不算错误（--strict 升为错误）。步 2 试点修订（2026-12-04）：attrs.parts/attrs.tags 无受控词表、本步不要求且可不填（字段本身保留在 attrsOrder），故不列入 required 与 step2Pending；attrs.exposure/attrs.figure 对鞋履槽（含袜类）仍是必填（判据与 22 条参考值见 facets.json exposure/figure 的 footwearSocks）；attrs.occasion 为 {min,max} 区间（含端点，单点写 {min:n,max:n}）；attrs.season 数组可含 \"any\"（不限季节，求交规则见 facets.json）；attrs.layer 袜类记 legs、鞋靴记 feet（依据见 facets.json layer 注）。铺开修订（2026-12-04 晚，用户同意铺开方案）：属性不再对 12 个衣饰槽位一刀切，改看 slotAttrs——每个槽位列 required 与 optional；required 缺失计入「待第二步补」，optional 可空，两样都不是的属性写上去算错误（该槽位不适用，如发型的 warmth）。step2Pending 只剩顶层字段 zh 与 check；attrs.season 对主衣、外披、鞋履、衣料必填；attrs.minStatusTier、materialClass（衣料）与 meaningClass、scope、sourceKind（纹样）按服饰纹理与身份的规则必填",
+  "note": "积木统一骨架（设计稿第四节）。validate-bank 据此校验，ser-bank 据此定键序；step2Pending 列出的字段在迁移步 2 补齐，此前只警告不算错误（--strict 升为错误）。步 2 试点修订（2026-12-04）：attrs.parts/attrs.tags 无受控词表、本步不要求且可不填（字段本身保留在 attrsOrder），故不列入 required 与 step2Pending；attrs.exposure/attrs.figure 对鞋履槽（含袜类）仍是必填（判据与 22 条参考值见 facets.json exposure/figure 的 footwearSocks）；attrs.occasion 为 {min,max} 区间（含端点，单点写 {min:n,max:n}）；attrs.season 数组可含 \"any\"（不限季节，求交规则见 facets.json）；attrs.layer 袜类记 legs、鞋靴记 feet（依据见 facets.json layer 注）。铺开修订（2026-12-04 晚，用户同意铺开方案）：属性不再对 12 个衣饰槽位一刀切，改看 slotAttrs——每个槽位列 required 与 optional；required 缺失计入「待第二步补」，optional 可空，两样都不是的属性写上去算错误（该槽位不适用，如发型的 warmth）。step2Pending 只剩顶层字段 zh 与 check；attrs.season 对主衣、外披、鞋履、衣料必填；attrs.minStatusTier、materialClass（衣料）与 meaningClass、scope、sourceKind（纹样）按服饰纹理与身份的规则必填。盲审条款口径（2026-12-04 晚复核式抽查后定）：check 的事实只取自本条 name／zh／en——属性里的 separationRule、旧 note 里的细节、文案没写的方位／数量／左右手／评价／观感都不进条款（它们不进出图提示词，拿来盲审会冤枉出图端）；每条 2–4 款，一款一个看图能答是／否的事实。存量 788 条的第二步打标已于 2026-12-04 晚补齐并落 baseline 台账事件；step2Pending 留作新增积木的检查",
   "upgrade": "新增字段向后兼容直接加；维度值改名走词表 aliases 兼容一轮；删字段先标 deprecated 一个版本再移除；旧 sheet.json 与历史 recipe 引用旧值由词表 aliases 与 renames 兜底解析",
   "keyOrder": [
     "id",
@@ -157,7 +157,7 @@
       "optional": [
         "minStatusTier"
       ],
-      "note": "主衣：五项加季节全要；最低身份待锚点"
+      "note": "主衣：五项加季节全要；最低身份待锚点；layer 恒 whole（常量，锚点 dimensions.layer.garment）；其余五项判据见各维度的 garment 锚点"
     },
     "outerwear": {
       "required": [
@@ -186,7 +186,6 @@
     "fabric": {
       "required": [
         "warmth",
-        "formality",
         "exposure",
         "figure",
         "season",
@@ -198,7 +197,7 @@
         "wealthMin",
         "realmNote"
       ],
-      "note": "衣料：料子本身透不透（exposure）、贴不贴身（figure）；最低身份与料子类别按服饰纹理与身份的规则"
+      "note": "衣料：料子本身透不透（exposure）、贴不贴身（figure）、保暖与季节；最低身份与料子类别按服饰纹理与身份的规则。formality 不适用——料子穿出去多隆重由主衣带"
     },
     "neckline": {
       "required": [
@@ -210,7 +209,8 @@
         "warmth",
         "figure",
         "season"
-      ]
+      ],
+      "note": "layer 恒 torso（常量，保留必填供校验）；warmth／figure／season 选填，判据见各维度的 neckline 锚点"
     },
     "sleeve": {
       "required": [
@@ -222,7 +222,8 @@
         "warmth",
         "figure",
         "season"
-      ]
+      ],
+      "note": "layer 三值见 dimensions.layer.sleeve；warmth／figure／season 选填，判据见各维度的 sleeve 锚点"
     },
     "hem": {
       "required": [
@@ -234,7 +235,8 @@
       "optional": [
         "warmth",
         "season"
-      ]
+      ],
+      "note": "layer 恒 legs（常量，保留必填供校验）"
     },
     "waist": {
       "required": [
@@ -244,7 +246,8 @@
       "optional": [
         "exposure",
         "figure"
-      ]
+      ],
+      "note": "exposure／figure 仅当腰饰勒在裸露腰腹或把腰写成焦点才填，袋囊绦带串饰默认不填；「细腰」这类夹带的体态词归 body 槽与姿势槽管"
     },
     "hair": {
       "required": [
@@ -252,7 +255,7 @@
         "layer"
       ],
       "optional": [],
-      "note": "发型只看正式度（披发、日常束发、制式发髻、礼制发髻）"
+      "note": "发型只看正式度（披发、日常束发、制式发髻、礼制发髻）；layer 恒记 head（锚点 dimensions.layer.hair）"
     },
     "headwear": {
       "required": [
@@ -263,7 +266,8 @@
         "warmth",
         "exposure",
         "season"
-      ]
+      ],
+      "note": "layer 按文案的承托面判（簪钗→hair、冠帽→head、覆脸画脸→face、绕颈→neck）；warmth／exposure／season 只在文案真有保暖料子、隔纱透肤、季节料子词时才填，本槽现无一条要填"
     },
     "accessories": {
       "required": [
@@ -274,7 +278,8 @@
         "warmth",
         "exposure",
         "season"
-      ]
+      ],
+      "note": "整身套件条目应拆件而不是留在本槽；exposure 仅露指／透纱件填 T1"
     },
     "body": {
       "required": [
@@ -284,7 +289,7 @@
       "optional": [
         "exposure"
       ],
-      "note": "体态只要身材强调；袒露类的可记 exposure"
+      "note": "体态只要身材强调；袒露类的可记 exposure；layer 恒 n/a；袒臂的记 exposure T1"
     },
     "motif": {
       "required": [

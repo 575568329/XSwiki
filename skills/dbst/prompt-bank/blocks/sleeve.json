@@ -37,8 +37,16 @@
           "shoulders",
           "arms"
         ],
-        "bareArm": true
+        "bareArm": true,
+        "layer": "arms",
+        "formality": 2,
+        "exposure": "T1"
       },
+      "check": [
+        "广袖袖套与裙身分离，自上臂垂下",
+        "肩头与手臂裸露无袖料覆盖",
+        "袖摆扬起"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -77,8 +85,19 @@
         "kind": "sleeve",
         "bodyFocus": [
           "arms"
+        ],
+        "layer": "arms",
+        "formality": 2,
+        "exposure": "T1",
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "单层蝉翼薄纱长袖覆住手臂",
+        "纱下肤色只透出极淡的白雾",
+        "袖纱下的肤色与裸手同色，比背景纱面更亮"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -119,8 +138,15 @@
         "kind": "sleeve",
         "bodyFocus": [
           "arms"
-        ]
+        ],
+        "formality": 2,
+        "layer": "arms",
+        "exposure": "T0"
       },
+      "check": [
+        "一条长披帛自肘弯绕过、搭在臂弯上",
+        "披帛两端垂落，末端呈扬起的形态"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -161,8 +187,19 @@
         "kind": "sleeve",
         "bodyFocus": [
           "shoulders"
+        ],
+        "layer": "outerwear",
+        "formality": 4,
+        "exposure": "T0",
+        "warmth": 5,
+        "season": [
+          "winter"
         ]
       },
+      "check": [
+        "宽大的狐裘羽氅半敞半披",
+        "敞开处露出里层衣装与肩线"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -203,8 +240,17 @@
         ],
         "conflicts": [
           "waist_trinket_plus_hanging_hand"
-        ]
+        ],
+        "formality": 2,
+        "layer": "outerwear",
+        "exposure": "T1",
+        "warmth": 2
       },
+      "check": [
+        "宽大广袖外衫褪落到肘下",
+        "外衫内露出贴身里层短衫",
+        "腕部一段皮肤外露"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -242,8 +288,17 @@
         "kind": "sleeve",
         "bodyFocus": [
           "arms"
-        ]
+        ],
+        "formality": 2,
+        "layer": "outerwear",
+        "exposure": "T0",
+        "warmth": 3
       },
+      "check": [
+        "上袄袖管宽大",
+        "袖口处收窄",
+        "袖管中部呈鼓起状"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -282,8 +337,16 @@
         "kind": "sleeve",
         "bodyFocus": [
           "arms"
-        ]
+        ],
+        "formality": 3,
+        "layer": "arms",
+        "exposure": "T0"
       },
+      "check": [
+        "袖管自肘至腕渐窄",
+        "袖口收口束住手腕",
+        "袖口有一道窄绣边"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -322,8 +385,15 @@
         "kind": "sleeve",
         "bodyFocus": [
           "arms"
-        ]
+        ],
+        "layer": "arms",
+        "formality": 3,
+        "exposure": "T0"
       },
+      "check": [
+        "束腕战袖在腕部扎紧，包住小臂",
+        "小臂外侧覆轻甲护臂"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -365,8 +435,16 @@
         "bodyFocus": [
           "shoulders",
           "arms"
-        ]
+        ],
+        "formality": 3,
+        "layer": "arms",
+        "exposure": "T0"
       },
+      "check": [
+        "轻甲护肩扣在肩头",
+        "小臂覆臂铠，甲件顺小臂向下收窄",
+        "甲片边缘嵌有银线"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -407,8 +485,20 @@
         "kind": "sleeve",
         "bodyFocus": [
           "shoulders"
+        ],
+        "layer": "arms",
+        "formality": 2,
+        "exposure": "T0",
+        "warmth": 1,
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "两层薄纱披肩叠搭肩头",
+        "外层纱透出里层披肩的颜色",
+        "披肩边缘垂坠"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -446,8 +536,18 @@
         "kind": "sleeve",
         "bodyFocus": [
           "arms"
+        ],
+        "formality": 4,
+        "layer": "arms",
+        "exposure": "T1",
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "长袖由蕾丝与网纱两种面料拼接",
+        "小臂一段为透纱面，透出底下肌肤"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -487,8 +587,15 @@
         "kind": "sleeve",
         "bodyFocus": [
           "arms"
-        ]
+        ],
+        "layer": "hands",
+        "formality": 2,
+        "exposure": "T0"
       },
+      "check": [
+        "及肘长手套裹住小臂，上端止于肘弯",
+        "领口低开，上露下包"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -528,8 +635,16 @@
         "kind": "sleeve",
         "bodyFocus": [
           "arms"
-        ]
+        ],
+        "layer": "arms",
+        "formality": 4,
+        "exposure": "T0"
       },
+      "check": [
+        "羊腿袖在肩头蓬起",
+        "肘下袖管收窄",
+        "袖口缀层叠荷叶边"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -571,8 +686,19 @@
         "bodyFocus": [
           "arms",
           "legs"
+        ],
+        "layer": "outerwear",
+        "formality": 4,
+        "exposure": "T1",
+        "warmth": 1,
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "提花薄纱长外衫敞开不系，罩在全身之外",
+        "长外衫的纱摆垂下，半掩腿侧"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -612,8 +738,19 @@
         "kind": "sleeve",
         "bodyFocus": [
           "arms"
+        ],
+        "layer": "outerwear",
+        "formality": 2,
+        "exposure": "T0",
+        "warmth": 1,
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "蝉翼大袖衫层叠罩在襦裙之外",
+        "袖与大身都透出里层衣色"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -654,8 +791,18 @@
         "bodyFocus": [
           "shoulders",
           "arms"
+        ],
+        "formality": 2,
+        "layer": "arms",
+        "exposure": "T0",
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "一条薄纱披帛自肩头垂落到肘弯",
+        "披帛只挂在一侧肩臂，另一侧无披帛"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -697,8 +844,20 @@
         "kind": "sleeve",
         "bodyFocus": [
           "shoulders"
+        ],
+        "formality": 4,
+        "layer": "outerwear",
+        "exposure": "T0",
+        "warmth": 5,
+        "season": [
+          "winter"
         ]
       },
+      "check": [
+        "纯白色狐裘大衣敞开不合拢",
+        "大衣内是一身黑色里衣",
+        "外白内黑两色分界清楚"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -741,8 +900,16 @@
         "bodyFocus": [
           "arms",
           "waist"
-        ]
+        ],
+        "layer": "arms",
+        "formality": 3,
+        "exposure": "T0",
+        "figure": "F1"
       },
+      "check": [
+        "短打劲装束袖束腰",
+        "袖口以布带扎紧"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -785,8 +952,15 @@
         "kind": "sleeve",
         "bodyFocus": [
           "arms"
-        ]
+        ],
+        "layer": "arms",
+        "formality": 3,
+        "exposure": "T0"
       },
+      "check": [
+        "广袖袖口绘有弯月湖波纹路",
+        "垂手时纹样朝外"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -828,8 +1002,15 @@
         "kind": "sleeve",
         "bodyFocus": [
           "arms"
-        ]
+        ],
+        "layer": "arms",
+        "formality": 3,
+        "exposure": "T0"
       },
+      "check": [
+        "大襟窄袖袍，襟沿绣有符文",
+        "窄袖袖口束紧"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -873,8 +1054,15 @@
           "arms",
           "shoulders"
         ],
-        "bareArm": true
+        "bareArm": true,
+        "layer": "arms",
+        "formality": 1,
+        "exposure": "T2"
       },
+      "check": [
+        "银白璎珞自肩绕臂，垂坠而下",
+        "手臂裸露无袖料"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -915,8 +1103,17 @@
         "kind": "sleeve",
         "bodyFocus": [
           "arms"
-        ]
+        ],
+        "formality": 1,
+        "layer": "hands",
+        "exposure": "T1",
+        "figure": "F2"
       },
+      "check": [
+        "衣料紧贴身体",
+        "两侧手腕各扣一枚金色圆环",
+        "额际扣一枚金色圆环"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -957,8 +1154,15 @@
         "kind": "sleeve",
         "bodyFocus": [
           "arms"
-        ]
+        ],
+        "formality": 2,
+        "layer": "arms",
+        "exposure": "T0"
       },
+      "check": [
+        "褙子的袖长止于上臂",
+        "肘下露出内衬的长袖衣料"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -995,8 +1199,16 @@
         "kind": "sleeve",
         "bodyFocus": [
           "shoulders"
-        ]
+        ],
+        "layer": "outerwear",
+        "formality": 2,
+        "exposure": "T0",
+        "warmth": 2
       },
+      "check": [
+        "无袖比甲罩在襦裙外",
+        "比甲两侧开衩，衣摆垂至膝下"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1035,8 +1247,16 @@
         "kind": "sleeve",
         "bodyFocus": [
           "shoulders"
-        ]
+        ],
+        "layer": "arms",
+        "formality": 4,
+        "exposure": "T0"
       },
+      "check": [
+        "云肩围颈披挂",
+        "四角垂穗",
+        "下接大袖衫"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1074,8 +1294,17 @@
         "kind": "sleeve",
         "bodyFocus": [
           "shoulders"
-        ]
+        ],
+        "formality": 2,
+        "layer": "arms",
+        "exposure": "T0",
+        "warmth": 2
       },
+      "check": [
+        "针织质地的小披肩拢住双肩",
+        "披肩两端在胸前交叠",
+        "交叠处以别针固定"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -1120,8 +1349,18 @@
         ],
         "bodyFocus": [
           "arms"
+        ],
+        "layer": "hands",
+        "formality": 3,
+        "exposure": "T1",
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "黑色纱网长手套及肘",
+        "纱网覆住手臂，泛乌光"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1163,8 +1402,17 @@
         "bodyFocus": [
           "waist",
           "arms"
-        ]
+        ],
+        "layer": "outerwear",
+        "formality": 3,
+        "exposure": "T0",
+        "warmth": 2,
+        "figure": "F1"
       },
+      "check": [
+        "米色外套收腰，衣身缀多个口袋",
+        "领口别一朵白色蕾丝花"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1206,8 +1454,20 @@
         "kind": "sleeve",
         "bodyFocus": [
           "arms"
+        ],
+        "layer": "hands",
+        "formality": 3,
+        "exposure": "T1",
+        "figure": "F1",
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "白色纱手套",
+        "骑手服收腰",
+        "手腕挺直"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1252,8 +1512,19 @@
         "bodyFocus": [
           "arms",
           "shoulders"
+        ],
+        "layer": "outerwear",
+        "formality": 3,
+        "exposure": "T0",
+        "warmth": 5,
+        "season": [
+          "winter"
         ]
       },
+      "check": [
+        "缃色法衣以层叠羽毛织成",
+        "羽缘向上扬起"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1293,8 +1564,17 @@
         "kind": "sleeve",
         "bodyFocus": [
           "arms"
-        ]
+        ],
+        "formality": 2,
+        "layer": "arms",
+        "exposure": "T0",
+        "figure": "F1"
       },
+      "check": [
+        "长袖合体贴臂",
+        "袖口收窄贴住手腕",
+        "袖面无花纹无缀饰"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -1335,8 +1615,16 @@
         "bodyFocus": [
           "arms"
         ],
-        "bareArm": true
+        "bareArm": true,
+        "formality": 2,
+        "layer": "arms",
+        "exposure": "T2"
       },
+      "check": [
+        "宽短的袍袖垂至肘下",
+        "袖口向上挽起一折",
+        "挽起后小臂一段皮肤外露"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {

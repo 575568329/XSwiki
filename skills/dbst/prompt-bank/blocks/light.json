@@ -28,6 +28,12 @@
           "fb_mesh_panel"
         ]
       },
+      "check": [
+        "微逆光自人物身后斜上方照来",
+        "薄纱衣缘被光打透、呈半透明层次",
+        "轮廓光勾出发丝与肩线",
+        "纱下肌肤与裸手同肤色、比蒙在背景上的纱面更亮"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -55,6 +61,11 @@
       "attrs": {
         "kind": "light"
       },
+      "check": [
+        "云隙间一缕清冷暗金色天光斜落",
+        "光只照亮人物半侧衣袍与眉眼",
+        "受光区之外沉入青灰色调"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -83,6 +94,11 @@
       "attrs": {
         "kind": "light"
       },
+      "check": [
+        "夕阳暖光自画外低角度斜照、画内不见太阳本体",
+        "衣料受光面起橘暖色高光",
+        "背光面沉入青灰色"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -110,6 +126,11 @@
       "attrs": {
         "kind": "light"
       },
+      "check": [
+        "高窗斜光在人物身上形成一道斜切光带",
+        "光带自锁骨掠至腰线",
+        "光带之外的身体细节沉入暗部"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -137,6 +158,11 @@
       "attrs": {
         "kind": "light"
       },
+      "check": [
+        "冷月幽光自上方洒落",
+        "雪地反光自下方微微提亮下颌与衣摆",
+        "自上与自下两路光把人物夹在中间（冷暖两路）"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -164,6 +190,11 @@
         "kind": "light",
         "styleChannel": "pen_fh040_fd012"
       },
+      "check": [
+        "暗调羊皮纸底色",
+        "人物一侧受侧光照亮、另一侧以交叉排线压暗",
+        "钢版画式排线肌理可见"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -192,6 +223,11 @@
       "attrs": {
         "kind": "light"
       },
+      "check": [
+        "暮色漫射光铺满画面、无硬边投影",
+        "光无单一明确来向（漫射）",
+        "肤色与织物颜色呈本色"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -227,6 +263,10 @@
         "kind": "light",
         "styleChannel": "ink_fe013"
       },
+      "check": [
+        "画内不另设光源、亮面即宣纸留白本身",
+        "人物墨色浓处与四边纸白形成浓淡反差"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -255,6 +295,12 @@
       "attrs": {
         "kind": "light"
       },
+      "check": [
+        "橘暖色光自画面下侧向上漫上来",
+        "光映亮下颌、胸线与衣缘的下侧",
+        "受光衣料染成火泉橘红色",
+        "四周夜雾底色压暗"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -283,6 +329,11 @@
       "attrs": {
         "kind": "light"
       },
+      "check": [
+        "灰白雾气漫射平光、无强光向",
+        "远景景物淡入雾中",
+        "人物线条为全画最实（近实远虚）"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -309,6 +360,11 @@
       "attrs": {
         "kind": "light"
       },
+      "check": [
+        "一根月光柱自天窗垂直落下、落在人物所立之处",
+        "光柱范围内景物清晰",
+        "光柱之外沉入暗黑"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -338,6 +394,11 @@
         "kind": "light",
         "styleChannel": "ink_fe013"
       },
+      "check": [
+        "术法光以干笔飞白笔触绘出",
+        "光色为朱砂红与矿物淡金晕染",
+        "光晕边缘呈墨入水洇开的洇散状"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -366,6 +427,11 @@
       "attrs": {
         "kind": "light"
       },
+      "check": [
+        "强逆光把人物压成剪影、身体细节不可辨",
+        "兜帽或帽檐内部无光、纯黑不反光",
+        "光源位于人物正后方"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -396,6 +462,11 @@
       "attrs": {
         "kind": "light"
       },
+      "check": [
+        "一处冷调魔能光自器物或阵纹表面匀匀发亮",
+        "光色蓝白",
+        "蓝白光只晕开在器物表面与近处衣缘、不漫及全画"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -423,6 +494,11 @@
       "attrs": {
         "kind": "light"
       },
+      "check": [
+        "阴天雨幕的灰青色光均匀铺开",
+        "湿衣反光在肩头与袖口各提亮一线",
+        "地面有水光倒影"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -450,6 +526,11 @@
       "attrs": {
         "kind": "light"
       },
+      "check": [
+        "扬尘在逆光中显出颗粒层次",
+        "光自尘幕后方向前透来",
+        "人物轮廓被尘光半掩半显"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -477,6 +558,11 @@
       "attrs": {
         "kind": "light"
       },
+      "check": [
+        "昏黄光只作为光源呈现、不成大块色斑",
+        "光线自街面与窗格漫射开来",
+        "画内不出现灯具本体（灯柱、灯罩不入画）"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {

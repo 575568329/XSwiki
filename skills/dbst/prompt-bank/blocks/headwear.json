@@ -30,8 +30,14 @@
         "kind": "hair_ornament",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "hair"
       },
+      "check": [
+        "发髻上斜插一支玉簪",
+        "簪身无雕花无附加饰物"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -66,8 +72,14 @@
         "kind": "hair_ornament",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "hair"
       },
+      "check": [
+        "一支木簪插定低髻",
+        "簪身素净无雕饰"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -98,8 +110,15 @@
         "kind": "hair_ornament",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "hair"
       },
+      "check": [
+        "发间插一支素钗",
+        "钗身暗金色",
+        "钗面无雕饰无坠，不反光"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -131,8 +150,15 @@
         "kind": "hair_ornament",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 3,
+        "layer": "hair"
       },
+      "check": [
+        "钗头作兰花形",
+        "钗色青金（蓝中带金）",
+        "钗下悬一缕红绳"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -163,8 +189,14 @@
         "kind": "hair_ornament",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 4,
+        "layer": "hair"
       },
+      "check": [
+        "发髻上插一支步摇",
+        "步摇下垂挂珍珠珠串"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -197,8 +229,15 @@
         "kind": "hair_ornament",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 4,
+        "layer": "hair"
       },
+      "check": [
+        "金色步摇插在发间",
+        "簪体下悬有垂件",
+        "垂件表面泛多色光泽"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -232,8 +271,15 @@
         "kind": "hair_ornament",
         "bodyFocus": [
           "neck"
-        ]
+        ],
+        "formality": 4,
+        "layer": "neck"
       },
+      "check": [
+        "璎珞为银白色",
+        "璎珞绕颈一圈",
+        "璎珞经肩垂坠在身前"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -266,8 +312,18 @@
         "kind": "headwear",
         "bodyFocus": [
           "head"
+        ],
+        "formality": 4,
+        "layer": "head",
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "头戴一顶白色帷帽",
+        "帽缘垂纱至肩",
+        "垂纱上缀有珠翠"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -302,8 +358,18 @@
         "kind": "headwear",
         "bodyFocus": [
           "face"
+        ],
+        "formality": 2,
+        "layer": "face",
+        "exposure": "T1",
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "一层轻纱面纱罩住半张脸",
+        "纱下隐约透出唇色"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -343,8 +409,14 @@
         ],
         "bodyFocus": [
           "face"
-        ]
+        ],
+        "formality": 3,
+        "layer": "face"
       },
+      "check": [
+        "眉心点有一粒朱砂红印",
+        "朱砂印位于两眉之间"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -382,8 +454,14 @@
         ],
         "bodyFocus": [
           "face"
-        ]
+        ],
+        "formality": 3,
+        "layer": "face"
       },
+      "check": [
+        "眉心有一枚圆点印记",
+        "圆点为暗金色"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -420,8 +498,14 @@
         ],
         "bodyFocus": [
           "face"
-        ]
+        ],
+        "formality": 3,
+        "layer": "face"
       },
+      "check": [
+        "眉心抹有一抹银色彩妆",
+        "银彩位于两眉之间"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -459,8 +543,14 @@
         ],
         "bodyFocus": [
           "face"
-        ]
+        ],
+        "formality": 3,
+        "layer": "face"
       },
+      "check": [
+        "眉心有一道竖向纹路",
+        "纹路呈雪白色"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -497,8 +587,14 @@
         ],
         "bodyFocus": [
           "face"
-        ]
+        ],
+        "formality": 3,
+        "layer": "face"
       },
+      "check": [
+        "眼角有一点青色纹样",
+        "纹样为蝴蝶形"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -534,8 +630,14 @@
         ],
         "bodyFocus": [
           "face"
-        ]
+        ],
+        "formality": 2,
+        "layer": "face"
       },
+      "check": [
+        "眉心生有一颗痣",
+        "痣色为红"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -572,8 +674,16 @@
         ],
         "bodyFocus": [
           "face"
-        ]
+        ],
+        "formality": 3,
+        "layer": "face"
       },
+      "check": [
+        "青铜色面具",
+        "面具是鬼脸造型",
+        "面具覆住整张脸",
+        "面具表面有雕出的纹路"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -610,8 +720,14 @@
         ],
         "bodyFocus": [
           "face"
-        ]
+        ],
+        "formality": 3,
+        "layer": "face"
       },
+      "check": [
+        "银色恶鬼面具遮住面部",
+        "双目通红"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -650,8 +766,14 @@
         ],
         "bodyFocus": [
           "face"
-        ]
+        ],
+        "formality": 3,
+        "layer": "face"
       },
+      "check": [
+        "一枚单片眼镜戴在一侧眼上",
+        "眼镜垂一条细金链"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -690,8 +812,14 @@
         ],
         "bodyFocus": [
           "face"
-        ]
+        ],
+        "formality": 3,
+        "layer": "face"
       },
+      "check": [
+        "一副框架眼镜架在鼻梁上",
+        "镜框边缘为金色"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -729,8 +857,15 @@
         ],
         "bodyFocus": [
           "face"
-        ]
+        ],
+        "formality": 3,
+        "layer": "face"
       },
+      "check": [
+        "眼睑上有蓝色眼影",
+        "两颊有蓝色腮红",
+        "色彩呈晕染开的片状"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -764,8 +899,15 @@
         "bodyFocus": [
           "head"
         ],
-        "quotaPerBatch": 1
+        "quotaPerBatch": 1,
+        "formality": 3,
+        "layer": "hair"
       },
+      "check": [
+        "发间有一支白玉簪",
+        "簪头作桂花形",
+        "簪约指甲盖大小"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -798,8 +940,14 @@
         "kind": "hair_ornament",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 3,
+        "layer": "hair"
       },
+      "check": [
+        "鬓边斜插一支小钗",
+        "钗头为桃花造型"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -833,8 +981,14 @@
         "kind": "hair_ornament",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 3,
+        "layer": "hair"
       },
+      "check": [
+        "髻侧别着一朵小花钗",
+        "花为白色"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -866,8 +1020,14 @@
         "kind": "hair_ornament",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 4,
+        "layer": "hair"
       },
+      "check": [
+        "发髻上插有凤簪与凰簪",
+        "簪下垂着珠串流苏"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -902,8 +1062,14 @@
         "kind": "hair_ornament",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "hair"
       },
+      "check": [
+        "一支骨簪横贯发髻",
+        "簪身为兽骨磨制"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -943,8 +1109,15 @@
         ],
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 5,
+        "layer": "head"
       },
+      "check": [
+        "头顶戴凤冠",
+        "冠上缀珠、垂挂珠旒",
+        "肩上披有霞帔"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -976,8 +1149,15 @@
         "kind": "hair_ornament",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "hair"
       },
+      "check": [
+        "发间插一支木钗",
+        "钗身有霜白色纹路",
+        "钗身无其他附加饰件"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1015,8 +1195,15 @@
         "bodyFocus": [
           "face"
         ],
-        "quotaPerBatch": 1
+        "quotaPerBatch": 1,
+        "formality": 3,
+        "layer": "face"
       },
+      "check": [
+        "面具为金色，覆住整脸",
+        "面具上半作少女面容",
+        "面具下半作老妪面容"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1049,8 +1236,15 @@
         "kind": "headwear",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 4,
+        "layer": "head"
       },
+      "check": [
+        "头上戴纱质帽",
+        "帽上缀蓝色缎带",
+        "帽上缀丝绸花朵"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1087,8 +1281,14 @@
         ],
         "bodyFocus": [
           "face"
-        ]
+        ],
+        "formality": 3,
+        "layer": "face"
       },
+      "check": [
+        "戴一副猫头鹰造型面具",
+        "面具覆住整张脸"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1126,8 +1326,15 @@
         ],
         "bodyFocus": [
           "face"
-        ]
+        ],
+        "formality": 3,
+        "layer": "face"
       },
+      "check": [
+        "额间有一点印记",
+        "印记呈火焰形",
+        "印色为森白"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1165,8 +1372,14 @@
         ],
         "bodyFocus": [
           "face"
-        ]
+        ],
+        "formality": 3,
+        "layer": "face"
       },
+      "check": [
+        "额头显现金色纹样",
+        "纹样为族纹图案"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1204,8 +1417,14 @@
         ],
         "bodyFocus": [
           "face"
-        ]
+        ],
+        "formality": 3,
+        "layer": "face"
       },
+      "check": [
+        "眉心有一处印记",
+        "印记为紫色，呈点状"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {

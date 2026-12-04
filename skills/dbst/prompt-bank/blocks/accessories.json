@@ -29,8 +29,16 @@
         "kind": "accessory",
         "bodyFocus": [
           "waist"
-        ]
+        ],
+        "formality": 4,
+        "layer": "waist"
       },
+      "check": [
+        "金链横在胸前",
+        "链端连着怀表",
+        "手持手杖",
+        "手杖顶端包铜头"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -62,8 +70,16 @@
         "kind": "accessory",
         "bodyFocus": [
           "neck"
-        ]
+        ],
+        "formality": 2,
+        "layer": "neck",
+        "warmth": 1
       },
+      "check": [
+        "围巾绕颈一圈",
+        "围巾质地薄",
+        "围巾尾端垂在胸前"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -97,8 +113,16 @@
         "kind": "accessory",
         "bodyFocus": [
           "hands"
-        ]
+        ],
+        "formality": 2,
+        "layer": "hands",
+        "warmth": 1
       },
+      "check": [
+        "双手各戴一只皮手套",
+        "手套皮质薄",
+        "指节处皮面磨损泛白"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -143,8 +167,16 @@
         "identity": [
           "海盗",
           "船长"
-        ]
+        ],
+        "formality": 3,
+        "layer": "whole"
       },
+      "check": [
+        "三角帽上绣白色骷髅、插羽毛",
+        "花边白衬衣外披棕色短外套",
+        "下身白色紧身裤",
+        "腰系牛皮腰带、佩细刺剑"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {

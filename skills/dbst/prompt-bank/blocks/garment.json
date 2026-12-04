@@ -37,8 +37,22 @@
           "waist",
           "hips",
           "legs"
+        ],
+        "warmth": 2,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F2",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "裙身为软缎面料、表面有明显光泽",
+        "裙摆整圈无开衩",
+        "裙身自胸腹贴至臀腿、膝下才微微散开",
+        "裙长及地"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -78,8 +92,22 @@
         "bodyFocus": [
           "waist",
           "hips"
+        ],
+        "warmth": 2,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F2",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "及地束裙、裙身贴身剪裁",
+        "腰间束一条宽腰封",
+        "腰身极细、约一掌可握",
+        "轮廓上胸、腰、臀宽窄对比明显（沙漏形）"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -120,8 +148,21 @@
         "bodyFocus": [
           "waist",
           "hips"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F2",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "裙头束在胸线之上（高腰齐胸）",
+        "上身穿短襦、下配宽裙",
+        "裙身有褶、裙摆曳地"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -162,8 +203,22 @@
         "bodyFocus": [
           "legs",
           "hips"
+        ],
+        "warmth": 2,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T2",
+        "figure": "F1",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "裙摆前短后长、呈燕尾式",
+        "前片裙摆撩起、露出腿与靴筒",
+        "后片裙摆曳地拖长",
+        "前摆翻卷扬起、不垂贴小腿"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -204,8 +259,21 @@
         "bodyFocus": [
           "waist",
           "legs"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F2",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "衣裤贴身、窄袖袖口收口",
+        "腰间束带",
+        "裤脚在脚踝处扎紧"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -248,8 +316,21 @@
         "bodyFocus": [
           "waist",
           "hips"
+        ],
+        "warmth": 2,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F3",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "裙袍贴体、衣料紧贴腰臀",
+        "衣料贴合腰臀、轮廓起伏清晰可辨",
+        "衣摆与衣袖向同一方向扬起（风的走向一致）"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -292,8 +373,22 @@
         "bodyFocus": [
           "waist",
           "legs"
+        ],
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T2",
+        "figure": "F1",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "轻甲为玉质甲片、剪裁收腰",
+        "甲片贴合腰身",
+        "腰下配短战裙",
+        "脚踩长筒靴"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -336,8 +431,21 @@
         "bodyFocus": [
           "waist",
           "hips"
+        ],
+        "warmth": 5,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F2",
+        "season": [
+          "winter"
         ]
       },
+      "check": [
+        "宽松裘皮斗篷罩住大半身体",
+        "斗篷敞开处露出内层束身衣物贴身收腰",
+        "外层宽松、内层贴身（外松内紧）"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -379,8 +487,22 @@
         "bodyFocus": [
           "waist",
           "hips"
+        ],
+        "warmth": 3,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F2",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "鲸骨束腰胸衣系紧、腰身极细",
+        "羊腿袖上臂膨起、小臂收窄",
+        "腰线位置高",
+        "裙撑撑起多层蛋糕式层叠长裙"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -422,8 +544,21 @@
         "bodyFocus": [
           "waist",
           "legs"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T2",
+        "figure": "F2",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "外套收腰、剪裁贴出腰线",
+        "深色及膝裙",
+        "配棕色皮靴"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -464,8 +599,21 @@
         "kind": "garment",
         "bodyFocus": [
           "waist"
+        ],
+        "warmth": 2,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F2",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "通身玄黑（黑）束裙",
+        "剪裁贴身收腰",
+        "身形高挑"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -506,8 +654,21 @@
         "kind": "garment",
         "bodyFocus": [
           "waist"
+        ],
+        "warmth": 2,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F2",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "素白长裙",
+        "腰系一条纤细白绸",
+        "裙身直垂、不露身形"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -549,8 +710,21 @@
           "waist",
           "hips",
           "legs"
+        ],
+        "warmth": 2,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T2",
+        "figure": "F2",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "裙腰位置低、垂在胯骨上",
+        "上配短襦、腰腹露出一截皮肤",
+        "裙身顺腿线贴垂"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -590,8 +764,21 @@
         "kind": "garment",
         "bodyFocus": [
           "waist"
+        ],
+        "warmth": 2,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F1",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "上襦下裙两件式",
+        "裙腰正束在腰最细处",
+        "裙褶自腰头散开、裙身垂坠"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -631,8 +818,21 @@
         "bodyFocus": [
           "waist",
           "legs"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F1",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "直领对襟褙子、衣长垂至膝下",
+        "褙子两侧开衩",
+        "内穿长裙、裙身直筒"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -669,8 +869,22 @@
         "kind": "garment",
         "bodyFocus": [
           "legs"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F1",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "上袄为交领（衣襟交叠）",
+        "琵琶袖：袖根宽、袖口收窄",
+        "上袄长及胯",
+        "下配马面裙"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -713,8 +927,21 @@
         "bodyFocus": [
           "waist",
           "hips"
+        ],
+        "warmth": 2,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T2",
+        "figure": "F2",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "淡紫锦袍、紧身剪裁",
+        "袍面锦缎织纹与光泽可见",
+        "腰腹敞露一段雪白皮肤"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -757,8 +984,22 @@
         "bodyFocus": [
           "waist",
           "legs"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T2",
+        "figure": "F1",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "紧身皮衣下摆短至腰际",
+        "腰际露出一截皮肤",
+        "下配短裙",
+        "肤色古铜"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -800,8 +1041,21 @@
         "bodyFocus": [
           "waist",
           "hips"
+        ],
+        "warmth": 2,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F2",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "红色长裙",
+        "裙长曳地",
+        "腰部束紧、腰身收细"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -845,8 +1099,21 @@
         ],
         "bodyFocus": [
           "waist"
+        ],
+        "warmth": 2,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F1",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "银色裙袍自肩顺腰贴垂",
+        "银发长及腰、与裙袍同色",
+        "裙袍面料实色不透明"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -886,8 +1153,22 @@
         "kind": "garment",
         "bodyFocus": [
           "waist"
+        ],
+        "warmth": 3,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F1",
+        "season": [
+          "winter"
         ]
       },
+      "check": [
+        "深色呢料套裙、呢面哑光",
+        "腰身收合",
+        "高领长袖",
+        "裙长及踝"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -929,8 +1210,21 @@
         "bodyFocus": [
           "waist",
           "hips"
+        ],
+        "warmth": 2,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F1",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "红底宫廷长裙",
+        "衣缘镶金边",
+        "合体剪裁、裙身贴身"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -972,8 +1266,22 @@
           "legs",
           "hips"
         ],
-        "quotaPerBatch": 2
+        "quotaPerBatch": 2,
+        "warmth": 2,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T3",
+        "figure": "F2",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "贴身长裙、形制似旗袍",
+        "下摆开衩至大腿",
+        "衩口处露出一截腿侧皮肤",
+        "裙身贴体"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1016,8 +1324,21 @@
         "bodyFocus": [
           "waist",
           "hips"
+        ],
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F2",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "鳞片法衣成片排布、贴覆身形",
+        "鳞片随身体轮廓起伏、贴合腰身",
+        "腰身处收拢、无露肤开口"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1059,8 +1380,22 @@
         "bodyFocus": [
           "waist",
           "legs"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F2",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "黑色骑手服、腰部以鲸骨束腰勒紧",
+        "内穿白衬衣",
+        "长裤配及膝皮靴",
+        "外罩黑色夹克"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1103,8 +1438,22 @@
         "bodyFocus": [
           "waist",
           "legs"
+        ],
+        "warmth": 1,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T1",
+        "figure": "F2",
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "轻纱长裙、裙摆曳地",
+        "腰束玉带",
+        "腰身纤细",
+        "裙摆下缘处隐约可见足部"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1143,8 +1492,21 @@
         "bodyFocus": [
           "waist",
           "hips"
+        ],
+        "warmth": 2,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F2",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "竖条纹锦缎长裙",
+        "腰部收束",
+        "腰线以上紧束、以下裙身垂坠"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -1189,8 +1551,21 @@
           "waist",
           "hips",
           "legs"
+        ],
+        "warmth": 1,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T1",
+        "figure": "F0",
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "五色轻纱多层叠罩在身",
+        "纱层半透明、透出身体轮廓",
+        "部分纱层分开、露出内层"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1235,8 +1610,21 @@
         ],
         "bodyFocus": [
           "legs"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T3",
+        "figure": "F1",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "白袍两侧开口很高",
+        "开口处露出双腿",
+        "露出的双腿笔直"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1281,8 +1669,22 @@
         ],
         "bodyFocus": [
           "waist"
+        ],
+        "warmth": 2,
+        "formality": 5,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F1",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "象牙色缎面婚纱长裙",
+        "上身衣片贴束",
+        "裙裾在身后拖出长长一段",
+        "腰线位置高"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1320,8 +1722,22 @@
         "kind": "garment",
         "bodyFocus": [
           "waist"
+        ],
+        "warmth": 3,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F1",
+        "season": [
+          "winter"
         ]
       },
+      "check": [
+        "素色羊毛套裙",
+        "腰身收合",
+        "裙长及地",
+        "领口袖口无纹饰"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -1359,8 +1775,20 @@
         "kind": "garment",
         "bodyFocus": [
           "shoulders"
+        ],
+        "warmth": 5,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "winter"
         ]
       },
+      "check": [
+        "及地长裙自肩部直筒垂坠",
+        "肩上覆一层毛皮短披风"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -1398,8 +1826,22 @@
         "kind": "garment",
         "bodyFocus": [
           "waist"
+        ],
+        "warmth": 2,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F1",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "羊腿袖上臂膨起、小臂收窄",
+        "上身收束",
+        "领口与衣襟镶一圈薄纱荷叶边",
+        "裙长及地"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -1441,8 +1883,22 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 3,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "褶衣小袍分内外两层",
+        "外层罩素白袍、衣身为大袖",
+        "绀色（深青）袖缘上饰墨色叶纹",
+        "衣摆平直收齐"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1484,8 +1940,21 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "雪白长袍、直襟而下",
+        "广袖垂落、袖面无纹",
+        "腰间垂一缕宫绦"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1528,8 +1997,21 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 2,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "玄色（黑）对襟直领长衣",
+        "衣身布白色纹样",
+        "双肩缀鹤羽"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1571,8 +2053,20 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 5,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "winter"
+        ]
       },
+      "check": [
+        "鹤氅披挂双肩、羽氅自肩垂坠而下",
+        "氅身以羽饰构成"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1617,8 +2111,22 @@
         "kind": "garment",
         "identity": [
           "观化道"
+        ],
+        "warmth": 2,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "道袍白底、缘边镶金",
+        "衣面布玄色（黑）云纹",
+        "腰系紫色丝绦",
+        "头戴白色纱质长冠"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1665,8 +2173,20 @@
         "identity": [
           "明阳",
           "帝裔"
+        ],
+        "warmth": 2,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "墨色（近黑）袍身绣金色麒麟纹",
+        "两袖边缘镶金"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1712,8 +2232,22 @@
           "帝王",
           "皇帝",
           "君主"
+        ],
+        "warmth": 2,
+        "formality": 5,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "白色罗中单在内、领口外露",
+        "外罩玄色（黑）衮服",
+        "领缘绣黻纹、镶青色边",
+        "头戴前圆后方、无旒的帝冠"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1756,8 +2290,21 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "月白儒衫、衣面布浅灰云纹",
+        "宽袍大袖",
+        "头戴儒冠"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1798,8 +2345,22 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "青色长衫",
+        "袍身直筒、不收腰",
+        "袖口平整洁净",
+        "袍内身形清瘦"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1846,8 +2407,21 @@
           "和尚",
           "释门",
           "佛门"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "棕袍、袖口宽大",
+        "头顶有点状戒疤",
+        "手持青铜禅杖"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1894,8 +2468,22 @@
           "和尚",
           "释门",
           "佛门"
+        ],
+        "warmth": 2,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T2",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "淡棕禅衣打底",
+        "外披金纹袈裟",
+        "一侧肩臂袒露、露出的手臂肌肉结实",
+        "赤足、腰系青色绸带"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1939,8 +2527,21 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 2,
+        "formality": 1,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "青色长袍、颜色洗旧发白",
+        "袖口挽起",
+        "腰悬长剑"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1982,8 +2583,20 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 2,
+        "formality": 1,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "灰袍洗旧、局部泛白",
+        "通身无纹饰、无配件"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2025,8 +2638,22 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 2,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "单色长衣、衣面无纹",
+        "大袖",
+        "下裳及地",
+        "不系腰带、不佩饰"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2068,8 +2695,21 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 5,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "winter"
+        ]
       },
+      "check": [
+        "羽衣宽袍大袖、衣面可见羽片",
+        "白鞋白袜",
+        "鞋袜洁白、无污渍"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2116,8 +2756,21 @@
           "帝王",
           "皇帝",
           "君主"
+        ],
+        "warmth": 2,
+        "formality": 5,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "金色珠冠、冕旒珠串垂在面前",
+        "一手执玉圭",
+        "玺印悬浮身侧"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2162,8 +2815,21 @@
         "kind": "garment",
         "identity": [
           "妖庭"
+        ],
+        "warmth": 2,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "单色黑衣",
+        "衣面以银线勾出龟甲纹、散布排布",
+        "披发不束"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2203,8 +2869,20 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 2,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T2",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "襕衫长及膝下、下摆接一道横襕",
+        "腰束大带"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2244,8 +2922,21 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 2,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "曲裾深衣、衣襟绕体层层缠裹",
+        "玄色（黑）衣身、缘边为纁色（浅红）",
+        "腰间佩玉、垂于腰侧"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2286,8 +2977,20 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 2,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "直裰通身直缝、对襟",
+        "内衬中单、领口处可见内层"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2325,8 +3028,22 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T2",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "圆领襕袍",
+        "窄袖",
+        "袍长及膝",
+        "腰束革带"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2372,8 +3089,20 @@
         "identity": [
           "阴司",
           "鬼修"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "通身黑衣",
+        "衣面暗哑、不反光"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2418,8 +3147,21 @@
         "kind": "garment",
         "identity": [
           "巫神教"
+        ],
+        "warmth": 1,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "黑色长袍连兜帽",
+        "兜帽压低、遮住半张脸",
+        "麻布质地、袍身直垂"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2464,8 +3206,21 @@
         "kind": "garment",
         "identity": [
           "司天监"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "白色宽袍大袖",
+        "衣面素净无纹饰",
+        "头发与胡须披散"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2508,8 +3263,21 @@
         "level": 1
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 2,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "紫色锦袍、袍身织蟒纹",
+        "头戴碧玉高冠",
+        "腰束玉带"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2555,8 +3323,21 @@
         "identity": [
           "苦修士",
           "苦修"
+        ],
+        "warmth": 1,
+        "formality": 1,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "麻布衣",
+        "头戴高冠",
+        "赤足无鞋"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2603,8 +3384,21 @@
         "identity": [
           "魔道",
           "魔修"
+        ],
+        "warmth": 2,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "黑袍",
+        "衣面有暗金纹样、隐约可辨",
+        "袖口与襟缘以金线收边"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2649,8 +3443,21 @@
           "禅衣",
           "佛门",
           "僧侣"
+        ],
+        "warmth": 1,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "素色纱衣",
+        "质地轻薄、半透明",
+        "罩在里衣之外、里衣轮廓透出"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2693,8 +3500,20 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 2,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "大袖衫、衣袂曳地",
+        "黑发披散、长垂背后"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2740,8 +3559,22 @@
           "文官",
           "官员",
           "朝臣"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "圆领品袍",
+        "胸前织方形补子、内有禽鸟纹样",
+        "头戴乌纱帽",
+        "腰束玉带"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2780,8 +3613,22 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "胸前有一对圆形护镜,镜面光亮",
+        "双肩为兽首形吞肩甲",
+        "甲片层层叠压排布",
+        "甲胄内衬战袍"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2820,8 +3667,21 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "甲片作山字形相互锁扣",
+        "肩部护肩与腕部护腕俱备",
+        "甲身缀金色与银色饰件"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2861,8 +3721,21 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "甲片细密排列如鱼鳞",
+        "甲片顺身体起伏贴覆",
+        "甲面泛冷色光泽"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2904,8 +3777,21 @@
         "level": 1
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "乌金色甲胄,甲身色泽乌沉",
+        "甲片上嵌金色兽眼饰纹",
+        "玄色披袍罩在甲胄之外"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2943,8 +3829,21 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "头盔带面甲遮护面部",
+        "双肩披膊与小腿腿甲俱备",
+        "甲片层层重叠自头至脚"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2983,8 +3882,20 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "甲胄外层为厚布面料",
+        "布面上铜制甲泡成行排列"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3026,8 +3937,20 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "外着圆领窄袖的曳撒,内衬贴里",
+        "下摆分作裙片"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3075,8 +3998,21 @@
           "锦衣卫",
           "打更人",
           "飞鱼服"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "飞鱼服为锦缎面料",
+        "窄袖、袖口收紧",
+        "腰间悬制式佩刀"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3116,8 +4052,21 @@
         "level": 1
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "腕部束紧、前臂戴护臂",
+        "下身是甲片层层重叠的战裙",
+        "腰侧悬一把长刀"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3163,8 +4112,22 @@
         "identity": [
           "山越",
           "蛮族"
+        ],
+        "warmth": 5,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "身披皮甲,兽皮披覆身上",
+        "手持兽骨长矛",
+        "头发断短",
+        "身上有纹身图案"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3202,8 +4165,21 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "甲片层层编缀成排",
+        "甲身为玄黑色",
+        "头盔下垂护颈"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3242,8 +4218,21 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "玄黑色铠甲披身",
+        "甲内衬绛红色战袍",
+        "手中持长剑"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3289,8 +4278,21 @@
         "identity": [
           "打更人",
           "差役"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "玄黑色制式差服,外罩短披风",
+        "胸前绑一面铜锣",
+        "腰间悬腰牌与佩刀"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3334,8 +4336,21 @@
         "identity": [
           "捕快",
           "衙役"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "衣以玄黑为底色",
+        "领口与袖口镶红色滚边",
+        "胸口绣狴犴兽纹"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3377,8 +4392,21 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "军伍制式铠甲护身",
+        "头戴头盔",
+        "腰侧悬刀"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3425,8 +4453,20 @@
           "帝王",
           "皇帝",
           "君主"
+        ],
+        "warmth": 2,
+        "formality": 5,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "袍身以金线绣龙纹盘绕",
+        "头戴九龙冠"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3469,8 +4509,20 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "神铁甲胄覆盖全身",
+        "全身仅露出双眼"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3511,8 +4563,20 @@
         "level": 1
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "乌金色灵甲覆身",
+        "甲面浮出乌眸与虎纹图案"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3554,8 +4618,20 @@
         "level": 1
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "银白色软甲",
+        "甲片间隙露出长长的灰白色毛发"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3600,8 +4676,21 @@
         "identity": [
           "黄金面罩",
           "面罩"
+        ],
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "内着金色薄衣",
+        "外罩银色铠甲",
+        "脸上覆黄金面罩"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3643,8 +4732,21 @@
         "level": 1
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "素色衣为内层",
+        "外罩一层轻甲",
+        "甲面符文泛光"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3686,8 +4788,20 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "制式甲胄覆盖身躯",
+        "面部以黑巾遮住"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3733,8 +4847,21 @@
         "identity": [
           "护卫军",
           "护卫"
+        ],
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "身着铁甲",
+        "手持长枪列阵站位",
+        "甲面反射光亮"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3779,8 +4906,21 @@
         "kind": "garment",
         "identity": [
           "妖族"
+        ],
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "宝衣由鳞片状甲片构成",
+        "衣形贴身",
+        "甲面泛虹彩光泽"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3823,8 +4963,20 @@
         "kind": "garment",
         "identity": [
           "血修罗"
+        ],
+        "warmth": 2,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "宽大的暗红色长袍垂坠",
+        "血红色重剑负在背上"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3868,8 +5020,21 @@
         "kind": "garment",
         "identity": [
           "黑角域"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F1",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "黑色劲装贴身穿裹",
+        "腰间佩武器",
+        "黑雾缠绕周身"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3907,8 +5072,20 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "唐制圆领窄袖战袍",
+        "袍色为绯红或黑"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3952,8 +5129,20 @@
         "kind": "garment",
         "identity": [
           "魔焰门"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "红衣披身",
+        "青黑色魔火缠绕袖上"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -3998,8 +5187,21 @@
         "kind": "garment",
         "identity": [
           "佣兵"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T2",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "粗糙皮革衣装,一条臂膀裸露",
+        "胸口佩佣兵团徽章",
+        "腰间佩武器"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -4045,8 +5247,22 @@
         "identity": [
           "蛮族",
           "野蛮人"
+        ],
+        "warmth": 5,
+        "formality": 1,
+        "layer": "whole",
+        "exposure": "T2",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "兽皮衣裹身",
+        "一条臂膀裸露",
+        "露出的肌肤呈古铜色",
+        "乱发散披肩上"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -4086,8 +5302,21 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 2,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "黑色双排扣礼服大衣",
+        "纽扣一路扣至领口",
+        "内搭白衬衣与黑马甲"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -4127,8 +5356,21 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 2,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "燕尾服配黑马甲",
+        "金色怀表链横过胸前",
+        "领口系领结"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -4174,8 +5416,22 @@
           "教士",
           "牧师",
           "主教"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "纯黑双排扣长袍",
+        "袍长垂至脚踝",
+        "头戴黑色软帽",
+        "脚蹬擦得发亮的皮靴"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -4218,8 +5474,20 @@
         "identity": [
           "刺客",
           "杀手"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "黑色高领风衣",
+        "衣领立起掩住颈线"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -4259,8 +5527,21 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 2,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "头戴圆顶硬礼帽",
+        "帽子端正压在头上",
+        "手边一把卷收笔直的雨伞"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -4305,8 +5586,21 @@
         "kind": "garment",
         "identity": [
           "领主"
+        ],
+        "warmth": 2,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "黑色外套,通身近乎素色无饰",
+        "衣缘镶金边",
+        "绶带与符印挂在身上"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -4351,8 +5645,21 @@
         "identity": [
           "学者",
           "秘仪"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "深色学者长袍",
+        "袖口磨损显旧",
+        "怀表细链自口袋垂出"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -4394,8 +5701,21 @@
           "工装",
           "工程师",
           "工人"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "皮革工装大衣",
+        "皮面油亮",
+        "口袋缀满铜扣"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -4434,8 +5754,22 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 2,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "头戴半高丝绸礼帽",
+        "帽檐压低至额前",
+        "白衬衣配黑领结",
+        "手持手杖,怀表随身齐备"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -4478,8 +5812,21 @@
         "identity": [
           "平民",
           "工人"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "灰蓝色工人制服",
+        "浅棕色鸭舌帽",
+        "袖口磨白"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -4522,8 +5869,21 @@
         "kind": "garment",
         "identity": [
           "管家"
+        ],
+        "warmth": 2,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "长款燕尾服",
+        "白色手套",
+        "双手交叠于身前"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -4569,8 +5929,22 @@
         "identity": [
           "船长",
           "水手"
+        ],
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "winter"
         ]
       },
+      "check": [
+        "船长制服为内层",
+        "外披厚呢军大衣",
+        "手持烟斗",
+        "袖口留有盐渍白痕"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -4614,8 +5988,21 @@
         "identity": [
           "海军",
           "将军"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "深蓝色海军将军制服",
+        "斜缀红色绶带",
+        "肩章缀金星"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -4660,8 +6047,21 @@
         "identity": [
           "警察",
           "治安官"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "黑底白格纹制服",
+        "软帽上镶徽章",
+        "肩章缀银星"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -4705,8 +6105,22 @@
         "identity": [
           "血族",
           "吸血鬼"
+        ],
+        "warmth": 2,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "燕尾服",
+        "丝绸礼帽",
+        "无扣无绑带的套脚皮鞋",
+        "肤色苍白"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -4750,8 +6164,20 @@
         "kind": "garment",
         "identity": [
           "白银城"
+        ],
+        "warmth": 2,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F2",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "黑色紧身衣贴身穿裹",
+        "衣料贴出瘦削的身形轮廓"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -4798,8 +6224,21 @@
           "学生",
           "公学",
           "校服"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "深蓝色公学校服",
+        "金色纽扣成排",
+        "长裤裤线平直挺括"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -4843,8 +6282,20 @@
         "kind": "garment",
         "identity": [
           "教授"
+        ],
+        "warmth": 3,
+        "formality": 4,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "winter"
         ]
       },
+      "check": [
+        "黑色呢料立领礼服",
+        "手杖杖头乌黑"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -4888,8 +6339,20 @@
         "identity": [
           "院袍",
           "学生"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "深绿色院袍罩身",
+        "袍身沉沉垂坠、长垂"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -4934,8 +6397,21 @@
           "神职",
           "教士",
           "牧师"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "黑色教士袍",
+        "袍长垂至地面",
+        "胸前一枚银十字"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -4977,8 +6453,22 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 3,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "winter"
+        ]
       },
+      "check": [
+        "粗花呢短大衣",
+        "前襟四颗黑色牛角扣",
+        "浅灰格纹长裤",
+        "薄围巾"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -5020,8 +6510,22 @@
         "level": 0
       },
       "attrs": {
-        "kind": "garment"
+        "kind": "garment",
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ]
       },
+      "check": [
+        "深灰猎装短上衣,带多个口袋",
+        "帽檐压得很低",
+        "外勤短大衣袖口磨白",
+        "腰侧挂皮鞘"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -5065,8 +6569,21 @@
         "identity": [
           "士兵",
           "军人"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "灰绿色军装",
+        "头戴步枪钢盔",
+        "卡其色臂章上绣小红王冠"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -5113,8 +6630,21 @@
           "督察",
           "侦探",
           "警察"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "灰色风衣",
+        "领子翻起竖高",
+        "内衬带铜扣的制服"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -5159,8 +6689,21 @@
         "identity": [
           "将军",
           "军官"
+        ],
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "winter"
         ]
       },
+      "check": [
+        "深蓝色帝国将军制服",
+        "金色流苏绶带",
+        "厚呢军大衣披挂双肩作大氅、双臂未入袖"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -5205,8 +6748,21 @@
         "identity": [
           "技师",
           "工匠"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T2",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "白色短袍长及膝部",
+        "胸前佩帝国徽记",
+        "袖口微微挽起"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -5253,8 +6809,22 @@
           "法师",
           "魔法师",
           "巫师"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "暗蓝色法袍",
+        "袍面缀星辉纹样",
+        "头戴尖顶帽",
+        "手持法杖"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -5298,8 +6868,21 @@
         "identity": [
           "骑士",
           "圣堂"
+        ],
+        "warmth": 3,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "厚重的白色骑士铠甲",
+        "胸甲铭刻祷文刻纹",
+        "全覆盖式头盔罩住整个头脸"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -5342,8 +6925,20 @@
         "kind": "garment",
         "identity": [
           "猫头鹰面具"
+        ],
+        "warmth": 3,
+        "formality": 2,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "黑色厚重长袍连兜帽",
+        "脸上戴猫头鹰面具"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -5388,8 +6983,21 @@
         "kind": "garment",
         "identity": [
           "值夜者"
+        ],
+        "warmth": 1,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "黑色薄料风衣",
+        "配同色黑色礼帽",
+        "皮靴干净无泥渍"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -5433,8 +7041,21 @@
         "kind": "garment",
         "identity": [
           "风暴教会"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "深蓝近黑的长袍",
+        "袍上绣闪电花纹",
+        "袍上另缀风暴符号"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -5480,8 +7101,20 @@
         "identity": [
           "巫师",
           "法师"
+        ],
+        "warmth": 2,
+        "formality": 3,
+        "layer": "whole",
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
         ]
       },
+      "check": [
+        "巫师袍上满绘象征符号",
+        "主徽记为无睫毛之眼、外环十颗星辰"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {

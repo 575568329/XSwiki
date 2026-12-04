@@ -7,6 +7,7 @@
       "id": "fb_satin_drape",
       "slot": "fabric",
       "name": "垂坠光泽软缎",
+      "zh": "垂坠贴身的光泽软缎，随身形起水波状高光",
       "en": "clinging lustrous soft satin with deep drape following the body line",
       "facets": {
         "worlds": [
@@ -21,8 +22,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "缎面垂坠、随身形起水波状高光，贴身处光泽成片、褶皱处沉暗"
+        "texture": "缎面垂坠、随身形起水波状高光，贴身处光泽成片、褶皱处沉暗",
+        "warmth": 2,
+        "exposure": "T0",
+        "figure": "F2",
+        "season": [
+          "any"
+        ],
+        "minStatusTier": "merchant",
+        "materialClass": "silk"
       },
+      "check": [
+        "料面随身体曲线起水波状高光",
+        "贴身处光泽成片",
+        "料面垂坠贴身"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -35,6 +49,7 @@
       "id": "fb_cicada_gauze",
       "slot": "fabric",
       "name": "单层蝉翼薄纱（轻罗/素绡）",
+      "zh": "单层蝉翼薄纱，近乎透明、仅褶皱叠层处加深",
       "en": "single-layer cicada-wing sheer gauze, near-transparent, one or two tenths of pale mist density",
       "facets": {
         "worlds": [
@@ -49,8 +64,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "薄如蝉翼近乎透明，单层纱只是一层一两成浓度的极淡粉雾，只在褶皱与叠层处加深"
+        "texture": "薄如蝉翼近乎透明，单层纱只是一层一两成浓度的极淡粉雾，只在褶皱与叠层处加深",
+        "warmth": 0,
+        "exposure": "T3",
+        "figure": "F0",
+        "season": [
+          "summer"
+        ],
+        "minStatusTier": "merchant",
+        "materialClass": "gauze_sheer"
       },
+      "check": [
+        "面料单层近乎透明",
+        "只薄薄一层呈一两成浓度的淡雾",
+        "加深只出现在褶皱与叠层处"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -63,6 +91,7 @@
       "id": "fb_luo_flower",
       "slot": "fabric",
       "name": "花罗（杭罗暗纹罗）",
+      "zh": "暗纹提花花罗，罗孔细密透气、垂感轻软带哑光",
       "en": "figured silk luo gauze with subtle tonal lattice weave",
       "facets": {
         "worlds": [
@@ -77,8 +106,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "罗孔细密透气，暗纹提花若隐若现，垂感轻软带哑光"
+        "texture": "罗孔细密透气，暗纹提花若隐若现，垂感轻软带哑光",
+        "warmth": 1,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "summer"
+        ],
+        "minStatusTier": "noble",
+        "materialClass": "silk"
       },
+      "check": [
+        "料面可见细密罗孔",
+        "同色系暗纹提花若隐若现",
+        "表面哑光、垂感轻软"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -91,6 +133,7 @@
       "id": "fb_yunjin",
       "slot": "fabric",
       "name": "云锦",
+      "zh": "云锦厚挺，金线彩绒织出云形团花",
       "en": "Nanjing yunjin brocade with cloud-pattern gold-thread weave",
       "facets": {
         "worlds": [
@@ -106,8 +149,20 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "重锦厚挺，金线彩绒织出云形团花，光泽沉华贵"
+        "texture": "重锦厚挺，金线彩绒织出云形团花，光泽沉华贵",
+        "warmth": 3,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ],
+        "minStatusTier": "royal",
+        "materialClass": "gilded_silk"
       },
+      "check": [
+        "金线彩绒织出云形团花图案",
+        "料面厚挺"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -120,6 +175,7 @@
       "id": "fb_zhijin_brocade",
       "slot": "fabric",
       "name": "织金锦",
+      "zh": "织金锦，金线织入锦面成纹、只作线与点",
       "en": "gold-woven brocade, gold thread as fine line-work not full coverage",
       "facets": {
         "worlds": [
@@ -134,8 +190,20 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "金线织入锦面成纹，金只作线与点，底色深沉"
+        "texture": "金线织入锦面成纹，金只作线与点，底色深沉",
+        "warmth": 3,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ],
+        "minStatusTier": "royal",
+        "materialClass": "gilded_silk"
       },
+      "check": [
+        "金线织入锦面成纹",
+        "金只作线与点、不铺满料面"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -148,6 +216,7 @@
       "id": "fb_song_jin",
       "slot": "fabric",
       "name": "宋锦暗纹提花",
+      "zh": "宋锦同色暗纹提花，锦面细密平整、光泽内敛",
       "en": "Song brocade with restrained tone-on-tone jacquard",
       "facets": {
         "worlds": [
@@ -162,8 +231,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "锦面细密平整，同色系经纬提花，光泽内敛"
+        "texture": "锦面细密平整，同色系经纬提花，光泽内敛",
+        "warmth": 2,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ],
+        "minStatusTier": "noble",
+        "materialClass": "silk"
       },
+      "check": [
+        "提花与底色同色系",
+        "锦面细密平整",
+        "光泽内敛不刺亮"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -176,6 +258,7 @@
       "id": "fb_zhuanghua_satin",
       "slot": "fabric",
       "name": "妆花缎",
+      "zh": "缎底挖梭妆花缎，彩色花头分色织入",
       "en": "zhuanghua satin with multi-color woven floral medallions",
       "facets": {
         "worlds": [
@@ -191,8 +274,20 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "缎底挖梭妆花，彩色花头分色织入，缎面莹润"
+        "texture": "缎底挖梭妆花，彩色花头分色织入，缎面莹润",
+        "warmth": 3,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ],
+        "minStatusTier": "royal",
+        "materialClass": "gilded_silk"
       },
+      "check": [
+        "缎底上有分色织入的彩色花头",
+        "花头织成团状花纹"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -205,6 +300,7 @@
       "id": "fb_zhang_velvet_satin",
       "slot": "fabric",
       "name": "漳缎（起绒缎）",
+      "zh": "漳缎起绒成纹，绒面哑光、缎底反光成双质感",
       "en": "Zhang velvet-pile satin",
       "facets": {
         "worlds": [
@@ -219,8 +315,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "缎地起绒成纹，绒面哑光、缎底反光，双质感对照"
+        "texture": "缎地起绒成纹，绒面哑光、缎底反光，双质感对照",
+        "warmth": 4,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "winter"
+        ],
+        "minStatusTier": "noble",
+        "materialClass": "silk"
       },
+      "check": [
+        "纹样部分起绒呈哑光绒面",
+        "缎地部分反光",
+        "同一料面绒面与缎面质感并存"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -233,6 +342,7 @@
       "id": "fb_kesi",
       "slot": "fabric",
       "name": "缂丝",
+      "zh": "缂丝通经断纬，图案边界利落如刻、细薄坚韧",
       "en": "kesi slit-tapestry silk with crisp color boundaries",
       "facets": {
         "worlds": [
@@ -247,8 +357,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "通经断纬，图案边界利落如刻，织物细薄坚韧"
+        "texture": "通经断纬，图案边界利落如刻，织物细薄坚韧",
+        "warmth": 3,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ],
+        "minStatusTier": "royal",
+        "materialClass": "silk"
       },
+      "check": [
+        "图案颜色边界利落如刻",
+        "花地交接处可见断纬细缝",
+        "织物细薄坚韧"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -261,6 +384,7 @@
       "id": "fb_fine_hemp",
       "slot": "fabric",
       "name": "素白细麻（夏布）",
+      "zh": "素白细麻布，哑光透气、褶皱硬朗",
       "en": "plain fine white hemp cloth, matte and airy",
       "facets": {
         "worlds": [
@@ -276,8 +400,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "麻布细密素净，哑光透气，褶皱硬朗"
+        "texture": "麻布细密素净，哑光透气，褶皱硬朗",
+        "warmth": 1,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "summer"
+        ],
+        "minStatusTier": "commoner",
+        "materialClass": "hemp_cotton"
       },
+      "check": [
+        "布面素白无纹",
+        "织纹细密、整体哑光",
+        "褶皱硬朗成折线"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -290,6 +427,7 @@
       "id": "fb_coarse_hemp",
       "slot": "fabric",
       "name": "粗布短褐",
+      "zh": "粗布短褐，织纹粗粝、色泽灰褐发暗、边缝毛糙",
       "en": "coarse woven hemp short tunic, rough homespun",
       "facets": {
         "worlds": [
@@ -305,8 +443,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "粗布织纹粗粝，色泽灰褐发暗，边缝毛糙"
+        "texture": "粗布织纹粗粝，色泽灰褐发暗，边缝毛糙",
+        "warmth": 2,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ],
+        "minStatusTier": "commoner",
+        "materialClass": "hemp_cotton"
       },
+      "check": [
+        "织纹粗粝",
+        "色泽灰褐发暗",
+        "边缝毛糙"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -319,6 +470,7 @@
       "id": "fb_raw_silk_pi",
       "slot": "fabric",
       "name": "生绢",
+      "zh": "生绢，绢面细腻微挺、光泽弱于缎、垂而不坠",
       "en": "raw silk juan, semi-matte with slight stiffness",
       "facets": {
         "worlds": [
@@ -333,8 +485,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "绢面细腻微挺，光泽弱于缎，垂而不坠"
+        "texture": "绢面细腻微挺，光泽弱于缎，垂而不坠",
+        "warmth": 2,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ],
+        "minStatusTier": "merchant",
+        "materialClass": "silk"
       },
+      "check": [
+        "绢面细腻、略带挺性",
+        "光泽弱于缎、呈半哑",
+        "悬垂成形但不贴坠"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -347,6 +512,7 @@
       "id": "fb_xiangyun_sha",
       "slot": "fabric",
       "name": "香云纱",
+      "zh": "香云纱薯莨染涂层乌亮发暗，背面棕红、料面挺括",
       "en": "gambiered Canton gauze, lacquered sheen with crackled patina",
       "facets": {
         "worlds": [
@@ -361,8 +527,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "薯莨染涂层乌亮发暗，背面棕红，挺括凉爽"
+        "texture": "薯莨染涂层乌亮发暗，背面棕红，挺括凉爽",
+        "warmth": 1,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "summer"
+        ],
+        "minStatusTier": "merchant",
+        "materialClass": "silk"
       },
+      "check": [
+        "正面涂层乌亮发暗",
+        "膜面有细碎龟裂纹",
+        "料面挺括"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -375,6 +554,7 @@
       "id": "fb_zhu_ramie",
       "slot": "fabric",
       "name": "苎麻",
+      "zh": "苎麻布面爽括，纤维长而挺、哑白带青",
       "en": "ramie linen, crisp matte weave",
       "facets": {
         "worlds": [
@@ -389,8 +569,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "苎麻纤维长而挺，布面爽括，哑白带青"
+        "texture": "苎麻纤维长而挺，布面爽括，哑白带青",
+        "warmth": 1,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "summer"
+        ],
+        "minStatusTier": "commoner",
+        "materialClass": "hemp_cotton"
       },
+      "check": [
+        "布面哑白带青",
+        "织路清晰爽括",
+        "纤维长而挺"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -403,6 +596,7 @@
       "id": "fb_crepe_gauze",
       "slot": "fabric",
       "name": "绉纱",
+      "zh": "绉纱表面细绉纹，光碎成星点、垂坠柔软",
       "en": "silk crepe gauze with fine crinkle texture",
       "facets": {
         "worlds": [
@@ -417,8 +611,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "表面细绉纹，光在绉理上碎成星点，垂坠柔软"
+        "texture": "表面细绉纹，光在绉理上碎成星点，垂坠柔软",
+        "warmth": 1,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "summer"
+        ],
+        "minStatusTier": "merchant",
+        "materialClass": "silk"
       },
+      "check": [
+        "表面布满细绉纹",
+        "光在绉理上碎成星点状反光",
+        "料子垂坠柔软"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -431,6 +638,7 @@
       "id": "fb_heavy_cloud_satin",
       "slot": "fabric",
       "name": "重磅云缎",
+      "zh": "重磅厚缎坠感强，褶皱阴影深、光泽成面",
       "en": "heavy-weight duchess satin, deep fold shadows",
       "facets": {
         "worlds": [
@@ -446,8 +654,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "重磅厚缎坠感极强，褶皱阴影深，光泽成面"
+        "texture": "重磅厚缎坠感极强，褶皱阴影深，光泽成面",
+        "warmth": 3,
+        "exposure": "T0",
+        "figure": "F2",
+        "season": [
+          "any"
+        ],
+        "minStatusTier": "merchant",
+        "materialClass": "silk"
       },
+      "check": [
+        "缎面厚实、垂出深褶",
+        "褶皱阴影深",
+        "光泽成整片反射"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -460,6 +681,7 @@
       "id": "fb_fox_fur_white",
       "slot": "fabric",
       "name": "雪白狐裘",
+      "zh": "雪白狐裘绒毛蓬松细密，锋毛带银尖",
       "en": "snow-white fox fur mantle, dense soft pile",
       "facets": {
         "worlds": [
@@ -476,8 +698,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "绒毛蓬松细密，霜白近纯白，锋毛带银尖"
+        "texture": "绒毛蓬松细密，霜白近纯白，锋毛带银尖",
+        "warmth": 5,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "winter"
+        ],
+        "minStatusTier": "noble",
+        "materialClass": "fur_leather"
       },
+      "check": [
+        "绒毛霜白近纯白",
+        "锋毛尖端带银色",
+        "绒毛蓬松细密成厚簇"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -490,6 +725,7 @@
       "id": "fb_feather_cloak",
       "slot": "fabric",
       "name": "羽衣绒羽（金德羽衣/羽氅）",
+      "zh": "层叠羽片疏密有致，绒羽软、翎羽挺、羽尖点金",
       "en": "feather cloak with layered down and gilded feather tips",
       "facets": {
         "worlds": [
@@ -505,8 +741,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "层叠羽片疏密有致，绒羽柔软、翎羽挺括，羽尖可点金"
+        "texture": "层叠羽片疏密有致，绒羽柔软、翎羽挺括，羽尖可点金",
+        "warmth": 5,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "winter"
+        ],
+        "minStatusTier": "royal",
+        "materialClass": "fur_leather"
       },
+      "check": [
+        "羽片层叠、疏密有致",
+        "绒羽柔软与翎羽挺括并存",
+        "部分羽尖带金色"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -519,6 +768,7 @@
       "id": "fb_beast_fur_coat",
       "slot": "fabric",
       "name": "兽皮大衣/裘皮斗篷",
+      "zh": "兽皮厚革为底、长毛外翻凌乱，色深褐近黑",
       "en": "heavy beast-fur greatcoat, shaggy untamed pelt",
       "facets": {
         "worlds": [
@@ -533,8 +783,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "兽皮厚革为底、长毛粗犷，色深褐近黑，毛锋凌乱带风霜感"
+        "texture": "兽皮厚革为底、长毛粗犷，色深褐近黑，毛锋凌乱带风霜感",
+        "warmth": 5,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "winter"
+        ],
+        "minStatusTier": "commoner",
+        "materialClass": "fur_leather"
       },
+      "check": [
+        "厚革为底、长毛外翻",
+        "毛色深褐近黑",
+        "毛锋凌乱"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -547,6 +810,7 @@
       "id": "fb_wujin_iron_scales",
       "slot": "fabric",
       "name": "黑铁乌金甲片",
+      "zh": "乌金甲片乌黑近铁，片缘磨出乌金流光",
       "en": "black wujin metal scale plates with dark gold sheen at edges",
       "facets": {
         "worlds": [
@@ -562,8 +826,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "甲片乌黑近铁，片缘磨出乌金流光，冷硬压手"
+        "texture": "甲片乌黑近铁，片缘磨出乌金流光，冷硬压手",
+        "warmth": 3,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ],
+        "minStatusTier": "noble",
+        "materialClass": "armor_metal"
       },
+      "check": [
+        "甲片乌黑近铁色",
+        "片缘磨出乌金流光",
+        "甲片层叠排成鳞状"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -576,6 +853,7 @@
       "id": "fb_mingguang_steel",
       "slot": "fabric",
       "name": "精钢明光甲",
+      "zh": "精钢明光甲打磨如镜，胸前护镜反天光、甲缘錾兽首",
       "en": "polished mingguang cuirass with chest mirror plates",
       "facets": {
         "worlds": [
@@ -591,8 +869,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "精钢打磨如镜，胸前护镜反天光，甲缘錾兽首"
+        "texture": "精钢打磨如镜，胸前护镜反天光，甲缘錾兽首",
+        "warmth": 3,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ],
+        "minStatusTier": "noble",
+        "materialClass": "armor_metal"
       },
+      "check": [
+        "甲面打磨如镜可映物",
+        "胸前有护镜反天光",
+        "甲缘錾有兽首饰件"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -605,6 +896,7 @@
       "id": "fb_shentie_armor",
       "slot": "fabric",
       "name": "神铁甲胄",
+      "zh": "神铁甲胄色沉近黑，甲体厚重、錾痕古朴",
       "en": "divine-iron armor, dark and weighty with rune etching",
       "facets": {
         "worlds": [
@@ -619,8 +911,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "神铁色沉近黑，甲体厚重，錾痕古朴"
+        "texture": "神铁色沉近黑，甲体厚重，錾痕古朴",
+        "warmth": 3,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ],
+        "minStatusTier": "noble",
+        "materialClass": "armor_metal"
       },
+      "check": [
+        "甲体色沉近黑",
+        "甲体厚重",
+        "甲面留有錾刻痕"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -633,6 +938,7 @@
       "id": "fb_rune_armor",
       "slot": "fabric",
       "name": "符文甲（仙篆錾刻）",
+      "zh": "符文甲錾刻古篆，刻痕填暗金或朱砂、哑光不发光",
       "en": "armor etched with archaic talisman script, non-luminous",
       "facets": {
         "worlds": [
@@ -647,8 +953,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "甲面錾刻古篆符文，刻痕内填暗金或朱砂，哑光不发光"
+        "texture": "甲面錾刻古篆符文，刻痕内填暗金或朱砂，哑光不发光",
+        "warmth": 3,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ],
+        "minStatusTier": "noble",
+        "materialClass": "armor_metal"
       },
+      "check": [
+        "甲面錾刻古篆符文",
+        "刻痕内填暗金或朱砂色",
+        "甲面哑光、不发光"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -661,6 +980,7 @@
       "id": "fb_velvet_western",
       "slot": "fabric",
       "name": "天鹅绒（维多利亚丝绒）",
+      "zh": "维多利亚丝绒绒毛致密，光随角度流转、暗部吞光",
       "en": "Victorian silk velvet, deep pile with shifting light",
       "facets": {
         "worlds": [
@@ -679,8 +999,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "绒毛致密，光随角度流转，暗部近乎吞光"
+        "texture": "绒毛致密，光随角度流转，暗部近乎吞光",
+        "warmth": 4,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "winter"
+        ],
+        "minStatusTier": "noble",
+        "materialClass": "silk"
       },
+      "check": [
+        "绒毛致密成绒面",
+        "光泽随观看角度变化",
+        "暗部近乎吞光"
+      ],
       "rev": 2,
       "status": "verified",
       "provenance": {
@@ -693,6 +1026,7 @@
       "id": "fb_wool_broadcloth",
       "slot": "fabric",
       "name": "厚呢羊毛呢料",
+      "zh": "厚呢羊毛呢料，呢面细腻厚实、哑光吃光",
       "en": "heavy wool broadcloth, dense matte nap",
       "facets": {
         "worlds": [
@@ -709,8 +1043,20 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "呢面细腻厚实，哑光吃光，剪裁利落不起皱"
+        "texture": "呢面细腻厚实，哑光吃光，剪裁利落不起皱",
+        "warmth": 3,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "winter"
+        ],
+        "minStatusTier": "commoner",
+        "materialClass": "wool"
       },
+      "check": [
+        "呢面细腻厚实",
+        "呢面哑光吃光、不反亮"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -723,6 +1069,7 @@
       "id": "fb_victorian_lace",
       "slot": "fabric",
       "name": "维多利亚蕾丝（水溶蕾丝/镂空蕾丝）",
+      "zh": "水溶蕾丝花纹镂空细密、边缘扇齿形，半透只透轮廓",
       "en": "Victorian water-soluble lace with floral openwork",
       "facets": {
         "worlds": [
@@ -740,8 +1087,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "蕾丝花纹镂空细密，边缘扇齿形，半透处只透轮廓不透肤色细节"
+        "texture": "蕾丝花纹镂空细密，边缘扇齿形，半透处只透轮廓不透肤色细节",
+        "warmth": 1,
+        "exposure": "T1",
+        "figure": "F0",
+        "season": [
+          "any"
+        ],
+        "minStatusTier": "noble",
+        "materialClass": "lace"
       },
+      "check": [
+        "蕾丝呈花卉镂空图案",
+        "边缘成扇齿形",
+        "半透处只透轮廓、不透肤色细节"
+      ],
       "rev": 2,
       "status": "verified",
       "provenance": {
@@ -754,6 +1114,7 @@
       "id": "fb_mesh_panel",
       "slot": "fabric",
       "name": "网纱拼接/薄纱叠层",
+      "zh": "网纱细孔半透拼接，叠层处雾感加重、滚边收口",
       "en": "sheer mesh panels and layered chiffon inserts",
       "facets": {
         "worlds": [
@@ -769,8 +1130,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "网纱细孔半透，叠层处雾感加重，拼接缘以滚边收口"
+        "texture": "网纱细孔半透，叠层处雾感加重，拼接缘以滚边收口",
+        "warmth": 0,
+        "exposure": "T2",
+        "figure": "F0",
+        "season": [
+          "summer"
+        ],
+        "minStatusTier": "merchant",
+        "materialClass": "gauze_sheer"
       },
+      "check": [
+        "网纱区细孔半透",
+        "叠层处雾感加重",
+        "拼接缘以滚边收口"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -783,6 +1157,7 @@
       "id": "fb_worn_leather",
       "slot": "fabric",
       "name": "做旧牛皮/皮革",
+      "zh": "做旧牛皮皮面磨旧起褶，哑光油润、边角磨白",
       "en": "distressed oiled leather with worn creases",
       "facets": {
         "worlds": [
@@ -800,8 +1175,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "皮面磨旧起褶，哑光油润，边角磨白露出底色"
+        "texture": "皮面磨旧起褶，哑光油润，边角磨白露出底色",
+        "warmth": 2,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "any"
+        ],
+        "minStatusTier": "commoner",
+        "materialClass": "fur_leather"
       },
+      "check": [
+        "皮面磨旧起褶",
+        "哑光油润、无亮面",
+        "边角磨白"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -814,6 +1202,7 @@
       "id": "fb_fine_wool_tweed",
       "slot": "fabric",
       "name": "细纹花呢",
+      "zh": "细纹花呢人字织路清晰，灰蓝杂色纱线、哑光挺括",
       "en": "fine herringbone tweed",
       "facets": {
         "worlds": [
@@ -828,8 +1217,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "人字细纹织路清晰，灰蓝杂色纱线，哑光挺括"
+        "texture": "人字细纹织路清晰，灰蓝杂色纱线，哑光挺括",
+        "warmth": 2,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "winter"
+        ],
+        "minStatusTier": "commoner",
+        "materialClass": "wool"
       },
+      "check": [
+        "人字纹织路清晰",
+        "纱线灰蓝杂色混纺",
+        "表面哑光挺括"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -842,6 +1244,7 @@
       "id": "fb_whalebone_corset_satin",
       "slot": "fabric",
       "name": "鲸骨束腰缎面",
+      "zh": "鲸骨撑出硬挺弧线，缎面绷紧反光、后背系带交叉",
       "en": "whale-bone corset over satin, cinched waist structure",
       "facets": {
         "worlds": [
@@ -858,8 +1261,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "鲸骨撑出硬挺弧线，缎面绷紧反光，系带交叉在后背"
+        "texture": "鲸骨撑出硬挺弧线，缎面绷紧反光，系带交叉在后背",
+        "warmth": 3,
+        "exposure": "T0",
+        "figure": "F2",
+        "season": [
+          "any"
+        ],
+        "minStatusTier": "noble",
+        "materialClass": "silk"
       },
+      "check": [
+        "束腰撑出硬挺弧线",
+        "缎面绷紧反光",
+        "后背系带交叉"
+      ],
       "rev": 2,
       "status": "verified",
       "provenance": {
@@ -872,6 +1288,7 @@
       "id": "fb_jiaoxiao_silk",
       "slot": "fabric",
       "name": "蛟绡（鲛绡透纱）",
+      "zh": "蛟绡轻软带极淡珠光，透而不廓、湿而不沾",
       "en": "mermaid-silk jiaoxiao gauze, faint pearl sheen",
       "facets": {
         "worlds": [
@@ -886,8 +1303,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "蛟绡轻软带极淡珠光，湿而不沾，透而不廓"
+        "texture": "蛟绡轻软带极淡珠光，湿而不沾，透而不廓",
+        "warmth": 0,
+        "exposure": "T3",
+        "figure": "F0",
+        "season": [
+          "summer"
+        ],
+        "minStatusTier": "merchant",
+        "materialClass": "gauze_sheer"
       },
+      "check": [
+        "料面带极淡珠光",
+        "薄透处见影不见硬轮廓",
+        "料子轻软"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -900,6 +1330,7 @@
       "id": "fb_grey_coarse_wool",
       "slot": "fabric",
       "name": "灰白粗纺毛料",
+      "zh": "灰白粗纺毛料，杂色灰白、呢面糙手厚重",
       "en": "coarse grey-white homespun wool",
       "facets": {
         "worlds": [
@@ -915,8 +1346,21 @@
       },
       "attrs": {
         "kind": "fabric",
-        "texture": "粗纺毛纱杂色灰白，呢面糙手，保暖厚重"
+        "texture": "粗纺毛纱杂色灰白，呢面糙手，保暖厚重",
+        "warmth": 3,
+        "exposure": "T0",
+        "figure": "F0",
+        "season": [
+          "winter"
+        ],
+        "minStatusTier": "commoner",
+        "materialClass": "wool"
       },
+      "check": [
+        "呢面糙手",
+        "毛纱杂色灰白",
+        "料面厚重"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {

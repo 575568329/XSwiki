@@ -38,8 +38,18 @@
         "bodyFocus": [
           "shoulders",
           "collarbone"
-        ]
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T1",
+        "figure": "F1"
       },
+      "check": [
+        "一字形领口横过肩头",
+        "双肩外露，颈前无遮挡",
+        "锁骨与圆肩外露",
+        "下配及地修身长裙"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -82,8 +92,16 @@
           "shoulders",
           "back",
           "collarbone"
-        ]
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T1"
       },
+      "check": [
+        "挂脖系带在颈后交叉绕过，颈前无领布",
+        "两侧肩头皮肤全露，无布料覆盖",
+        "肩背皮肤与锁骨窝一同外露"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -124,8 +142,20 @@
         "kind": "neckline",
         "bodyFocus": [
           "collarbone"
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T1",
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "薄纱外衫为立领，呈敞开不系状",
+        "内搭为方形领口",
+        "胸口有细绳交叉系带",
+        "一缕垂发斜掠在系带上"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -168,8 +198,16 @@
         "kind": "neckline",
         "bodyFocus": [
           "collarbone"
-        ]
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T1"
       },
+      "check": [
+        "长裙及地、裙身无开衩",
+        "锁骨下方开一枚水滴形镂空",
+        "镂空边缘被垂发半掩"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -211,8 +249,17 @@
         "kind": "neckline",
         "bodyFocus": [
           "collarbone"
-        ]
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T1",
+        "warmth": 1
       },
+      "check": [
+        "领口为高领，包住颈项",
+        "胸口正中开一枚菱形镂空，可见胸口皮肤",
+        "除镂空外颈、肩、臂均被衣料包裹"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -252,8 +299,15 @@
         "kind": "neckline",
         "bodyFocus": [
           "collarbone"
-        ]
+        ],
+        "formality": 3,
+        "layer": "torso",
+        "exposure": "T1"
       },
+      "check": [
+        "交领领缘沿边绣有云纹",
+        "锁骨下方开一枚边缘呈云朵形的镂空"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -291,8 +345,20 @@
         "kind": "neckline",
         "bodyFocus": [
           "shoulders"
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T1",
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "宽大罗衫自一肩滑落至臂",
+        "该侧肩头裸露",
+        "里层抹胸线露出",
+        "衣衫挂在臂上未脱落"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -337,8 +403,16 @@
         ],
         "conflicts": [
           "front_or_profile_view"
-        ]
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T1"
       },
+      "check": [
+        "正面视角领口闭合，颈到腰被衣料包裹",
+        "3/4 背侧视角下整个后背衣料敞开，露出背部皮肤直到腰窝",
+        "后背敞开以背侧回眸机位呈现"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -384,8 +458,17 @@
         ],
         "conflicts": [
           "front_or_profile_view"
-        ]
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T1"
       },
+      "check": [
+        "后背以细绳交叉系带收拢",
+        "肩胛（蝴蝶骨）与腰窝皮肤裸露",
+        "前身衣身完好闭合",
+        "画面为背侧视角"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -428,8 +511,16 @@
         ],
         "conflicts": [
           "front_or_profile_view"
-        ]
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T1"
       },
+      "check": [
+        "后背肩胛处左右各开一枚镂空，两枚对称",
+        "镂空处露出肩胛部位皮肤",
+        "画面为背侧视角"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -467,8 +558,16 @@
         "kind": "neckline",
         "bodyFocus": [
           "collarbone"
-        ]
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T1"
       },
+      "check": [
+        "交领领口微阔，呈敞开状",
+        "锁骨一线与颈窝皮肤外露",
+        "领缘缝一条素色无花纹窄边"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -508,8 +607,19 @@
         "kind": "neckline",
         "bodyFocus": [
           "collarbone"
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T1",
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "齐胸高度围裹一条宋抹",
+        "宋抹外罩一层透明薄纱衫",
+        "透过薄纱可辨抹胸上缘线"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -550,8 +660,16 @@
         "bodyFocus": [
           "collarbone",
           "shoulders"
-        ]
+        ],
+        "formality": 3,
+        "layer": "torso",
+        "exposure": "T1"
       },
+      "check": [
+        "坦领襦裙外配半臂短衣",
+        "领口开口低，开口上缘平直",
+        "锁骨与上胸一线皮肤外露"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -591,8 +709,16 @@
         "bodyFocus": [
           "shoulders",
           "collarbone"
-        ]
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T1"
       },
+      "check": [
+        "短襦为袒领，领口开阔",
+        "锁骨与肩颈皮肤大面积外露",
+        "裙头升至齐胸位置"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -633,8 +759,16 @@
         "bodyFocus": [
           "shoulders",
           "collarbone"
-        ]
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T1"
       },
+      "check": [
+        "两侧领线不对称：一侧肩头被衣料完整覆盖",
+        "另一侧肩头斜向敞露，肩部皮肤外露",
+        "敞露侧领线经过肩窝位置"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -673,8 +807,17 @@
         "kind": "neckline",
         "bodyFocus": [
           "collarbone"
-        ]
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T0",
+        "warmth": 1
       },
+      "check": [
+        "立领包住颈项",
+        "锁骨正上方仅留一线细隙",
+        "衣身其余部位全包"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -718,8 +861,16 @@
         ],
         "conflicts": [
           "bare_thigh_root_words"
-        ]
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T2"
       },
+      "check": [
+        "交领敞开成深V，开口直到胸下",
+        "锁骨与胸骨线外露",
+        "垂发掩住开口的半边"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -758,8 +909,17 @@
         "kind": "neckline",
         "bodyFocus": [
           "collarbone"
-        ]
+        ],
+        "formality": 4,
+        "layer": "torso",
+        "exposure": "T2",
+        "figure": "F2"
       },
+      "check": [
+        "方领开口低至胸口，胸口皮肤大片外露",
+        "配及肘长手套",
+        "颈间戴一条细链"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -800,8 +960,16 @@
         "kind": "neckline",
         "bodyFocus": [
           "shoulders"
-        ]
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T1"
       },
+      "check": [
+        "双肩各开一枚圆形挖肩洞",
+        "肩头自洞口露出",
+        "手臂仍被长袖包裹"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -842,8 +1010,17 @@
         "kind": "neckline",
         "bodyFocus": [
           "waist"
-        ]
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T1",
+        "figure": "F2"
       },
+      "check": [
+        "腰侧开两条竖向镂空",
+        "镂空处勾出腰窝曲线",
+        "衣身其余部分完整"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -881,8 +1058,16 @@
         "kind": "neckline",
         "bodyFocus": [
           "collarbone"
-        ]
+        ],
+        "formality": 4,
+        "layer": "torso",
+        "exposure": "T2"
       },
+      "check": [
+        "领口为深 V 形",
+        "V 形开口下尖抵达胸下位置",
+        "从颈经锁骨到胸骨一条皮肤带外露"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -924,8 +1109,16 @@
         "bodyFocus": [
           "shoulders",
           "collarbone"
-        ]
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T3"
       },
+      "check": [
+        "抹胸式领口线横过胸口，无肩带",
+        "双肩裸露",
+        "臂上配分离式广袖袖套"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -965,8 +1158,16 @@
         "kind": "neckline",
         "bodyFocus": [
           "collarbone"
-        ]
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T1"
       },
+      "check": [
+        "直领对襟褙子敞开、前襟不系",
+        "褙子内衬抹胸",
+        "领口两侧衣片垂落"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1005,8 +1206,19 @@
         "kind": "neckline",
         "bodyFocus": [
           "collarbone"
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T1",
+        "season": [
+          "summer"
         ]
       },
+      "check": [
+        "诃子裙胸线束位高",
+        "上胸与抹胸线之间露一线过渡",
+        "外罩一层薄纱"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1046,8 +1258,18 @@
         "kind": "neckline",
         "bodyFocus": [
           "collarbone"
-        ]
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T1",
+        "warmth": 1
       },
+      "check": [
+        "领口为立领，包住颈项",
+        "衣襟斜向掩（斜襟）",
+        "领侧锁骨下方开一枚水滴形镂空",
+        "襟前只见一枚扣件，无系带无排扣"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -1091,8 +1313,15 @@
         "kind": "neckline",
         "bodyFocus": [
           "collarbone"
-        ]
+        ],
+        "formality": 4,
+        "layer": "torso",
+        "exposure": "T1"
       },
+      "check": [
+        "对襟领缘以银线勾勒出纹理",
+        "领口微敞，露出颈窝"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1131,8 +1360,15 @@
         "bodyFocus": [
           "shoulders",
           "collarbone"
-        ]
+        ],
+        "formality": 4,
+        "layer": "torso",
+        "exposure": "T1"
       },
+      "check": [
+        "一根平直一字肩带横过胸口，位于锁骨下方",
+        "两侧肩头皮肤全露，无其他肩带"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -1174,8 +1410,16 @@
         "kind": "neckline",
         "bodyFocus": [
           "collarbone"
-        ]
+        ],
+        "formality": 4,
+        "layer": "torso",
+        "exposure": "T0",
+        "warmth": 1
       },
+      "check": [
+        "领口为高领",
+        "领口边缘镶一圈蕾丝荷叶边"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1220,8 +1464,17 @@
         ],
         "bodyFocus": [
           "collarbone"
-        ]
+        ],
+        "formality": 3,
+        "layer": "torso",
+        "exposure": "T0",
+        "warmth": 1
       },
+      "check": [
+        "长袍为纯黑色",
+        "高立领包住整个颈项",
+        "领口以一枚黄铜圣徽形扣件收拢"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1257,8 +1510,17 @@
         "kind": "neckline",
         "bodyFocus": [
           "collarbone"
-        ]
+        ],
+        "formality": 2,
+        "layer": "torso",
+        "exposure": "T0",
+        "warmth": 1
       },
+      "check": [
+        "领口为高领，包住颈项",
+        "颈间一条细金链",
+        "金链下端垂入领口内"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -1301,8 +1563,16 @@
         "kind": "neckline",
         "bodyFocus": [
           "collarbone"
-        ]
+        ],
+        "formality": 4,
+        "layer": "torso",
+        "exposure": "T2"
       },
+      "check": [
+        "白色衬衣领缘有花边",
+        "衬衣领口大敞，锁骨与胸口上缘皮肤外露",
+        "衬衣外披一件短外套"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {

@@ -7,6 +7,7 @@
       "id": "mo_crescent_lakewave",
       "slot": "motif",
       "name": "弯月湖波纹",
+      "zh": "袖口绘弯月形线纹，月下叠湖波线条",
       "en": "crescent moon over lake-wave line-work",
       "facets": {
         "worlds": [
@@ -20,13 +21,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "sect_identity",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "袖口有弯月形绘纹",
+        "弯月下方配湖波线条",
+        "纹样为线稿绘纹不满铺"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "玄鉴李家袖口绘纹（design-lock；书目 #1004，李家 8 人）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "李家袖口绘纹身份锚（design-lock：弯月湖波纹/身份靠袖口绘纹）——去名字辨书的头号锚"
     },
@@ -34,6 +44,7 @@
       "id": "mo_crescent_moon",
       "slot": "motif",
       "name": "月牙纹",
+      "zh": "裙裾帷帽垂缘细绣纤长月牙纹",
       "en": "slim crescent motif",
       "facets": {
         "worlds": [
@@ -47,13 +58,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "decorative",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "裙裾或帷帽垂缘有月牙形绣纹",
+        "月牙形细长纤细",
+        "绣线精细"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "玄鉴月牙纹细绣裙裾/帷帽垂缘（design-lock；书目 #122/#217）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock motif；裙裾/帷帽垂缘细绣"
     },
@@ -61,6 +81,7 @@
       "id": "mo_qilin_leap",
       "slot": "motif",
       "name": "麒麟扑跃",
+      "zh": "墨袍或护臂上金线勾勒张牙扑跃麒麟",
       "en": "leaping qilin in gold line-work on ink-black robe",
       "facets": {
         "worlds": [
@@ -74,13 +95,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "power_reserved",
+        "minStatusTier": "noble",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "墨黑袍面上有麒麟纹",
+        "麒麟作扑跃张牙姿态",
+        "金色为细线线稿不铺金底"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "玄鉴魏王墨袍麒麟张牙金纹 #1090；护臂麒麟扑越之纹 #1098；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "墨袍麒麟金纹（design-lock）；金只作细纹线稿不铺金底"
     },
@@ -88,6 +118,7 @@
       "id": "mo_chilong_dragon",
       "slot": "motif",
       "name": "螭龙纹",
+      "zh": "镜架等器物青铜錾无角螭龙卷纹",
       "en": "hornless chilong dragon scroll on bronze",
       "facets": {
         "worlds": [
@@ -101,13 +132,23 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "power_reserved",
+        "minStatusTier": "noble",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "镜架等器物上有螭龙纹",
+        "螭龙无角",
+        "螭龙作卷曲缠绕状",
+        "纹在器物上不绣衣身"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "玄鉴李木田手雕镜架螭龙纹（书目 #9，器物纹孤例）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "螭龙纹镜架（design-lock）；器物纹，不绣衣身"
     },
@@ -115,6 +156,7 @@
       "id": "mo_ink_black_clouds",
       "slot": "motif",
       "name": "淡墨黑云玄纹",
+      "zh": "袍面淡墨色调黑云形暗纹带",
       "en": "pale-ink black cloud bands",
       "facets": {
         "worlds": [
@@ -129,13 +171,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "decorative",
+        "minStatusTier": "commoner",
+        "scope": "shared_eastern",
+        "sourceKind": "original"
       },
+      "check": [
+        "袍面有黑云形暗纹",
+        "云纹呈淡墨色调",
+        "暗纹同色微差不彩绘不满铺"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "玄鉴观化道白底金边黑云道袍 #940、戚览堰黑云玄衣 #949；凡人共享面（block note 笔意藏锋，无单独章号例）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "淡墨基调的暗纹表达；两书共享但笔意不同——玄鉴守成直线、凡人藏锋内敛"
     },
@@ -143,6 +194,7 @@
       "id": "mo_butterfly",
       "slot": "motif",
       "name": "蝶纹",
+      "zh": "裙袍面散点绘飞动姿态蝴蝶纹",
       "en": "fluttering butterfly scatter motif",
       "facets": {
         "worlds": [
@@ -156,13 +208,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "decorative",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "裙袍面有蝴蝶纹",
+        "蝶纹作散点分布",
+        "蝶姿作飞动状"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "玄鉴汀兰秋香黄缎子裙袍绘蝶纹 #745；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "蝶纹裙袍（design-lock costume）；裙面散点蝶纹"
     },
@@ -170,6 +231,7 @@
       "id": "mo_bronze_mirror",
       "slot": "motif",
       "name": "青灰铜镜纹",
+      "zh": "青灰带锈圆铜镜手持或腰间镜袋佩带",
       "en": "bronze mirror roundel with patina",
       "facets": {
         "worlds": [
@@ -183,13 +245,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "sect_identity",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "有圆形铜镜",
+        "镜身青灰色带铜锈",
+        "镜为手持或腰间镜袋佩带"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "玄鉴守镜小屋青灰铜镜（书目 #7/#9，器物）；鉴族身份锚；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "青灰铜镜（design-lock）；手持镜或腰间镜袋，鉴族身份"
     },
@@ -197,6 +268,7 @@
       "id": "mo_sleeve_green_flame",
       "slot": "motif",
       "name": "袖绣青色火焰（衣领绣树叶）",
+      "zh": "袖口绣青焰纹，衣领绣树叶纹",
       "en": "azure flame embroidery on cuff, leaf stitch on collar",
       "facets": {
         "worlds": [
@@ -210,13 +282,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "sect_identity",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "袖口有火焰形绣纹",
+        "衣领有树叶形绣线",
+        "绣纹为线绣不满铺"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "凡人七玄门衣袖绣线辨高低 #80；design-lock 定袖绣青色火焰/衣领绣树叶；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock motif（袖绣青色火焰/衣领绣树叶）：身份靠袖领绣标"
     },
@@ -224,6 +305,7 @@
       "id": "mo_suzaku_ring",
       "slot": "motif",
       "name": "朱雀环焰纹",
+      "zh": "朱红朱雀焰纹落法器环或头巾",
       "en": "vermilion suzaku flame ring",
       "facets": {
         "worlds": [
@@ -237,13 +319,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "religion_ward",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "环形纹样上有朱雀形",
+        "焰纹呈朱红色",
+        "纹落法器环或头巾上"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "凡人南宫婉檀口朱雀环 #714；董萱儿火凤巾 #361；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "朱雀环/火凤巾（design-lock）；一点朱红法器原则——朱红只此一处"
     },
@@ -251,6 +342,7 @@
       "id": "mo_cinnabar_talisman",
       "slot": "motif",
       "name": "朱红符箓符文",
+      "zh": "黄纸符上朱砂笔意手书符文，贴身或悬腰佩带",
       "en": "cinnabar talisman script on yellow paper charm",
       "facets": {
         "worlds": [
@@ -264,13 +356,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "religion_ward",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "黄色符纸上有朱红符字",
+        "符字作朱砂笔意手书",
+        "符箓贴身佩带或悬于腰间"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "凡人南宫婉辟火佩 #718；design-lock 六丁天甲符；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "六丁天甲符（design-lock）；符箓贴身或悬腰，朱砂笔意"
     },
@@ -278,6 +379,7 @@
       "id": "mo_daowen",
       "slot": "motif",
       "name": "道纹",
+      "zh": "帝兵或器物表面回卷古奥道纹",
       "en": "archaic dao-line scroll pattern",
       "facets": {
         "worlds": [
@@ -292,13 +394,21 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "religion_ward",
+        "minStatusTier": "commoner",
+        "scope": "shared_eastern",
+        "sourceKind": "original"
       },
+      "check": [
+        "兵器或器物表面有道纹",
+        "线条古奥作回卷缠绕"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "夜无疆徐源双眼道纹交织 #701；遮天脚下道纹 #603；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "两书共享母题：遮天帝兵道纹、夜无疆器物道纹；写法上遮天更苍莽、夜无疆更篆刻"
     },
@@ -306,6 +416,7 @@
       "id": "mo_yuantianwen",
       "slot": "motif",
       "name": "源天纹",
+      "zh": "源石神源内里脉络纹哑光隐现",
       "en": "source-heaven veins glowing faintly in stone",
       "facets": {
         "worlds": [
@@ -319,13 +430,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "decorative",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "石料内里有脉络状纹路",
+        "纹路哑光不作发光体",
+        "纹在源石神源内部"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "遮天李黑水源术世家（档案身份锚）；design-lock 源石/神源内里纹路；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock motif；源石/神源内里纹路，哑光不发光"
     },
@@ -333,6 +453,7 @@
       "id": "mo_dragon_blackgold",
       "slot": "motif",
       "name": "龙纹黑金",
+      "zh": "深色袍面黑金二色蟠绕龙纹",
       "en": "dragon scroll in black-gold on dark robe",
       "facets": {
         "worlds": [
@@ -346,13 +467,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "power_reserved",
+        "minStatusTier": "royal",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "深色袍面有龙纹",
+        "龙纹黑金二色",
+        "龙纹蟠绕"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "遮天九龙袍/龙纹鼎（design-lock，帝威专属）；同族例：玄鉴魏王金纹 #1090、大奉怀庆龙袍 #774；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock motif；九龙袍/龙纹鼎同族；帝威专属"
     },
@@ -360,6 +490,7 @@
       "id": "mo_bronze_beastface",
       "slot": "motif",
       "name": "青铜锈色兽面纹",
+      "zh": "青铜器物表面对称兽面纹带青绿锈色",
       "en": "verdigris bronze taotie beast mask",
       "facets": {
         "worlds": [
@@ -373,13 +504,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "religion_ward",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "青铜器物表面有兽面纹",
+        "兽面构图对称",
+        "锈色呈青绿"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "遮天狠人大帝青铜鬼脸面具（#1777 档案口径）；design-lock 青铜古殿/巨棺系；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "青铜古殿/青铜巨棺系；锈青作色不作脏"
     },
@@ -387,6 +527,7 @@
       "id": "mo_lihuo_rune",
       "slot": "motif",
       "name": "离火符文",
+      "zh": "符文环绕单色异火，落额间火印或焰眸",
       "en": "li-flame sigil ring around single-colored flame",
       "facets": {
         "worlds": [
@@ -400,13 +541,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "sect_identity",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "有环形排布的符文",
+        "符文环绕一团火焰",
+        "火焰为单色"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "斗破萧炎额间森白火印 #626；薰儿淡金焰眸 #45；design-lock 本命异火符文环；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "本命异火/森白火印（design-lock）：一角色一色一火，符文环随火色"
     },
@@ -414,6 +564,7 @@
       "id": "mo_badge_goldstar",
       "slot": "motif",
       "name": "徽章金星纹",
+      "zh": "胸前徽章以金属镶嵌金星纹",
       "en": "guild badge with single gold star inlay",
       "facets": {
         "worlds": [
@@ -427,13 +578,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "sect_identity",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "胸前佩有徽章",
+        "徽章上有金星镶嵌",
+        "星为金属镶嵌非绘描"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "斗破斗者胸口N颗金星 #11；银色浅月绕N金星 #3（无火角色银纹变体）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "胸前徽章金星（design-lock）：行会气身份锚；银纹变体给无火角色"
     },
@@ -441,6 +601,7 @@
       "id": "mo_clan_sigil",
       "slot": "motif",
       "name": "族纹符纹",
+      "zh": "额头族纹符记笔画折角古怪不可识读",
       "en": "clan sigil crest, angular unknown script",
       "facets": {
         "worlds": [
@@ -454,13 +615,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "sect_identity",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "有族纹符记图案",
+        "笔画折角硬朗",
+        "笔画似不可识读的古怪文字"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "斗破古族额头族纹（书目 #1129）；design-lock 族纹/诡异行文；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "族纹/诡异行文（design-lock）；不识读的古怪笔画感"
     },
@@ -468,6 +638,7 @@
       "id": "mo_douqi_wings",
       "slot": "motif",
       "name": "斗气双翼纹",
+      "zh": "单色斗气凝成水墨感双翼或铠甲",
       "en": "dou-qi energy wings in single hue",
       "facets": {
         "worlds": [
@@ -481,13 +652,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "decorative",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "有斗气凝成的双翼轮廓",
+        "双翼单一色相",
+        "轮廓作水墨笔触感"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "斗破纳兰嫣然淡青斗气铠甲 #337、海波东斗气冰翼 #652、萧厉银色斗气纱衣 #184；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "斗气双翼/斗气铠甲（design-lock）；水墨笔意画 energy 轮廓防 CG（ls_spell_ink_wash）"
     },
@@ -495,6 +675,7 @@
       "id": "mo_huiyun_clouds",
       "slot": "motif",
       "name": "回云纹",
+      "zh": "回卷云纹作补子缘边或袍服滚边",
       "en": "returning-cloud scroll border",
       "facets": {
         "worlds": [
@@ -508,13 +689,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "decorative",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "衣缘有云纹带",
+        "云头作回旋卷曲形",
+        "作滚边或补子缘边不满铺"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "大奉魏渊天青色衣衫绣繁复云纹 #64；design-lock 补子缘边/袍服滚边；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock motif：补子缘边/袍服滚边；明代官样云纹"
     },
@@ -522,6 +712,7 @@
       "id": "mo_buzi_birds",
       "slot": "motif",
       "name": "补子禽鸟纹（锦鸡/云雁/白鹇/鹭鸶）",
+      "zh": "胸前后背方形补子中央绣品级禽鸟",
       "en": "mandarin-square civil-rank bird panel",
       "facets": {
         "worlds": [
@@ -535,13 +726,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "power_reserved",
+        "minStatusTier": "noble",
+        "scope": "book_exclusive",
+        "sourceKind": "bibliography"
       },
+      "check": [
+        "胸前后背有方形补子",
+        "补子中央绣禽鸟",
+        "禽鸟为锦鸡云雁白鹇鹭鸶一类"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "大奉书目「二品绯袍绣锦鸡」#110 等（576 份档案零命中，5.2）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock motif（锦鸡/云雁/白鹇/鹭鸶按品级）：文官补子，制度浓色不淡彩"
     },
@@ -549,6 +749,7 @@
       "id": "mo_python_mang",
       "slot": "motif",
       "name": "蟒纹",
+      "zh": "袍面蟠绕四爪蟒纹似龙形制",
       "en": "four-claw mang python meander",
       "facets": {
         "worlds": [
@@ -562,13 +763,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "power_reserved",
+        "minStatusTier": "noble",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "袍面有蟒纹",
+        "蟒为四爪不得画成五爪",
+        "蟒形蟠绕似龙形制"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "大奉太子白色蟒衣 #120、蟒袍 #416；元景帝黄袍 #356（龙袍非蟒）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "蟒袍（design-lock costume/motif）：权宦与赐服；四爪别写成龙"
     },
@@ -576,6 +786,7 @@
       "id": "mo_plum_lotus",
       "slot": "motif",
       "name": "梅花纹/荷花纹",
+      "zh": "裙衫上散点绣梅花或荷花纹",
       "en": "plum blossom and lotus scatter",
       "facets": {
         "worlds": [
@@ -589,13 +800,21 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "scholar_elegant",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "裙衫有梅花或荷花绣纹",
+        "花作散点分布"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "大奉怀庆白色绣梅花宫装 #725、慕南栀荷色华美长裙 #649；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock motif；闺阁与妆楼系女眷纹样"
     },
@@ -603,6 +822,7 @@
       "id": "mo_taiji_fish",
       "slot": "motif",
       "name": "太极鱼纹",
+      "zh": "阴阳双鱼回旋太极图纹落袍背或风水盘等处",
       "en": "yin-yang fish swirl roundel",
       "facets": {
         "worlds": [
@@ -616,13 +836,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "religion_ward",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "有圆形太极图纹",
+        "图中双鱼首尾相衔回旋",
+        "纹落袍背风水盘等处"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "大奉洛玉衡背负太极图 #240、褚采薇太极鱼风水盘 #164；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock motif（太极鱼/风水盘）：术士与观星楼系"
     },
@@ -630,6 +859,7 @@
       "id": "mo_thunder_leiwen",
       "slot": "motif",
       "name": "雷纹",
+      "zh": "方折回旋雷纹带錾于瓶甲等器物",
       "en": "thunder meander angular spiral band",
       "facets": {
         "worlds": [
@@ -644,13 +874,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "decorative",
+        "minStatusTier": "commoner",
+        "scope": "shared_eastern",
+        "sourceKind": "original"
       },
+      "check": [
+        "有方折螺旋的雷纹带",
+        "雷纹錾刻于瓶甲等器物",
+        "线条连续回旋成带"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "夜无疆雷篆甲胄 #696（甲胄錾纹）；玄鉴雷纹玄瓶（design-lock）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "玄鉴雷纹玄瓶（design-lock）、夜无疆雷篆；器物錾纹为主"
     },
@@ -658,6 +897,7 @@
       "id": "mo_xianzhuan",
       "slot": "motif",
       "name": "仙篆",
+      "zh": "古篆仙文錾刻填色于器物表面",
       "en": "immortal seal-script etching",
       "facets": {
         "worlds": [
@@ -671,13 +911,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "religion_ward",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "器物表面有古篆字纹",
+        "篆文为錾刻填色",
+        "纹样为刻痕非发光体"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "夜无疆段因双目有仙篆流转 #700；design-lock 器物表面古篆；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock motif：器物表面古篆；只錾刻填色不发光"
     },
@@ -685,6 +934,7 @@
       "id": "mo_youming_silk",
       "slot": "motif",
       "name": "幽冥蚕丝纹",
+      "zh": "幽冥蚕丝织物冷调细线纹暗光流转",
       "en": "netherworld silk threads with cold sheen",
       "facets": {
         "worlds": [
@@ -698,13 +948,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "decorative",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "丝线呈冷调色泽",
+        "织物纹理细密成细线",
+        "丝面有暗色微光流转"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "夜无疆段因顶级幽冥蚕丝炼制袍服 #696；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock motif：丝线暗光流转，冷调细线不写发光"
     },
@@ -712,6 +971,7 @@
       "id": "mo_baoxiang_flower",
       "slot": "motif",
       "name": "卷草宝相花",
+      "zh": "袍服团窠居中宝相花配卷草缠枝边饰",
       "en": "scrolling vine and baoxiang floral medallion",
       "facets": {
         "worlds": [
@@ -725,13 +985,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "power_reserved",
+        "minStatusTier": "noble",
+        "scope": "generic_prototype",
+        "sourceKind": "external"
       },
+      "check": [
+        "有团圆形宝相花",
+        "团花外配卷草缠枝",
+        "团花居中"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "external",
+        "source": "cys 汉服 纹样词条；寓意据维基《明朝服飾》宝相花禁民间（3.1 结论 10）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "cys 汉服_纹样（宝相花/卷草纹）：东方礼服通用主花；各书降饱和到该书基调"
     },
@@ -739,6 +1008,7 @@
       "id": "mo_chanzhi_lian",
       "slot": "motif",
       "name": "缠枝莲纹",
+      "zh": "莲花枝蔓缠绕连续作裙襕滚边袖口缘饰",
       "en": "interlocking lotus branch scroll",
       "facets": {
         "worlds": [
@@ -752,13 +1022,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "auspice_wealth",
+        "minStatusTier": "commoner",
+        "scope": "generic_prototype",
+        "sourceKind": "external"
       },
+      "check": [
+        "有莲花与缠绕枝蔓",
+        "枝蔓回旋连续不断",
+        "作裙襕滚边袖口缘饰"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "external",
+        "source": "cys 汉服 纹样词条（缠枝莲/缠枝花）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "cys（缠枝莲/缠枝花）：裙襕滚边、袖口缘饰"
     },
@@ -766,6 +1045,7 @@
       "id": "mo_haishui_jiangya",
       "slot": "motif",
       "name": "海水江崖纹",
+      "zh": "袍服下摆底襕海水江崖纹带",
       "en": "sea-water and cliff hem band",
       "facets": {
         "worlds": [
@@ -780,13 +1060,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "power_reserved",
+        "minStatusTier": "noble",
+        "scope": "generic_prototype",
+        "sourceKind": "external"
       },
+      "check": [
+        "下摆底襕有波纹水脚",
+        "水波间立山石江崖",
+        "作袍服下摆缘带"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "external",
+        "source": "cys 明制袍服底襕；block 注记「大奉官服下摆标准纹」没有章号可引（5.3：书目与档案均无据）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "cys：明制袍服底襕；大奉官服下摆标准纹"
     },
@@ -794,6 +1083,7 @@
       "id": "mo_cloud_dragon",
       "slot": "motif",
       "name": "云龙纹",
+      "zh": "龙纹穿行朵云之间多作袍服纹样",
       "en": "dragon weaving through cloud scroll",
       "facets": {
         "worlds": [
@@ -808,13 +1098,21 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "power_reserved",
+        "minStatusTier": "royal",
+        "scope": "generic_prototype",
+        "sourceKind": "external"
       },
+      "check": [
+        "有龙纹穿行于云间",
+        "云作朵云形"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "external",
+        "source": "cys 汉服 纹样词条（云龙纹/戏珠龙纹）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "cys（云龙纹/戏珠龙纹）；遮天九龙袍、大奉蟒袍近亲——龙爪数按书分"
     },
@@ -822,6 +1120,7 @@
       "id": "mo_xiangyun_four",
       "slot": "motif",
       "name": "祥云四合云纹",
+      "zh": "四朵如意云头合抱成团多用于披帛云肩",
       "en": "four-part auspicious cloud rosette",
       "facets": {
         "worlds": [
@@ -835,13 +1134,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "auspice_wealth",
+        "minStatusTier": "commoner",
+        "scope": "generic_prototype",
+        "sourceKind": "external"
       },
+      "check": [
+        "云纹由四个云头合抱成团",
+        "云头作如意云形",
+        "用于披帛云肩等处"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "external",
+        "source": "cys 汉服 纹样词条（祥云纹/四合云/如意云纹）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "cys（祥云纹/四合云/如意云纹）：披帛、云肩通用"
     },
@@ -849,6 +1157,7 @@
       "id": "mo_huiwen_wanzi",
       "slot": "motif",
       "name": "回纹/万字纹",
+      "zh": "回纹万字纹纯几何带作衣缘窄滚边",
       "en": "fret and swastika-key geometric borders",
       "facets": {
         "worlds": [
@@ -862,13 +1171,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "decorative",
+        "minStatusTier": "commoner",
+        "scope": "generic_prototype",
+        "sourceKind": "external"
       },
+      "check": [
+        "有方形回环回纹或万字纹",
+        "作窄滚边条不满铺",
+        "纯几何连续无具体物形"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "external",
+        "source": "cys 汉服 纹样词条（缘边几何带）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "cys：缘边几何带；只作窄滚边不作满铺"
     },
@@ -876,6 +1194,7 @@
       "id": "mo_crane_clouds",
       "slot": "motif",
       "name": "鹤羽飞云纹",
+      "zh": "仙鹤形象配流云带多作衣袍纹样",
       "en": "crane feathers drifting on cloud band",
       "facets": {
         "worlds": [
@@ -889,13 +1208,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "scholar_elegant",
+        "minStatusTier": "commoner",
+        "scope": "generic_prototype",
+        "sourceKind": "external"
       },
+      "check": [
+        "有仙鹤形象",
+        "鹤旁配流云纹",
+        "纹样落在衣袍上"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "external",
+        "source": "cys 汉服 纹样词条（仙鹤纹）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "cys（仙鹤纹）：仙鹤+流云组合；鹤氅、羽衣近亲纹样"
     },
@@ -903,6 +1231,7 @@
       "id": "mo_babao_dharmacakra",
       "slot": "motif",
       "name": "八宝法轮纹（八吉祥）",
+      "zh": "八件吉祥宝物环形排布饰僧衣法器",
       "en": "eight auspicious treasure emblems ring",
       "facets": {
         "worlds": [
@@ -916,13 +1245,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "religion_ward",
+        "minStatusTier": "commoner",
+        "scope": "generic_prototype",
+        "sourceKind": "external"
       },
+      "check": [
+        "有八件法器宝物纹样",
+        "宝物作环形排布",
+        "皆为器物形不画人物"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "external",
+        "source": "cys 汉服 纹样词条（八吉祥/杂宝纹/暗八仙）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "cys（八吉祥/杂宝纹/暗八仙）：佛道器物纹；僧衣法器系"
     },
@@ -930,6 +1268,7 @@
       "id": "mo_lianzhu_pearls",
       "slot": "motif",
       "name": "联珠纹",
+      "zh": "小珠等距连串围成团窠外环边框",
       "en": "string-of-pearls circular border",
       "facets": {
         "worlds": [
@@ -943,13 +1282,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "decorative",
+        "minStatusTier": "commoner",
+        "scope": "generic_prototype",
+        "sourceKind": "external"
       },
+      "check": [
+        "有一圈小珠连成的圆环",
+        "珠粒等距排列",
+        "作团窠外环配团花用"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "external",
+        "source": "cys 汉服 纹样词条（团窠外环联珠，隋唐锦样）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "cys：团窠外环联珠；隋唐锦样，配团花用"
     },
@@ -957,6 +1305,7 @@
       "id": "mo_guibei_tortoise",
       "slot": "motif",
       "name": "龟背纹",
+      "zh": "龟背六角格几何底纹铺作衣袍暗底",
       "en": "tortoise-shell hexagon lattice",
       "facets": {
         "worlds": [
@@ -970,13 +1319,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "decorative",
+        "minStatusTier": "commoner",
+        "scope": "generic_prototype",
+        "sourceKind": "external"
       },
+      "check": [
+        "有六角形龟背格纹",
+        "格纹连续铺作底纹",
+        "底纹铺作衣袍暗底"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "external",
+        "source": "cys 汉服 纹样词条（几何底纹）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs；夜无疆周天「黑衣银线龟纹如星河」#603、#686（着装档案：按龟甲纹处理）——外部词库搬来的传统纹样，按用户规则 3 仍记通用原型，周天本人按固定项走"
       },
       "note": "cys：几何底纹；作暗底衬托主花"
     },
@@ -984,6 +1342,7 @@
       "id": "mo_arcane_sigil_ring",
       "slot": "motif",
       "name": "奥术符文环",
+      "zh": "基板或护甲片錾刻奥术符文环不发光",
       "en": "arcane sigil ring etched on baseplate, non-luminous etching",
       "facets": {
         "worlds": [
@@ -997,13 +1356,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "decorative",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "有环形排布的奥术符文",
+        "符文錾刻于基板或护甲片",
+        "刻纹本身不发光"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "黎明卡迈尔刻满奥术符文的银白色护甲片【238】；符文基板【瑞贝卡 #211】；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock（奥术符文/符文基板）：符文基板刻纹；发光只许一处冷调魔能光（ls_arcane_cold_glow）"
     },
@@ -1011,6 +1379,7 @@
       "id": "mo_sword_plough",
       "slot": "motif",
       "name": "剑与犁徽记",
+      "zh": "剑犁交叉帝国徽记用于布幔或佩章",
       "en": "sword-and-plough imperial crest",
       "facets": {
         "worlds": [
@@ -1024,13 +1393,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "heraldry",
+        "minStatusTier": "royal",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "徽记含剑形",
+        "徽记含犁形",
+        "剑与犁交叉构图用于布幔或佩章"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "黎明高文开国徽记（书目【597】）；菲利普胸甲徽记【124】同族；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock motif：帝国徽记布幔/军装佩章"
     },
@@ -1038,6 +1416,7 @@
       "id": "mo_black_red_banner",
       "slot": "motif",
       "name": "黑底红纹徽记",
+      "zh": "黑底红色纹样作骑士团军团旗记或袍面徽记",
       "en": "black field with crimson device banner",
       "facets": {
         "worlds": [
@@ -1051,13 +1430,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "heraldry",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "底色为黑",
+        "其上有红色纹样构图",
+        "作骑士团军团旗记或袍面徽记"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "黎明提丰纹章（书目【1015】）；design-lock 黑底红纹骑士团/军团旗记；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock motif：黑底红纹；骑士团与军团旗记"
     },
@@ -1065,6 +1453,7 @@
       "id": "mo_gear_thorn",
       "slot": "motif",
       "name": "齿轮荆棘纹",
+      "zh": "齿轮与荆棘枝交叉咬合的机械复合徽记",
       "en": "gear-and-thorn interlocked emblem",
       "facets": {
         "worlds": [
@@ -1078,13 +1467,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "heraldry",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "徽记含齿轮形",
+        "齿轮与荆棘枝交叉咬合",
+        "机械与植物元素并存于同一徽记"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "面板巡查总署齿轮与荆棘交叉（书目 #77）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock motif：机械与神学的复合徽记；西幻蒸汽面"
     },
@@ -1092,6 +1490,7 @@
       "id": "mo_eagle_spread",
       "slot": "motif",
       "name": "展翅鹰徽",
+      "zh": "臂章绣展翅鹰帝国纹章，铜绿旧金双色",
       "en": "spread-wing eagle crest",
       "facets": {
         "worlds": [
@@ -1105,13 +1504,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "heraldry",
+        "minStatusTier": "royal",
+        "scope": "book_exclusive",
+        "sourceKind": "bibliography"
       },
+      "check": [
+        "有展翅鹰形纹章",
+        "双翅左右展开",
+        "章色为铜绿旧金双色"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "面板书目「宪兵红线臂章绣小红王冠/展翅鹰」#287/#532（档案零命中，5.2）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock motif：帝国纹章；铜绿旧金双色"
     },
@@ -1119,6 +1527,7 @@
       "id": "mo_laurel_gold_brooch",
       "slot": "motif",
       "name": "金质月桂纹",
+      "zh": "金质月桂枝环胸针佩于胸前",
       "en": "gold laurel wreath motif",
       "facets": {
         "worlds": [
@@ -1132,13 +1541,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "sect_identity",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "有月桂枝环形的佩件",
+        "材质为金色金属",
+        "作胸针佩于胸前"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "面板古典学会金质月桂胸针（书目 #56）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock motif（金质月桂胸针）：学府荣誉件"
     },
@@ -1146,6 +1564,7 @@
       "id": "mo_seal_wax_grey",
       "slot": "motif",
       "name": "灰白封印蜡纹",
+      "zh": "文书信封上灰白封印蜡压印图案",
       "en": "grey-white sealing wax stamp impression",
       "facets": {
         "worlds": [
@@ -1159,13 +1578,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "decorative",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "文书信封上有封印蜡",
+        "蜡色灰白",
+        "蜡面压有印纹图案"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "面板文书信件（design-lock）；命中记录人物 maikefeiyi（5.5）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock motif：文书信物件；神秘学侧神秘感锚"
     },
@@ -1173,6 +1601,7 @@
       "id": "mo_dark_holy_sigil",
       "slot": "motif",
       "name": "黑暗圣徽（无睫毛之眼）",
+      "zh": "黑底无睫毛之眼教会圣徽绣于袍或器物",
       "en": "dark church holy sigil, lashless eye emblem",
       "facets": {
         "worlds": [
@@ -1186,13 +1615,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "sect_identity",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "圣徽以深黑为底",
+        "中心是无睫毛的眼睛",
+        "圣徽绣于袍或器物上"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "诡秘「深黑为底……簇拥着刚好一半的绯红之月」#166；嘉德丽雅「十颗星辰环绕的无睫毛之眼」#655；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock motif（黑暗圣徽/无睫毛之眼/全知之眼）：隐秘教会系"
     },
@@ -1200,6 +1638,7 @@
       "id": "mo_crimson_halfmoon",
       "slot": "motif",
       "name": "半轮绯红月",
+      "zh": "半轮绯红新月点睛纹落圣徽手套等小件",
       "en": "half crimson moon emblem",
       "facets": {
         "worlds": [
@@ -1213,13 +1652,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "decorative",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "有半轮新月形",
+        "月色为绯红",
+        "作小面积点睛不满铺"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "诡秘黑暗圣徽红月 #166、克莱恩系红手套；严禁带入黎明之剑（书目 banned）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock motif + 点睛色第一（半轮绯红月/红手套）；黎明之剑 banned——严禁跨书带入"
     },
@@ -1227,6 +1675,7 @@
       "id": "mo_tarot_emblem",
       "slot": "motif",
       "name": "塔罗牌纹章",
+      "zh": "灰雾之上圆桌塔罗牌面符号纹章",
       "en": "tarot card sigil set",
       "facets": {
         "worlds": [
@@ -1240,13 +1689,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "sect_identity",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "有塔罗牌形牌面",
+        "牌面为符号图案不写字",
+        "属灰雾之上圆桌系器物"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "诡秘阿尔杰桌上塔罗牌『倒吊人』朝上 #537（塔罗会）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock motif：灰雾之上圆桌系；牌面符号化不写文字"
     },
@@ -1254,6 +1712,7 @@
       "id": "mo_brass_sextant",
       "slot": "motif",
       "name": "黄铜六分仪/黄铜丝线纹",
+      "zh": "黄铜六分仪器物，袍面镶黄铜丝线纹",
       "en": "brass sextant and brass wire filigree",
       "facets": {
         "worlds": [
@@ -1267,13 +1726,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "decorative",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "有黄铜六分仪器物",
+        "袍面或器物镶黄铜丝线纹",
+        "黄铜色为点缀不铺满"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "诡秘卢卡镶黄铜丝线素白长袍 #152；黄铜六分仪（书目饰物体系）；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock motif：占卜与机械复合件；黄铜作点睛第二色"
     },
@@ -1281,6 +1749,7 @@
       "id": "mo_storm_sigil",
       "slot": "motif",
       "name": "风暴圣徽",
+      "zh": "风浪闪电构形金属圣徽件或袍绣",
       "en": "storm church sigil, wave-and-gale device",
       "facets": {
         "worlds": [
@@ -1294,13 +1763,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "sect_identity",
+        "minStatusTier": "commoner",
+        "scope": "book_exclusive",
+        "sourceKind": "original"
       },
+      "check": [
+        "圣徽含波浪或旋风构形",
+        "其中有闪电纹样",
+        "作金属圣徽件或袍绣"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "original",
+        "source": "诡秘阿尔杰绣闪电花纹长袍 #7、金属风暴圣徽 #1356；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "design-lock motif：七大教会之一；与黑暗圣徽同规格不同形"
     },
@@ -1308,6 +1786,7 @@
       "id": "mo_thorn_rose",
       "slot": "motif",
       "name": "荆棘玫瑰暗纹",
+      "zh": "荆棘缠玫瑰作裙料衣袍暗纹提花底色",
       "en": "thorned rose shadow damask",
       "facets": {
         "worlds": [
@@ -1321,13 +1800,22 @@
         ]
       },
       "attrs": {
-        "kind": "motif"
+        "kind": "motif",
+        "meaningClass": "decorative",
+        "minStatusTier": "commoner",
+        "scope": "generic_prototype",
+        "sourceKind": "external"
       },
+      "check": [
+        "有玫瑰花朵纹样",
+        "花枝带荆棘尖刺",
+        "作暗纹提花底色"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
+        "channel": "external",
+        "source": "cys 汉服 纹样词条（荆棘玫瑰洛丽塔词系提纯）；同纹样禁入东方书；存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#motifs"
       },
       "note": "西幻暗黑通用（cys 荆棘玫瑰洛丽塔词系提纯）：诡秘暗黑底色 compatible；同纹样禁入东方书"
     }

@@ -31,8 +31,15 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 1,
+        "layer": "head"
       },
+      "check": [
+        "长发披散不束",
+        "数缕发丝向上扬起",
+        "发丝触及肩与颈"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -67,8 +74,15 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "约半数头发绾成发髻",
+        "髻绾得松，不贴头皮",
+        "余下头发垂过腰际"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -105,8 +119,15 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "低髻挽在脑后",
+        "髻形松软不紧",
+        "几缕碎发垂在两颊旁"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -144,8 +165,15 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 3,
+        "layer": "head"
       },
+      "check": [
+        "高马尾束在头顶高处",
+        "额头露出，无发遮挡",
+        "马尾发尾扬起"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -179,8 +207,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 3,
+        "layer": "head"
       },
+      "check": [
+        "头顶绾着一个单环髻",
+        "髻心插着一支簪"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -214,8 +248,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 3,
+        "layer": "head"
       },
+      "check": [
+        "双鬓处各分出一个环髻",
+        "环尾垂着穗子"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -250,8 +290,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 3,
+        "layer": "head"
       },
+      "check": [
+        "发髻偏向头的一侧坠",
+        "鬓角头发松散下垂"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -285,8 +331,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 3,
+        "layer": "head"
       },
+      "check": [
+        "头顶两侧各盘一个螺形发髻",
+        "两个螺髻左右对称"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -321,8 +373,15 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "长发编成一条麻花辫",
+        "辫子偏在身体一侧垂下",
+        "辫梢垂过胸前"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -362,8 +421,14 @@
         ],
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 1,
+        "layer": "head"
       },
+      "check": [
+        "整头白发披垂到腰",
+        "发上无束发物，也无饰物"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -398,8 +463,15 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "一部分头发向上盘起",
+        "余下头发垂在肩后",
+        "垂下的发呈波浪卷形"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -436,8 +508,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 3,
+        "layer": "head"
       },
+      "check": [
+        "乌发梳成高耸的发鬓",
+        "鬓发贴在脸颊上"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -478,8 +556,15 @@
         ],
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 1,
+        "layer": "head"
       },
+      "check": [
+        "黑发披散垂下",
+        "发长过膝",
+        "部分发丝离身扬起"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -516,8 +601,15 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "碎发拢到耳后",
+        "耳垂露出",
+        "颈侧露出"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -556,8 +648,14 @@
         ],
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "金发盘束成髻",
+        "鬓角处没有散落的碎发"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -594,8 +692,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 1,
+        "layer": "head"
       },
+      "check": [
+        "黑色长直发披垂过腰",
+        "发面平顺，无卷曲"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -635,8 +739,15 @@
         ],
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "淡金发在低处挽成髻",
+        "软帽压在发髻上，盖住发髻",
+        "帽纱垂落"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -673,8 +784,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "乌黑卷发高盘",
+        "白头巾缠裹头部"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -711,8 +828,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "头发盘得极紧，绾成低髻",
+        "发间无簪无饰，通身无饰物"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -747,8 +870,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "两条粗辫分别垂在两肩前",
+        "辫尾各系一只蝴蝶结"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -788,8 +917,14 @@
         ],
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 1,
+        "layer": "head"
       },
+      "check": [
+        "紫色长发整头披散",
+        "发梢垂到臀部"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -830,8 +965,15 @@
         ],
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 1,
+        "layer": "head"
       },
+      "check": [
+        "发色银白",
+        "发长及腰",
+        "发面平顺，不蓬乱"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -873,8 +1015,14 @@
         ],
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "头顶两侧各盘一个包子形的发髻",
+        "发髻上系着红绳"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -910,8 +1058,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 4,
+        "layer": "head"
       },
+      "check": [
+        "头发在头顶高高挽起",
+        "一支翎羽斜插在发间当簪"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -953,8 +1107,14 @@
         ],
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 1,
+        "layer": "head"
       },
+      "check": [
+        "银白长发整头披垂",
+        "发丝间泛着淡淡微光"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -992,8 +1152,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 1,
+        "layer": "head"
       },
+      "check": [
+        "乌黑长发垂落到腰际",
+        "发间无束无扎，无发带无发冠"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1030,8 +1196,15 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "头发在颈后挽成低髻",
+        "发髻松而不紧",
+        "发髻上没有插任何饰物"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -1068,8 +1241,15 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "头发向上高盘成髻",
+        "颈部整段露出",
+        "耳后露出"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -1106,8 +1286,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 1,
+        "layer": "head"
       },
+      "check": [
+        "长发披散在背后",
+        "发尾垂过腰际"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -1143,8 +1329,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "头发松松挽起，不贴头皮",
+        "两耳耳后各垂下一缕碎发"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -1181,8 +1373,15 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 1,
+        "layer": "head"
       },
+      "check": [
+        "长发披在肩上",
+        "发呈卷曲形",
+        "发尾向内弯扣"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -1218,8 +1417,15 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "短发长度齐耳",
+        "发缘剪平",
+        "耳垂完全露出"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -1254,8 +1460,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "头发高挽成髻",
+        "两耳旁各垂一缕长发，共两缕"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -1292,8 +1504,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 4,
+        "layer": "head"
       },
+      "check": [
+        "长发高束在头顶",
+        "玉冠扣住发根"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1331,8 +1549,15 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 3,
+        "layer": "head"
       },
+      "check": [
+        "头上戴道冠，冠下绾住头发",
+        "冠上插一支木簪",
+        "木簪素面无雕饰"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1369,8 +1594,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "素色布巾裹住束起的头发",
+        "巾角垂在脑后"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1406,8 +1637,15 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 1,
+        "layer": "head"
       },
+      "check": [
+        "头发披散不束",
+        "发丝散乱",
+        "头上无冠无簪"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1448,8 +1686,14 @@
         ],
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 1,
+        "layer": "head"
       },
+      "check": [
+        "整头头发披散不束",
+        "鼻梁高，眼窝深"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1487,8 +1731,15 @@
         ],
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "头发黑白相间（花白）",
+        "发长及颈",
+        "下巴有短须，须中夹灰白"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -1531,8 +1782,15 @@
         ],
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 3,
+        "layer": "head"
       },
+      "check": [
+        "霜白长须垂到胸前",
+        "白发在头顶挽成高髻",
+        "手捋在长须上"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1574,8 +1832,14 @@
         ],
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 3,
+        "layer": "head"
       },
+      "check": [
+        "头顶光秃无发",
+        "头皮上散布多点戒疤"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1616,8 +1880,14 @@
         ],
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 1,
+        "layer": "head"
       },
+      "check": [
+        "头发剪短，披散不束",
+        "发梢长短参差"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1651,8 +1921,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 3,
+        "layer": "head"
       },
+      "check": [
+        "盔顶两侧有翅形饰片，向后掠",
+        "盔上垂着红色缨穗"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1686,8 +1962,15 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 3,
+        "layer": "head"
       },
+      "check": [
+        "兜鍪扣在头顶",
+        "顿项垂下护住颈项",
+        "盔沿压到眉上"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1724,8 +2007,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 4,
+        "layer": "head"
       },
+      "check": [
+        "高顶礼帽端端正正戴在头顶",
+        "帽檐遮住半额"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1760,8 +2049,15 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "头戴兜帽",
+        "帽檐压得低",
+        "上半张脸被兜帽遮住"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1797,8 +2093,15 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "头发全部向后梳成背头",
+        "头发表面油亮反光",
+        "发丝齐整，无散乱"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1839,8 +2142,14 @@
         "bodyFocus": [
           "head",
           "face"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "黑发整齐地向一边斜梳",
+        "金边眼镜架在鼻梁上"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1881,8 +2190,14 @@
         ],
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 3,
+        "layer": "head"
       },
+      "check": [
+        "头顶绾着道髻",
+        "手里握着拂尘"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1919,8 +2234,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 4,
+        "layer": "head"
       },
+      "check": [
+        "紫金冠束住头发",
+        "冠的前部嵌有玉"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1956,8 +2277,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 4,
+        "layer": "head"
       },
+      "check": [
+        "头发束起",
+        "头上戴着金色的冠"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -1998,8 +2325,14 @@
         ],
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 5,
+        "layer": "head"
       },
+      "check": [
+        "冠上盘绕的龙共有九条",
+        "冠顶珠饰泛着光"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2036,8 +2369,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 3,
+        "layer": "head"
       },
+      "check": [
+        "白色长冠罩住束起的头发",
+        "纱面半透"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2072,8 +2411,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 4,
+        "layer": "head"
       },
+      "check": [
+        "头上扣黑色冠（乌冠）",
+        "一支金簪横向贯穿冠与发"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2114,8 +2459,14 @@
         ],
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 1,
+        "layer": "head"
       },
+      "check": [
+        "白发整头披散，垂到肩",
+        "发丝凌乱"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2156,8 +2507,15 @@
         ],
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 4,
+        "layer": "head"
       },
+      "check": [
+        "头上戴金冠",
+        "长发披散不束",
+        "发色淡金"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2194,8 +2552,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "头上戴着毡帽",
+        "帽檐压低或端正，不上翘"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2234,8 +2598,14 @@
         ],
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 3,
+        "layer": "head"
       },
+      "check": [
+        "头戴黑色纱质高帽",
+        "帽压在前额发际上"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -2272,8 +2642,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "短发紧贴头皮",
+        "面颊与下颌无须，皮肤干净"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -2310,8 +2686,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 1,
+        "layer": "head"
       },
+      "check": [
+        "下颌覆一层青黑色短胡茬",
+        "胡茬沿两鬓连成一线"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -2347,8 +2729,15 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "络腮胡绕两颊与下颌",
+        "胡缘修剪方正齐整",
+        "唇上胡须与下颌的胡连成一片"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -2385,8 +2774,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 1,
+        "layer": "head"
       },
+      "check": [
+        "短发蓬乱",
+        "多撮发梢向上支棱"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -2423,8 +2818,15 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "短发侧分",
+        "发缝清晰",
+        "发丝贴伏整齐"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -2460,8 +2862,15 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 1,
+        "layer": "head"
       },
+      "check": [
+        "发长及颈",
+        "发丝纠结蓬乱成绺",
+        "几缕头发垂在额前"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {
@@ -2496,8 +2905,14 @@
         "kind": "hair",
         "bodyFocus": [
           "head"
-        ]
+        ],
+        "formality": 2,
+        "layer": "head"
       },
+      "check": [
+        "额前一撮卷发向上翘起",
+        "其余头发剪短贴伏"
+      ],
       "rev": 1,
       "status": "candidate",
       "provenance": {

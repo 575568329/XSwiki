@@ -29,8 +29,15 @@
         "kind": "waist",
         "bodyFocus": [
           "waist"
-        ]
+        ],
+        "formality": 2,
+        "layer": "waist"
       },
+      "check": [
+        "腰间挂着一串囊袋",
+        "囊袋连缀成串、不止一个",
+        "囊袋为锦缎布囊（锦囊、药囊）"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -65,8 +72,14 @@
         "kind": "waist",
         "bodyFocus": [
           "waist"
-        ]
+        ],
+        "formality": 2,
+        "layer": "waist"
       },
+      "check": [
+        "腰侧悬着一个储物袋",
+        "储物袋为素色、无纹无彩"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -100,8 +113,14 @@
         "kind": "waist",
         "bodyFocus": [
           "waist"
-        ]
+        ],
+        "formality": 4,
+        "layer": "waist"
       },
+      "check": [
+        "腰间用系绳挂着一件小印",
+        "小印为白色玉质"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -135,8 +154,14 @@
         "kind": "waist",
         "bodyFocus": [
           "waist"
-        ]
+        ],
+        "formality": 2,
+        "layer": "waist"
       },
+      "check": [
+        "腰间系着紫色丝绦",
+        "丝绦垂下两支穗子"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -172,8 +197,15 @@
         "kind": "waist",
         "bodyFocus": [
           "waist"
-        ]
+        ],
+        "formality": 4,
+        "layer": "waist"
       },
+      "check": [
+        "腰间束着一条宽玉带",
+        "带身装有玉扣",
+        "玉扣位于腰前正中"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -206,8 +238,14 @@
         "kind": "waist",
         "bodyFocus": [
           "waist"
-        ]
+        ],
+        "formality": 2,
+        "layer": "waist"
       },
+      "check": [
+        "腰间挂着海贝串成的串饰",
+        "串饰垂挂在裙面上"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -241,8 +279,14 @@
         "kind": "waist",
         "bodyFocus": [
           "waist"
-        ]
+        ],
+        "formality": 2,
+        "layer": "waist"
       },
+      "check": [
+        "腰间挂着兽骨串成的串饰",
+        "串饰中间串有玉石"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -276,8 +320,15 @@
         "kind": "waist",
         "bodyFocus": [
           "waist"
-        ]
+        ],
+        "formality": 3,
+        "layer": "waist"
       },
+      "check": [
+        "一块腰牌悬在革带上",
+        "腰牌为铜质金属",
+        "铜面泛出金属光亮"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -311,8 +362,14 @@
         "kind": "waist",
         "bodyFocus": [
           "waist"
-        ]
+        ],
+        "formality": 2,
+        "layer": "waist"
       },
+      "check": [
+        "腰侧贴放着一只腰包",
+        "腰包为鹿皮质地"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -344,8 +401,15 @@
         "kind": "waist",
         "bodyFocus": [
           "waist"
-        ]
+        ],
+        "formality": 4,
+        "layer": "waist"
       },
+      "check": [
+        "腰际垂着编结的宫绦",
+        "绦带上结有花结",
+        "绦带末端坠着一枚玉佩"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -379,8 +443,15 @@
         "kind": "waist",
         "bodyFocus": [
           "waist"
-        ]
+        ],
+        "formality": 4,
+        "layer": "waist"
       },
+      "check": [
+        "腰前扣束着一条腰带",
+        "带扣为金色兽首形",
+        "兽首面部呈乌黑色"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -414,8 +485,15 @@
         "kind": "waist",
         "bodyFocus": [
           "waist"
-        ]
+        ],
+        "formality": 2,
+        "layer": "waist"
       },
+      "check": [
+        "腰间挂着一只小鼎",
+        "鼎为青铜色",
+        "挂鼎的腰身纤细"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
@@ -448,8 +526,14 @@
         "kind": "waist",
         "bodyFocus": [
           "waist"
-        ]
+        ],
+        "formality": 3,
+        "layer": "waist"
       },
+      "check": [
+        "一支笔插在腰带里",
+        "笔身绘有符文"
+      ],
       "rev": 1,
       "status": "verified",
       "provenance": {
