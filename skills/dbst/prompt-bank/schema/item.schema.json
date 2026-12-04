@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "note": "积木统一骨架（设计稿第四节）。validate-bank 据此校验，ser-bank 据此定键序；step2Pending 列出的字段在迁移步 2 补齐，此前只警告不算错误（--strict 升为错误）。",
+  "note": "积木统一骨架（设计稿第四节）。validate-bank 据此校验，ser-bank 据此定键序；step2Pending 列出的字段在迁移步 2 补齐，此前只警告不算错误（--strict 升为错误）。步 2 试点修订（2026-12-04）：attrs.parts/attrs.tags 无受控词表、本步不要求且可不填（字段本身保留在 attrsOrder），故不列入 required 与 step2Pending；attrs.exposure/attrs.figure 对鞋履槽（含袜类）仍是必填（判据与 22 条参考值见 facets.json exposure/figure 的 footwearSocks）；attrs.occasion 为 {min,max} 区间（含端点，单点写 {min:n,max:n}）；attrs.season 数组可含 \"any\"（不限季节，求交规则见 facets.json）；attrs.layer 袜类记 legs、鞋靴记 feet（依据见 facets.json layer 注）",
   "upgrade": "新增字段向后兼容直接加；维度值改名走词表 aliases 兼容一轮；删字段先标 deprecated 一个版本再移除；旧 sheet.json 与历史 recipe 引用旧值由词表 aliases 与 renames 兜底解析",
   "keyOrder": [
     "id",

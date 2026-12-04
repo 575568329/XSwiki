@@ -64,7 +64,7 @@ test('新库积木 id 集合与旧 10 文件条目 id 集合完全相同（788 �
   assert.deepEqual(gcIds.slice().sort(), oldIds.filter(id => id.startsWith('gc_')).sort(), 'globalConflicts 14 条应原样随 compatibility 迁移');
 });
 
-test('round-trip：export-legacy 导出到临时目录，10 个文件与现存 10 个文件结构等价（场景键折规范键、条目顺序一致），归一后逐字节一致', () => {
+test('round-trip：export-legacy 导出到临时目录，10 个文件与现存 10 个文件按台账规则等价——rev=1 积木逐条等价一条不差；rev>1 允许不一样但须逐条列出、每条能在台账找到对应 edit 事件、条数与台账 edit 过的积木数对得上（2026-12-04 起新库是源头，被改过的积木本就该和旧文件不一样）', () => {
   const out = inTemp('bank-rt-');
   try {
     const r = runTool('export-legacy.mjs', ['--out', out]);
@@ -73,14 +73,46 @@ test('round-trip：export-legacy 导出到临时目录，10 个文件与现存 1
     const again = runTool('export-legacy.mjs', ['--out', out]);
     assert.equal(again.status, 1, '目标目录非空时应拒绝（防覆盖）');
     assert.ok(again.stderr.includes('E: output dir not empty'), '拒绝信息应行首 E:');
-    for (const f of LEGACY_FILES) {
-      const oldText = fs.readFileSync(path.join(BANK_DIR, f + '.json'), 'utf8');
-      const expText = fs.readFileSync(path.join(out, f + '.json'), 'utf8');
-      const oldNorm = foldEntryScenes(JSON.parse(oldText));
-      assert.deepEqual(oldNorm, foldEntryScenes(JSON.parse(expText)), `${f} 折规范键后应深度相等（含数组内条目顺序）`);
-      // 字节级证明：旧文件按同规则归一后走同一序列化器，应与导出逐字节一致（原始字节差异只剩场景归一处）
-      assert.equal(serializeLegacy(oldNorm, f + '.json'), expText, `${f} 归一后应逐字节一致`);
+    // 台账里 edit 过的积木集合（analysis/立绘成品/ledger/events-*.jsonl，type=edit 的 block.id，只读）
+    const ledgerDir = path.join(ROOT, 'analysis', '立绘成品', 'ledger');
+    const editIds = new Set();
+    for (const lf of fs.readdirSync(ledgerDir)) {
+      if (!/^events-\d{4}\.jsonl$/.test(lf)) continue;
+      for (const line of fs.readFileSync(path.join(ledgerDir, lf), 'utf8').split('\n')) {
+        if (!line.trim()) continue;
+        const ev = JSON.parse(line);
+        if (ev.type === 'edit' && ev.block?.kind === 'block') editIds.add(ev.block.id);
+      }
     }
+    // 逐文件、逐组、逐条比对（场景键折规范键、条目顺序一致）；差异条目按台账规则放行并记录
+    const diffIds = new Set();
+    const diffList = [];
+    const groupsOf = d => Object.entries(d).filter(([, v]) => Array.isArray(v) && v[0] && typeof v[0] === 'object' && v[0].id);
+    for (const f of LEGACY_FILES) {
+      const oldNorm = foldEntryScenes(JSON.parse(fs.readFileSync(path.join(BANK_DIR, f + '.json'), 'utf8')));
+      const expText = fs.readFileSync(path.join(out, f + '.json'), 'utf8');
+      const expNorm = foldEntryScenes(JSON.parse(expText));
+      for (const [g, arr] of groupsOf(oldNorm)) {
+        const expArr = groupsOf(expNorm).find(([g2]) => g2 === g)?.[1];
+        assert.ok(expArr, `${f}#${g} 导出缺该数组`);
+        assert.equal(expArr.length, arr.length, `${f}#${g} 条目数应与旧文件一致`);
+        for (let i = 0; i < arr.length; i++) {
+          if (JSON.stringify(arr[i]) === JSON.stringify(expArr[i])) continue;
+          const id = arr[i]?.id;
+          diffList.push(`${f}#${g}[${i}] ${id}`);
+          const rev = bank.byId.get(id)?.rev;
+          assert.ok(rev > 1, `${f}#${g}[${i}] ${id} rev=${rev} 与旧文件有差异——rev=1 的积木必须与旧文件等价，一条都不能差（要改就走台账 edit、rev+1）`);
+          diffIds.add(id);
+          arr[i] = expArr[i];   // 差异条目用导出值补回，给下面的字节级证明用
+        }
+      }
+      // 字节级证明：把列出的差异条目用导出值补回后走同一序列化器，应与导出逐字节一致——
+      // 即除列出的条目外全文件逐字节一致（原始字节差异只剩场景归一处＋列出的条目）
+      assert.equal(serializeLegacy(oldNorm, f + '.json'), expText, `${f} 除列出的 rev>1 条目外应与导出逐字节一致`);
+    }
+    if (diffList.length) console.log('  round-trip 差异条目（rev>1，须与台账 edit 事件对账）：' + diffList.join('；'));
+    for (const id of diffIds) assert.ok(editIds.has(id), `差异条目 ${id} 在台账里没有对应 edit 事件（${ledgerDir}）——rev>1 的每条差异都必须有账`);
+    assert.equal(diffIds.size, editIds.size, `差异条目数 ${diffIds.size} 应与台账 edit 过的积木数 ${editIds.size} 对得上（改了没现差异、有差异没改账都算不对账）：差异=[${[...diffIds].join('、')}] 台账=[${[...editIds].join('、')}]`);
   } finally {
     fs.rmSync(out, { recursive: true, force: true });
   }
@@ -199,4 +231,101 @@ test('ser-bank 按骨架定义序排列条目键，未定义键按字母序排�
   const out = JSON.parse(serialize(data));
   assert.deepEqual(Object.keys(out.items[0]), ['id', 'slot', 'name', 'zh', 'check', 'rev', 'status', 'note', 'aa_extra', 'zz_extra']);
   assert.equal(serialize(out), serialize(data), '再序列化一次字节一致');
+});
+
+// ---------- 2026-12-04 步 2 试点词表修订（场合区间/季节 any/鞋袜判据/保暖上限/时代闸） ----------
+
+const setHemAttr = (mut, label) => {   // 临时库 hem.json 首条注入 attrs 字段，返回校验结果的 E 行
+  const tmp = inTemp('bank-vocab-');
+  try {
+    copyDir(BANK_DIR, tmp);
+    const f = path.join(tmp, 'blocks', 'hem.json');
+    const hem = JSON.parse(fs.readFileSync(f, 'utf8'));
+    hem.items[0].attrs = mut({ ...hem.items[0].attrs });
+    fs.writeFileSync(f, JSON.stringify(hem, null, 2), 'utf8');
+    const r = runTool('validate-bank.mjs', ['--bank', tmp]);
+    const lines = r.stderr.split('\n').filter(l => l.startsWith('E: '));
+    return { r, lines, label };
+  } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
+};
+const errLineFor = (lines, field) => lines.find(l => l.includes(`:${field} `));
+
+test('词表修订：场合改 {min,max} 区间——合法区间零错误、逆序与越值按 词表越值 报错', () => {
+  const ok = setHemAttr(a => ({ ...a, occasion: { min: 1, max: 4 } }), 'min1max4');
+  assert.equal(ok.r.status, 0, `合法区间不该报错：${ok.lines.join(' | ')}`);
+  assert.ok(!errLineFor(ok.lines, 'attrs.occasion'), '不应有 attrs.occasion 错误行');
+  const inv = setHemAttr(a => ({ ...a, occasion: { min: 4, max: 1 } }), 'min4max1');
+  assert.equal(inv.r.status, 1, '逆序区间应报错');
+  assert.ok(errLineFor(inv.lines, 'attrs.occasion')?.includes('词表越值'), `逆序区间错误行应有词表越值：${inv.lines.join(' | ')}`);
+  const oob = setHemAttr(a => ({ ...a, occasion: { min: 2, max: 6 } }), 'max6');
+  assert.equal(oob.r.status, 1, '端点越 1–5 应报错');
+  assert.ok(errLineFor(oob.lines, 'attrs.occasion'), '越值端点应有 attrs.occasion 错误行');
+});
+
+test('词表修订：季节加「any」不限档——词表有值、条目写 any 零错误、any 之外混入非法值仍报错', () => {
+  assert.ok(bank.facets.dimensions.season.values.includes('any'), 'season 词表应含 any');
+  assert.ok(bank.facets.dimensions.season.note.includes('任何季节'), '词表应写明 any 与任何季节求交成立');
+  const ok = setHemAttr(a => ({ ...a, season: ['any'] }), 'any');
+  assert.ok(!errLineFor(ok.lines, 'attrs.season'), `season=["any"] 不该报错：${ok.lines.join(' | ')}`);
+  const bad = setHemAttr(a => ({ ...a, season: ['any', '雨季'] }), 'any+雨季');
+  assert.equal(bad.r.status, 1, 'any 不豁免其它元素过词表');
+  assert.ok(errLineFor(bad.lines, 'attrs.season'), '非法季节值应有 attrs.season 错误行');
+});
+
+test('词表修订：tags/parts 不再列入待补与必填，鞋履的 exposure/figure 仍必填', () => {
+  assert.ok(!bank.schema.step2Pending.includes('attrs.tags') && !bank.schema.step2Pending.includes('attrs.parts'), 'tags/parts 不应在 step2Pending');
+  assert.ok(!bank.schema.required.includes('tags') && !bank.schema.required.includes('parts'), 'tags/parts 不应在 required');
+  assert.ok(bank.schema.attrsOrder.includes('parts') && bank.schema.attrsOrder.includes('tags'), '字段本身保留在 attrsOrder');
+  assert.ok(bank.schema.step2Pending.includes('attrs.exposure') && bank.schema.step2Pending.includes('attrs.figure'), 'exposure/figure 仍是待补必填');
+  assert.ok(bank.schema.attireSlots.includes('footwear'), 'footwear 在 attireSlots 里→鞋履缺 exposure/figure 会计入待第二步补（--strict 升错误）');
+});
+
+test('鞋履保暖上限闸：白绒鹿皮靴（warmth 5）喂常温默认气候应被转正条款 reject，example- 条款已不存在', () => {
+  const w = bank.compatibility.warmthWindows.byClimate;
+  assert.equal(w.temperate.footwearWarmthMax, 3, 'temperate 鞋履上限应与 garmentWarmthMax 对齐为 3');
+  assert.equal(w.hot.footwearWarmthMax, 2, 'hot 鞋履上限应与 garmentWarmthMax 对齐为 2');
+  assert.equal(w.cold.footwearWarmthMax, 5, 'cold 鞋履上限＝词表满值（不封顶）');
+  assert.ok(!bank.compatibility.attrConflicts.some(c => String(c.id).startsWith('example-')), 'attrConflicts 不应再有 example- 前缀条款');
+  // 判定逻辑等价喂入：fa_hem_24 试点一致属性 warmth=5（fleece 蕴含也要求 ≥4）× sect_quiet 默认 climate=temperate
+  const scene = bank.routing.scenes.sect_quiet;
+  assert.equal(scene.climate, 'temperate', '常温场景默认气候');
+  const warmth = 5;
+  const gates = bank.compatibility.attrConflicts.filter(c =>
+    c.type === 'value_cap' && c.action === 'reject'
+    && c.when?.slotIn?.includes('footwear') && warmth >= (c.when?.min ?? -Infinity)
+    && c.context?.climateIn?.includes(scene.climate));
+  assert.equal(gates.length, 1, `应恰好命中转正后的 ac_warmfoot_coldscene：${JSON.stringify(gates)}`);
+  assert.equal(gates[0].id, 'ac_warmfoot_coldscene');
+  assert.equal(bank.byId.get('fa_hem_24').name, '白绒鹿皮靴', 'fa_hem_24 应为白绒鹿皮靴');
+});
+
+test('时代闸：worlds 含 eastern_xianxia 的高跟鞋积木默认报错（时代不符），--era-warn 降为警告退出 0', () => {
+  const tmp = inTemp('bank-era-');
+  try {
+    copyDir(BANK_DIR, tmp);
+    const f = path.join(tmp, 'blocks', 'footwear.json');
+    const fw = JSON.parse(fs.readFileSync(f, 'utf8'));
+    fw.items.push({
+      id: 'zz_test_era_gate_01', slot: 'footwear', name: '测试高跟鞋', zh: '足蹬一双红色高跟鞋', en: 'a pair of red high-heel shoes',
+      facets: { worlds: ['eastern_xianxia'], scenes: ['sect_quiet'] },
+      rev: 1, status: 'candidate', provenance: { channel: 'work', source: '时代闸测试条目（临时目录，非真实积木）' },
+    });
+    fs.writeFileSync(f, JSON.stringify(fw, null, 2), 'utf8');
+    const strict = runTool('validate-bank.mjs', ['--bank', tmp]);
+    assert.equal(strict.status, 1, '默认时代闸应为错误，退出码 1');
+    const lines = strict.stderr.split('\n').filter(l => l.startsWith('E: '));
+    const hit = lines.find(l => l.includes('zz_test_era_gate_01') && l.includes('时代不符'));
+    assert.ok(hit, `应有时代不符错误行：\n${lines.join('\n')}`);
+    assert.ok(hit.includes('eastern_xianxia 不该出现「高跟」'), `错误行应写明世界与命中词：${hit}`);
+    assert.ok(hit.includes('blocks/footwear.json'), '错误行应带文件路径');
+    const soft = runTool('validate-bank.mjs', ['--bank', tmp, '--era-warn']);
+    assert.equal(soft.status, 0, '--era-warn 时降为警告，退出码 0');
+    assert.ok(soft.stdout.split('\n').some(l => l.startsWith('  W ') && l.includes('时代不符')), '--era-warn 应输出 W 警告行');
+  } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
+});
+
+test('时代闸：仓库存量积木按正式词表零命中（否则 validate 默认退出码会被时代闸顶翻）', () => {
+  const r = runTool('validate-bank.mjs', []);
+  assert.equal(r.status, 0, `存量库应零命中：${r.stderr.slice(0, 300)}`);
+  assert.ok(!r.stderr.includes('时代不符') && !r.stdout.includes('时代不符'), '存量库不应有任何时代不符记录');
 });

@@ -94,7 +94,9 @@ const GROUP_FIELDS = {
   vignette_margins: ['id', 'name', 'zh', 'en', 'usage', 'scenes', 'verified', 'styleChannel', 'worlds'],
   duel_standoff: CROWD_KEYS, group_battle: CROWD_KEYS, escort_arrival: CROWD_KEYS, court_daily: CROWD_KEYS,
   eastern_ink_fx: FX_KEYS, western_engraving_fx: FX_KEYS, dynamic_atmosphere: FX_KEYS,
-  fabrics: ['id', 'name', 'en', 'texture', 'books', 'note'],
+  // fabrics 补 worlds（2026-12-04 时代闸整改）：旧文件面料条目本无 worlds 键，"any" 仍按既有规则省键，
+  // 改标成具体世界的条目（fb_victorian_lace 等）worlds 才随导出可见，round-trip 才能逐条对出来。
+  fabrics: ['id', 'name', 'en', 'worlds', 'texture', 'books', 'note'],
   motifs: ['id', 'name', 'en', 'books', 'note'],
   silhouettes: ['id', 'name', 'zh', 'en', 'worlds', 'scenes', 'vibes', 'bodyFocus', 'level', 'quotaPerBatch', 'books', 'verified', 'family', 'identity'],
   necklines_back: ['id', 'name', 'zh', 'en', 'worlds', 'scenes', 'vibes', 'bodyFocus', 'level', 'conflicts', 'books', 'verified', 'families', 'identity'],

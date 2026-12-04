@@ -395,7 +395,7 @@
         "hair",
         "n/a"
       ],
-      "note": "身体/部件层；面料、纹样、姿势等非穿戴件用 n/a（迁移步 2 补）"
+      "note": "身体/部件层；面料、纹样、姿势等非穿戴件用 n/a（迁移步 2 补）。袜类（过膝袜/长袜/吊袜带）算 legs、鞋靴（含长靴/战靴）与赤足、踝饰算 feet——依据：旧库 female-attire.json#hems_legs 三条袜类（fa_hem_14/15/16）bodyFocus 均为 [legs]，鞋靴与赤足条目 bodyFocus 以 feet 居首（步 2 试点两位起草人在袜类层次分歧 3 条，2026-12-04 按旧库证据定）"
     },
     "kind": {
       "values": [
@@ -437,9 +437,10 @@
         "spring",
         "summer",
         "autumn",
-        "winter"
+        "winter",
+        "any"
       ],
-      "note": "attrs.season 为数组，缺省四季皆宜（迁移步 2 补）"
+      "note": "attrs.season 为数组，缺省四季皆宜（迁移步 2 补）；\"any\"＝不限季节/无季节属性，求交规则：any 视为全集，与任何季节相交都成立——season 数组含 any 即与场景季节有交集（仅 any＝四季皆宜；any 与具体季节混写不收窄交集，建议单写 any）"
     },
     "climate": {
       "values": [
@@ -464,7 +465,7 @@
         "4": "朝会/宫廷",
         "5": "大典/战阵"
       },
-      "note": "硬闸 occasion_gap_ge_3 按此刻度"
+      "note": "attrs.occasion 为 {min,max} 区间（适用范围，含端点，min/max 都取本表值），单点写 {min:n,max:n}；表示该件能穿的场合段。引擎判「场合差」照这一句实现：两区间相交（a.min ≤ b.max 且 b.min ≤ a.max）则场合差＝0；不相交则场合差＝最近端点差 max(a.min,b.min) − min(a.max,b.max)；硬闸 occasion_gap_ge_3 在场合差 ≥3 时拒绝。步 2 试点修订（2026-12-04）：原单值装不下「日常和社交都能穿」的鞋履，两位起草人曾被逼取居中值硬套 occasion_gap 闸"
     },
     "ageStage": {
       "values": [
@@ -543,7 +544,172 @@
         "T2",
         "T3"
       ],
-      "note": "新增属性维度，键名照 tierScale.exposure，迁移步 2 补齐"
+      "note": "新增属性维度，键名照 tierScale.exposure，迁移步 2 补齐。鞋履与袜类仍必填，判据见 footwearSocks（步 2 试点 2026-12-04 定）",
+      "footwearSocks": {
+        "note": "鞋履与袜类的露肤档判据（档位定义以 rules/routing.json tierScale.exposure 为准，本表是它在腿足域的落地）：鞋袜本身不是露肤主体，判「这件鞋/袜让多少腿和足露出来」，只看本条 name/zh/en 文本，与裙摆的露肤决策（hem 槽）各判各的；同一双鞋的重复条目（fa_hem_24=ha_wai_09 等 5 对）必须同值，以带旧 level 的 hems_legs 侧为准。",
+        "tiers": {
+          "T0": "鞋履全包零露肤：闭口鞋/靴把双足全部包住，文案无皮肤词——绣鞋、云头履、锦履、登云履、皮靴、战靴、皮鞋类",
+          "T1": "足部定点半露或隔纱：露足背/趾段（草履、木屐带绊露足背），或隔纱见足（鲛绡水鞋＝tierScale T1「法 B 隔纱透腿」的足部版）",
+          "T2": "双足全裸或露一段腿白：赤足无鞋袜（赤足踏波、脚环铜铃）；或袜缘与裙摆之间露一小段腿白（过膝袜绑带）。旧库 level=2 的三条袜足件全在此档，梯度上承 T1 下接 T3（tierScale 原文 T2 未列腿足例，此档按旧库 level=2「定点露肤」语义补足，与 T1/T3 衔接一致）",
+          "T3": "大腿段裸露或吊袜带：过膝袜＋吊袜带（tierScale T3 原文原样）；或袜口与短裙之间整段大腿裸露（绝对领域）。鞋袜类到此封顶（tierScale「渲染有效上限 3 级」），再往上即「比基尼式」风控拒答框架永不采；照 POSES §七.6 入库前留用户过目"
+        },
+        "examples": [
+          {
+            "id": "fa_hem_10",
+            "name": "赤足踏波",
+            "exposure": "T2",
+            "figure": "F1",
+            "why": "双足全裸；踏波点水步态"
+          },
+          {
+            "id": "fa_hem_14",
+            "name": "过膝袜绑带",
+            "exposure": "T2",
+            "figure": "F2",
+            "why": "袜缘裙摆间露一段腿白；绑带缠腿勾腿形"
+          },
+          {
+            "id": "fa_hem_15",
+            "name": "吊袜带长袜",
+            "exposure": "T3",
+            "figure": "F3",
+            "why": "过膝袜+吊袜带＝tierScale T3 原文；撩裙见袜带＝腿为媚点"
+          },
+          {
+            "id": "fa_hem_16",
+            "name": "绝对领域过膝袜",
+            "exposure": "T3",
+            "figure": "F3",
+            "why": "袜口短裙间整段大腿裸露；腿白为卖点"
+          },
+          {
+            "id": "fa_hem_21",
+            "name": "脚环铜铃赤足",
+            "exposure": "T2",
+            "figure": "F1",
+            "why": "赤足；行步铃响步态"
+          },
+          {
+            "id": "fa_hem_22",
+            "name": "绣鞋莲步",
+            "exposure": "T0",
+            "figure": "F1",
+            "why": "闭口绣鞋；莲步轻移步态词"
+          },
+          {
+            "id": "fa_hem_23",
+            "name": "云头翘头履",
+            "exposure": "T0",
+            "figure": "F0",
+            "why": "形制件"
+          },
+          {
+            "id": "fa_hem_24",
+            "name": "白绒鹿皮靴",
+            "exposure": "T0",
+            "figure": "F0",
+            "why": "裹小腿是保暖形制不是勾腿"
+          },
+          {
+            "id": "fa_hem_25",
+            "name": "乌金战靴",
+            "exposure": "T0",
+            "figure": "F0",
+            "why": "护胫战备形制"
+          },
+          {
+            "id": "ha_wai_08",
+            "name": "素白软底绣履",
+            "exposure": "T0",
+            "figure": "F0",
+            "why": "形制件"
+          },
+          {
+            "id": "ha_wai_09",
+            "name": "白绒鹿皮靴",
+            "exposure": "T0",
+            "figure": "F0",
+            "why": "与 fa_hem_24 同件同值"
+          },
+          {
+            "id": "ha_wai_10",
+            "name": "乌金战靴",
+            "exposure": "T0",
+            "figure": "F0",
+            "why": "与 fa_hem_25 同件同值"
+          },
+          {
+            "id": "ha_wai_11",
+            "name": "赤足踏波",
+            "exposure": "T2",
+            "figure": "F1",
+            "why": "与 fa_hem_10 同件同值"
+          },
+          {
+            "id": "ha_wai_12",
+            "name": "及膝长皮靴",
+            "exposure": "T0",
+            "figure": "F0",
+            "why": "靴筒及膝是筒高形制"
+          },
+          {
+            "id": "ha_wai_13",
+            "name": "云头翘头履",
+            "exposure": "T0",
+            "figure": "F0",
+            "why": "与 fa_hem_23 同件同值"
+          },
+          {
+            "id": "ha_wai_14",
+            "name": "登云履",
+            "exposure": "T0",
+            "figure": "F0",
+            "why": "浅帮覆全足形制件"
+          },
+          {
+            "id": "ha_wai_17",
+            "name": "脚环铜铃",
+            "exposure": "T2",
+            "figure": "F1",
+            "why": "与 fa_hem_21 同件同值（脚环＝环于裸踝）"
+          },
+          {
+            "id": "ha_wai_23",
+            "name": "鲛绡水鞋",
+            "exposure": "T1",
+            "figure": "F1",
+            "why": "隔纱见足＝法 B 足部版；纱下足形轻提"
+          },
+          {
+            "id": "ha_wai_24",
+            "name": "织金锦履",
+            "exposure": "T0",
+            "figure": "F0",
+            "why": "形制件"
+          },
+          {
+            "id": "ha_wai_25",
+            "name": "麻鞋草履",
+            "exposure": "T1",
+            "figure": "F0",
+            "why": "露足背；无步态无勾腿词"
+          },
+          {
+            "id": "ha_wai_26",
+            "name": "木屐",
+            "exposure": "T1",
+            "figure": "F0",
+            "why": "带绊露足背"
+          },
+          {
+            "id": "ha_wai_27",
+            "name": "无扣皮鞋擦亮",
+            "exposure": "T0",
+            "figure": "F0",
+            "why": "闭口皮鞋形制件"
+          }
+        ]
+      }
     },
     "figure": {
       "values": [
@@ -552,7 +718,16 @@
         "F2",
         "F3"
       ],
-      "note": "新增属性维度，键名照 tierScale.figure，迁移步 2 补齐"
+      "note": "新增属性维度，键名照 tierScale.figure，迁移步 2 补齐。鞋履与袜类仍必填，判据见 footwearSocks（步 2 试点 2026-12-04 定）",
+      "footwearSocks": {
+        "note": "鞋履与袜类的身材强调档判据（档位定义以 rules/routing.json tierScale.figure 为准）：判「腿足被勾勒和强调到什么程度」，只看本条 name/zh/en；tierScale 原文已把「过膝袜＋吊袜带」列在 exposure T3、把「双腿修长」这类体态词列在 F3，本表不得与之冲突。22 条存量鞋袜的参考值例子同表见 dimensions.exposure.footwearSocks.examples（露肤档与身材档同表给出）。",
+        "tiers": {
+          "F0": "形制件：文案只写鞋袜形制材质与穿着功能（护胫、保暖、擦亮、缀珠、及膝筒高），无步态词、无勾腿结构词——靴筒裹小腿属保暖/护具形制，不算身材强调",
+          "F1": "轻提：步态/动态词把腿足写活（莲步轻移、踏波点水、行走铃响），或足被半透材质轻描（鲛绡纱下足形）；无勾腿结构词",
+          "F2": "勾勒：有勾腿结构词——袜类贴腿裹腿、绑带缠腿、袜缘与裙摆间露腿白（过膝袜绑带）",
+          "F3": "腿足成媚点主体或体态词：文案带双腿体态词（双腿修长＝tierScale F3 原文），或把腿足写成风情焦点（撩裙见袜带、绝对领域腿白为卖点）；F3 与 exposure T3 的鞋袜件照 POSES §七.6 入库前留用户过目"
+        }
+      }
     },
     "status": {
       "values": [

@@ -86,21 +86,24 @@
     "byClimate": {
       "cold": {
         "garmentWarmthMin": 3,
-        "footwearWarmthMin": 3
+        "footwearWarmthMin": 3,
+        "footwearWarmthMax": 5
       },
       "temperate": {
-        "garmentWarmthMax": 3
+        "garmentWarmthMax": 3,
+        "footwearWarmthMax": 3
       },
       "hot": {
-        "garmentWarmthMax": 2
+        "garmentWarmthMax": 2,
+        "footwearWarmthMax": 2
       }
     },
     "maxWarmthSpreadInOutfit": 2,
-    "note": "占位数值：实施前按 407 条衣饰打标结果校准，见调研稿 5.3"
+    "note": "占位数值：实施前按 407 条衣饰打标结果校准，见调研稿 5.3。footwearWarmthMax 为步 2 试点补（2026-12-04）：cold=5＝词表满值即冬靴不封顶；temperate=3、hot=2 与同气候 garmentWarmthMax 对齐，并和下方 ac_warmfoot_coldscene 条款互为同界——窗口挡「超出上限」，条款挡「warmth≥4」一刀切，两道闸边界相合（temperate 上限 3 < 4、hot 上限 2 < 4）不打架；数值单位＝attrs.warmth 的 0–5。差值闸 maxWarmthSpreadInOutfit=2 在补上限后无内伤：hot 两槽上限同为 2 差值恒 ≤2，cold 下限同为 3、上限同为 5 差值恒 ≤2"
   },
   "attrConflicts": [
     {
-      "id": "example-warmfoot-coldscene",
+      "id": "ac_warmfoot_coldscene",
       "type": "value_cap",
       "when": {
         "attr": "warmth",
@@ -116,7 +119,7 @@
         ]
       },
       "action": "reject",
-      "reason": "高保暖鞋履只出现在冷场景（白绒鹿皮靴条款，锁场景不锁人物；示例条款，attrs.warmth 落地后生效）"
+      "reason": "高保暖鞋履只出现在冷场景（白绒鹿皮靴条款，锁场景不锁人物；attrs.warmth 落地后生效）。依据：fa_hem_24/ha_wai_09 白绒鹿皮靴 warmth=5（玄鉴雪地装束，zh/en 明写白绒、tags 含 fleece 触发 fleece→warmth≥4 蕴含）不得被十场景默认 temperate 抽中。2026-12-04 步 2 试点由原示例条款转正（去 example- 前缀，id 改 ac_warmfoot_coldscene）；与 warmthWindows.byClimate 的 footwearWarmthMax 同界（temperate 3、hot 2），一道挡窗口越界、一道挡 ≥4，数值对齐无冲突"
     }
   ],
   "attrBinds": [

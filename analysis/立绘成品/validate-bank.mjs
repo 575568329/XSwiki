@@ -1,19 +1,22 @@
 #!/usr/bin/env node
 // 积木库校验器（2026-12-04 设计稿第十四节）：schema 违例 / 词表越值 / 重复 id / 孤儿引用 / 槽位与文件一致 /
 // extends 合法性 / 规则文件结构 / 回吐登记完整性。校验基于 extends 展开后的结果。
-// 用法：node validate-bank.mjs [--bank <dir>] [--strict]
+// 用法：node validate-bank.mjs [--bank <dir>] [--strict] [--era-warn]
 // 退出码：0 全绿；1 数据错误（stderr 行首 E:，每条带 文件:条目id:字段路径）；2 用法错误；3 环境错误。
 // 迁移步 2 待补字段（zh/check/warmth/formality/layer/exposure/figure）在此步只警告，
 // 按文件汇总成一条「待第二步补」计数；--strict 时升为错误。
+// 时代闸（2026-12-04 步 2 试点新增）：按 rules/routing.json worldAnachronisms 逐世界子串匹配
+// name/zh/en（facets.worlds 的 any/all/both＝全部世界），命中默认算错误；--era-warn 降为警告
+// （存量 worlds 打标未完成前可先用警告跑；当前库按正式词表 0 命中，故默认错误不碍事）。
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadBank, expandExtends, SCENES } from './lib/bank.mjs';
 
-const USAGE = '用法：node validate-bank.mjs [--bank <dir>] [--strict]';
+const USAGE = '用法：node validate-bank.mjs [--bank <dir>] [--strict] [--era-warn]';
 const THIS_FILE = fileURLToPath(import.meta.url);
 
-export function validateBank(bankDir) {
+export function validateBank(bankDir, opts = {}) {
   const errors = [];    // { file, id, path, msg }
   const warns = [];
   const err = (file, id, p, msg) => errors.push({ file, id, path: p, msg });
@@ -42,6 +45,7 @@ export function validateBank(bankDir) {
   for (const [f, rule] of Object.entries(bank.compatibility.styleFamilies || {})) {
     for (const x of rule.excludes || []) if (!fams.includes(x)) err('rules/compatibility.json', '-', `styleFamilies.${f}.excludes`, `互斥对象 ${x} 不在流派表`);
   }
+  for (const w of Object.keys(bank.routing.worldAnachronisms?.worlds || {})) if (!dim.world.values.includes(w)) err('rules/routing.json', '-', `worldAnachronisms.worlds.${w}`, '世界键不在词表');
   if (bank.compatibility.globalConflicts?.length !== 14) err('rules/compatibility.json', '-', 'globalConflicts', `应为 14 条，实际 ${bank.compatibility.globalConflicts?.length}`);
   // 回吐登记完整性：legacyGroups 每组原索引并集恰为 0..N-1，segments 指向存在的文件区间
   // （segments 也可指向 rules/compatibility.json——globalConflicts 14 条随 compatibility 原文回吐）
@@ -101,8 +105,36 @@ export function validateBank(bankDir) {
       if (at.figure !== undefined && !inVocab(at.figure, dim.figure.values)) err(rel, it.id, 'attrs.figure', `词表越值：${at.figure}`);
       if (at.warmth !== undefined && !(at.warmth >= 0 && at.warmth <= 5)) err(rel, it.id, 'attrs.warmth', '须在 0–5');
       if (at.formality !== undefined && !(at.formality >= 1 && at.formality <= 5)) err(rel, it.id, 'attrs.formality', '须在 1–5');
-      if (at.occasion !== undefined && !inVocab(at.occasion, dim.occasion.values)) err(rel, it.id, 'attrs.occasion', `词表越值：${at.occasion}`);
+      if (at.occasion !== undefined) {
+        // 步 2 试点（2026-12-04）：occasion 为 {min,max} 区间（含端点，min≤max），单值仍兼容
+        const occ = at.occasion;
+        const isInt = n => dim.occasion.values.includes(n);
+        const occOk = occ && typeof occ === 'object' && !Array.isArray(occ)
+          ? isInt(occ.min) && isInt(occ.max) && occ.min <= occ.max
+          : inVocab(occ, dim.occasion.values);
+        if (!occOk) err(rel, it.id, 'attrs.occasion', `词表越值：${JSON.stringify(occ)}（应为 {min,max} 区间，端点取 ${dim.occasion.values.join('/')}，min≤max）`);
+      }
       for (const b of at.binds || []) if (!bank.byId.has(b)) err(rel, it.id, 'attrs.binds', `引用不存在的积木 ${b}`);
+      // 时代闸（2026-12-04 步 2 试点）：worlds 里每个世界的禁用表对 name/zh/en 子串匹配；any/all/both＝全部世界
+      if (Array.isArray(fa.worlds)) {
+        const worldsEff = new Set();
+        for (const v of fa.worlds) {
+          if (v === 'any' || v === 'all' || v === 'both') { for (const w of dim.world.values) worldsEff.add(w); continue; }
+          const t = dim.world.aliases?.[v] ?? v;
+          if (dim.world.values.includes(t)) worldsEff.add(t);
+        }
+        const eraTexts = [['name', it.name], ['zh', it.zh], ['en', it.en]].filter(([, t]) => typeof t === 'string' && t);
+        for (const w of worldsEff) {
+          for (const p of bank.routing.worldAnachronisms?.worlds?.[w]?.patterns || []) {
+            for (const [field, text] of eraTexts) {
+              if (text.toLowerCase().includes(String(p).toLowerCase())) {
+                const msg = `时代不符：${w} 不该出现「${p}」（${field}=${text.slice(0, 30)}…）；改写该条或按 facets.worlds 收窄其世界，词表依据见 rules/routing.json worldAnachronisms`;
+                (opts.eraWarn ? warn : err)(rel, it.id, 'facets.worlds', msg);
+              }
+            }
+          }
+        }
+      }
       // 步 2 待补字段：按文件计数，一条警告汇总（保暖/正式度等只对衣饰类要求）
       const miss = f => {
         const [top, sub] = f.split('.');
@@ -119,12 +151,13 @@ export function validateBank(bankDir) {
 }
 
 function main(argv) {
-  const bad = argv.filter(a => a !== '--strict' && a !== '--bank' && argv[argv.indexOf(a) - 1] !== '--bank');
+  const bad = argv.filter(a => a !== '--strict' && a !== '--era-warn' && a !== '--bank' && argv[argv.indexOf(a) - 1] !== '--bank');
   if (bad.length) { console.error('U: ' + USAGE); return 2; }
   const bankDir = argv.includes('--bank') ? path.resolve(argv[argv.indexOf('--bank') + 1]) : undefined;
   const strict = argv.includes('--strict');
+  const eraWarn = argv.includes('--era-warn');
   if (bankDir !== undefined && !fs.existsSync(bankDir)) { console.error(`E: 库目录不存在：${bankDir}`); return 3; }
-  const r = validateBank(bankDir);
+  const r = validateBank(bankDir, { eraWarn });
   const byFile = new Map();
   for (const e of r.errors) (byFile.get(e.file) ?? byFile.set(e.file, { e: [], w: [] }).get(e.file)).e.push(e);
   for (const w of r.warns) (byFile.get(w.file) ?? byFile.set(w.file, { e: [], w: [] }).get(w.file)).w.push(w);
