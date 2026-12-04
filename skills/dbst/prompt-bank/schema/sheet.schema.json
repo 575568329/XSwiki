@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "note": "人物档案骨架（设计稿第六节，迁移步 3）。每人一份，放人物工作目录 analysis/立绘成品/books/<书id>/<人物id>/sheet.json，与 archive.md 并列。两类内容：事实（原文写死，受控值用词表记，附章节出处）与固定项对积木的绑定（只记积木 id，不复制文案）；原文没写的由引擎按事实约束去库里抽，抽中的只记进 meta.json 的 recipeIds 与台账 recipe 事件，不写回这里。validate-sheet 据此校验；流程状态（ingested、recipeIds）不进本文件。",
+  "keyOrder": [
+    "id",
+    "book",
+    "gender",
+    "ageStage",
+    "vibes",
+    "exposureCap",
+    "appearance",
+    "identity",
+    "attireFixed",
+    "sceneFixed",
+    "postureFixed",
+    "notes"
+  ],
+  "required": [
+    "id",
+    "book",
+    "gender",
+    "ageStage",
+    "identity",
+    "sceneFixed"
+  ],
+  "fields": {
+    "id": {
+      "type": "string",
+      "note": "人物 id，与目录名、书目登记一致"
+    },
+    "book": {
+      "type": "string",
+      "vocab": "book",
+      "note": "书 id（词表 book 值里的一本，不含 shared_*）"
+    },
+    "gender": {
+      "type": "string",
+      "vocab": "gender"
+    },
+    "ageStage": {
+      "type": "string",
+      "vocab": "ageStage"
+    },
+    "vibes": {
+      "type": "string[]",
+      "vocab": "vibe",
+      "optional": true,
+      "note": "气质；缺省＝不限。存量别名经词表 aliases／synonyms 折成规范值"
+    },
+    "exposureCap": {
+      "type": "string",
+      "vocab": "exposure",
+      "optional": true,
+      "note": "露肤上限，用 T0–T3 键，不用数字；缺省＝不限"
+    },
+    "appearance": {
+      "type": "object",
+      "optional": true,
+      "note": "hair.color／hair.length／eyes／skin／build 用词表 appearance 受控值；hair.style／hair.ornament／face／makeup 是开放文本（没有词表），写成中文短语（会原样拼进提示词的人物句，蛇形标签校验报错）。发式槽、发饰槽没有 attireFixed 绑定时，引擎把 style／ornament 当原文事实固定成句、不轮换；绑了积木的以积木为准，这两个字段不必再写"
+    },
+    "identity": {
+      "type": "object",
+      "note": "身份事实（资料汇集 6.4）。tier 身份档、wealth 贫富用词表受控值，都是可选——原著没写的留空不推；tier 缺省时引擎按 commoner 处理（身份闸取严，warnings 注明）。tierEvidence 是 tier 的章节出处。realm 是修为境界 { system, value }，按书体系存原词不折算（境界对应衣着只有玄鉴仙族有原著明文，见 rules/routing.json realmDressGate）。zeroDescription＝true 表示原著没写料子／纹样，zeroDescriptionScope 列出哪些不写（fabric／motif）：这些槽位引擎不配积木，改在提示词里下发自由发挥指引。faction／rank／role／signatureItems 是开放文本"
+    },
+    "attireFixed": {
+      "type": "object[]",
+      "optional": true,
+      "note": "原文写死的着装。数组：同一人物分阶段、分场景的各记一条，用 stage 标签区分。条目带 blockId 时精确绑定该积木；只带 type 时引擎在候选池内按积木 name／zh／en 关键词过滤，过滤后为空则不过滤、把 type 当固定句写进提示词。slot 填积木库的衣饰槽位名"
+    },
+    "sceneFixed": {
+      "type": "object[]",
+      "note": "原文写死的成名场景，可多条（多候选场景），用 stage 标签区分。sceneKey 是 10 个场景规范键之一，引擎据此查路由与筛积木；climate／season 可覆盖路由里该场景的默认值"
+    },
+    "postureFixed": {
+      "type": "object",
+      "optional": true,
+      "note": "姿势四轴合同，与档案「姿势四轴合同」同构：facing 朝向视角、legs 重心下肢、hands 双臂手位（观者视角）、gaze 视线头颈、held 手持物。held 是自由文本，库里有的持物可再加 heldBlockId 精确绑定。可缺省：原文与档案都没给姿势的人物不写（POSES 取材优先级 3），姿势由引擎从姿势库抽；写了则姿势槽固定不抽"
+    },
+    "notes": {
+      "type": "string",
+      "optional": true,
+      "note": "给写词的人看的备注（不用什么、不施粉黛之类）"
+    }
+  },
+  "confidenceValues": [
+    "stated",
+    "inferred"
+  ],
+  "evidenceRule": "每条事实带 confidence：stated＝原文直写，必须有 evidence（章节出处）；inferred＝按惯例推定，必须有 basis（推定依据）。推定项不改文案原文表述",
+  "postureAxes": [
+    "facing",
+    "legs",
+    "hands",
+    "gaze",
+    "held"
+  ],
+  "attireFixedFields": {
+    "required": [
+      "slot",
+      "confidence"
+    ],
+    "optional": [
+      "blockId",
+      "type",
+      "color",
+      "pattern",
+      "trim",
+      "stage",
+      "evidence",
+      "basis",
+      "note"
+    ],
+    "note": "没有 blockId 时必须有 type（开放文本）"
+  },
+  "sceneFixedFields": {
+    "required": [
+      "name",
+      "confidence"
+    ],
+    "optional": [
+      "sceneKey",
+      "place",
+      "action",
+      "climate",
+      "season",
+      "stage",
+      "evidence",
+      "basis",
+      "note"
+    ]
+  },
+  "postureFixedFields": {
+    "required": [
+      "facing",
+      "legs",
+      "hands",
+      "gaze",
+      "held",
+      "confidence"
+    ],
+    "optional": [
+      "heldBlockId",
+      "evidence",
+      "basis",
+      "note"
+    ],
+    "note": "held 没有持物时写空字符串"
+  },
+  "identityFields": {
+    "required": [],
+    "optional": [
+      "tier",
+      "tierEvidence",
+      "wealth",
+      "realm",
+      "zeroDescription",
+      "zeroDescriptionScope",
+      "faction",
+      "rank",
+      "role",
+      "signatureItems"
+    ],
+    "note": "realm 是 { system, value } 两个非空字符串；zeroDescriptionScope 取 fabric／motif，zeroDescription 为 true 时必填且非空",
+    "zeroDescriptionScopes": [
+      "fabric",
+      "motif"
+    ]
+  },
+  "appearanceFields": {
+    "required": [],
+    "optional": [
+      "hair",
+      "eyes",
+      "skin",
+      "build",
+      "face",
+      "makeup"
+    ],
+    "hairFields": {
+      "required": [],
+      "optional": [
+        "color",
+        "length",
+        "style",
+        "ornament"
+      ]
+    }
+  },
+  "upgrade": "新增字段向后兼容直接加；受控值改名走词表 aliases 兼容一轮；删字段先标 deprecated 一个版本再移除"
+}

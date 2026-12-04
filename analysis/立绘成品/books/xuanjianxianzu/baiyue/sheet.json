@@ -1,0 +1,118 @@
+{
+  "id": "baiyue",
+  "book": "xuanjianxianzu",
+  "gender": "female",
+  "ageStage": "young_adult",
+  "vibes": [
+    "清冷",
+    "端庄"
+  ],
+  "appearance": {
+    "hair": {
+      "color": "black",
+      "length": "long"
+    },
+    "skin": "fair",
+    "build": "slender_tall",
+    "face": "面容姣好清丽",
+    "makeup": "不施粉黛，唇间一点极淡朱砂绛"
+  },
+  "identity": {
+    "tier": "commoner",
+    "realm": {
+      "system": "xuanjianxianzu",
+      "value": "紫府"
+    },
+    "zeroDescription": true,
+    "zeroDescriptionScope": [
+      "fabric"
+    ],
+    "faction": "观化道",
+    "rank": "紫府女真人（修为境界）；世俗身份原文未写，按平民记",
+    "role": "观化道紫府女真人，卫悬因门下弟子",
+    "signatureItems": [
+      "素玉简簪",
+      "储物袋"
+    ]
+  },
+  "attireFixed": [
+    {
+      "slot": "garment",
+      "blockId": "fa_sil_01",
+      "confidence": "inferred",
+      "basis": "过审 prompt（2026-12-03 入库）的内裙：素白光泽软缎及地无开衩鱼尾仙裙（原文未写）"
+    },
+    {
+      "slot": "outerwear",
+      "type": "羽氅式宽袖道袍",
+      "color": "素白底",
+      "trim": "暗金细边",
+      "pattern": "淡墨黑云玄纹",
+      "confidence": "inferred",
+      "basis": "观化道制式（原文 #940/#947 白底金边玄纹黑云道袍）＋过审 prompt 的写法「宽袖道氅，形如轻灵羽氅」"
+    },
+    {
+      "slot": "neckline",
+      "blockId": "fa_nec_09",
+      "confidence": "inferred",
+      "basis": "过审 prompt：背侧交叉系带露背的剪裁（原文未写）"
+    },
+    {
+      "slot": "motif",
+      "blockId": "mo_ink_black_clouds",
+      "confidence": "stated",
+      "evidence": "#940"
+    },
+    {
+      "slot": "waist",
+      "blockId": "ha_wai_04",
+      "confidence": "stated",
+      "evidence": "#947"
+    },
+    {
+      "slot": "waist",
+      "blockId": "ha_wai_02",
+      "confidence": "inferred",
+      "basis": "过审 prompt：腰悬一枚素布储物袋（原文未写）"
+    },
+    {
+      "slot": "hair",
+      "blockId": "ha_fem_12",
+      "confidence": "inferred",
+      "basis": "存量档案外貌锚点：乌黑长发挽成清雅高髻"
+    },
+    {
+      "slot": "headwear",
+      "blockId": "ha_hed_01",
+      "confidence": "inferred",
+      "basis": "过审 prompt：仅插一枚素玉简簪，不用桂花簪"
+    },
+    {
+      "slot": "footwear",
+      "blockId": "ha_wai_08",
+      "confidence": "inferred",
+      "basis": "过审 prompt：古风素白绣履"
+    }
+  ],
+  "sceneFixed": [
+    {
+      "name": "观化道高阁临风凝望",
+      "sceneKey": "sect_quiet",
+      "place": "北地观化道高阁青石长阶",
+      "action": "北地寒风拂卷宽袖道氅与深紫丝绦，临风凝望远方南北战局",
+      "climate": "cold",
+      "confidence": "inferred",
+      "basis": "原文 #1075/#1230 场景动态派生：高阁临风凝望南北战局"
+    }
+  ],
+  "postureFixed": {
+    "facing": "御风临阶，躯干呈四分之三侧背回眸之姿，回首转颈望向观者与画外远方，平视",
+    "legs": "双足错立于高阁青石阶上，重心微移呈转身御风之势",
+    "hands": "画面左侧的手优雅抬至肩畔轻拂垂落的青丝与微敞的道氅衣襟，画面右侧的手自然轻搭在腰际深紫丝绦畔",
+    "gaze": "回眸之间，姣好的侧颜含着清冷哀婉忧思",
+    "held": "",
+    "confidence": "inferred",
+    "basis": "原文场景动态派生（#1075/#1230 观化道高阁临风凝望南北战局）；过审 prompt 定稿姿势"
+  },
+  "notes": "不用桂花簪；不施粉黛、唇间一点极淡朱砂绛；无多余珠翠兵器。同目录 archive.md／checklist.md 仍写着早期「高开衩＋交领」方案，与过审的 prompt.txt 不一致，以过审 prompt 为准（用户看图拍板即新合同）"
+}

@@ -7,6 +7,7 @@ import path from 'node:path';
 const ROOT = path.resolve(import.meta.dirname, '..', '..', '..');
 export const BANK_DIR = path.join(ROOT, 'skills', 'dbst', 'prompt-bank');
 const readJSON = f => JSON.parse(fs.readFileSync(f, 'utf8'));
+const readOptional = f => { try { return readJSON(f); } catch { return undefined; } };   // 旧副本可能没有的文件
 
 // 10 个场景规范键（scene-routing 路由原键，决策 12：facets.scenes 只存这 10 个）
 export const SCENES = ['battle_melee', 'battle_spell', 'battle_aerial', 'standoff', 'travel_water_wind', 'palace_court', 'sect_quiet', 'boudoir_leisure', 'western_combat', 'western_society'];
@@ -17,6 +18,7 @@ export function loadBank(bankDir = BANK_DIR) {
   const bank = {
     dir: bankDir,
     schema: readJSON(path.join(bankDir, 'schema', 'item.schema.json')),
+    sheetSchema: readOptional(path.join(bankDir, 'schema', 'sheet.schema.json')),   // 人物档案骨架（步 3）；调用方缺了要自己兜底
     facets: readJSON(path.join(bankDir, 'schema', 'facets.json')),
     slots: readJSON(path.join(bankDir, 'rules', 'slots.json')),
     routing: readJSON(path.join(bankDir, 'rules', 'routing.json')),

@@ -1,0 +1,539 @@
+// 引擎（迁移步 3，设计稿第五、六节）的回归测试：lib/engine.mjs 读人物档案出配方、lib/usage.mjs 用量统计、
+// pick-recipe.mjs --character 命令行。语义平移自旧抽取器的部分（手位合同、世界观三层闸、least-used、批内去重）按旧测试的断言口径重写；
+// 本步新增的闸（身份档、通用纹样三限制、零描写、探索配额、同件拆条）按资料汇集 6.5 与设计稿「挂账事项的处置」断言。
+// 写操作全部落在系统临时目录；仓库内文件只读（只读人物档案 sheet.json）。
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { spawnSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+import { loadBank, foldScenes } from '../analysis/立绘成品/lib/bank.mjs';
+import { composeRecipe, buildTwins, handFit, poseView, weaponView, stableHash, lintRecipeText, STRATEGIES, MARGIN_GUARD, HARD_BIND } from '../analysis/立绘成品/lib/engine.mjs';
+import { loadUsage, probeKeys } from '../analysis/立绘成品/lib/usage.mjs';
+
+const ROOT = fileURLToPath(new URL('..', import.meta.url));
+const TOOLS = path.join(ROOT, 'analysis', '立绘成品');
+const bank = loadBank();
+const run = (args) => spawnSync('node', [path.join(TOOLS, 'pick-recipe.mjs'), ...args], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
+const inTemp = label => fs.mkdtempSync(path.join(os.tmpdir(), label));
+const item = id => bank.byId.get(id);
+const name = id => item(id)?.name || id;
+const ids = (rc, slot) => (rc.slots[slot] || []).filter(x => x.kind === 'block').map(x => x.id);
+const WESTERN = new Set(['western_combat', 'western_formal']);
+const EASTERN_TAGS = ['eastern_xianxia', 'eastern_wuxia', 'eastern_imperial', 'eastern_tribal'];
+const worldAliases = bank.facets.dimensions.world.aliases;
+const foldWorlds = list => [...new Set((list || []).flatMap(w => bank.facets.dimensions.world.values.includes(w) ? [w] : [].concat(worldAliases[w] || [])))];
+// usageEmpty 只在不给用量数据时传：给了 opts.usage 就要真读它
+const runRecipe = (sheet, opts = {}) => { const { usage, ...rest } = opts; return usage ? composeRecipe(bank, sheet, { ...rest, usage }) : composeRecipe(bank, sheet, { usageEmpty: true, ...rest }); };
+
+// 十份临时档案：九本书 × 两性 × 十类场景都压到（不落正式目录）
+const base = { book: 'xuanjianxianzu', ageStage: 'young_adult', identity: { tier: 'noble' } };
+const scene = (key, extra = {}) => [{ name: '测试场景', confidence: 'inferred', basis: '测试', sceneKey: key, ...extra }];
+const PANORAMA = {
+  '诡秘男·西幻社交': { ...base, id: 't01', book: 'guimizhizhu', gender: 'male', vibes: ['端庄'], identity: { tier: 'noble', role: '侦探', faction: '值夜者' }, sceneFixed: scene('western_society') },
+  '诡秘女·西幻社交': { ...base, id: 't02', book: 'guimizhizhu', gender: 'female', vibes: ['端庄'], identity: { tier: 'noble', role: '奥黛丽' }, sceneFixed: scene('western_society') },
+  '黎明男·西幻战斗': { ...base, id: 't03', book: 'limingzhijian', gender: 'male', vibes: ['飒爽'], identity: { tier: 'noble', role: '军官', faction: '骑士' }, sceneFixed: scene('western_combat') },
+  '面板女·闺阁': { ...base, id: 't04', book: 'wojiazaileshenmixuemianban', gender: 'female', vibes: ['妩媚'], identity: { tier: 'commoner' }, sceneFixed: scene('boudoir_leisure') },
+  '玄鉴男·近战': { ...base, id: 't05', gender: 'male', vibes: ['英气'], identity: { tier: 'noble', role: '武修', faction: '李家' }, sceneFixed: scene('battle_melee') },
+  '玄鉴女·宗门': { ...base, id: 't06', gender: 'female', vibes: ['清冷'], identity: { tier: 'noble', role: '观化道弟子', faction: '观化道' }, sceneFixed: scene('sect_quiet') },
+  '斗破女·斗法': { ...base, id: 't07', book: 'doupocangqiong', gender: 'female', vibes: ['飒爽'], identity: { tier: 'commoner', role: '散修' }, sceneFixed: scene('battle_spell') },
+  '遮天女·空战': { ...base, id: 't08', book: 'zhetian', gender: 'female', vibes: ['妖异'], identity: { tier: 'royal', role: '圣女' }, sceneFixed: scene('battle_aerial') },
+  '大奉男·宫廷': { ...base, id: 't09', book: 'dafengdagengren', gender: 'male', vibes: ['华贵'], identity: { tier: 'royal', role: '帝王' }, sceneFixed: scene('palace_court') },
+  '夜无疆男·行旅': { ...base, id: 't10', book: 'yewujiang', gender: 'male', vibes: ['清冷'], identity: { tier: 'commoner' }, sceneFixed: scene('travel_water_wind') },
+  '凡人男·对峙': { ...base, id: 't11', book: 'fanrenxiuxianzhuan', gender: 'male', vibes: ['英气'], identity: { tier: 'commoner', role: '散修' }, sceneFixed: scene('standoff') },
+};
+const RESULTS = Object.fromEntries(Object.entries(PANORAMA).map(([k, s]) => [k, runRecipe(s)]));
+const first = k => RESULTS[k].recipes[0];
+
+// 白月：档案固定项（原文＋推定）、关键词约束、固定姿势、零描写料子——各类固定方式都用上
+const baiyueSheet = JSON.parse(fs.readFileSync(path.join(TOOLS, 'books', 'xuanjianxianzu', 'baiyue', 'sheet.json'), 'utf8'));
+
+test('全景：十一份档案都出得来配方，自检零失败，每套都有主装束、姿势、金标', () => {
+  for (const [k, r] of Object.entries(RESULTS)) {
+    assert.equal(r.ok, true, `${k}：${r.errors.join(' | ')}`);
+    assert.equal(r.recipes.length, 1);
+    const rc = r.recipes[0];
+    assert.deepEqual(rc.selfCheck.failed, [], `${k} 自检未过：${rc.selfCheck.failed.join('、')}`);
+    assert.ok(ids(rc, 'garment').length, `${k} 没有主装束`);
+    assert.ok(rc.pose, `${k} 没有姿势`);
+    assert.equal(rc.visual.marginGuard, MARGIN_GUARD[PANORAMA[k].book === 'guimizhizhu' || PANORAMA[k].book === 'limingzhijian' || PANORAMA[k].book === 'wojiazaileshenmixuemianban' ? 'pen' : 'ink'], `${k} 金标按垫图通道`);
+    assert.ok(item(rc.visual.camera) && item(rc.visual.lighting), `${k} 机位与光影必带`);
+  }
+});
+
+test('确定性：同一输入两次输出逐字节相同；抖动来自 stableHash，没有随机数', () => {
+  const a = JSON.stringify(runRecipe(PANORAMA['玄鉴男·近战']));
+  const b = JSON.stringify(runRecipe(PANORAMA['玄鉴男·近战']));
+  assert.equal(a, b);
+  assert.equal(stableHash('wp_01:xuanjianxianzu:battle_melee::0'), stableHash('wp_01:xuanjianxianzu:battle_melee::0'));
+  assert.notEqual(stableHash('a:1'), stableHash('a:2'));
+  // 多套候选：各套槽位 seedOffset 错开，天然岔开
+  const three = runRecipe(PANORAMA['玄鉴男·近战'], { count: 3 });
+  assert.equal(three.recipes.length, 3);
+  const sets = three.recipes.map(rc => JSON.stringify(rc.items));
+  assert.equal(new Set(sets).size, 3, '三套候选不该完全一样');
+});
+
+test('世界观闸：西幻书零东方流派、零水墨通道、零东方词；东方书反之', () => {
+  for (const [k, sheet] of Object.entries(PANORAMA)) {
+    const r = RESULTS[k], western = r.context.world === 'western_fantasy';
+    const allowed = new Set(western ? ['western_fantasy', ...(r.context.worldTags || [])] : [...EASTERN_TAGS, ...(r.context.worldTags || [])]);
+    for (const rc of r.recipes) for (const { slot, list } of flat(rc)) {
+      if (list.kind !== 'block') continue;
+      const it = item(list.id);
+      const w = foldWorlds(it.facets?.worlds);
+      assert.ok(!w.length || w.includes('any') || w.some(x => allowed.has(x)), `${k} ${it.id} 的 worlds 越界：${w.join('/')}`);
+      const fams = it.facets?.families || [];
+      if (fams.length) assert.ok(western ? fams.some(x => WESTERN.has(x)) : (fams.includes('any') || fams.some(x => !WESTERN.has(x))), `${k} ${it.id} 流派串世界`);
+      if (it.attrs?.styleChannel && it.attrs.styleChannel !== 'both') assert.equal(it.attrs.styleChannel, western ? 'pen_fh040_fd012' : 'ink_fe013', `${k} ${it.id} 通道错`);
+      const t = `${it.name}${it.zh}${it.en}`;
+      if (western) assert.ok(!/御云|御剑|掐诀|结印|拂尘|灵伞/.test(t), `${k} ${it.id} 东方词串进西幻书`);
+      if (sheet.gender === 'male') assert.ok(!/钗|步摇|凤冠|霞帔|眼影|腮红|蝶纹|桂花簪|花钗|蝴蝶结/.test(t), `${k} ${it.id} 女性妆饰串进男角`);
+      if (sheet.gender === 'female') assert.ok(!/光头|戒疤|僧侣|长须|短须|胡须|兜鍪|凤翅盔|乌纱高帽/.test(t), `${k} ${it.id} 男性专有词串进女角`);
+    }
+  }
+});
+function* flat(rc) { for (const [slot, list] of Object.entries(rc.slots)) for (const l of list) yield { slot, list: l }; }
+
+test('身份词条闸：没给事实不放行；给了阵营事实才放行；只因身份被挡的条数单报', () => {
+  const noFacts = { ...base, id: 'x1', gender: 'male', identity: { tier: 'noble' }, sceneFixed: scene('sect_quiet') };
+  const r1 = runRecipe(noFacts);
+  for (const rc of r1.recipes) for (const { list } of flat(rc)) if (list.kind === 'block' && !list.fixed) assert.ok(!(item(list.id).attrs?.identity || []).length, `${list.id} 带身份词条却在没有事实时被抽中`);
+  const cov = r1.coverage.find(c => c.slot === 'garment');
+  assert.ok(!cov.ids.includes('ma_rob_05'), '观化道道袍没有事实不该进候选');
+  assert.ok(cov.identityLocked > 0, '只因身份被挡的条数要单报');
+  const withFacts = runRecipe({ ...noFacts, identity: { tier: 'noble', role: '观化道弟子', faction: '观化道' } });
+  assert.ok(withFacts.coverage.find(c => c.slot === 'garment').ids.includes('ma_rob_05'), '给了「观化道」事实就该放行观化道道袍（双向子串）');
+  // 固定项不受标签限制：ma_rob_05 是观化道制式块（male 标签），原文写死就照用，标签与人物不符只说明
+  const fixedAny = runRecipe({ ...noFacts, gender: 'female', attireFixed: [{ slot: 'garment', blockId: 'ma_rob_05', confidence: 'stated', evidence: '#940' }] });
+  assert.deepEqual(ids(fixedAny.recipes[0], 'garment'), ['ma_rob_05']);
+  assert.ok(fixedAny.notes.some(n => n.includes('gender 标签不含 female')), '标签与人物不符要说明');
+});
+
+test('固定项不抽：原文与推定固定项原样进配方、槽位不轮换；积木把别的槽位写进一句话时用档案句', () => {
+  const r = runRecipe(baiyueSheet);
+  const rc = r.recipes[0];
+  const garment = rc.slots.garment[0];
+  assert.equal(garment.id, 'fa_sil_01');
+  assert.equal(garment.fixed, true);
+  assert.equal(garment.confidence, 'inferred');
+  assert.equal(garment.source, 'sheet');
+  assert.equal(garment.text, undefined, '积木没有把别的槽位写进一句话：用积木原文');
+  // 只带 type 的固定项：库里没有这件，当固定句写进配方
+  const outer = rc.slots.outerwear[0];
+  assert.equal(outer.kind, 'text');
+  assert.equal(outer.fixed, true);
+  assert.equal(outer.confidence, 'inferred');
+  assert.equal(outer.source, 'sheet');
+  assert.equal(outer.text.zh, '素白底暗金细边淡墨黑云玄纹羽氅式宽袖道袍');
+  assert.equal(outer.text.en, null, '档案句没有英文');
+  assert.deepEqual(ids(rc, 'waist'), ['ha_wai_04', 'ha_wai_02'], '同一槽两件固定项都在，顺序照档案');
+  assert.deepEqual(ids(rc, 'motif'), ['mo_ink_black_clouds']);
+  assert.equal(rc.slots.waist[1].confidence, 'inferred');
+  assert.equal(rc.slots.motif[0].confidence, 'stated');
+  // 没固定的槽照常轮换
+  for (const slot of ['sleeve', 'hem', 'hair', 'headwear', 'footwear']) for (const x of rc.slots[slot] || []) assert.equal(x.fixed, slot === 'hair' || slot === 'headwear' || slot === 'footwear', `${slot} 固定与否不符：${JSON.stringify(x)}`);
+  assert.ok(!r.warnings.some(w => w.includes('薄纱层次')), '档案句已去掉白纱长冠，不该再按积木英文触发薄纱联动');
+  // 坐姿/玉台专属的下摆（玉台露足踝）不配站姿人物
+  assert.ok(!/玉台露足踝|台沿/.test(ids(rc, 'hem').map(id => item(id).zh).join('')), `站姿不该配坐姿下摆：${ids(rc, 'hem')}`);
+  // 积木把别的槽位写进一句话（ma_rob_05 连带「腰系紫丝绦、头戴白纱长冠」）：档案带了自己的句子就用档案句
+  const own = runRecipe({ ...base, id: 'x1b', gender: 'female', identity: { tier: 'noble' }, sceneFixed: scene('sect_quiet'), attireFixed: [
+    { slot: 'garment', blockId: 'ma_rob_05', type: '白底金边黑云玄纹道袍', confidence: 'stated', evidence: '#940' }] });
+  const fixed = own.recipes[0].slots.garment[0];
+  assert.equal(fixed.id, 'ma_rob_05');
+  assert.equal(fixed.text.zh, '白底金边黑云玄纹道袍', '用档案自己的句子');
+  assert.equal(fixed.text.en, null, '档案句没有英文，不沿用积木英文（里面还有 gauze crown）');
+  assert.ok(!own.warnings.some(w => w.includes('薄纱层次')), '档案句已去掉白纱长冠，不该再按积木英文触发薄纱联动');
+  // 档案外貌里写死的发式、发饰：槽位没绑积木时按事实固定成句，不轮换
+  const hairFact = runRecipe({ ...base, id: 'x1c', gender: 'female', identity: { tier: 'noble' }, sceneFixed: scene('sect_quiet'), appearance: { hair: { style: '乌黑长发挽成清雅高髻', ornament: '仅插一枚素玉简簪' } } });
+  const hs = hairFact.recipes[0].slots;
+  assert.deepEqual(hs.hair.map(x => [x.kind, x.source, x.text?.zh]), [['text', 'appearance', '乌黑长发挽成清雅高髻']]);
+  assert.deepEqual(hs.headwear.map(x => [x.kind, x.source, x.text?.zh]), [['text', 'appearance', '仅插一枚素玉简簪']]);
+  assert.equal(hs.hair[0].fixed, true);
+});
+
+test('场景件与档案场景对得上：配角／留白／特效／光影原文写死了档案场景里没有的地点就往后排，选上了要提醒', () => {
+  const rc = runRecipe(baiyueSheet).recipes[0];
+  const sceneText = '观化道高阁临风凝望北地观化道高阁青石长阶北地寒风拂卷宽袖道氅与深紫丝绦，临风凝望远方南北战局';
+  const LOC = /灵舟|舟|船首|船尾|甲板|渡口|大殿|宫殿|宫廷|城头|山巅|街市|暗巷|大漠|雪原|湖畔|池边|海面|法坛|祭坛|擂台|战场|洞府|山门|楼阁|书斋|市集|码头|石板街/g;
+  for (const slot of ['crowd', 'vignette', 'fx', 'light']) for (const x of rc.slots[slot] || []) {
+    const words = [...new Set((item(x.id).zh || '').match(LOC) || [])].filter(w => !sceneText.includes(w));
+    assert.equal(words.length, 0, `${slot}「${item(x.id).name}」写到了 ${words.join('、')}，档案场景是高阁青石长阶`);
+  }
+  assert.ok(!rc.warnings.some(w => w.includes('场景件可能对不上')), rc.warnings.join(' | '));
+  // 同一场景换成渡口：舟与渡口是档案场景自己的地点，带这些词的配角不算对不上
+  const dock = runRecipe({ ...base, id: 'x1d', gender: 'male', identity: { tier: 'noble', role: '船工' }, sceneFixed: scene('standoff', { place: '渡口码头' }) });
+  assert.equal(dock.ok, true);
+  for (const x of dock.recipes[0].slots.crowd || []) {
+    const words = [...new Set((item(x.id).zh || '').match(LOC) || [])];
+    assert.ok(!words.length || dock.recipes[0].warnings.some(w => w.includes('场景件可能对不上')), '对不上却没提醒');
+  }
+});
+
+test('档案固定姿势：姿势槽不抽，手位合同就是档案的 hands 轴；持物走 heldBlockId', () => {
+  const rc = runRecipe(baiyueSheet).recipes[0];
+  assert.deepEqual(rc.pose, { id: null, fixed: true });
+  assert.equal(rc.slots.pose, undefined);
+  assert.equal(rc.handContract.sentence, baiyueSheet.postureFixed.hands);
+  assert.equal(rc.handContract.ok, true);
+  // 战斗场景＋固定姿势＋没写持物：兵器槽不抽并提醒
+  const fight = runRecipe({ ...base, id: 'x2', gender: 'female', identity: { tier: 'noble' }, sceneFixed: scene('battle_melee'), postureFixed: { ...baiyueSheet.postureFixed } });
+  assert.equal(ids(fight.recipes[0], 'weapon').length, 0);
+  assert.ok(fight.recipes[0].warnings.some(w => w.includes('兵器槽不抽')));
+  // heldBlockId 绑免手形态的兵器：合同句追加携行句
+  const carry = runRecipe({ ...fight.context && {}, ...base, id: 'x3', gender: 'female', identity: { tier: 'noble' }, sceneFixed: scene('sect_quiet'), postureFixed: { ...baiyueSheet.postureFixed, held: '白玉净瓶', heldBlockId: 'art_03' } });
+  assert.deepEqual(ids(carry.recipes[0], 'weapon'), ['art_03']);
+  assert.equal(carry.recipes[0].handContract.carry, 'handsfree');
+  assert.ok(carry.recipes[0].handContract.sentence.includes('挂腰琉璃玉瓶'));
+  // 绑了占手的兵器、hands 轴却没写握持动作：档案自相矛盾，手位合同不过
+  const bad = runRecipe({ ...base, id: 'x4', gender: 'female', identity: { tier: 'noble' }, sceneFixed: scene('sect_quiet'), postureFixed: { ...baiyueSheet.postureFixed, held: '长剑', heldBlockId: 'wp_01' } });
+  assert.equal(bad.recipes[0].handContract.ok, false);
+  assert.ok(bad.recipes[0].selfCheck.failed.includes('手位合同'));
+  assert.ok(bad.recipes[0].warnings.some(w => w.includes('档案自相矛盾')));
+});
+
+test('姿势库路径（没写 postureFixed）：兵器×姿势联合选取，手位合同四级判定都接得住', () => {
+  const rc = first('玄鉴男·近战');
+  assert.equal(rc.pose.fixed, false);
+  assert.ok(ids(rc, 'pose').length === 1);
+  assert.ok(rc.handContract?.sentence.includes('画面左侧的手'));
+  assert.equal(rc.handContract.ok, true);
+  // 姿势自带器物（横剑格挡）：兵器槽不另抽，借同名兵器的形制句防「一剑两个剑柄」
+  assert.equal(rc.weapon, null);
+  assert.equal(rc.propContract?.refId, 'wp_01');
+  assert.equal(rc.propContract?.noun, '剑');
+  assert.ok(rc.propContract.safetyNote, '形制句自带安全合同');
+  // 空手接住兵器（free）：占手总数不超 2
+  const free = first('斗破女·斗法');
+  assert.ok(free.weapon && free.handContract.carry === 'free', `斗法应有兵器：${JSON.stringify(free.weapon)}`);
+  const pose = item(ids(free, 'pose')[0]);
+  assert.ok(pose.attrs.handUse + item(free.weapon.id).attrs.hand <= 2, 'free 模式手位数不超 2');
+  // 旧测试同款：托灵珠的姿势 × 念珠 不是同一件东西
+  assert.equal(handFit(poseView(item('ps_32')), weaponView(item('art_24'))).ok, false);
+  assert.equal(handFit(poseView(item('ps_32')), weaponView(item('art_24'))).poseHasProp, true);
+  // 非战斗场景没有兵器，改空手姿势
+  assert.equal(first('夜无疆男·行旅').weapon, null);
+  assert.ok(first('夜无疆男·行旅').handContract?.sentence, '行旅场景也要有姿势与手位合同');
+  // 档案固定了兵器（没固定姿势）：只取接得住这件兵器的姿势
+  const fixedW = runRecipe({ ...PANORAMA['玄鉴男·近战'], attireFixed: [{ slot: 'weapon', blockId: 'wp_01', confidence: 'stated', evidence: '#1' }] });
+  assert.ok(ids(fixedW.recipes[0], 'weapon').includes('wp_01') || fixedW.recipes[0].warnings.some(w => w.includes('没有接得住的姿势')));
+  if (ids(fixedW.recipes[0], 'weapon').length) assert.equal(fixedW.recipes[0].handContract.ok, true);
+});
+
+test('手位合同句：左右手字段填的是同一句「双手…」时只写一遍', () => {
+  const rc = first('大奉男·宫廷');
+  const pose = item(ids(rc, 'pose')[0]);
+  if (pose?.attrs?.left && pose.attrs.left === pose.attrs.right && /^双手/.test(pose.attrs.left)) assert.equal(rc.handContract.sentence, pose.attrs.left);
+});
+
+test('硬绑：露背→机位 ca_back_34_glance；薄纱→光影 ls_backlight_sheer', () => {
+  const openBack = runRecipe({ ...base, id: 'x5', gender: 'female', identity: { tier: 'noble' }, sceneFixed: scene('sect_quiet'), attireFixed: [{ slot: 'neckline', blockId: 'fa_nec_09', confidence: 'inferred', basis: '测试' }] });
+  assert.equal(openBack.recipes[0].visual.camera, HARD_BIND.camera);
+  const back = openBack.recipes[0].warnings.find(w => w.includes('强绑规则生效'));
+  assert.ok(back, '强绑要提醒');
+  // 露背时姿势也只取背向/回眸的
+  const pose = item(ids(openBack.recipes[0], 'pose')[0]);
+  assert.ok(/回眸|背/.test(`${pose?.attrs?.facing || ''}${pose?.name || ''}`), '露背配正向站姿画不出来');
+  const sheer = runRecipe({ ...base, id: 'x6', gender: 'female', identity: { tier: 'noble' }, sceneFixed: scene('sect_quiet'), attireFixed: [{ slot: 'sleeve', blockId: 'fa_slv_02', confidence: 'inferred', basis: '测试' }] });
+  assert.equal(sheer.recipes[0].visual.lighting, HARD_BIND.light);
+});
+
+test('批内配额：在途满 3 人同流派则主装束换流派；在途满 2 人高开衩则本批不再出开衩', () => {
+  const martialIds = bank.files.garment.items.filter(it => it.facets?.families?.[0] === 'martial' && it.facets?.gender?.includes('male')).map(it => it.id);
+  const inFlightRecipes = new Map([['a/p', [martialIds[0]]], ['a/q', [martialIds[1]]], ['a/r', [martialIds[2]]]]);
+  const r = runRecipe({ ...PANORAMA['玄鉴男·近战'], sceneFixed: scene('sect_quiet'), identity: { tier: 'noble', role: '武修' } }, { usage: { exact: new Map(), global: new Map(), probe: new Map(), inFlight: new Set(), inFlightRecipes } });
+  assert.notEqual(r.recipes[0].styleFamily, 'martial', '在途已有 3 人 martial，主装束该换流派');
+  assert.ok(r.notes.some(n => n.includes('批内流派配额')));
+  const slit = new Map([['a/s', ['fa_hem_12']], ['a/t', ['fa_hem_13']]]);
+  const s = runRecipe(PANORAMA['玄鉴女·宗门'], { usage: { exact: new Map(), global: new Map(), probe: new Map(), inFlight: new Set(), inFlightRecipes: slit } });
+  for (const id of ids(s.recipes[0], 'hem')) assert.ok(!/高侧开衩|高开衩|侧开衩/.test(`${id} ${name(id)}`), `在途已满 2 人开衩，${id} 不该再出`);
+  assert.ok(s.notes.some(n => n.includes('批内开衩配额')));
+});
+
+test('least-used 轮换与在途避让：用过越多次越往后排；在途剔除（fresh≥4 才硬剔）', () => {
+  const sheet = PANORAMA['诡秘男·西幻社交'];
+  const cameras = bank.files.camera.items.map(it => it.id);
+  const exact = new Map(cameras.map(id => [id, id === 'ca_frontal_centered' ? 0 : 5]));
+  const r = runRecipe(sheet, { usage: { exact, global: new Map(), probe: new Map(), inFlight: new Set(), inFlightRecipes: new Map() } });
+  assert.equal(r.recipes[0].visual.camera, 'ca_frontal_centered', '别人都用过 5 次，没用过的排最前');
+  // 在途剔除：只用这个人物真正合格的机位来构造，剩下的 fresh 恰好 4 个时硬剔在途
+  const eligibleCams = r.coverage.find(c => c.slot === 'camera').ids;
+  assert.ok(eligibleCams.length >= 5, `合格机位要有 5 个以上才测得了：${eligibleCams.length}`);
+  const hard = new Set(eligibleCams.slice(0, eligibleCams.length - 4));
+  const freshFour = eligibleCams.filter(id => !hard.has(id));
+  const hardR = runRecipe(sheet, { usage: { exact: new Map(), global: new Map(), probe: new Map(), inFlight: hard, inFlightRecipes: new Map() } });
+  assert.ok(freshFour.includes(hardR.recipes[0].visual.camera), `还剩 4 个候选时该硬剔在途：抽到 ${hardR.recipes[0].visual.camera}，fresh=${freshFour.join(',')}`);
+  // fresh 不足 4 个就不硬剔（批内硬去重的安全余量）
+  const almostAll = new Set(eligibleCams.slice(0, eligibleCams.length - 1));
+  const softR = runRecipe(sheet, { usage: { exact: new Map(), global: new Map(), probe: new Map(), inFlight: almostAll, inFlightRecipes: new Map() } });
+  assert.ok(eligibleCams.includes(softR.recipes[0].visual.camera), 'fresh 不足 4 个时放宽，仍从合格池里选');
+});
+
+test('身份档闸：料子看身份档（富户按贵族算），权力纹样按平民算', () => {
+  const mk = tier => runRecipe({ ...base, id: 'x7', gender: 'male', identity: { tier, role: '武修' }, sceneFixed: scene('battle_melee') });
+  const rank = { commoner: 0, merchant: 1, noble: 2, royal: 3 };
+  const picked = t => { const rc = mk(t).recipes[0]; return { fabric: ids(rc, 'fabric').map(item), motif: ids(rc, 'motif').map(item) }; };
+  for (const t of Object.keys(rank)) {
+    const { fabric, motif } = picked(t);
+    const fabricCap = t === 'merchant' ? 2 : rank[t];
+    for (const f of fabric) assert.ok(rank[f.attrs.minStatusTier] <= fabricCap, `${t} 配到了 ${f.id}（要 ${f.attrs.minStatusTier}）`);
+    for (const m of motif) assert.ok(rank[m.attrs.minStatusTier] <= rank[t], `${t} 配到了纹样 ${m.id}（要 ${m.attrs.minStatusTier}）`);
+    // 通用纹样三限制：贵族起、每人至多 1 条
+    const generic = motif.filter(m => m.attrs.scope === 'generic_prototype');
+    assert.ok(generic.length <= 1);
+    if (rank[t] < 2) assert.equal(generic.length, 0, `${t} 不该配到通用原型纹样`);
+  }
+  // 帝王级纹样只有 royal 配得到：云龙纹（royal 限定）不会出现在贵族配方里
+  const coverageOf = t => mk(t).coverage.find(c => c.slot === 'motif').ids;
+  assert.ok(!coverageOf('noble').includes('mo_cloud_dragon'));
+  assert.ok(coverageOf('royal').includes('mo_cloud_dragon'));
+});
+
+test('通用纹样让位本书专属；零描写不配积木；体纹只走档案固定', () => {
+  // 玄鉴有专属纹样（弯月湖波纹等）：贵族配方里的纹样不会是通用原型
+  const r = runRecipe({ ...PANORAMA['玄鉴女·宗门'], vibes: ['华贵'] });
+  const motifs = ids(r.recipes[0], 'motif').map(item);
+  for (const m of motifs) assert.notEqual(m.attrs.scope, 'generic_prototype');
+  // 零描写（fabric＋motif）：两槽都不配积木，改发自由发挥指引
+  const zero = runRecipe({ ...PANORAMA['面板女·闺阁'], identity: { tier: 'commoner', zeroDescription: true, zeroDescriptionScope: ['fabric', 'motif'] } });
+  assert.equal(ids(zero.recipes[0], 'fabric').length, 0);
+  assert.equal(ids(zero.recipes[0], 'motif').length, 0);
+  assert.ok(zero.notes.some(n => n.includes('自由发挥')));
+  // 面纹不轮换：全库面纹类积木不进任何轮换配方
+  for (const [k, res] of Object.entries(RESULTS)) for (const { list } of flat(res.recipes[0])) if (list.kind === 'block' && !list.fixed) assert.notEqual(item(list.id).attrs?.kind, 'face_mark', `${k} ${list.id}`);
+});
+
+test('探索配额硬闸：每套最多 1 件候选；档案里固定两件候选就拒绝', () => {
+  for (const [k, res] of Object.entries(RESULTS)) for (const rc of res.recipes) {
+    const c = rc.items.filter(x => item(x.id).status === 'candidate').length;
+    assert.ok(c <= 1, `${k} 有 ${c} 件候选`);
+  }
+  const two = runRecipe({ ...base, id: 'x8', gender: 'male', identity: { tier: 'noble' }, sceneFixed: scene('sect_quiet'), attireFixed: [
+    { slot: 'hair', blockId: 'ha_mal_26', confidence: 'inferred', basis: '测试' }, { slot: 'body', blockId: 'ma_bod_03', confidence: 'inferred', basis: '测试' }] });
+  assert.equal(two.ok, false);
+  assert.ok(two.errors.some(e => e.includes('E: exploration quota')), two.errors.join(' | '));
+});
+
+test('同件拆条：5 对鞋履识别得出，同一套配方里不重复抽', () => {
+  const twins = buildTwins(bank);
+  const pairs = new Set();
+  for (const [a, s] of twins) for (const b of s) pairs.add([a, b].sort().join('~'));
+  assert.equal(pairs.size, 5, `应识别 5 对：${[...pairs].join(' | ')}`);
+  for (const p of ['fa_hem_10~ha_wai_11', 'fa_hem_23~ha_wai_13', 'fa_hem_24~ha_wai_09', 'fa_hem_25~ha_wai_10', 'fa_hem_21~ha_wai_17']) assert.ok(pairs.has(p.split('~').sort().join('~')), `缺 ${p}`);
+  // 固定了白绒鹿皮靴（限女性＋冬）的一条，另一条就不会再被抽到；另一条不限性别，男角也能穿
+  const male = runRecipe({ ...base, id: 'x9', gender: 'male', identity: { tier: 'noble' }, sceneFixed: scene('travel_water_wind', { climate: 'cold' }), attireFixed: [{ slot: 'footwear', blockId: 'fa_hem_24', confidence: 'inferred', basis: '测试' }] });
+  assert.deepEqual(ids(male.recipes[0], 'footwear'), ['fa_hem_24']);
+  for (const [k, res] of Object.entries(RESULTS)) for (const rc of res.recipes) {
+    const got = rc.items.map(x => x.id);
+    for (const id of got) for (const t of twins.get(id) || []) assert.ok(!got.includes(t), `${k} 同一套里同时抽到 ${id} 与 ${t}`);
+  }
+});
+
+test('幼态模式：全槽 T0＋F0，姿势不取 leisure；露肤上限按档案 exposureCap', () => {
+  const child = { ...base, id: 'x10', book: 'fanrenxiuxianzhuan', gender: 'female', ageStage: 'child', vibes: ['娇柔'], identity: { tier: 'commoner', role: '女童' }, sceneFixed: scene('standoff') };
+  const r = runRecipe(child);
+  assert.ok(r.notes.some(n => n.includes('幼态模式')));
+  for (const { list } of flat(r.recipes[0])) {
+    if (list.kind !== 'block') continue;
+    const a = item(list.id).attrs || {};
+    if (a.exposure) assert.equal(a.exposure, 'T0', `${list.id} 幼态只能 T0`);
+    if (a.figure) assert.equal(a.figure, 'F0', `${list.id} 幼态只能 F0`);
+    if (list.slot === 'pose') assert.notEqual(a.kind, 'leisure');
+  }
+  // 库存缺口如实暴露：东方书的女童在现行库里没有合规主装束（F0∧T0 的东方女装 0 条），整套被拒而不是硬配
+  assert.equal(r.ok, false);
+  assert.ok(r.errors.some(e => e.includes('主装束槽没有可用积木')));
+  const capped = runRecipe({ ...base, id: 'x11', gender: 'female', exposureCap: 'T1', identity: { tier: 'noble' }, sceneFixed: scene('boudoir_leisure') });
+  for (const { list } of flat(capped.recipes[0])) if (list.kind === 'block' && item(list.id).attrs?.exposure) assert.ok(['T0', 'T1'].includes(item(list.id).attrs.exposure), `${list.id} 超过档案露肤上限 T1`);
+});
+
+test('保暖窗口与场景打标：窗口内优先，池子空了放宽并提醒；覆盖度按严格口径报薄槽', () => {
+  const cold = runRecipe({ ...base, id: 'x12', gender: 'male', identity: { tier: 'noble', role: '武修' }, sceneFixed: scene('travel_water_wind', { climate: 'cold' }) });
+  const rc = cold.recipes[0];
+  for (const slot of ['garment', 'footwear']) for (const id of ids(rc, slot)) {
+    const w = item(id).attrs?.warmth;
+    if (w != null && w < 3) assert.ok(rc.warnings.some(x => x.includes('保暖窗口与季节约束内没有候选')), `${slot} ${id} 保暖 ${w} 却没有放宽提醒`);
+  }
+  // 严格池不足 3 条时放宽场景过滤，并说明
+  const thin = rc.warnings.filter(w => w.includes('槽位过薄'));
+  assert.ok(thin.length > 0 || cold.coverage.every(c => c.eligible >= 3));
+  for (const c of cold.coverage) assert.ok(c.eligible <= c.total);
+  assert.equal(cold.coverage.length, Object.keys(bank.slots.wildcard).length, '每个通配槽位一行覆盖度');
+});
+
+test('文本互斥自检：络腮胡体型配「无须利落」发式会被抓出来', () => {
+  const r = runRecipe({ ...base, id: 'x13', gender: 'male', identity: { tier: 'noble' }, sceneFixed: scene('western_combat'), book: 'limingzhijian', vibes: ['飒爽'], role: 'x', attireFixed: [
+    { slot: 'body', blockId: 'ma_bod_17', confidence: 'inferred', basis: '测试' }, { slot: 'hair', blockId: 'ha_mal_26', confidence: 'inferred', basis: '测试' }] });
+  const rc = r.recipes[0];
+  assert.ok(rc.selfCheck.failed.includes('文本互斥'), rc.checks.map(c => c.name + c.ok).join(','));
+  assert.ok(rc.textConflicts.some(c => c.id === 'cf_beard_x_clean_shaven' && c.severity === 'error'));
+  assert.ok(lintRecipeText('他无须利落，却留着络腮胡', bank.compatibility.textConflictPairs).some(c => c.id === 'cf_beard_x_clean_shaven'));
+});
+
+test('本书禁用词与境界服色：命中 design-lock 禁用词拒绝；玄鉴紫府应着白、对不上只提醒', () => {
+  const banned = runRecipe({ ...base, id: 'x14', book: 'doupocangqiong', gender: 'female', identity: { tier: 'commoner' }, sceneFixed: scene('sect_quiet'), attireFixed: [{ slot: 'neckline', type: '交领', confidence: 'inferred', basis: '测试' }] }, { bannedWords: ['交领'] });
+  assert.equal(banned.ok, false);
+  assert.ok(banned.errors.some(e => e.includes('design-lock 禁用词：交领')), banned.errors.join(' | '));
+  const white = runRecipe(baiyueSheet);
+  assert.ok(!white.warnings.some(w => w.includes('境界服色核对')), '白底道袍配紫府，不该报');
+  const redRobe = runRecipe({ ...base, id: 'x15', gender: 'male', identity: { tier: 'noble', realm: { system: 'xuanjianxianzu', value: '紫府' }, role: '观化道弟子', faction: '观化道' }, sceneFixed: scene('sect_quiet'), attireFixed: [{ slot: 'garment', blockId: 'ma_rob_05', type: '道袍', color: '玄黑', confidence: 'inferred', basis: '测试' }] });
+  assert.ok(redRobe.recipes[0].warnings.some(w => w.includes('境界服色核对') && w.includes('紫府')));
+});
+
+test('档案不合规、没有场景、搭配方式没接入：都是拒绝并说清原因', () => {
+  const bad = composeRecipe(bank, { id: 'x16', book: 'xuanjianxianzu' }, {});
+  assert.equal(bad.ok, false);
+  assert.ok(bad.errors[0].startsWith('E: 档案不合规'));
+  const noScene = composeRecipe(bank, { ...base, id: 'x17', gender: 'female', sceneFixed: [{ name: '测试场景', confidence: 'inferred', basis: '测试' }] }, {});
+  assert.ok(noScene.errors.some(e => e.includes('没有可用场景')), noScene.errors.join(' | '));
+  // 档案里的开放文本写成蛇形标签（拼不进中文句）：拒绝并说清
+  const tagged = composeRecipe(bank, { ...base, id: 'x17b', gender: 'female', sceneFixed: scene('sect_quiet'), appearance: { hair: { style: 'high_bun' } } }, {});
+  assert.equal(tagged.ok, false);
+  assert.ok(tagged.errors.some(e => e.includes('appearance.hair.style') && e.includes('中文短语')), tagged.errors.join(' | '));
+  const unknown = composeRecipe(bank, baiyueSheet, { strategy: 'no_such' });
+  assert.ok(unknown.errors[0].startsWith('E: 未知搭配方式'));
+  for (const s of ['ensemble_first', 'formula', 'stylist_loop', 'pair_scoring']) assert.ok(composeRecipe(bank, baiyueSheet, { strategy: s }).errors[0].includes('第四步接入'));
+  assert.equal(composeRecipe(bank, baiyueSheet, { strategy: 'context_first' }).ok, true);
+});
+
+test('命令行 pick-recipe --character：成功 0，拒绝 1，用法错 2，档案读不出 3，--json 可机读', () => {
+  const tmp = inTemp('engine-cli-');
+  try {
+    const dir = path.join(tmp, 'books', 'xuanjianxianzu', 'baiyue');
+    fs.mkdirSync(dir, { recursive: true });
+    const file = path.join(dir, 'sheet.json');
+    fs.writeFileSync(file, JSON.stringify(baiyueSheet, null, 2), 'utf8');
+    let r = run(['--character', 'xuanjianxianzu/baiyue', '--work', tmp, '--no-usage']);
+    assert.equal(r.status, 0, r.stderr);
+    assert.ok(r.stdout.includes('=== 配方：玄鉴仙族／baiyue'));
+    assert.ok(r.stdout.includes('金标 纯白宣纸四边留白金标'));
+    assert.ok(r.stdout.includes('手位合同：'), '人读输出要有手位合同');
+    r = run(['--character', 'xuanjianxianzu/baiyue', '--work', tmp, '--no-usage', '--json']);
+    assert.equal(r.status, 0, r.stderr);
+    const j = JSON.parse(r.stdout);
+    assert.equal(j.ok, true);
+    assert.equal(j.recipes[0].slots.garment[0].id, 'fa_sil_01');
+    assert.equal(j.recipes[0].slots.outerwear[0].kind, 'text');
+    assert.ok(Array.isArray(j.coverage) && j.coverage.length > 10);
+    const out = path.join(tmp, 'recipe.json');
+    r = run(['--character', 'xuanjianxianzu/baiyue', '--work', tmp, '--no-usage', '--out', out]);
+    assert.equal(r.status, 0, r.stderr);
+    assert.equal(JSON.parse(fs.readFileSync(out, 'utf8')).recipes.length, 1);
+    // 拒绝：档案固定两件候选
+    const two = { ...base, id: 'x18', gender: 'male', identity: { tier: 'noble' }, sceneFixed: scene('sect_quiet'), attireFixed: [{ slot: 'hair', blockId: 'ha_mal_26', confidence: 'inferred', basis: 'b' }, { slot: 'body', blockId: 'ma_bod_03', confidence: 'inferred', basis: 'b' }] };
+    fs.mkdirSync(path.join(tmp, 'books', 'xuanjianxianzu', 'x18'), { recursive: true });
+    fs.writeFileSync(path.join(tmp, 'books', 'xuanjianxianzu', 'x18', 'sheet.json'), JSON.stringify(two), 'utf8');
+    r = run(['--character', 'xuanjianxianzu/x18', '--work', tmp, '--no-usage']);
+    assert.equal(r.status, 1);
+    assert.ok(r.stdout.includes('E: exploration quota'));
+    r = run(['--character', 'xuanjianxianzu/nobody', '--work', tmp]);
+    assert.equal(r.status, 1);
+    assert.ok(r.stderr.startsWith('E: 人物档案不存在'));
+    r = run(['--character', 'nope']);
+    assert.equal(r.status, 2);
+    assert.ok(r.stderr.startsWith('U:'));
+    r = run(['--character', 'xuanjianxianzu/baiyue', '--strategy', 'bogus']);
+    assert.equal(r.status, 2);
+    r = run(['--character', 'xuanjianxianzu/baiyue', '--work', tmp, '--bogus-flag']);
+    assert.equal(r.status, 2);
+    fs.writeFileSync(file, '{ broken', 'utf8');
+    r = run(['--character', 'xuanjianxianzu/baiyue', '--work', tmp]);
+    assert.equal(r.status, 3);
+    assert.ok(r.stderr.startsWith('E: 档案读不出来'));
+  } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
+});
+
+test('落账 --record：配方进台账 recipe 事件与 meta.json.recipeIds（新格式），不带它只读；重复 imageId 与被拒配方不落', () => {
+  const tmp = inTemp('engine-record-');
+  try {
+    const dir = path.join(tmp, 'books', 'xuanjianxianzu', 'baiyue');
+    fs.mkdirSync(dir, { recursive: true });
+    // 存量 meta.json 是 1 空格缩进、已有流程状态字段：落账后都要原样保留
+    const meta = { book: 'xuanjianxianzu', name: '白月', scene: 'guanhuadao_jiaoshou_li', updated: '2026-12-03T02:55:21', ingested: true, ingested_at: '2026-12-03' };
+    fs.writeFileSync(path.join(dir, 'meta.json'), JSON.stringify(meta, null, 1) + '\n', 'utf8');
+    fs.writeFileSync(path.join(dir, 'sheet.json'), JSON.stringify(baiyueSheet, null, 2), 'utf8');
+    const ledgerDir = path.join(tmp, 'ledger');
+    const args = ['--character', 'xuanjianxianzu/baiyue', '--work', tmp, '--no-usage', '--ledger', ledgerDir];
+    const metaFile = path.join(dir, 'meta.json');
+    const before = fs.readFileSync(metaFile, 'utf8');
+    let r = run(args);
+    assert.equal(r.status, 0, r.stderr);
+    assert.equal(fs.readFileSync(metaFile, 'utf8'), before, '不带 --record 一律只读');
+    assert.ok(!fs.existsSync(ledgerDir));
+    r = run([...args, '--record']);
+    assert.equal(r.status, 0, r.stderr + r.stdout);
+    assert.ok(r.stdout.includes('✓ 已落账：baiyue-r1'));
+    const after = JSON.parse(fs.readFileSync(metaFile, 'utf8'));
+    assert.equal(after.recipeIds.length, 1);
+    assert.equal(after.recipeIds[0].imageId, 'baiyue-r1');
+    assert.equal(after.recipeIds[0].strategy, 'rotation');
+    assert.deepEqual(after.recipeIds[0].items.map(x => x.id), JSON.parse(run([...args, '--json']).stdout).recipes[0].items.map(x => x.id));
+    for (const k of ['book', 'name', 'scene', 'ingested', 'ingested_at']) assert.deepEqual(after[k], meta[k], `${k} 要原样保留`);
+    assert.ok(fs.readFileSync(metaFile, 'utf8').split('\n')[1].startsWith(' "'), '沿用存量的 1 空格缩进');
+    const ledgerFiles = fs.readdirSync(ledgerDir).filter(f => /^events-\d{4}\.jsonl$/.test(f));
+    assert.equal(ledgerFiles.length, 1, '台账按年分文件');
+    const events = fs.readFileSync(path.join(ledgerDir, ledgerFiles[0]), 'utf8').trim().split('\n').map(JSON.parse);
+    assert.equal(events.length, 1);
+    assert.equal(events[0].type, 'recipe');
+    assert.equal(events[0].character, 'xuanjianxianzu/baiyue');
+    assert.equal(events[0].scene, 'sect_quiet');
+    assert.ok(events[0].items.every(x => x.kind === 'block' && Number.isInteger(x.rev)), '台账事件对象统一 {kind,id,rev}');
+    assert.equal(events[0].seq, 1);
+    // 再落一次是第 2 轮；点名已有 imageId 被拒；被拒的配方不落账
+    r = run([...args, '--record']);
+    assert.equal(r.status, 0, r.stderr);
+    assert.equal(JSON.parse(fs.readFileSync(metaFile, 'utf8')).recipeIds[1].imageId, 'baiyue-r2');
+    r = run([...args, '--record', '--image-id', 'baiyue-r1']);
+    assert.equal(r.status, 1);
+    assert.ok(r.stderr.includes('已有同一 imageId'));
+    const two = { ...base, id: 'x18', gender: 'male', identity: { tier: 'noble' }, sceneFixed: scene('sect_quiet'), attireFixed: [{ slot: 'hair', blockId: 'ha_mal_26', confidence: 'inferred', basis: 'b' }, { slot: 'body', blockId: 'ma_bod_03', confidence: 'inferred', basis: 'b' }] };
+    fs.mkdirSync(path.join(tmp, 'books', 'xuanjianxianzu', 'x18'), { recursive: true });
+    fs.writeFileSync(path.join(tmp, 'books', 'xuanjianxianzu', 'x18', 'sheet.json'), JSON.stringify(two), 'utf8');
+    r = run(['--character', 'xuanjianxianzu/x18', '--work', tmp, '--no-usage', '--ledger', ledgerDir, '--record']);
+    assert.equal(r.status, 1);
+    assert.ok(r.stderr.includes('不落账'));
+    assert.ok(!fs.existsSync(path.join(tmp, 'books', 'xuanjianxianzu', 'x18', 'meta.json')));
+  } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
+});
+
+test('旧入口不受影响：不带 --character 时 pick-recipe 仍是旧管线（旧测试 16 项另测），带 --character 才进新引擎', () => {
+  const r = run(['--book', 'xuanjianxianzu', '--gender', 'female', '--scene', 'battle_spell', '--json']);
+  assert.equal(r.status, 0, r.stderr);
+  const legacy = JSON.parse(r.stdout);
+  assert.ok(Array.isArray(legacy.recipes) && legacy.recipes[0].attire, '旧输出结构不变');
+});
+
+test('用量统计 loadUsage：新格式、旧格式、台账去重、在途、文本探针三层都算到', () => {
+  const tmp = inTemp('engine-usage-');
+  try {
+    const mk = (bid, cid, obj) => { const d = path.join(tmp, 'books', bid, cid); fs.mkdirSync(d, { recursive: true }); for (const [f, v] of Object.entries(obj)) fs.writeFileSync(path.join(d, f), typeof v === 'string' ? v : JSON.stringify(v)); };
+    const rec = (imageId, ids_) => ({ imageId, strategy: 'rotation', items: ids_.map(id => ({ id, rev: 1 })) });
+    // c1：新格式（与台账同一 imageId，只算台账一份）；c2：旧格式 id 数组，在途；c3：没有 recipeIds，只有提示词（文本探针）
+    mk('xuanjianxianzu', 'c1', { 'meta.json': { ingested: true, recipeIds: [rec('img-1', ['wp_01', 'ps_01'])] } });
+    mk('xuanjianxianzu', 'c2', { 'meta.json': { recipeIds: ['wp_01'] }, 'prompt.txt': '' });
+    mk('xuanjianxianzu', 'c3', { 'meta.json': { ingested: true }, 'prompt.txt': `她${item('ha_hed_01').name}斜插，腰间${item('ha_wai_02').name}。` });
+    mk('dafengdagengren', 'c4', { 'meta.json': { ingested: true, recipeIds: [rec('img-9', ['wp_01'])] } });
+    const ledgerDir = path.join(tmp, 'ledger');
+    fs.mkdirSync(ledgerDir, { recursive: true });
+    fs.writeFileSync(path.join(ledgerDir, 'events-2026.jsonl'), [
+      { type: 'recipe', imageId: 'img-1', character: 'xuanjianxianzu/c1', items: [{ kind: 'block', id: 'wp_01', rev: 1 }, { kind: 'block', id: 'ps_01', rev: 1 }] },
+      { type: 'recipe', imageId: 'img-2', character: 'xuanjianxianzu/c1', items: [{ kind: 'block', id: 'ps_01', rev: 1 }] },
+      { type: 'review', imageId: 'img-2', verdict: 'pass' },
+    ].map(x => JSON.stringify(x)).join('\n') + '\n');
+    const dataRoot = path.join(tmp, 'plugin', 'data');
+    fs.mkdirSync(path.join(dataRoot, 'books', 'xuanjianxianzu'), { recursive: true });
+    fs.writeFileSync(path.join(dataRoot, 'books', 'xuanjianxianzu', 'portraits.json'), JSON.stringify({ c9: { prompt: `素玉简簪`, archive: '' } }));
+    const u = loadUsage(bank, 'xuanjianxianzu', { workRoot: tmp, ledgerDir, dataRoot });
+    assert.equal(u.stats.ledgerRecipes, 2);
+    assert.equal(u.exact.get('wp_01'), 1 + 1, '台账 img-1 一次＋c2 旧格式一次（c1 的 meta 与台账同 imageId 不重复算）');
+    assert.equal(u.exact.get('ps_01'), 2);
+    assert.equal(u.global.get('wp_01'), 3, '全库合计含大奉那一份');
+    assert.deepEqual([...u.inFlight], ['wp_01']);
+    assert.deepEqual(u.inFlightRecipes.get('xuanjianxianzu/c2'), ['wp_01']);
+    assert.equal(u.stats.inFlightCharacters, 1);
+    assert.ok(u.probe.get('ha_hed_01') >= 1 && u.probe.get('ha_wai_02') >= 1, `文本探针：${JSON.stringify([...u.probe])}`);
+    assert.deepEqual(probeKeys({ name: '白玉桂花簪（大）', zh: '' }), ['白玉桂花簪', '白玉桂花簪']);
+  } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
+});

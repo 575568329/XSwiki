@@ -1081,6 +1081,11 @@ function printCoverage(args, bank) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
+  // 新引擎入口（迁移步 3，设计稿第十四节）：--character 读人物档案 sheet.json 出配方，转给 lib/character-cli.mjs；其余参数面与行为不变
+  if (process.argv.slice(2).includes('--character')) {
+    const { main: runCharacter } = await import('./lib/character-cli.mjs');
+    process.exit(runCharacter(process.argv.slice(2)));
+  }
   const args = parseArgs(process.argv.slice(2));
   if (args.help) {
     console.log(`用法：
