@@ -340,18 +340,29 @@ test('服饰纹理规则：身份档、料子类别、寓意类别、范围、�
   assert.ok(!suspectOk.lines.some(l => l.includes('attrs.meaningClass')), `寓意未定且 suspect 不该报错：${suspectOk.lines.join(' | ')}`);
 });
 
-test('境界不落衣（按书开关）：境界词写进未限书目的积木报错；限玄鉴的不报错；玄鉴的服色对不上只提醒；真库零命中', () => {
+test('境界对应衣着：玄鉴照原著（服色对不上只提醒）；其余书自由发挥但要标明是设定——没写 realmNote 报错、写了不报、来源不能记 original；真库零命中', () => {
   const rg = bank.routing.realmDressGate;
-  assert.equal(Object.keys(rg.books).length, 9, '九本书都有开关');
-  assert.deepEqual(Object.entries(rg.books).filter(([, b]) => b.gate).map(([id]) => id), ['xuanjianxianzu'], '只有玄鉴仙族开着');
-  const mk = (id, zh, books) => (d) => d.items.push({
-    id, slot: 'garment', name: '境界闸测试', zh, en: 'a robe', facets: { worlds: ['eastern_xianxia'], scenes: ['sect_quiet'], books },
+  assert.equal(Object.keys(rg.books).length, 9, '九本书都有条目');
+  assert.deepEqual(Object.entries(rg.books).filter(([, b]) => b.gate).map(([id]) => id), ['xuanjianxianzu'], '只有玄鉴仙族是原著明文');
+  const mk = (id, zh, books, attrs) => (d) => d.items.push({
+    id, slot: 'garment', name: '境界闸测试', zh, en: 'a robe', facets: { worlds: ['eastern_xianxia'], scenes: ['sect_quiet'], books }, attrs,
     rev: 1, status: 'candidate', provenance: { channel: 'work', source: '境界闸测试条目（临时目录，非真实积木）' },
   });
   const off = withTmpBlock('garment', mk('zz_test_realm_01', '筑基修士常穿的青色道袍', []), '未限书目');
-  assert.ok(off.lines.some(l => l.includes('zz_test_realm_01') && l.includes('境界不落衣')), `未限书目带境界词应报错：${off.lines.join(' | ')}`);
-  const fanren = withTmpBlock('garment', mk('zz_test_realm_02', '筑基修士常穿的青色道袍', ['fanrenxiuxianzhuan']), '限凡人');
-  assert.ok(fanren.lines.some(l => l.includes('zz_test_realm_02') && l.includes('境界不落衣') && l.includes('凡人修仙传')), `限凡人带境界词应报错并点名书：${fanren.lines.join(' | ')}`);
+  assert.ok(off.lines.some(l => l.includes('zz_test_realm_01') && l.includes('标明是设定')), `未限书目带境界词而没标设定应报错：${off.lines.join(' | ')}`);
+  const fanren = withTmpBlock('garment', mk('zz_test_realm_02', '筑基修士常穿的青色道袍', ['fanrenxiuxianzhuan']), '限凡人·未标');
+  assert.ok(fanren.lines.some(l => l.includes('zz_test_realm_02') && l.includes('标明是设定') && l.includes('凡人修仙传')), `限凡人带境界词而没标设定应报错并点名书：${fanren.lines.join(' | ')}`);
+  const designed = withTmpBlock('garment', mk('zz_test_realm_05', '筑基修士常穿的青色道袍', ['fanrenxiuxianzhuan'], { realmNote: '设定：筑基着青绢袍，取「青衫」意象' }), '限凡人·标了设定');
+  assert.ok(!designed.lines.some(l => l.includes('zz_test_realm_05')), `标了 realmNote 的自由设计不该报错：${designed.lines.join(' | ')}`);
+  const mkMotif = (id, sourceKind) => (d) => d.items.push({
+    id, slot: 'motif', name: '境界纹测试', zh: '筑基修士袖口的青色火焰纹', en: 'a cuff motif', facets: { worlds: ['eastern_xianxia'], scenes: ['sect_quiet'], books: ['fanrenxiuxianzhuan'] },
+    attrs: { meaningClass: 'sect_identity', minStatusTier: 'commoner', scope: 'book_exclusive', sourceKind, realmNote: '设定' },
+    rev: 1, status: 'candidate', provenance: { channel: 'external', source: '境界闸测试条目（临时目录，非真实积木）' },
+  });
+  const asOriginal = withTmpBlock('motif', mkMotif('zz_test_realm_06', 'original'), '自由设计却记原著');
+  assert.ok(asOriginal.lines.some(l => l.includes('zz_test_realm_06') && l.includes('来源不能记 original')), `自由设计的境界纹记成原著应报错：${asOriginal.lines.join(' | ')}`);
+  const asConvention = withTmpBlock('motif', mkMotif('zz_test_realm_07', 'convention'), '自由设计记惯例');
+  assert.ok(!asConvention.lines.some(l => l.includes('zz_test_realm_07')), `自由设计记 convention 不该报错：${asConvention.lines.join(' | ')}`);
   const xjOk = withTmpBlock('garment', mk('zz_test_realm_03', '筑基修士常穿的青色道袍', ['xuanjianxianzu']), '限玄鉴·青');
   assert.ok(!xjOk.lines.some(l => l.includes('zz_test_realm_03')), `限玄鉴且服色对得上不该报错：${xjOk.lines.join(' | ')}`);
   assert.ok(!xjOk.wlines.some(l => l.includes('zz_test_realm_03')), `服色对得上不该提醒：${xjOk.wlines.join(' | ')}`);
@@ -359,7 +370,7 @@ test('境界不落衣（按书开关）：境界词写进未限书目的积木�
   assert.ok(!xjWarn.lines.some(l => l.includes('zz_test_realm_04')), `限玄鉴不报错：${xjWarn.lines.join(' | ')}`);
   assert.ok(xjWarn.wlines.some(l => l.includes('zz_test_realm_04') && l.includes('境界服色核对')), `紫府写了青袍应提醒服色：${xjWarn.wlines.join(' | ')}`);
   const real = runTool('validate-bank.mjs', []);
-  assert.ok(!real.stderr.includes('境界不落衣') && !real.stdout.includes('境界不落衣'), '真库不该有境界不落衣（「合体剪裁」不算境界词）');
+  assert.ok(!real.stderr.includes('标明是设定') && !real.stderr.includes('来源不能记 original'), `真库不该有境界设定未标的错误（「合体剪裁」不算境界词）：${real.stderr.slice(0, 300)}`);
 });
 
 test('体纹积木不得 any：把眉心朱砂的 worlds 改成 any 应报错；真库体纹都写明了世界', () => {

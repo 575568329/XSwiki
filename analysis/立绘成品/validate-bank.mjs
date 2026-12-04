@@ -12,7 +12,7 @@
 // 推导的区间一致（场合不再手打，推导表 rules/routing.json sceneOccasion，必须覆盖 10 个场景键）；
 // facets.implications 蕴含规则此前没有代码查，现接进来；warmth/formality 按词表取值。
 // 铺开修订与服饰纹理规则（2026-12-04 晚）：属性必填改看 item.schema.json slotAttrs（按槽位，不再对衣饰槽位一刀切）；
-// 身份档、料子类别、寓意类别、范围、来源过词表；境界不落衣按书开关（rules/routing.json realmDressGate）；体纹积木不得 any。
+// 身份档、料子类别、寓意类别、范围、来源过词表；境界对应衣着——玄鉴照原著、其余书自由发挥但须标明是设定（rules/routing.json realmDressGate）；体纹积木不得 any。
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -186,7 +186,7 @@ export function validateBank(bankDir, opts = {}) {
         else if (miss(f)) step2[rel][f] = (step2[rel][f] || 0) + 1;
       }
       const sa = schema.slotAttrs?.[slot];
-      const applicable = new Set(sa ? [...(sa.required || []), ...(sa.optional || [])] : []);
+      const applicable = new Set(sa ? [...(sa.required || []), ...(sa.optional || []), 'realmNote'] : []);   // realmNote 任何衣饰与纹样槽位都可标（自由设计的境界对应依据）
       for (const k of ATTR_FAMILY) {
         if (!applicable.has(k)) {
           if (at[k] !== undefined) err(rel, it.id, `attrs.${k}`, sa ? `${slot} 槽位不适用 attrs.${k}（必填与选填见 item.schema.json 的 slotAttrs）` : `${slot} 不是衣饰类槽位，不适用 attrs.${k}`);
@@ -203,22 +203,25 @@ export function validateBank(bankDir, opts = {}) {
       if (at.sourceKind !== undefined && ['external', 'convention'].includes(at.sourceKind) && it.provenance?.channel !== 'external') err(rel, it.id, 'attrs.sourceKind', `来源记 external 或 convention 时，provenance.channel 须为 external（现在是 ${it.provenance?.channel ?? '缺'}）`);
       // 寓意未定（没读到可靠正文）的纹样必须同时是 suspect：复核前不进配方，不猜寓意（用户 2026-12-04 晚定）
       if (at.meaningClass === 'undetermined' && it.status !== 'suspect') err(rel, it.id, 'attrs.meaningClass', `寓意记 undetermined 的纹样 status 必须是 suspect（现在是 ${it.status ?? '缺'}）`);
-      // 境界不落衣（按书开关，用户 2026-12-04 定）：只有玄鉴仙族有「境界→服色」的原著明文；文案出现境界词而积木能被关着开关的书抽到就报错
+      // 境界对应衣着（用户 2026-12-04 晚定：「其他小说的纹理布料寓意不是说就没有，这部分自由发挥」）：
+      // 只有玄鉴仙族有「境界→服色」的原著明文，必须照办；其余书原著没写明，可以自由设计，但要标明是设定、不得写成原著。
+      // 文案出现境界词：只限玄鉴的按 colorRules 核对服色（对不上只提醒）；其余必须有 attrs.realmNote 写设计依据，且 sourceKind 不得记 original
       const rg = bank.routing.realmDressGate;
       if (Array.isArray(rg?.patterns) && rg.patterns.length) {
         const low = [['name', it.name], ['zh', it.zh], ['en', it.en]].filter(([, t]) => typeof t === 'string' && t).map(([f, t]) => [f, t.toLowerCase()]);
         const hit = rg.patterns.filter(w => low.some(([, t]) => t.includes(String(w).toLowerCase())));
         if (hit.length) {
           const books = Array.isArray(fa.books) ? fa.books : [];
-          const off = books.length ? books.filter(b => rg.books?.[b]?.gate !== true) : ['(未限定书目)'];
-          if (off.length) {
-            const who = books.length ? off.map(b => rg.books?.[b]?.title ?? b).join('、') : '任何一本书（未限定书目）';
-            err(rel, it.id, 'facets.books', `境界不落衣：文案带「${hit.join('、')}」，但 ${who} 没有境界对应衣着的原著明文（只有玄鉴仙族有）；要去掉境界词，或把书目限到玄鉴（rules/routing.json realmDressGate）`);
-          } else if (books.length && fa.books.every(b => rg.books?.[b]?.gate === true)) {
+          const canonOnly = books.length > 0 && books.every(b => rg.books?.[b]?.gate === true);
+          if (canonOnly) {
             const cn = `${it.name ?? ''}${it.zh ?? ''}`;
             for (const rule of rg.colorRules || []) {
               if (fa.books.includes(rule.book) && rule.patterns.some(w => hit.includes(w)) && !rule.colors.some(c => cn.includes(c))) warn(rel, it.id, 'zh', `境界服色核对：${rule.basis}，本条写了「${rule.patterns.filter(w => hit.includes(w)).join('、')}」却没见 ${rule.colors.join('/')}（${rule.book}）`);
             }
+          } else {
+            const who = books.length ? books.filter(b => rg.books?.[b]?.gate !== true).map(b => rg.books?.[b]?.title ?? b).join('、') : '未限定书目';
+            if (typeof at.realmNote !== 'string' || !at.realmNote.trim()) err(rel, it.id, 'attrs.realmNote', `文案带「${hit.join('、')}」：${who}没有境界对应衣着的原著明文，自由发挥要标明是设定——加 attrs.realmNote 写一句设计依据（只有玄鉴仙族是书目明文，不必标）`);
+            if (at.sourceKind === 'original') err(rel, it.id, 'attrs.sourceKind', `来源不能记 original：${who}原著里没有「${hit.join('、')}」对应衣着的明文，自由设计的记 convention`);
           }
         }
       }
