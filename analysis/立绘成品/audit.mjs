@@ -11,6 +11,8 @@ import { catalog, bookIds, bookTitle, bookOf, portraitsOf, portraitsFile, charDi
 import { verifyIds } from '../../analysis/verify-ids.mjs';
 import { buildCatalog } from '../../analysis/catalog.mjs';
 import { checkChar, loadLock, validateLock } from './check-design.mjs';
+import { loadBank } from './lib/bank.mjs';
+import { readLedger, healthCheck } from './lib/ledger.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..', '..');
 const WORK = path.resolve(import.meta.dirname);
@@ -185,7 +187,8 @@ if (!stray.length) ok.push('临时产物全在 _tmp/（仓库其余位置无越�
 // 成品目录根只放清单内的长期工具与台账：人物相关进 books/<书id>/<人物id>/，其余进 _tmp/
 const WORK_ROOT_OK = new Set(['audit.mjs', 'gen-batch.mjs', 'ingest-images.py', 'check-design.mjs', 'pick-recipe.mjs', 'lib', 'books', 'style-ref.json', '人工验收.json', '在途豁免.json', '成果台账.md',
   'ser-bank.mjs', 'validate-bank.mjs', 'query-bank.mjs', 'export-legacy.mjs', 'ledger-write.mjs', 'ledger',   // 积木库步 1 新工具与台账目录（设计稿第十一节）
-  'validate-sheet.mjs']);                                                          // 人物档案校验器（迁移步 3，设计稿第六节；引擎与新入口在 lib/）
+  'validate-sheet.mjs',                                                             // 人物档案校验器（迁移步 3，设计稿第六节；引擎与新入口在 lib/）
+  'ledger-status.mjs', 'build-index.mjs']);                                         // 台账状态与体检（第七节）、每书索引生成器（第八节；索引产物在 _tmp/）
 for (const e of fs.readdirSync(WORK)) if (!WORK_ROOT_OK.has(e)) warns.push(`成品目录根多了清单外的条目：${e}（规则 35：临时物进 _tmp/；长期工具先登记进 audit §8 的 WORK_ROOT_OK）`);
 {
   const um = path.join(TMP, 'work', '待处置');
@@ -214,6 +217,16 @@ for (const e of fs.readdirSync(WORK)) if (!WORK_ROOT_OK.has(e)) warns.push(`成�
     for (const r of fails) warns.push(`设计闸未过 ${r.bid}/${r.cid}：${r.problems.join('；')}`);
     ok.push(`书目设计语言机器闸（新流程建档者逐人核对，未过 ${fails.length}；全库普查：node analysis/立绘成品/check-design.mjs --all）`);
   }
+}
+
+// 10) 评审台账体检（积木库设计稿第七节「全库体检」里属于台账的部分）：行损坏、seq、孤儿引用、降级先归因确认、转正先满足口径、
+//     本体与台账对账（rev、status）、探索配额对账。对账逻辑在 lib/ledger.mjs，与 ledger-status --check 同一份。
+{
+  const bank = loadBank();
+  const h = healthCheck(readLedger(path.join(WORK, 'ledger')), { bank, quota: bank.compatibility?.exploration?.unverifiedPerImage ?? 1 });
+  for (const e of h.errors) bad('台账：' + e);
+  for (const w of h.warnings) warns.push('台账：' + w);
+  if (!h.errors.length) ok.push(`评审台账体检（事件 ${h.stats.events} 条、积木 ${h.stats.blocks} 件、配方 ${h.stats.recipesChecked} 份对账无误；全库普查：node analysis/立绘成品/ledger-status.mjs --check）`);
 }
 
 // 汇总

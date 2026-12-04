@@ -494,13 +494,16 @@ export function composeRecipe(bank, sheet, opts = {}) {
   if (penaltyFamilies.size) notes.push(`批内流派配额：在途已有 ≥${familyQuota} 人属 ${[...penaltyFamilies].join('、')} 流派，主装束强降权`);
   if (batchSlitUsed >= slitQuota) notes.push(`批内开衩配额：在途已有 ${batchSlitUsed} 人高开衩，本批不再出`);
 
-  // 覆盖度：这个人物/场景下每个通配槽位真正可选的积木有几条（与抽取同一套准入，口径一致）
+  // 覆盖度：这个人物/场景下每个通配槽位真正可选的积木有几条（与抽取同一套准入，口径一致）；
+  // lockedIds＝只因身份词条被挡的（档案给出事实就放行），给索引与体检用
   const wildcardSlots = Object.keys(bank.slots?.wildcard || {});
   for (const slot of wildcardSlots) {
     const live = poolOf(slot).filter(it => it && it.id && !exclude.has(it.id) && (slot !== 'weapon' || it.attrs?.kind === 'weapon'));
     const okIds = live.filter(it => !rejectReason(it, true)).map(it => it.id);
-    out.coverage.push({ slot, total: live.length, eligible: okIds.length, identityLocked: live.filter(isLocked).length, ids: okIds });
+    const lockedIds = live.filter(isLocked).map(it => it.id);
+    out.coverage.push({ slot, total: live.length, eligible: okIds.length, identityLocked: lockedIds.length, ids: okIds, lockedIds });
   }
+  if (opts.coverageOnly) { out.ok = true; return out; }        // 只要覆盖度（索引与体检用）：同一套准入算完就返回，不抽配方
 
   // 固定项的提示（所有套共用）：停用/待查的固定项、推定固定项的身份档、标签与人物不符的原文制式
   const fixedOf = slot => ctx.attireFixed.filter(f => f.slot === slot);
