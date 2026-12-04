@@ -23,7 +23,7 @@ function loadSchema() {
 const orderedKeys = (obj, orders) => {
   const keys = Object.keys(obj);
   const rank = k => {
-    for (let i = 0; i < orders.length; i++) if (orders[i].includes(k)) return i;
+    for (const list of orders) { const i = list.indexOf(k); if (i !== -1) return i; }   // 骨架定义序里的位置
     return 999;                                   // 未定义键：按字母序排尾
   };
   return keys.sort((a, b) => rank(a) - rank(b) || (rank(a) === 999 && rank(b) === 999 ? a.localeCompare(b) : 0));

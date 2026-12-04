@@ -191,3 +191,12 @@ test('ledger-write：追加落账、seq 单调递增、eventId 重复时跳过�
     fs.rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test('ser-bank 按骨架定义序排列条目键，未定义键按字母序排尾（2026-12-04 修复：旧实现把有定义的键都算成同一名次，条目键序其实没排）', () => {
+  const data = { version: 1, slot: 'garment', note: '示意', items: [
+    { zz_extra: 1, note: 'n', status: 'verified', id: 'example-order', rev: 1, zh: '中', aa_extra: 2, slot: 'garment', name: '名', check: ['一款'] },
+  ] };
+  const out = JSON.parse(serialize(data));
+  assert.deepEqual(Object.keys(out.items[0]), ['id', 'slot', 'name', 'zh', 'check', 'rev', 'status', 'note', 'aa_extra', 'zz_extra']);
+  assert.equal(serialize(out), serialize(data), '再序列化一次字节一致');
+});
