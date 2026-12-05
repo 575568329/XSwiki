@@ -45,6 +45,9 @@ const validate = ev => {
     if (!ev.imageId) problems.push('review 缺 imageId');
     if (!VERDICTS.includes(ev.verdict)) problems.push(`verdict 不合法：${ev.verdict}`);
     if (!ev.clause) problems.push('review 缺 clause 原文');
+    // 整图级条款（书目辨识度、构图留白、零文字…）没有积木可归属：不带 block，但必须明写 scope=image，免得漏写 block 的评审被悄悄记成整图级
+    if (!b?.id && ev.scope !== 'image') problems.push('review 没有积木（block）：整图级条款请标 scope:"image"');
+    if (b?.id && ev.scope === 'image') problems.push('review 既带 block 又标 scope=image，二者只能有其一');
   }
   if (ev.type === 'finalReview' && typeof ev.accepted !== 'boolean') problems.push('finalReview 缺 accepted(bool)');
   if (ev.type === 'attributed' && !ATTRIBUTIONS.includes(ev.attribution)) problems.push(`attribution 不合法：${ev.attribution}`);

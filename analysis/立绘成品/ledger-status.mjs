@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // 评审台账的状态与体检（设计稿第七节）：从台账重算积木状态、候选件转正进度、待归因队列、降级后的受影响图，并对账本体与探索配额。
 // 只读：不写台账、不改积木库（写台账只有 ledger-write 一个入口；状态机在 lib/ledger.mjs）。
-// 用法：node ledger-status.mjs [--ledger <dir>] [--block <积木id>] [--pending] [--ready] [--impact] [--check] [--json]
+// 用法：node ledger-status.mjs [--ledger <dir>] [--block <积木id>] [--image <imageId>] [--pending] [--ready] [--impact] [--check] [--json]
 // 退出码：0 正常；1 --check 查出错误（E:）；2 用法错误；3 环境错误（台账或积木库读不出）
 import fs from 'node:fs';
 import path from 'node:path';
@@ -12,23 +12,39 @@ import { effectiveStatus } from './lib/ensembles.mjs';
 import { WORK } from './lib/layout.mjs';
 
 export const USAGE = `用法：
-  node analysis/立绘成品/ledger-status.mjs [--ledger <dir>] [--block <积木id或成套id>] [--pending] [--ready] [--impact] [--ensembles] [--check] [--json]
+  node analysis/立绘成品/ledger-status.mjs [--ledger <dir>] [--block <积木id或成套id>] [--image <imageId>] [--pending] [--ready] [--impact] [--ensembles] [--check] [--json]
 
   默认打印总览：事件与积木状态计数、候选件转正进度、待归因队列、等人工点头的转正、降级后待处置的受影响图、成套库与潮流包。
   --block <id>  一件积木（或一套成套）的状态卡：时间线、按模型段的计数与逐款条款、用过它的图
+  --image <id>  一张图的评审记录：配方里的积木、整图级条款逐条判定与整图裁定、各积木在这一张图上的计败
   --pending／--ready／--impact／--ensembles  只打其中一段
   --check   台账体检：行损坏、seq、孤儿引用、降级先归因确认、转正先满足口径、本体与台账对账、成套状态联动、成套与潮流包骨架、探索配额对账；有错误退出码 1
   --json    机器可读的完整重算结果`;
 const FLAGS = ['--pending', '--ready', '--impact', '--ensembles', '--check', '--json'];
-const VALUES = ['--ledger', '--block', '--bank'];
+const VALUES = ['--ledger', '--block', '--image', '--bank'];
 const STATUS_ZH = { candidate: '候选', verified: '已转正', suspect: '可疑（暂停使用）', retired: '已停用' };
 
 // 人读输出。ledger＝readLedger 的结果，rc＝recompute 的结果
-export function printHuman(bank, ledger, rc, { block, sections, check } = {}) {
+export function printHuman(bank, ledger, rc, { block, imageId, sections, check } = {}) {
   const name = id => bank.byId.get(id)?.name || id;
   const out = [];
   const p = s => out.push(s);
   const only = sections.length ? sections.map(s => String(s).replace(/^--/, '')) : ['pending', 'ready', 'impact', 'ensembles'];
+  if (imageId) {                                                 // 一张图的评审记录
+    const im = rc.images.get(imageId);
+    if (!im) { p(`图 ${imageId}：台账里没有它的事件`); return out.join('\n'); }
+    p(`=== 图 ${imageId}${im.character ? `（${im.character}）` : ''} ===`);
+    p(`配方 ${im.recipes.length} 份${im.recipes.length ? `（${im.recipes.map(r => `${r.strategy || 'rotation'}·seq ${r.seq}`).join('、')}）` : '：台账里没有落配方事件'}；整图级评审 ${im.imageReviews.length} 条；人工终审 ${im.finalReviews.length ? im.finalReviews.slice().sort((a, b) => a.seq - b.seq).at(-1).accepted ? '收下' : '退回' : '无'}${im.overrides.length ? `；override ${im.overrides.length} 条` : ''}`);
+    for (const r of im.recipes) p(`  配方（seq ${r.seq}）：${(r.items || []).filter(x => x?.id).map(x => `${name(x.id)}${x.rev != null && bank.byId.get(x.id)?.rev !== x.rev ? `（记 rev ${x.rev}）` : ''}`).join('、') || '没有积木'}`);
+    p(`整图裁定（只看整图级条款，口径同清单判定规则：硬条款任一 fail 即 fail，partial 不否决）：${im.imageResult || '没有整图级评审'}${im.imagePartial ? `（${im.imagePartial} 条硬条款判了 partial）` : ''}`);
+    const byClause = new Map();
+    for (const r of im.imageReviews) byClause.set(r.clause, [...(byClause.get(r.clause) || []), r]);
+    for (const [clause, list] of byClause) p(`  ${list[0].hard === false ? '[软]' : '[硬]'} ${clause.slice(0, 80)}${clause.length > 80 ? '…' : ''}：${list.map(r => `${r.reviewer || '评审员'} ${r.verdict}`).join('、')}`);
+    const dirty = rc.pending.filter(x => x.imageId === imageId);
+    p(`这一张图上的计败（待归因队列）：${dirty.length ? `${dirty.length} 项` : '无'}`);
+    for (const x of dirty) p(`  - ${x.id}（${name(x.id)}）第 ${typeof x.clauseKey === 'number' ? x.clauseKey + 1 : '?'} 款「${x.clause}」${x.partialAsFail ? '（partial 折成 fail）' : ''}：${x.attribution ? `已归因 ${x.state === 'awaitingConfirm' ? '到积木，等人工确认' : x.attribution}` : '未归因'}`);
+    return out.join('\n');
+  }
   if (block) {
     const ens = bank.ensembleById?.get(block);
     const st = rc.blocks.get(blockKey(ens ? 'ensemble' : 'block', block));
@@ -72,7 +88,7 @@ export function printHuman(bank, ledger, rc, { block, sections, check } = {}) {
   }
   if (only.includes('pending')) {
     p(`\n待归因队列：${rc.pending.length ? `${rc.pending.length} 项` : '空'}`);
-    for (const x of rc.pending) p(`  - ${x.id}（${name(x.id)}）rev ${x.rev}·图 ${x.imageId}${x.character ? `（${x.character}）` : ''}·模型 ${x.model}·条款「${x.clause}」${x.partialAsFail ? `（${PARTIAL_PER_FAIL} 次 partial 折成 fail）` : ''}：${x.state === 'awaitingConfirm' ? '已初判归因到积木，等人工确认后才落 autoSuspect' : '未归因'}`);
+    for (const x of rc.pending) p(`  - ${x.id}（${name(x.id)}）rev ${x.rev}·图 ${x.imageId}${x.character ? `（${x.character}）` : ''}·模型 ${x.model}·条款「${x.clause}」${x.partialAsFail ? `（${PARTIAL_PER_FAIL} 次 partial 折成 fail）` : ''}：${x.state === 'awaitingConfirm' ? '已初判归因到积木，等人工确认后才落 autoSuspect' : x.attribution ? `已归因 ${x.attribution}（不计败）` : '未归因'}${x.evidence ? `\n      证据：${x.evidence}` : ''}`);
   }
   if (only.includes('ready')) {
     p(`\n满足转正口径、等人工点头（落 promote）：${rc.ready.length ? `${rc.ready.length} 项` : '无'}`);
@@ -111,16 +127,17 @@ export function main(argv) {
   if (!fs.existsSync(dir)) { console.error(`E: 台账目录不存在：${path.relative(process.cwd(), dir).replace(/\\/g, '/')}`); return 3; }
   const rc = recompute(ledger.events, { bank });
   const check = has('--check') ? healthCheck(ledger, { bank, quota: bank.compatibility?.exploration?.unverifiedPerImage ?? 1 }) : null;
-  const block = get('--block');
+  const block = get('--block'), imageId = get('--image');
   const sections = ['--pending', '--ready', '--impact', '--ensembles'].filter(has);
   if (has('--json')) {
     console.log(JSON.stringify({ ledger: { dir: ledger.dir, files: ledger.files, events: ledger.events.length, problems: ledger.problems, dropped: ledger.dropped },
       counts: rc.counts,
       blocks: block ? [rc.blocks.get(blockKey('block', block))] : [...rc.blocks.values()],
+      image: imageId ? rc.images.get(imageId) || null : undefined,
       pending: rc.pending, ready: rc.ready, impacted: rc.impacted, check }, null, 2));
   } else {
     if (check) for (const e of check.errors) console.error(e);
-    console.log(printHuman(bank, ledger, rc, { block, sections, check }));
+    console.log(printHuman(bank, ledger, rc, { block, imageId, sections, check }));
   }
   return check && check.errors.length ? 1 : 0;
 }

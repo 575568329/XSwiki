@@ -387,3 +387,70 @@ test('ledger-write 批量：先整批校验、全过才写；seq 连续；重放
     assert.equal(run('ledger-write.mjs', []).status, 2);
   } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 });
+
+test('整图级条款：review 不带积木、标 scope=image，只记在图上、不进积木计数；整图裁定同条多评审员取最严、partial 与 [软] 不否决；写入口与体检都拦「没积木也没标 scope」', () => {
+  const fb = fakeBank([mkItem('c')]);
+  const img = (imageId, clause, verdict, { hard = true, reviewer = 'A' } = {}) => ev({ type: 'review', imageId, character: 'xuanjianxianzu/p1', model: 'm1', scope: 'image', clause, verdict, hard, reviewer });
+  const events = [
+    baseline('c'),
+    recipe('img1', [['c', 1]]),
+    review('c', 'img1', 0, 'pass'), review('c', 'img1', 1, 'pass'),
+    img('img1', '构图完整与远景留白', 'fail'), img('img1', '构图完整与远景留白', 'pass', { reviewer: 'B' }),   // 同条两位评审员：取最严
+    img('img1', '推定补足细节', 'fail', { hard: false }),                                                    // [软] 条款不否决
+    review('c', 'img2', 0, 'pass'), review('c', 'img2', 1, 'pass'),
+    img('img2', '构图完整与远景留白', 'partial'),                                                           // 硬条款 partial 不否决
+    img('img2', '零文字零印章与画风', 'pass', { reviewer: 'B' })
+  ];
+  const rc = feed(events, fb);
+  assert.equal(stOf(rc, 'c').segments.m1.reviews, 4, '整图级评审不进积木的评审计数');
+  assert.equal(rc.images.get('img1').imageReviews.length, 3);
+  assert.equal(rc.images.get('img1').imageResult, 'fail');
+  assert.equal(rc.images.get('img1').imagePartial, 0);
+  assert.equal(rc.images.get('img2').imageResult, 'pass');
+  assert.equal(rc.images.get('img2').imagePartial, 1);
+  assert.equal(stOf(rc, 'c').segments.m1.passImages.length, 2, '整图 fail 不影响积木这一张图的 pass');
+  // 写入口：没积木也没标 scope 的 review 不收；既带积木又标 scope=image 的也不收
+    const dir = inTemp('ledger-image-');
+    try {
+      const noScope = path.join(dir, 'no-scope.jsonl'), both = path.join(dir, 'both.jsonl');   // 写入口逐条校验、遇到第一条不合法就停：两种错分开试
+      fs.writeFileSync(noScope, JSON.stringify({ type: 'review', imageId: 'img9', clause: '构图完整与远景留白', verdict: 'fail', ts: '2026-12-05T10:00:00+08:00' }), 'utf8');
+      fs.writeFileSync(both, JSON.stringify({ type: 'review', imageId: 'img9', scope: 'image', block: { kind: 'block', id: 'c', rev: 1 }, clause: 'x', verdict: 'pass', ts: '2026-12-05T10:00:00+08:00' }), 'utf8');
+      let r = run('ledger-write.mjs', ['--events', noScope, '--ledger', dir]);
+      assert.equal(r.status, 1);
+      assert.ok(r.stderr.includes('整图级条款请标 scope:"image"'), r.stderr);
+      r = run('ledger-write.mjs', ['--events', both, '--ledger', dir]);
+      assert.equal(r.status, 1);
+      assert.ok(r.stderr.includes('既带 block 又标 scope=image'), r.stderr);
+      assert.equal(fs.existsSync(path.join(dir, 'events-2026.jsonl')), false, '不合法的一条都不写');
+    // 体检：直接塞进台账的同类事件报错（绕过写入口的也要拦）
+    const h = healthCheck({ events: numbered([...events, ev({ type: 'review', imageId: 'img3', clause: '没标 scope', verdict: 'fail' }), ev({ type: 'review', imageId: 'img3', scope: 'image', block: { kind: 'block', id: 'c', rev: 1 }, clause: '两者都带', verdict: 'pass' })]), problems: [], seqConflicts: false, dropped: 0, missingSeq: 0 }, { bank: fb });
+    assert.equal(h.errors.filter(e => e.includes('没标 scope=image')).length, 1, h.errors.join('；'));
+    assert.equal(h.errors.filter(e => e.includes('既带积木又标 scope=image')).length, 1, h.errors.join('；'));
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('ledger-status --image：一张图的评审记录——配方里的积木、整图级条款逐条判定、整图裁定、这张图上的计败；--json 带 image', () => {
+  const dir = inTemp('ledger-image-cli-');
+  try {
+    const file = path.join(dir, 'ev.jsonl');
+    fs.writeFileSync(file, [
+      JSON.stringify(ev({ type: 'recipe', imageId: 'img-x', character: 'x/t', strategy: 'rotation', items: [{ kind: 'block', id: 'ha_wai_14', rev: bank.byId.get('ha_wai_14').rev }] })),
+      JSON.stringify(ev({ type: 'review', imageId: 'img-x', character: 'x/t', model: 'm', scope: 'image', clause: '构图完整与远景留白', verdict: 'fail', hard: true, reviewer: 'A' })),
+      JSON.stringify(ev({ type: 'review', imageId: 'img-x', character: 'x/t', model: 'm', scope: 'image', clause: '零文字零印章与画风', verdict: 'pass', hard: true, reviewer: 'A' })),
+      JSON.stringify(ev({ type: 'review', imageId: 'img-x', character: 'x/t', model: 'm', block: { kind: 'block', id: 'ha_wai_14', rev: bank.byId.get('ha_wai_14').rev }, clause: bank.byId.get('ha_wai_14').check[0], verdict: 'fail', reviewer: 'A' }))
+    ].join('\n'), 'utf8');
+    assert.equal(run('ledger-write.mjs', ['--events', file, '--ledger', dir]).status, 0);
+    let r = run('ledger-status.mjs', ['--ledger', dir, '--image', 'img-x']);
+    assert.equal(r.status, 0, r.stderr);
+    assert.ok(r.stdout.includes('=== 图 img-x（x/t） ===') && r.stdout.includes('登云履') && r.stdout.includes('整图裁定（只看整图级条款') && r.stdout.includes('：fail'), r.stdout);
+    assert.ok(r.stdout.includes('[硬] 构图完整与远景留白：A fail') && r.stdout.includes('[硬] 零文字零印章与画风：A pass'), r.stdout);
+    assert.ok(r.stdout.includes('这一张图上的计败（待归因队列）：1 项') && r.stdout.includes('ha_wai_14（登云履）第 1 款'), r.stdout);
+    r = run('ledger-status.mjs', ['--ledger', dir, '--image', 'no-such-image']);
+    assert.ok(r.stdout.includes('台账里没有它的事件'), r.stdout);
+    const j = JSON.parse(run('ledger-status.mjs', ['--ledger', dir, '--image', 'img-x', '--json']).stdout);
+    assert.equal(j.image.imageId, 'img-x');
+    assert.equal(j.image.imageResult, 'fail');
+    assert.equal(j.pending.length, 1);
+    assert.equal(j.pending[0].reviewer[0], 'A');
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+});

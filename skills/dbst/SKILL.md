@@ -106,6 +106,7 @@ node skills/dbst/scripts/gen-portrait.mjs i2i --model "Seedream 5.0 Flash" --ref
 
 ### Step 5｜独立盲审与定向整改
 - **严禁生成者自审**：派 fresh 子代理读 `candidate.jpg` + `checklist.md`，逐项 `pass/fail/partial` + 证据，报告落 `books/<书id>/<id>/reviews/rN.md`（除总裁定行外，判定词禁粗体；组合盲审 2–4 图/代理必须对账 **生成数 = 报告数**）。
+- **盲审报告落台账（2026-12-05 起常设，设计稿第七节）**：评审交回后由主会话把报告转成台账事件——`node analysis/立绘成品/review-events.mjs --image <imageId> --character <书id>/<人物id> --checklist <checklist.md> --report <rN.md> --map <逐款对位.json> --write`。带积木 id 的条款按该积木这一版的 `check` 逐款落 `review` 事件；整图级条款（书目辨识度、构图留白、零文字、姿势粗类）落 `scope=image` 的评审、只记在图上；判 fail／partial 的条必须给逐款对位（照评审员的证据写），对不上位就一条都不出。然后 `ledger-status --pending` 看待归因队列，按 `PLAYBOOK.md §2.5` 的先验清单出归因（`ledger-attribute.mjs --rules <rules.json>`）：对得上 P 编号归 `prior`、N 编号归 `nonBlock`，都不计败；确是积木条款或文案问题的归 `block`，**等用户确认后才降级**。`ledger-status --image <imageId>` 看一张图的整图裁定与计败。
 - **定向整改与停损**：单项 fail 最小修改重出；随机伪影同词重摇；**同一锚点 3 轮 ≥2 种手段恒定败即判结构性不可达并停损，单图总轮次上限 5**，挂起转用户三选一（看图收货 / 放弃 / 拍板新画法，候选保留在 `candidates/`）。
 - **妩媚型 / 露肤 / 薄纱卡**：盲审追加「风情姿态属正向合同，不作性感化否决」；**入库前必须留用户过目**，用户点头后登记 `analysis/立绘成品/人工验收.json`（详见 `POSES.md §七.6`）。
 
@@ -182,6 +183,7 @@ node analysis/立绘成品/audit.mjs                             # 全链一致�
 | [`skills/dbst/prompt-bank/`](prompt-bank/) | 提示词积木库（2026-12-05 切换后的新库）：`schema/`（积木骨架、档案骨架、词表）＋ `blocks/`（按槽位分文件，21 个槽位共 788 条、其中 5 条已停用：主装束 / 领口 / 袖型 / 下摆 / 鞋履 / 外披 / 发型 / 头面 / 腰饰 / 配饰 / 体态 / 面料 / 纹样 / 姿势 / 兵器 / 法术特效 / 远景配角 / 镜头机位 / 光影 / 留白；另有 4 个名场面图占位文件）＋ `rules/`（槽位表、场景路由与书目映射、流派互斥与 12 条文本互斥对等搭配规则）＋ `ensembles/`（成套搭配）；根下不再放散装的 JSON，旧格式那 10 张已归档到 `analysis/立绘成品/legacy/old-bank/` |
 | `analysis/立绘成品/pick-recipe.mjs` | 建档期配方抽选器（新引擎）：`--character <书id>/<人物id>` 读人物档案 sheet.json 出配方，六种搭配方式 `--strategy`，`--record` 落账、`--draft` 拼三件套草稿；固定项不抽、通配项 least-used 轮换＋批内去重＋同次候选不重样；手位合同联合选取；身份词条闸；世界观闸；`--book … --scene …` 临时语境（只读不落账）；`--coverage` 槽位覆盖度矩阵 |
 | `analysis/立绘成品/legacy/` | 冻结件：旧抽取器 v2.1 与它读的旧格式积木库 `old-bank/`（10 张 JSON，2026-12-05 归档），只给新旧引擎对比、回环测试与统一自测复跑旧配方用 |
+| `analysis/立绘成品/ledger/` ＋ `ledger-write.mjs` / `review-events.mjs` / `ledger-attribute.mjs` / `ledger-status.mjs` | 评审台账（设计稿第七节，只追加）：配方落账（`pick-recipe --record`）→ 盲审报告转评审事件 → 待归因队列出归因 → 状态卡、整图裁定与体检；写台账只有 `ledger-write` 一个入口 |
 | `analysis/立绘成品/style-ref.json` | 9 书垫图正式映射 |
 | `analysis/立绘成品/check-design.mjs` | 书目设计语言机器闸（`--lock` / `--all` / 逐人校验） |
 | `analysis/立绘成品/gen-batch.mjs` | 批量出图驱动（默认 `Seedream 5.0 Flash`，支持 `--model` / `--scene` / `--ref` / 对照与局部改绘模式） |

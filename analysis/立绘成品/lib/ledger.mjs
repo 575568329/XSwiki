@@ -3,6 +3,8 @@
 // 口径（设计稿第七节 1–5）：转正＝2 个不同 imageId 各自 pass 且每条 check 条款 0 fail；按图计数不按条款计数；
 // partial 不计 pass、单独累计，2 次按 1 次 fail；归因为 prior／artifact／nonBlock 的 fail、人工终审收下的图、override 都不计败；
 // edit（rev+1）与 reinstate 清零；归因到积木（block）的要人工确认落 autoSuspect 才降 suspect。
+// 整图级条款（书目辨识度、构图留白、零文字、姿势粗类…）没有积木可归属：review 事件不带 block、标 scope=image，只记在图上（images.get(imageId).imageReviews），
+// 不进任何积木的计数；整图裁定只看这些条款，[软] 条款不否决。
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -120,7 +122,7 @@ function tally(reviews, { check, checkKnown, exemptOf }) {
 export function recompute(events, { bank } = {}) {
   const raw = new Map(), images = new Map();
   const state = (key, kind, id) => { let s = raw.get(key); if (!s) { s = { events: [], revs: new Set(), usages: [], impactReviews: [], kind: kind || 'block', id }; raw.set(key, s); } return s; };
-  const image = id => { let im = images.get(id); if (!im) { im = { imageId: id, character: null, recipes: [], finalReviews: [], overrides: [] }; images.set(id, im); } return im; };
+  const image = id => { let im = images.get(id); if (!im) { im = { imageId: id, character: null, recipes: [], finalReviews: [], overrides: [], imageReviews: [] }; images.set(id, im); } return im; };
   for (const ev of events) {
     if (ev.type === 'recipe') {
       const im = image(ev.imageId);
@@ -131,6 +133,10 @@ export function recompute(events, { bank } = {}) {
       continue;
     }
     if (ev.type === 'finalReview') { const im = image(ev.imageId); im.character ||= ev.character || null; im.finalReviews.push(ev); continue; }
+    if (ev.type === 'review' && !ev.block?.id) {             // 整图级条款（书目辨识度、构图留白、零文字、姿势粗类…）：没有积木可归属，记在图上，不进任何积木的计数
+      if (ev.scope === 'image') { const im = image(ev.imageId); im.character ||= ev.character || null; im.imageReviews.push(ev); }
+      continue;
+    }
     if (ev.type === 'impactReview') { if (ev.block?.id) state(blockKey(ev.block.kind, ev.block.id), ev.block.kind, ev.block.id).impactReviews.push(ev); continue; }
     const b = ev.block;
     if (!b?.id) continue;                                    // 其余类型都挂在某件积木上
@@ -141,6 +147,17 @@ export function recompute(events, { bank } = {}) {
     if (ev.type === 'override' && ev.imageId) image(ev.imageId).overrides.push(ev);
   }
   for (const im of images.values()) im.accepted = im.finalReviews.length ? im.finalReviews.slice().sort(bySeq).at(-1).accepted : null;
+  // 整图裁定（只看整图级条款，口径同清单判定规则「[硬] 条款任一 fail 即整图 reject，partial 不否决」）：同一图同一条有多位评审员时取最严；
+  // [软] 条款只提示不否决（hard !== false 的都当硬条款）。imageResult ∈ fail｜pass，没有整图级评审的是 null；imagePartial＝判了 partial 的硬条款数
+  const WORST = { pass: 1, partial: 2, fail: 3 };
+  for (const im of images.values()) {
+    const worst = new Map();
+    for (const r of im.imageReviews) worst.set(r.clause, Math.max(worst.get(r.clause) || 0, WORST[r.verdict] || 0));
+    const hardOf = clause => im.imageReviews.some(r => r.clause === clause && r.hard !== false);
+    const hard = [...worst.entries()].filter(([clause]) => hardOf(clause)).map(([, w]) => w);
+    im.imageResult = !worst.size ? null : hard.includes(3) ? 'fail' : 'pass';
+    im.imagePartial = hard.filter(w => w === 2).length;
+  }
 
   const blocks = new Map(), pending = [], ready = [], impacted = [];
   const counts = { byType: {}, byStatus: {} };
@@ -206,8 +223,11 @@ export function recompute(events, { bank } = {}) {
       for (const imageId of hitImages) {
         const rvSeqs = reviewsOf(rev, model).filter(e => e.imageId === imageId && clauseKeyOf(e, check) === c.key).map(e => e.seq);
         const at = attributed.find(a => a.imageId === imageId && rvSeqs.some(s => a.reviewRef != null && String(a.reviewRef) === String(s)));
+        // 归因的人看什么：计败那几条评审的评审员与证据（同图同款多位评审员时并列，各截一段）
+        const dirty = reviewsOf(rev, model).filter(e => e.imageId === imageId && clauseKeyOf(e, check) === c.key && e.verdict !== 'pass');
         pending.push({ key, kind: st.kind, id: st.id, rev, model, imageId, character: images.get(imageId)?.character || null, clause: c.text, clauseKey: c.key, reviewSeqs: rvSeqs,
-          partialAsFail: !c.failImages.includes(imageId), attribution: at?.attribution || null, state: at?.attribution === 'block' ? 'awaitingConfirm' : 'unattributed' });
+          partialAsFail: !c.failImages.includes(imageId), attribution: at?.attribution || null, state: at?.attribution === 'block' ? 'awaitingConfirm' : 'unattributed',
+          reviewer: [...new Set(dirty.map(e => e.reviewer).filter(Boolean))], evidence: [...new Set(dirty.map(e => String(e.evidence || '').trim()).filter(Boolean))].map(x => x.length > 120 ? x.slice(0, 120) + '…' : x).join('／') });
       }
     }
     // ---- 转正进度：候选件里已有模型段满足口径、还没落 promote 的 ----
@@ -272,6 +292,8 @@ export function healthCheck(ledger, { bank, quota = 1 } = {}) {
   if (ledger.dropped) W(`台账里有 ${ledger.dropped} 行 eventId 重复，重算时已去重`);
   for (const ev of ledger.events) {
     if (!EVENT_TYPES.includes(ev.type)) E(`未知事件类型 ${ev.type}（seq ${ev.seq}）`);
+    if (ev.type === 'review' && !ev.block?.id && ev.scope !== 'image') E(`review（seq ${ev.seq}）没有积木，也没标 scope=image——整图级条款才不带积木`);
+    if (ev.type === 'review' && ev.scope === 'image' && ev.block?.id) E(`review（seq ${ev.seq}）既带积木又标 scope=image，二者只能有其一`);
     if (ev.block?.id && bank) {
       const kind = ev.block.kind || 'block';
       const known = kind === 'block' ? bank.byId.has(ev.block.id) : kind === 'ensemble' ? Boolean(bank.ensembleById?.has(ev.block.id)) : false;
