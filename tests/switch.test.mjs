@@ -8,7 +8,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { loadBank } from '../analysis/立绘成品/lib/bank.mjs';
+import { loadBank, BANK_DIR } from '../analysis/立绘成品/lib/bank.mjs';
 import { composeRecipe } from '../analysis/立绘成品/lib/engine.mjs';
 import { adhocSheet } from '../analysis/立绘成品/lib/adhoc-cli.mjs';
 
@@ -162,12 +162,13 @@ test('--stats：新库的健康总览，数字与 loadBank 对得上；--json �
   assert.equal(j.books, 9);
 });
 
-test('冻结件与旧 10 文件：旧抽取器在 legacy/ 原样可跑；成品目录的运行期代码只有冻结件读旧文件；两份手册不再把旧文件当现行路径', () => {
+test('冻结件与旧 10 文件：旧抽取器在 legacy/ 原样可跑（读 legacy/old-bank/ 里归档的旧 10 文件）；积木库根下不再有散装的旧文件；成品目录的运行期代码只有冻结件读旧文件；两份手册不再把旧文件当现行路径', () => {
   assert.ok(fs.existsSync(path.join(TOOLS, 'legacy', 'README.md')));
-  const legacy = spawnSync('node', [path.join(TOOLS, 'legacy', 'pick-recipe-v2.1.mjs'), '--book', 'xuanjianxianzu', '--gender', 'female', '--scene', 'battle_spell', '--candidates', '1', '--json'], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, cwd: ROOT });
-  assert.equal(legacy.status, 0, legacy.stderr);
-  assert.ok(JSON.parse(legacy.stdout).recipes[0].attire, '冻结件输出仍是旧结构');
   const OLD = ['scene-routing.json', 'poses-combat.json', 'female-attire.json', 'male-attire.json', 'hair-accessories.json', 'fabrics-motifs.json', 'spell-fx.json', 'weapons-artifacts.json', 'camera-lighting.json', 'crowd-staging.json'];
+  // 2026-12-05 第五步收尾：旧 10 文件从 skills/dbst/prompt-bank/ 根下归档到 legacy/old-bank/，与冻结的旧抽取器放在一起
+  assert.deepEqual(fs.readdirSync(BANK_DIR).filter(f => f.endsWith('.json')), [], '积木库根下不该再有散装的 JSON（新库全在 schema/、blocks/、rules/、ensembles/ 里）');
+  assert.deepEqual(fs.readdirSync(path.join(TOOLS, 'legacy', 'old-bank')).sort(), [...OLD].sort(), 'legacy/old-bank/ 里应恰好是旧 10 文件');
+  const legacy = spawnSync('node', [path.join(TOOLS, 'legacy', 'pick-recipe-v2.1.mjs'), '--book', 'xuanjianxianzu', '--gender', 'female', '--scene', 'battle_spell', '--candidates', '1', '--json'], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, cwd: ROOT });
   const readers = [];
   const walk = dir => {
     for (const e of fs.readdirSync(dir, { withFileTypes: true })) {

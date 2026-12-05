@@ -179,9 +179,9 @@ node analysis/立绘成品/audit.mjs                             # 全链一致�
 | [`skills/dbst/校准-占幅口径.md`](校准-占幅口径.md) | 占幅数值带全局降软裁定 |
 | [`skills/dbst/REFERENCES.md`](REFERENCES.md) | 外部词汇库与 Seedream 官方指南索引（按需在线查，不预拉） |
 | [`skills/dbst/scripts/gen-portrait.mjs`](scripts/gen-portrait.mjs) | 底层单张生成（health / t2i / i2i 多图输入；新协议无水印原图直出，仅旧通道回退才跑 `remove_wm.py`） |
-| [`skills/dbst/prompt-bank/`](prompt-bank/) | 提示词积木库（2026-12-05 切换后的新库）：`schema/`（积木骨架、档案骨架、词表）＋ `blocks/`（按槽位分文件，21 个槽位共 788 条：主装束 / 领口 / 袖型 / 下摆 / 鞋履 / 外披 / 发型 / 头面 / 腰饰 / 配饰 / 体态 / 面料 / 纹样 / 姿势 / 兵器 / 法术特效 / 远景配角 / 镜头机位 / 光影 / 留白；另有 4 个名场面图占位文件）＋ `rules/`（槽位表、场景路由与书目映射、流派互斥与 12 条文本互斥对等搭配规则）＋ `ensembles/`（成套搭配）；根下 10 张旧格式 JSON 冻结只读，只给旧抽取器冻结件与回环测试用 |
+| [`skills/dbst/prompt-bank/`](prompt-bank/) | 提示词积木库（2026-12-05 切换后的新库）：`schema/`（积木骨架、档案骨架、词表）＋ `blocks/`（按槽位分文件，21 个槽位共 788 条：主装束 / 领口 / 袖型 / 下摆 / 鞋履 / 外披 / 发型 / 头面 / 腰饰 / 配饰 / 体态 / 面料 / 纹样 / 姿势 / 兵器 / 法术特效 / 远景配角 / 镜头机位 / 光影 / 留白；另有 4 个名场面图占位文件）＋ `rules/`（槽位表、场景路由与书目映射、流派互斥与 12 条文本互斥对等搭配规则）＋ `ensembles/`（成套搭配）；根下不再放散装的 JSON，旧格式那 10 张已归档到 `analysis/立绘成品/legacy/old-bank/` |
 | `analysis/立绘成品/pick-recipe.mjs` | 建档期配方抽选器（新引擎）：`--character <书id>/<人物id>` 读人物档案 sheet.json 出配方，六种搭配方式 `--strategy`，`--record` 落账、`--draft` 拼三件套草稿；固定项不抽、通配项 least-used 轮换＋批内去重＋同次候选不重样；手位合同联合选取；身份词条闸；世界观闸；`--book … --scene …` 临时语境（只读不落账）；`--coverage` 槽位覆盖度矩阵 |
-| `analysis/立绘成品/legacy/` | 冻结件：旧抽取器 v2.1（读旧 10 张 JSON），只给新旧引擎对比与统一自测复跑旧配方用 |
+| `analysis/立绘成品/legacy/` | 冻结件：旧抽取器 v2.1 与它读的旧格式积木库 `old-bank/`（10 张 JSON，2026-12-05 归档），只给新旧引擎对比、回环测试与统一自测复跑旧配方用 |
 | `analysis/立绘成品/style-ref.json` | 9 书垫图正式映射 |
 | `analysis/立绘成品/check-design.mjs` | 书目设计语言机器闸（`--lock` / `--all` / 逐人校验） |
 | `analysis/立绘成品/gen-batch.mjs` | 批量出图驱动（默认 `Seedream 5.0 Flash`，支持 `--model` / `--scene` / `--ref` / 对照与局部改绘模式） |

@@ -29,7 +29,9 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 const ROOT = path.resolve(import.meta.dirname, '..', '..', '..');          // 本文件在 legacy/ 下，比原位置多退一层
-export const BANK_DIR = path.join(ROOT, 'skills', 'dbst', 'prompt-bank');
+// 旧 10 张 JSON 在第五步收尾（2026-12-05）从 skills/dbst/prompt-bank/ 根下归档到本目录的 old-bank/，与冻结件放在一起；
+// 这里改成读归档位置，其余逻辑一字未动
+export const BANK_DIR = path.join(import.meta.dirname, 'old-bank');
 const BOOKS_DATA_DIR = path.join(ROOT, 'plugin', 'data', 'books');
 const WORK_BOOKS_DIR = path.join(import.meta.dirname, '..', 'books');
 

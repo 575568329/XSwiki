@@ -32,7 +32,7 @@
 | **[SwotAtmk/infinite-creation](https://github.com/SwotAtmk/infinite-creation)**（`skills/prompt-bozo`） | 即梦 AI 优化：女性汉服朝代详解＋男性秦汉唐宋明战甲/武将装备细节＋运镜 | ✅ 同上，已提炼入 `prompt-bank/` |
 | **[irenerachel/fight-prompt-director](https://github.com/irenerachel/fight-prompt-director)** | 战斗动作导演框架（单人突围/双人攻防/远程能量对抗/以一敌多＋动作阶段镜头） | ✅ 同上，已提炼入 `prompt-bank/` |
 
-> **2026-12-05 积木库切换**：上面五行来源提炼出的条目，现在都在 `skills/dbst/prompt-bank/blocks/` 的各槽位文件里（按槽位分文件的新库：`blocks/`＋`rules/`＋`schema/`）；`prompt-bank/` 根下那 10 张旧格式 JSON 冻结只读，只给旧抽取器冻结件（`analysis/立绘成品/legacy/`）与回环测试用。再提炼新词一律写进对应槽位文件，走台账。
+> **2026-12-05 积木库切换**：上面五行来源提炼出的条目，现在都在 `skills/dbst/prompt-bank/blocks/` 的各槽位文件里（按槽位分文件的新库：`blocks/`＋`rules/`＋`schema/`）；旧格式那 10 张 JSON 已归档到 `analysis/立绘成品/legacy/old-bank/`，只给旧抽取器冻结件（`analysis/立绘成品/legacy/`）与回环测试用。再提炼新词一律写进对应槽位文件，走台账。
 
 ## 透纱与材质（Seedream 提示词写法；2026-12-01 透纱专项时检索）
 

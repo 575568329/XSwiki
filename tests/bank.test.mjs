@@ -17,6 +17,8 @@ import { serialize } from '../analysis/立绘成品/ser-bank.mjs';
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const TOOLS = path.join(ROOT, 'analysis', '立绘成品');
 const LEGACY_FILES = ['camera-lighting', 'crowd-staging', 'fabrics-motifs', 'female-attire', 'hair-accessories', 'male-attire', 'poses-combat', 'scene-routing', 'spell-fx', 'weapons-artifacts'];
+const OLD_BANK_DIR = path.join(TOOLS, 'legacy', 'old-bank');                  // 旧 10 文件的归档位置（2026-12-05 第五步收尾从 prompt-bank/ 根下搬来，与冻结的旧抽取器放在一起）
+const oldFile = f => path.join(OLD_BANK_DIR, f + '.json');
 const bank = loadBank();                                   // 新库（blocks/rules/schema）
 const runTool = (tool, args) => spawnSync('node', [path.join(TOOLS, tool), ...args], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
 const entryGroups = d => Object.entries(d).filter(([, v]) => Array.isArray(v) && v[0] && typeof v[0] === 'object' && v[0].id);
@@ -74,7 +76,7 @@ test('validate-bank：仓库里的新库退出码 0，第二步打标已完成�
 test('新库积木 id 集合与旧 10 文件条目 id 集合完全相同（788 条积木 + 14 条 globalConflicts，一条不多一条不少）', () => {
   const oldIds = [];
   for (const f of LEGACY_FILES) {
-    const d = JSON.parse(fs.readFileSync(path.join(BANK_DIR, f + '.json'), 'utf8'));
+    const d = JSON.parse(fs.readFileSync(oldFile(f), 'utf8'));
     for (const [, arr] of entryGroups(d)) for (const it of arr) oldIds.push(it.id);
   }
   const blockIds = [];
@@ -111,7 +113,7 @@ test('round-trip：export-legacy 导出到临时目录，10 个文件与现存 1
     const diffList = [];
     const groupsOf = d => Object.entries(d).filter(([, v]) => Array.isArray(v) && v[0] && typeof v[0] === 'object' && v[0].id);
     for (const f of LEGACY_FILES) {
-      const oldNorm = foldEntryScenes(JSON.parse(fs.readFileSync(path.join(BANK_DIR, f + '.json'), 'utf8')));
+      const oldNorm = foldEntryScenes(JSON.parse(fs.readFileSync(oldFile(f), 'utf8')));
       const expText = fs.readFileSync(path.join(out, f + '.json'), 'utf8');
       const expNorm = foldEntryScenes(JSON.parse(expText));
       for (const [g, arr] of groupsOf(oldNorm)) {
