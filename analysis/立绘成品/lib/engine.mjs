@@ -1254,7 +1254,10 @@ export function composeRecipe(bank, sheet, opts = {}) {
     };
     const rec = key => ((key === 'vignette' ? sceneCfg.vignette : sceneCfg.recommendedDimensions?.[ctx.gender]?.[key]) || []).map(x => String(x).split('（')[0]);
     const forceTake = it => { if (it && !picks.some(p => p.id === it.id)) take(it, it.slot, 'bind'); return it; };
-    const camOk = it => !/半身构图/.test(txt(it)) && CAMERA_POSE_NEED.every(([need, cue]) => !need.test(txt(it)) || cue.test(poseTxt));
+    // 机位文案预设了画面前缘有对手（过肩机位）时，本套得有对手类配角、或档案场景里写着对手
+    // （2026-12-05 统一自测：单人独处的星空古路场面抽到了「过肩对手景机位」，清单却把「虚化对手肩背」列成硬条款）
+    const hasFoe = Boolean((crowdItem && /对手|敌手|敌人|敌修|对峙/.test(txt(crowdItem))) || /对手|敌手|敌人|对峙|迎战/.test(`${ctx.sceneFixed?.action || ''}${ctx.sceneFixed?.place || ''}`));
+    const camOk = it => !/半身构图/.test(txt(it)) && CAMERA_POSE_NEED.every(([need, cue]) => !need.test(txt(it)) || cue.test(poseTxt)) && (hasFoe || !/过肩|对手|敌手/.test(txt(it)));
     let camera = null;
     if (occupied.has('camera')) {
       // 机位被钉死或由成套锁定：不抽，只核对前提（只提醒——选它的人已经定了）

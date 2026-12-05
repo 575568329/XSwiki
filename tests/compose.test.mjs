@@ -83,8 +83,12 @@ test('盲审清单：书目辨识度排第一（check-design 依赖的格式）�
   assert.ok(lines[0].startsWith('1. [硬] 书目辨识度（≥3 锚）：①服制锚——'), lines[0]);
   for (const w of ['羽氅', '紫丝绦', '淡墨黑云玄纹']) assert.ok(lines[0].includes(w), `书目辨识度应含 ${w}：${lines[0]}`);
   assert.ok(lines[0].includes('②色彩锚——画面以鉴铜青灰、素白与淡墨为基调') && lines[0].includes('③场景锚——'), lines[0]);
-  assert.ok(d.checklist.includes('2. [硬] 姿势粗类＝站：御风临阶'), '粗类写站');
-  assert.ok(d.checklist.includes(`3. [硬] 手位合同：${baiyueSheet.postureFixed.hands}`));
+  assert.ok(d.checklist.includes('[硬] 姿势粗类＝站：御风临阶'), '粗类写站');
+  assert.ok(d.checklist.includes(`[硬] 手位合同：${baiyueSheet.postureFixed.hands}`));
+  // 档案事实也进清单（2026-12-05 统一自测补）：发色发长是硬条款，推定的场景动态与面容神态是软条款
+  assert.ok(d.checklist.includes('[硬] 外貌事实（档案）：头发乌黑、长发；'), '档案的发色发长进清单');
+  assert.ok(d.checklist.includes('[软] 场景动态（档案推定）：'), '推定的场景动态是软条款');
+  assert.ok(d.checklist.includes('[软] 面容神态（档案）：面容姣好清丽'), '面容神态是软条款');
   assert.ok(d.checklist.includes('[硬] 腰饰·紫丝绦（ha_wai_04）（原文 `#947`）：'), '原文固定项带出处');
   assert.ok(d.checklist.includes('[硬] 纹样·淡墨黑云玄纹（mo_ink_black_clouds）（原文 `#940`）：'));
   assert.ok(d.checklist.includes('[硬] 配角叙事填充规范·'), '配角条款用专名');

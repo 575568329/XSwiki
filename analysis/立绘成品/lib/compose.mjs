@@ -199,6 +199,15 @@ export function composeDrafts(bank, res, opts = {}) {
   const inferredNames = namesWhere(x => x.fixed && x.confidence !== 'stated' && x.source !== 'appearance');
   const clause = [];
   clause.push(`1. [硬] 书目辨识度（≥3 锚）：①服制锚——${[...new Set([...costumeHits, ...statedNames])].join('、') || '（提示词里没有本书服制／纹样锚词，写词的人从 design-lock 的 anchors.costume／motif 里挑贴合人物的补进提示词）'}；②色彩锚——${(palette.contractSentence || '（本书没有色彩谱合同句）').replace(/。$/, '')}；③场景锚——${[...new Set([...sceneHits, scene.place, scene.name])].filter(Boolean).join('、') || '（档案没有写场景，写词的人从 design-lock 的 anchors.scene 里挑）'}。`);
+  // 档案里的原文事实也要进清单（2026-12-05 统一自测：自动清单只列积木，黑发披散、头顶悬鼎这类身份事实一条都没有，而已入库的人工清单里它们正是硬条款）
+  const factBits = [];
+  if (a.eyes) factBits.push(EYE_ZH[a.eyes]);
+  const hairFactZh = [a.hair?.color && HAIR_ZH[a.hair.color], a.hair?.length && HAIR_LEN_ZH[a.hair.length]].filter(Boolean).join('、');
+  if (hairFactZh) factBits.push(`头发${hairFactZh}`);
+  for (const x of hairEntries.filter(x => x.kind === 'text')) factBits.push(zhOf(x));
+  if (factBits.length) clause.push(`${clause.length + 1}. [硬] 外貌事实（档案）：${factBits.join('；')}；与其中任一条不符即 fail。`);
+  if (scene.action) clause.push(`${clause.length + 1}. ${scene.confidence === 'stated' ? '[硬]' : '[软]'} 场景动态（档案${scene.confidence === 'stated' ? '原文' : '推定'}）：${scene.action}${scene.confidence === 'stated' ? '；画面里的动作与标志性景物与这句不符即 fail' : '；协调即可'}。`);
+  if (prose(a.face)) clause.push(`${clause.length + 1}. [软] 面容神态（档案）：${prose(a.face)}；神态相近即可，不以审美口味否决。`);
   if (rc.pose) clause.push(`${clause.length + 1}. [硬] 姿势粗类${poseClass ? `＝${poseClass}` : ''}：${poseZh}；画成与合同粗类不一致即 fail。`);
   if (handSentence) clause.push(`${clause.length + 1}. [硬] 手位合同：${handSentence}；出现第三只手、或任一只手与合同不符即 fail，此项不设 partial。`);
   if (rc.weapon) {
