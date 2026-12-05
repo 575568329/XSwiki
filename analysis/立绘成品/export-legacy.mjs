@@ -88,7 +88,8 @@ const CROWD_KEYS = ['id', 'name', 'zh', 'en', 'worlds', 'scenes', 'separationRul
 const FX_KEYS = ['id', 'name', 'element', 'zh', 'en', 'styleChannel', 'antiCG', 'scenes', 'verified', 'worlds', 'needsType', 'identity'];
 const POSE_KEYS = ['id', 'name', 'poseClass', 'facing', 'gender', 'vibes', 'scenes', 'bodyFocus', 'zh', 'highKick', 'flexibility', 'en', 'verified', 'kind', 'handUse', 'left', 'right', 'held', 'needsSleeves', 'worlds'];
 const WEAPON_KEYS = ['id', 'name', 'zh', 'en', 'worlds', 'grip', 'safetyNote', 'scenes', 'verified', 'hand', 'type', 'gripText', 'handsFree', 'element'];
-const GROUP_FIELDS = {
+// 每个旧分组回吐哪些字段（tests/bank.test.mjs 的 round-trip 也读它：改了账却不现差异的条目，只有改的字段全不在这一组的回吐表里才算对账）
+export const GROUP_FIELDS = {
   camera_angles: ['id', 'name', 'zh', 'en', 'usage', 'scenes', 'worlds', 'styleChannel'],
   lighting_sculpt: ['id', 'name', 'zh', 'en', 'usage', 'scenes', 'worlds', 'books', 'verified', 'styleChannel', 'binds'],
   vignette_margins: ['id', 'name', 'zh', 'en', 'usage', 'scenes', 'verified', 'styleChannel', 'worlds'],
@@ -118,6 +119,13 @@ const GROUP_FIELDS = {
 };
 // 模板键 → 取值来源（默认 attrs 同名回吐；facets 类单列）
 const FACET_KEYS = new Set(['worlds', 'scenes', 'vibes', 'books', 'roleTypes', 'gender', 'level', 'family', 'families']);
+// 一个改动字段（台账 edit 事件的 fields 写法，如 facets.books、attrs.covers、zh）落在旧条目的哪些键上；空数组＝旧格式不回吐这个字段
+export function legacyKeysOf(field) {
+  const [top, sub] = String(field).split('.');
+  if (top === 'facets') return FACET_KEYS.has(sub) ? (sub === 'families' ? ['families', 'family'] : [sub]) : [];
+  if (top === 'attrs') return [sub];
+  return ['id', 'name', 'zh', 'en', 'note'].includes(top) ? [top] : top === 'status' ? ['verified'] : [];
+}
 const FROM_NOTE = new Set(['usage', 'note']);   // 相机三组的 usage 与面料组的 note 都存在新库顶层 note
 
 // ---------- 条目回吐：新骨架 → 旧条目（按模板键序，缺的字段整键省略） ----------

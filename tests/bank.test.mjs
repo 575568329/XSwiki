@@ -11,7 +11,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { loadBank, foldScenes, deriveOccasion, BANK_DIR } from '../analysis/立绘成品/lib/bank.mjs';
-import { serializeLegacy } from '../analysis/立绘成品/export-legacy.mjs';
+import { serializeLegacy, GROUP_FIELDS, legacyKeysOf } from '../analysis/立绘成品/export-legacy.mjs';
 import { serialize } from '../analysis/立绘成品/ser-bank.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -88,7 +88,7 @@ test('新库积木 id 集合与旧 10 文件条目 id 集合完全相同（788 �
   assert.deepEqual(gcIds.slice().sort(), oldIds.filter(id => id.startsWith('gc_')).sort(), 'globalConflicts 14 条应原样随 compatibility 迁移');
 });
 
-test('round-trip：export-legacy 导出到临时目录，10 个文件与现存 10 个文件按台账规则等价——rev=1 积木逐条等价一条不差；rev>1 允许不一样但须逐条列出、每条能在台账找到对应 edit 事件、条数与台账 edit 过的积木数对得上（2026-12-04 起新库是源头，被改过的积木本就该和旧文件不一样）', () => {
+test('round-trip：export-legacy 导出到临时目录，10 个文件与现存 10 个文件按台账规则等价——rev=1 积木逐条等价一条不差；rev>1 允许不一样但须逐条列出、每条能在台账找到对应 edit 事件；改过账的积木要么现差异、要么改的字段全不在旧格式回吐表里（2026-12-04 起新库是源头，被改过的积木本就该和旧文件不一样）', () => {
   const out = inTemp('bank-rt-');
   try {
     const r = runTool('export-legacy.mjs', ['--out', out]);
@@ -97,20 +97,26 @@ test('round-trip：export-legacy 导出到临时目录，10 个文件与现存 1
     const again = runTool('export-legacy.mjs', ['--out', out]);
     assert.equal(again.status, 1, '目标目录非空时应拒绝（防覆盖）');
     assert.ok(again.stderr.includes('E: output dir not empty'), '拒绝信息应行首 E:');
-    // 台账里 edit 过的积木集合（analysis/立绘成品/ledger/events-*.jsonl，type=edit 的 block.id，只读）
+    // 台账里 edit 过的积木集合与其每次改动的字段（analysis/立绘成品/ledger/events-*.jsonl，只读）
     const ledgerDir = path.join(ROOT, 'analysis', '立绘成品', 'ledger');
     const editIds = new Set();
+    const editFields = new Map();                             // 积木 id → [每次 edit 事件的 fields]
     for (const lf of fs.readdirSync(ledgerDir)) {
       if (!/^events-\d{4}\.jsonl$/.test(lf)) continue;
       for (const line of fs.readFileSync(path.join(ledgerDir, lf), 'utf8').split('\n')) {
         if (!line.trim()) continue;
         const ev = JSON.parse(line);
-        if (ev.type === 'edit' && ev.block?.kind === 'block') editIds.add(ev.block.id);
+        if (ev.type === 'edit' && ev.block?.kind === 'block') {
+          editIds.add(ev.block.id);
+          if (!editFields.has(ev.block.id)) editFields.set(ev.block.id, []);
+          editFields.get(ev.block.id).push(ev.fields);
+        }
       }
     }
     // 逐文件、逐组、逐条比对（场景键折规范键、条目顺序一致）；差异条目按台账规则放行并记录
     const diffIds = new Set();
     const diffList = [];
+    const groupOf = new Map();                                // 积木 id → 旧分组（f#g），给下面「改了账却不现差异」的核对用
     const groupsOf = d => Object.entries(d).filter(([, v]) => Array.isArray(v) && v[0] && typeof v[0] === 'object' && v[0].id);
     for (const f of LEGACY_FILES) {
       const oldNorm = foldEntryScenes(JSON.parse(fs.readFileSync(oldFile(f), 'utf8')));
@@ -121,6 +127,7 @@ test('round-trip：export-legacy 导出到临时目录，10 个文件与现存 1
         assert.ok(expArr, `${f}#${g} 导出缺该数组`);
         assert.equal(expArr.length, arr.length, `${f}#${g} 条目数应与旧文件一致`);
         for (let i = 0; i < arr.length; i++) {
+          if (arr[i]?.id) groupOf.set(arr[i].id, `${f}#${g}`);
           if (JSON.stringify(arr[i]) === JSON.stringify(expArr[i])) continue;
           const id = arr[i]?.id;
           diffList.push(`${f}#${g}[${i}] ${id}`);
@@ -136,7 +143,21 @@ test('round-trip：export-legacy 导出到临时目录，10 个文件与现存 1
     }
     if (diffList.length) console.log('  round-trip 差异条目（rev>1，须与台账 edit 事件对账）：' + diffList.join('；'));
     for (const id of diffIds) assert.ok(editIds.has(id), `差异条目 ${id} 在台账里没有对应 edit 事件（${ledgerDir}）——rev>1 的每条差异都必须有账`);
-    assert.equal(diffIds.size, editIds.size, `差异条目数 ${diffIds.size} 应与台账 edit 过的积木数 ${editIds.size} 对得上（改了没现差异、有差异没改账都算不对账）：差异=[${[...diffIds].join('、')}] 台账=[${[...editIds].join('、')}]`);
+    // 改过账却不现差异的积木：新库里有、旧格式不回吐的字段（组合件占槽 attrs.covers、槽位 slot、hems_legs 组没有的 gender……）。
+    // 每一次 edit 事件列出的字段都得落在这个积木所属旧分组的回吐表之外，才算「改了账、旧文件本就该看不出」；有一个字段在回吐表里却没现差异，仍是「改了没现差异」
+    const group = g => GROUP_FIELDS[g.split('#')[1]] || [];
+    const hiddenIds = [...editIds].filter(id => !diffIds.has(id));
+    if (hiddenIds.length) console.log('  round-trip 改过账而导出不显差异的积木（改的字段不在旧格式回吐表里）：' + hiddenIds.map(id => `${id}（${(editFields.get(id) || []).map(fs_ => fs_.join('+')).join('；')}）`).join('、'));
+    for (const id of hiddenIds) {
+      const g = groupOf.get(id);
+      assert.ok(g, `改过账的积木 ${id} 不在旧 10 文件的任何分组里`);
+      for (const fields of editFields.get(id) || []) {
+        assert.ok(Array.isArray(fields) && fields.length, `${id} 的 edit 事件没列 fields——改了账却不现差异的，要靠 fields 逐个核对是不是旧格式不回吐的字段`);
+        const shown = fields.flatMap(fld => legacyKeysOf(fld)).filter(k => group(g).includes(k));
+        assert.deepEqual(shown, [], `${id}（${g}）改过账却没有现差异，而改动的字段里有旧格式回吐的：${shown.join('、')}——改了没现差异算不对账`);
+      }
+    }
+    assert.equal(diffIds.size + hiddenIds.length, editIds.size, `差异条目数 ${diffIds.size}＋导出不显差异 ${hiddenIds.length} 应与台账 edit 过的积木数 ${editIds.size} 对得上：差异=[${[...diffIds].join('、')}] 不显=[${hiddenIds.join('、')}] 台账=[${[...editIds].join('、')}]`);
   } finally {
     fs.rmSync(out, { recursive: true, force: true });
   }

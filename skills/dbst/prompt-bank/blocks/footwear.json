@@ -54,12 +54,13 @@
         "裙裾之下露出双足,双足赤裸不穿鞋袜",
         "足尖点在水面波光之上"
       ],
-      "rev": 1,
-      "status": "verified",
+      "rev": 2,
+      "status": "retired",
       "provenance": {
         "channel": "work",
         "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
-      }
+      },
+      "note": "2026-12-05 同件拆条合并：已并入 ha_wai_11（同件同值，可用范围以那条为准）。"
     },
     {
       "id": "fa_hem_14",
@@ -227,7 +228,8 @@
       "facets": {
         "worlds": [
           "eastern_tribal",
-          "eastern_xianxia"
+          "eastern_xianxia",
+          "eastern_imperial"
         ],
         "scenes": [
           "travel_water_wind",
@@ -243,9 +245,6 @@
         "families": [
           "ethereal_boudoir",
           "martial"
-        ],
-        "gender": [
-          "female"
         ],
         "level": 2
       },
@@ -267,12 +266,13 @@
         "双足赤裸",
         "脚踝上系一对黄铜铃铛"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "work",
         "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
-      }
+      },
+      "note": "2026-12-05 同件拆条合并：与 ha_wai_17 并成这一条，性别／书目／世界／场景取两边的并集（等于两条并存时的实际可用范围）。"
     },
     {
       "id": "fa_hem_22",
@@ -375,12 +375,13 @@
         "云头形鞋头缀珠",
         "裙摆开衩处露出履头"
       ],
-      "rev": 1,
-      "status": "verified",
+      "rev": 2,
+      "status": "retired",
       "provenance": {
         "channel": "work",
         "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
-      }
+      },
+      "note": "2026-12-05 同件拆条合并：已并入 ha_wai_13（同件同值，可用范围以那条为准）。"
     },
     {
       "id": "fa_hem_24",
@@ -407,9 +408,6 @@
           "martial",
           "fitted_gown"
         ],
-        "gender": [
-          "female"
-        ],
         "level": 1
       },
       "attrs": {
@@ -432,12 +430,13 @@
         "靴筒裹住小腿",
         "靴口镶白绒、绒毛翻出"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "work",
         "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
-      }
+      },
+      "note": "2026-12-05 同件拆条合并：与 ha_wai_09 并成这一条，性别／书目／世界／场景取两边的并集（等于两条并存时的实际可用范围）。"
     },
     {
       "id": "fa_hem_25",
@@ -463,9 +462,6 @@
         "families": [
           "martial"
         ],
-        "gender": [
-          "female"
-        ],
         "level": 1
       },
       "attrs": {
@@ -488,12 +484,13 @@
         "靴筒裹胫至膝",
         "靴面有兽首暗纹"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "work",
         "source": "存量迁移：skills/dbst/prompt-bank/female-attire.json#hems_legs"
-      }
+      },
+      "note": "2026-12-05 同件拆条合并：与 ha_wai_10 并成这一条，性别／书目／世界／场景取两边的并集（等于两条并存时的实际可用范围）。"
     },
     {
       "id": "ha_wai_08",
@@ -582,12 +579,13 @@
         "靴口镶白绒",
         "靴筒裹住小腿"
       ],
-      "rev": 1,
-      "status": "verified",
+      "rev": 2,
+      "status": "retired",
       "provenance": {
         "channel": "work",
         "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
-      }
+      },
+      "note": "2026-12-05 同件拆条合并：已并入 fa_hem_24（同件同值，可用范围以那条为准）。"
     },
     {
       "id": "ha_wai_10",
@@ -629,12 +627,13 @@
         "乌金色战靴",
         "靴帮上延护住小腿胫部"
       ],
-      "rev": 1,
-      "status": "verified",
+      "rev": 2,
+      "status": "retired",
       "provenance": {
         "channel": "work",
         "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
-      }
+      },
+      "note": "2026-12-05 同件拆条合并：已并入 fa_hem_25（同件同值，可用范围以那条为准）。"
     },
     {
       "id": "ha_wai_11",
@@ -652,7 +651,8 @@
           "boudoir_leisure"
         ],
         "books": [
-          "zhetian"
+          "zhetian",
+          "xuanjianxianzu"
         ],
         "vibes": [
           "清冷",
@@ -677,12 +677,13 @@
         "双足赤裸",
         "足踏在水面波光之上"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "work",
         "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
-      }
+      },
+      "note": "2026-12-05 同件拆条合并：与 fa_hem_10 并成这一条，性别／书目／世界／场景取两边的并集（等于两条并存时的实际可用范围）。"
     },
     {
       "id": "ha_wai_12",
@@ -861,12 +862,13 @@
         "脚踝上环着铃铛",
         "铃铛为黄铜色"
       ],
-      "rev": 1,
-      "status": "verified",
+      "rev": 2,
+      "status": "retired",
       "provenance": {
         "channel": "work",
         "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
-      }
+      },
+      "note": "2026-12-05 同件拆条合并：已并入 fa_hem_21（同件同值，可用范围以那条为准）。"
     },
     {
       "id": "ha_wai_23",

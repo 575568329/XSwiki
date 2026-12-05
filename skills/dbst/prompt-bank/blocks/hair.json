@@ -741,14 +741,17 @@
           "head"
         ],
         "formality": 2,
-        "layer": "head"
+        "layer": "head",
+        "covers": [
+          "headwear"
+        ]
       },
       "check": [
         "淡金发在低处挽成髻",
         "软帽压在发髻上，盖住发髻",
         "帽纱垂落"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "work",
@@ -1751,8 +1754,8 @@
       "id": "ha_mal_07",
       "slot": "hair",
       "name": "霜白长须高髻",
-      "zh": "霜白长须垂胸，白发高髻，捋须而立",
-      "en": "frost-white beard to the chest over a white topknot, stroking his beard",
+      "zh": "霜白长须垂胸，白发高髻",
+      "en": "frost-white beard to the chest over a white topknot",
       "facets": {
         "worlds": [
           "eastern_xianxia"
@@ -1788,15 +1791,15 @@
       },
       "check": [
         "霜白长须垂到胸前",
-        "白发在头顶挽成高髻",
-        "手捋在长须上"
+        "白发在头顶挽成高髻"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "work",
         "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#male_hair"
-      }
+      },
+      "note": "2026-12-05 归槽复审：去掉「捋须而立／stroking his beard」——手位归姿势×兵器的手位合同管，发式件里写手位动作会与姿势打架。"
     },
     {
       "id": "ha_mal_08",

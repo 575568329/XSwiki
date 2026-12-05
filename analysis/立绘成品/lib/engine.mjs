@@ -293,13 +293,15 @@ const foldsTo = (values, canonical, aliases) => [...new Set((values || []).flatM
 const factMatch = (word, facts) => facts.some(f => word.includes(f) || f.includes(word));
 
 // 同件拆条：六项属性（warmth/formality/layer/season/exposure/figure）相同，且名字相同或互为包含（「脚环铜铃赤足」与「脚环铜铃」）的两条
-// 视为一件（设计稿「挂账事项的处置」第 3 条，共 5 对鞋履）。性别、书目、世界、场景取并集——等于旧库里两条并存时的实际可用范围；
-// 同一套配方里不重复抽
+// 视为一件（设计稿「挂账事项的处置」第 3 条）。性别、书目、世界、场景取并集——等于旧库里两条并存时的实际可用范围；
+// 同一套配方里不重复抽。存量那 5 对鞋履已于 2026-12-05 并成一条（并掉的记 retired，不在这里算：停用的不在轮换里），
+// 这条规则留给今后新拆出来的同件
 export function buildTwins(bank) {
   const SIX = ['warmth', 'formality', 'layer', 'season', 'exposure', 'figure'];
   const key = it => JSON.stringify(SIX.map(k => k === 'season' ? [...(it.attrs?.season || [])].sort() : it.attrs?.[k] ?? null));
   const groups = new Map();
   for (const it of bank.byId.values()) {
+    if (it.status === 'retired') continue;                           // 停用的不在轮换里，不算同件对
     if (!it.name || SIX.every(k => it.attrs?.[k] === undefined)) continue;      // 六项全空的条目（姿势/机位等）不参与
     if (!groups.has(key(it))) groups.set(key(it), []);
     groups.get(key(it)).push(it);

@@ -85,8 +85,8 @@
       "note": "成套明确留空的槽位（整套成立的前提是不配这一槽），引擎跳过不配。没列在 slots 也没列在这里的通配槽照常轮换"
     },
     "provenance": {
-      "type": "object",
-      "note": "channel＝original（原文写明，source 写章节出处）或 work（过审立绘里认可的组合，source 写立绘编号或测试卡号与过审日期）"
+      "note": "channel＝original（原文写明，source 写章节出处）或 work（过审立绘里认可的组合，source 写立绘编号或测试卡号与过审日期）",
+      "type": "object"
     },
     "status": {
       "type": "string",

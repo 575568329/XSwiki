@@ -5496,60 +5496,6 @@
       }
     },
     {
-      "id": "ma_wes_05",
-      "slot": "garment",
-      "name": "圆顶硬礼帽雨伞",
-      "zh": "圆顶硬礼帽压得端正，手边一卷直的雨伞",
-      "en": "bowler hat set square, a furled umbrella at hand",
-      "facets": {
-        "worlds": [
-          "edwardian_mystery"
-        ],
-        "scenes": [
-          "western_society"
-        ],
-        "books": [
-          "wojiazaileshenmixuemianban"
-        ],
-        "vibes": [
-          "端庄"
-        ],
-        "families": [
-          "western_formal"
-        ],
-        "roleTypes": [
-          "绅士",
-          "学者"
-        ],
-        "gender": [
-          "male"
-        ],
-        "level": 0
-      },
-      "attrs": {
-        "kind": "garment",
-        "warmth": 2,
-        "formality": 2,
-        "layer": "whole",
-        "exposure": "T0",
-        "figure": "F0",
-        "season": [
-          "any"
-        ]
-      },
-      "check": [
-        "头戴圆顶硬礼帽",
-        "帽子端正压在头上",
-        "手边一把卷收笔直的雨伞"
-      ],
-      "rev": 1,
-      "status": "verified",
-      "provenance": {
-        "channel": "work",
-        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
-      }
-    },
-    {
       "id": "ma_wes_06",
       "slot": "garment",
       "name": "领主素色大氅",

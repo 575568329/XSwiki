@@ -316,18 +316,32 @@ test('探索配额硬闸：每套最多 1 件候选；档案里固定两件候�
   assert.ok(two.errors.some(e => e.includes('E: exploration quota')), two.errors.join(' | '));
 });
 
-test('同件拆条：5 对鞋履识别得出，同一套配方里不重复抽', () => {
+test('同件拆条 5 对已并成一条（2026-12-05）：库里不再有同件对，并掉的那条停用不进轮换，留下的一条取两边的并集、可用范围不变', () => {
   const twins = buildTwins(bank);
-  const pairs = new Set();
-  for (const [a, s] of twins) for (const b of s) pairs.add([a, b].sort().join('~'));
-  assert.equal(pairs.size, 5, `应识别 5 对：${[...pairs].join(' | ')}`);
-  for (const p of ['fa_hem_10~ha_wai_11', 'fa_hem_23~ha_wai_13', 'fa_hem_24~ha_wai_09', 'fa_hem_25~ha_wai_10', 'fa_hem_21~ha_wai_17']) assert.ok(pairs.has(p.split('~').sort().join('~')), `缺 ${p}`);
-  // 固定了白绒鹿皮靴（限女性＋冬）的一条，另一条就不会再被抽到；另一条不限性别，男角也能穿
-  const male = runRecipe({ ...base, id: 'x9', gender: 'male', identity: { tier: 'noble' }, sceneFixed: scene('travel_water_wind', { climate: 'cold' }), attireFixed: [{ slot: 'footwear', blockId: 'fa_hem_24', confidence: 'inferred', basis: '测试' }] });
-  assert.deepEqual(ids(male.recipes[0], 'footwear'), ['fa_hem_24']);
+  assert.equal(twins.size, 0, `仍识别出同件对：${[...twins].map(([a, s]) => `${a}~${[...s].join(',')}`).join(' | ')}`);
+  const merged = [['fa_hem_10', 'ha_wai_11'], ['ha_wai_17', 'fa_hem_21'], ['fa_hem_23', 'ha_wai_13'], ['ha_wai_09', 'fa_hem_24'], ['ha_wai_10', 'fa_hem_25']];
+  for (const [gone, keep] of merged) {
+    assert.equal(item(gone).status, 'retired', `${gone} 应已停用`);
+    assert.match(item(gone).note || '', new RegExp(`已并入 ${keep}`));
+    assert.equal(item(keep).status, 'verified', `${keep} 留下`);
+    assert.ok(!item(keep).facets.gender?.length, `${keep} 并集后不限性别（并掉的 ${gone} 原本不限）`);
+    for (const k of ['warmth', 'formality', 'layer', 'exposure', 'figure']) assert.equal(item(keep).attrs[k], item(gone).attrs[k], `${keep}.${k} 与并掉的那条同值`);
+  }
+  assert.deepEqual([...item('ha_wai_11').facets.books].sort(), ['xuanjianxianzu', 'zhetian'], '赤足踏波的书目是两条的并集');
+  assert.ok(item('fa_hem_21').facets.worlds.includes('eastern_imperial'), '脚环铜铃的世界是两条的并集');
+  assert.ok(!/捋须/.test(item('ha_mal_07').zh) && !/stroking/.test(item('ha_mal_07').en), '霜白长须高髻不带手位动作');
+  // 男角冷场景：固定白绒鹿皮靴照穿（并集后不限性别）；轮换时鞋履槽出的是留下的那条，停用的 ha_wai_09 不会出现
+  const cold = { ...base, id: 'x9', gender: 'male', identity: { tier: 'noble' }, sceneFixed: scene('travel_water_wind', { climate: 'cold' }) };
+  const fixed = runRecipe({ ...cold, attireFixed: [{ slot: 'footwear', blockId: 'fa_hem_24', confidence: 'inferred', basis: '测试' }] });
+  assert.deepEqual(ids(fixed.recipes[0], 'footwear'), ['fa_hem_24']);
+  const rotated = runRecipe(cold, { count: 6 });
+  assert.equal(rotated.ok, true, rotated.errors.join(' | '));
+  const shoes = rotated.recipes.flatMap(rc => ids(rc, 'footwear'));
+  assert.ok(shoes.length && !shoes.includes('ha_wai_09'), `停用的同件不该再出现：${shoes.join('、')}`);
+  assert.ok(shoes.includes('fa_hem_24'), `冷场景的轮换里该有白绒鹿皮靴：${shoes.join('、')}`);
+  // 全景十一份档案出的配方里不该有停用件
   for (const [k, res] of Object.entries(RESULTS)) for (const rc of res.recipes) {
-    const got = rc.items.map(x => x.id);
-    for (const id of got) for (const t of twins.get(id) || []) assert.ok(!got.includes(t), `${k} 同一套里同时抽到 ${id} 与 ${t}`);
+    for (const id of rc.items.map(x => x.id)) assert.ok(item(id).status !== 'retired', `${k} 的配方里有停用件 ${id}`);
   }
 });
 

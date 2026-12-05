@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { loadBank, BANK_DIR } from '../analysis/立绘成品/lib/bank.mjs';
-import { composeRecipe, validateOutfit } from '../analysis/立绘成品/lib/engine.mjs';
+import { composeRecipe, validateOutfit, buildTwins } from '../analysis/立绘成品/lib/engine.mjs';
 import { adhocSheet } from '../analysis/立绘成品/lib/adhoc-cli.mjs';
 import { validateBank } from '../analysis/立绘成品/validate-bank.mjs';
 
@@ -191,4 +191,45 @@ test('validate-bank：attrs.covers 只能列衣饰类槽位与 weapon、不列�
   fs.writeFileSync(poseFile, JSON.stringify(poseData, null, 2) + '\n', 'utf8');
   const errs = validateBank(p.tmp).errors.filter(e => e.id === firstPose && e.path === 'attrs.covers');
   assert.ok(errs.some(e => e.msg.includes('pose 槽不是衣饰类槽位')), JSON.stringify(errs));
+});
+
+test('真库（2026-12-05 数据步）：登记的三件组合件与挪进配饰槽的礼帽雨伞——神秘学面板男角的主装束不再是帽子雨伞；海盗整套行头钉死后占槽', () => {
+  const real = loadBank();
+  const covers = { ma_wes_32: ['garment', 'neckline', 'sleeve', 'hem', 'outerwear', 'headwear', 'waist', 'weapon'], ha_fem_17: ['headwear'], fa_hem_39: ['footwear', 'headwear'], ma_wes_05: ['headwear'] };
+  for (const [id, c] of Object.entries(covers)) assert.deepEqual(real.byId.get(id).attrs.covers, c, `${id} 的 covers`);
+  assert.equal(real.byId.get('ma_wes_05').slot, 'accessories', '圆顶硬礼帽雨伞在配饰槽');
+  assert.equal(real.files.garment.items.some(it => it.id === 'ma_wes_05'), false, '主装束文件里不该再有它');
+  const PANEL_M = { book: 'wojiazaileshenmixuemianban', gender: 'male', scene: 'western_society', vibe: '端庄' };
+  const r = composeRecipe(real, adhocSheet(real, PANEL_M), { usageEmpty: true, count: 6 });
+  assert.equal(r.ok, true, r.errors.join(' | '));
+  for (const rc of r.recipes) {
+    assert.ok(!ids(rc, 'garment').includes('ma_wes_05'), '主装束槽里不该再有帽子雨伞');
+    assert.ok(ids(rc, 'garment').length, '主装束要是真衣服');
+    if (ids(rc, 'accessories').includes('ma_wes_05')) assert.equal((rc.slots.headwear || []).length, 0, '帽子雨伞进套时发饰槽不再抽');
+    assert.deepEqual(rc.selfCheck.failed, []);
+  }
+  // 海盗将军整套行头（身份词条要给事实）：钉死后七个衣饰槽与兵器槽不另抽，鞋履、发型、料子、纹样、姿势照抽
+  const pirate = composeRecipe(real, adhocSheet(real, GMZ_M), { usageEmpty: true, count: 1, facts: '海盗,船长', pin: { accessories: 'ma_wes_32' } });
+  assert.equal(pirate.ok, true, pirate.errors.join(' | '));
+  const rc = pirate.recipes[0];
+  assertCoversHeld(rc, ['garment', 'neckline', 'sleeve', 'hem', 'outerwear', 'headwear', 'waist']);
+  assert.equal(rc.weapon, null, '细刺剑写在行头里，兵器槽不另抽');
+  assert.ok(rc.pose?.id && ids(rc, 'fabric').length && ids(rc, 'motif').length, '没被占的槽照常抽');
+  assert.deepEqual(rc.selfCheck.failed, []);
+});
+
+test('同件拆条规则本身还在（存量 5 对并掉后留给今后新拆的同件）：一条的准入可借另一条的标签；停用的那条不算同件', t => {
+  const six = { kind: 'footwear', warmth: 2, formality: 2, layer: 'feet', season: ['any'], exposure: 'T0', figure: 'F0' };
+  const twinA = { id: 'zz_test_twin_boots_a', slot: 'footwear', name: '测试同件靴', zh: '棕色及膝皮靴', en: 'brown knee-high leather boots', facets: { worlds: ['victorian_gothic'], scenes: ['any'], gender: ['female'] }, attrs: six, check: ['棕色皮靴', '靴筒及膝'], rev: 1, status: 'verified', provenance: PROBE };
+  const twinB = { ...twinA, id: 'zz_test_twin_boots_b', facets: { worlds: ['victorian_gothic'], scenes: ['any'] } };   // 同名同六项，不限性别
+  const p = probeBank(t, 'footwear', [twinA, twinB]);
+  let b = p.bank();
+  assert.deepEqual([...buildTwins(b).get(twinA.id)], [twinB.id]);
+  const male = adhocSheet(b, GMZ_M);
+  const explain = bb => composeRecipe(bb, male, { usageEmpty: true, count: 1, explainIds: [twinA.id, twinB.id] }).explained;
+  assert.equal(explain(b)[twinA.id].strict, null, '限女性的那条靠不限性别的同件进男角的池（性别、书目、世界、场景取并集）');
+  p.edit(d => { d.items.find(it => it.id === twinB.id).status = 'retired'; });
+  b = p.bank();
+  assert.equal(buildTwins(b).size, 0, '停用的不算同件对');
+  assert.equal(explain(b)[twinA.id].strict, 'gender', '同件停用后不再借它的标签');
 });

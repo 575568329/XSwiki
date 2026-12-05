@@ -54,7 +54,16 @@ test('prompt-bank：新库合法加载、全局 id 零重复、积木总量 ≥7
   assert.ok(s.textConflictPairs >= 10, `文本互斥对 ${s.textConflictPairs}`);
   assert.ok(s.globalConflicts >= 10, `全局冲突 ${s.globalConflicts}`);
   assert.deepEqual(s.duplicateIds, [], `存在重复 ID: ${s.duplicateIds.join(',')}`);
-  assert.equal(s.status.verified + s.status.candidate, s.total, '存量与候选之外的件（可疑、停用）应为由台账产生的少数，这里只认已转正与候选');
+  // 已转正＋候选之外的只认台账产生的少数（可疑、停用）；停用的每一件都要在台账里找得到 retire 事件
+  // （2026-12-05 起有 5 条：同件拆条并成一条时并掉的那一侧）
+  const others = Object.entries(s.status).filter(([k]) => k !== 'verified' && k !== 'candidate');
+  assert.deepEqual(others.map(([k]) => k).sort(), ['retired'], `存量与候选之外的件（可疑、停用）应为由台账产生的少数，这里只认已转正与候选；现有 ${JSON.stringify(s.status)}`);
+  const ledgerDir = path.join(TOOLS, 'ledger');
+  const retiredInLedger = new Set(fs.readdirSync(ledgerDir).filter(f => /^events-\d{4}\.jsonl$/.test(f))
+    .flatMap(f => fs.readFileSync(path.join(ledgerDir, f), 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)))
+    .filter(ev => ev.type === 'retire' && ev.block?.kind === 'block').map(ev => ev.block.id));
+  for (const it of items.filter(x => x.status === 'retired')) assert.ok(retiredInLedger.has(it.id), `${it.id} 是停用件，台账里却没有 retire 事件`);
+  assert.equal(retiredInLedger.size, others[0][1], '台账里 retire 过的积木数应与库里的停用件数对得上');
 });
 
 test('prompt-bank 红线扫描：零「圆立领五扣民国校服」词与零 modest 压制词', () => {

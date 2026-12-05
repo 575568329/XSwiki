@@ -1131,13 +1131,12 @@
         {
           "file": "blocks/garment.json",
           "start": 93,
-          "count": 32,
+          "count": 31,
           "indices": [
             0,
             1,
             2,
             3,
-            4,
             5,
             6,
             7,
@@ -1173,6 +1172,14 @@
           "count": 1,
           "indices": [
             31
+          ]
+        },
+        {
+          "file": "blocks/accessories.json",
+          "start": 4,
+          "count": 1,
+          "indices": [
+            4
           ]
         }
       ],

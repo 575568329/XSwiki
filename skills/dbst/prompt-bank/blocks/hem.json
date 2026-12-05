@@ -1542,14 +1542,18 @@
         "formality": 3,
         "layer": "legs",
         "exposure": "T0",
-        "figure": "F0"
+        "figure": "F0",
+        "covers": [
+          "footwear",
+          "headwear"
+        ]
       },
       "check": [
         "黑白格纹的制服裙",
         "裙摆下缘止于膝盖",
         "下配及膝皮靴"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "work",

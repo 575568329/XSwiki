@@ -169,7 +169,17 @@
           "船长"
         ],
         "formality": 3,
-        "layer": "whole"
+        "layer": "whole",
+        "covers": [
+          "garment",
+          "neckline",
+          "sleeve",
+          "hem",
+          "outerwear",
+          "headwear",
+          "waist",
+          "weapon"
+        ]
       },
       "check": [
         "三角帽上绣白色骷髅、插羽毛",
@@ -177,12 +187,67 @@
         "下身白色紧身裤",
         "腰系牛皮腰带、佩细刺剑"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "work",
         "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
       }
+    },
+    {
+      "id": "ma_wes_05",
+      "slot": "accessories",
+      "name": "圆顶硬礼帽雨伞",
+      "zh": "圆顶硬礼帽压得端正，手边一卷直的雨伞",
+      "en": "bowler hat set square, a furled umbrella at hand",
+      "facets": {
+        "worlds": [
+          "edwardian_mystery"
+        ],
+        "scenes": [
+          "western_society"
+        ],
+        "books": [
+          "wojiazaileshenmixuemianban"
+        ],
+        "vibes": [
+          "端庄"
+        ],
+        "families": [
+          "western_formal"
+        ],
+        "roleTypes": [
+          "绅士",
+          "学者"
+        ],
+        "gender": [
+          "male"
+        ],
+        "level": 0
+      },
+      "attrs": {
+        "kind": "accessory",
+        "bodyFocus": [
+          "head"
+        ],
+        "formality": 2,
+        "layer": "head",
+        "covers": [
+          "headwear"
+        ]
+      },
+      "check": [
+        "头戴圆顶硬礼帽",
+        "帽子端正压在头上",
+        "手边一把卷收笔直的雨伞"
+      ],
+      "rev": 2,
+      "status": "verified",
+      "provenance": {
+        "channel": "work",
+        "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#western_attire"
+      },
+      "note": "2026-12-05 归槽复审：自主装束槽挪到配饰槽。文案是帽＋手边的雨伞，不是一身衣裳；留在主装束槽会被当成主装束（并行对比里神秘学面板的男角好几个场景主装束都是它），人物身上反而没有衣服可写。占了发饰槽（attrs.covers）。"
     }
   ]
 }

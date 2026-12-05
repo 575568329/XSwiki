@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "note": "积木统一骨架（设计稿第四节）。validate-bank 据此校验，ser-bank 据此定键序；step2Pending 列出的字段在迁移步 2 补齐，此前只警告不算错误（--strict 升为错误）。步 2 试点修订（2026-12-04）：attrs.parts/attrs.tags 无受控词表、本步不要求且可不填（字段本身保留在 attrsOrder），故不列入 required 与 step2Pending；attrs.exposure/attrs.figure 对鞋履槽（含袜类）仍是必填（判据与 22 条参考值见 facets.json exposure/figure 的 footwearSocks）；attrs.occasion 为 {min,max} 区间（含端点，单点写 {min:n,max:n}）；attrs.season 数组可含 \"any\"（不限季节，求交规则见 facets.json）；attrs.layer 袜类记 legs、鞋靴记 feet（依据见 facets.json layer 注）。铺开修订（2026-12-04 晚，用户同意铺开方案）：属性不再对 12 个衣饰槽位一刀切，改看 slotAttrs——每个槽位列 required 与 optional；required 缺失计入「待第二步补」，optional 可空，两样都不是的属性写上去算错误（该槽位不适用，如发型的 warmth）。step2Pending 只剩顶层字段 zh 与 check；attrs.season 对主衣、外披、鞋履、衣料必填；attrs.minStatusTier、materialClass（衣料）与 meaningClass、scope、sourceKind（纹样）按服饰纹理与身份的规则必填。盲审条款口径（2026-12-04 晚复核式抽查后定）：check 的事实只取自本条 name／zh／en——属性里的 separationRule、旧 note 里的细节、文案没写的方位／数量／左右手／评价／观感都不进条款（它们不进出图提示词，拿来盲审会冤枉出图端）；每条 2–4 款，一款一个看图能答是／否的事实。存量 788 条的第二步打标已于 2026-12-04 晚补齐并落 baseline 台账事件；step2Pending 留作新增积木的检查",
+  "note": "积木统一骨架（设计稿第四节）。validate-bank 据此校验，ser-bank 据此定键序；step2Pending 列出的字段在迁移步 2 补齐，此前只警告不算错误（--strict 升为错误）。步 2 试点修订（2026-12-04）：attrs.parts/attrs.tags 无受控词表、本步不要求且可不填（字段本身保留在 attrsOrder），故不列入 required 与 step2Pending；attrs.exposure/attrs.figure 对鞋履槽（含袜类）仍是必填（判据与 22 条参考值见 facets.json exposure/figure 的 footwearSocks）；attrs.occasion 为 {min,max} 区间（含端点，单点写 {min:n,max:n}）；attrs.season 数组可含 \"any\"（不限季节，求交规则见 facets.json）；attrs.layer 袜类记 legs、鞋靴记 feet（依据见 facets.json layer 注）。铺开修订（2026-12-04 晚，用户同意铺开方案）：属性不再对 12 个衣饰槽位一刀切，改看 slotAttrs——每个槽位列 required 与 optional；required 缺失计入「待第二步补」，optional 可空，两样都不是的属性写上去算错误（该槽位不适用，如发型的 warmth）。step2Pending 只剩顶层字段 zh 与 check；attrs.season 对主衣、外披、鞋履、衣料必填；attrs.minStatusTier、materialClass（衣料）与 meaningClass、scope、sourceKind（纹样）按服饰纹理与身份的规则必填。盲审条款口径（2026-12-04 晚复核式抽查后定）：check 的事实只取自本条 name／zh／en——属性里的 separationRule、旧 note 里的细节、文案没写的方位／数量／左右手／评价／观感都不进条款（它们不进出图提示词，拿来盲审会冤枉出图端）；每条 2–4 款，一款一个看图能答是／否的事实。存量 788 条的第二步打标已于 2026-12-04 晚补齐并落 baseline 台账事件；step2Pending 留作新增积木的检查。组合件占槽（设计稿第五节，2026-12-05 落地）：文案一件占了几个槽的条目登记 attrs.covers——只列衣饰类槽位与 weapon、不列自己的槽；引擎抽出它之后，所列的槽不再另抽（ma_wes_32 整套行头、ha_fem_17 发型带帽、fa_hem_39 裙靴帽、ma_wes_05 帽与伞）；校验在 validate-bank",
   "upgrade": "新增字段向后兼容直接加；维度值改名走词表 aliases 兼容一轮；删字段先标 deprecated 一个版本再移除；旧 sheet.json 与历史 recipe 引用旧值由词表 aliases 与 renames 兜底解析",
   "keyOrder": [
     "id",
@@ -279,7 +279,7 @@
         "exposure",
         "season"
       ],
-      "note": "整身套件条目应拆件而不是留在本槽；exposure 仅露指／透纱件填 T1"
+      "note": "整身套件（文案同时写帽、衣、裤等多件）留在本槽并登记 attrs.covers（ma_wes_32），不拆件；exposure 仅露指／透纱件填 T1"
     },
     "body": {
       "required": [
