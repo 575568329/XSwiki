@@ -570,6 +570,41 @@
         "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#lighting_sculpt"
       },
       "note": "唯一条目合同句授权写法（诡秘之主/神秘学面板替换句原文）；其余任何书禁用灯具名词"
+    },
+    {
+      "id": "ls_dusk_rim_hair",
+      "slot": "light",
+      "name": "黄昏逆光发丝轮廓光",
+      "zh": "暖金色的黄昏逆光自人物身后偏上斜照而来，沿发丝外缘、双肩外侧与衣缘勾出一道细亮边，亮边最亮处在头顶与双肩外侧；正面只留一层弱暖补光，五官清晰可读，人物暗面约占两成半",
+      "en": "Warm golden dusk backlight from behind and above, a thin rim of light tracing the outer edges of the hair, shoulders and garment, brightest at the crown and outer shoulders; a weak warm fill keeps the face readable, about a quarter of the figure in shadow",
+      "facets": {
+        "worlds": [
+          "any"
+        ],
+        "scenes": [
+          "standoff",
+          "sect_quiet",
+          "travel_water_wind",
+          "palace_court",
+          "boudoir_leisure",
+          "western_society"
+        ]
+      },
+      "attrs": {
+        "kind": "light"
+      },
+      "check": [
+        "暖金色逆光自人物身后偏上斜照而来",
+        "发丝外缘、双肩外侧与衣缘有一道细亮边",
+        "面部五官清晰可读"
+      ],
+      "rev": 1,
+      "status": "candidate",
+      "provenance": {
+        "channel": "external",
+        "source": "外部潮流调研 L1「黄昏逆光＋发丝轮廓光」（2026-12-05）：刺猬星球《即梦提示词光效提示词怎么写》四组实测 https://www.mfchange.cn/image/jimeng-light-prompt.html ；CLIP STUDIO TIPS《如何绘制逆光角色插画》 https://tips.clip-studio.com/zh-cn/articles/10918"
+      },
+      "note": "潮流包 trend_2026-12_dusk_rim 带来的候选件（2026-12-05）。与 ls_backlight_sheer 的分别：那件靠薄纱衣缘透光，这件不依赖面料，画的是发丝与肩线的暖金勾边。已知风险：白底上轮廓光缺暗背景衬托、效果减半；逆光词过强会吃掉脸部，所以正面补光写进文案。过 2 次盲审且 0 失败才转正。"
     }
   ]
 }
