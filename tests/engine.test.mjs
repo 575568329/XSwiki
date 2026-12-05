@@ -10,7 +10,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { loadBank, foldScenes } from '../analysis/立绘成品/lib/bank.mjs';
-import { composeRecipe, buildTwins, handFit, poseView, weaponView, stableHash, lintRecipeText, STRATEGIES, MARGIN_GUARD, HARD_BIND, BIG_CANVAS, MARGIN_CLAUSE, marginKept } from '../analysis/立绘成品/lib/engine.mjs';
+import { composeRecipe, buildTwins, handFit, poseView, weaponView, stableHash, lintRecipeText, STRATEGIES, MARGIN_GUARD, HARD_BIND, BIG_CANVAS, MARGIN_CLAUSE, marginKept, DARKENS_FRAME, SHEER_LIGHT } from '../analysis/立绘成品/lib/engine.mjs';
 import { loadUsage, probeKeys } from '../analysis/立绘成品/lib/usage.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -111,6 +111,67 @@ test('画幅闸：够大的线是长边 2560；金标句与小景只在够大的
   // 真库里条款全是留白款的件只有留白反差光一件（留白小景另算整槽）
   const only = [...bank.byId.values()].filter(it => it.status !== 'retired' && it.slot !== 'vignette' && (it.check || []).length && !marginKept(it.check).length).map(it => it.id);
   assert.deepEqual(only, ['ls_ink_blank_contrast']);
+});
+
+test('有场景的尽量不满幅（用户 2026-12-05「有场景的就尽量不要满幅」）：画幅不够大而档案场景写了地点或动态时，文案会把背景铺暗的光影先不配（场景推荐的也一样），全都不合才退回；够大的画幅、没写景物的场景、钉死的都不受影响', () => {
+  const text = it => `${it.name}${it.zh}`;
+  // 判据：只认写明「四周／之外／其余」的铺暗；人物受光的「背光面沉入青灰」不算
+  for (const id of ['ls_moonlight_pillar', 'ls_cloud_slit_gold']) assert.ok(DARKENS_FRAME.test(text(item(id))), `${id} 该算铺暗背景`);
+  assert.ok(DARKENS_FRAME.test('橘暖光自画面下侧漫上来映亮下颌，夜雾底色压暗四周'), '「压暗四周」该算');
+  assert.ok(!DARKENS_FRAME.test('夕阳暖光自画外低角度斜照，衣料受光面起橘暖高光、背光面沉入青灰'), '人物的背光面不算');
+  // 白月的档案场景写了地点与动态：默认画幅下不配铺暗背景的光影（这个场景推荐的「天窗月光柱」「云隙一缕清冷暗金天光」都是），并说明换了谁、为什么
+  const small = runRecipe(baiyueSheet, { count: 6 });
+  assert.equal(small.ok, true, small.errors.join(' | '));
+  for (const rc of small.recipes) assert.ok(rc.visual.lighting && !DARKENS_FRAME.test(text(item(rc.visual.lighting))), `第 ${rc.index} 套小画幅有场景：光影「${item(rc.visual.lighting)?.name}」不该把背景铺暗`);
+  // 防同质化：推荐项里不铺暗的只剩「暮色清润自然漫射光」一件，不能套套都撞它——不铺暗的光影里先挑本批没用过的
+  assert.ok(new Set(small.recipes.map(rc => rc.visual.lighting)).size >= 4, `六套的光影该有四件以上各不相同：${small.recipes.map(rc => item(rc.visual.lighting)?.name).join('、')}`);
+  assert.ok(small.warnings.some(w => w.includes('场景推荐的光影「天窗月光柱、云隙一缕清冷暗金天光」文案会把背景铺暗，先配了不铺暗的「') && w.includes('有场景的尽量不满幅')), small.warnings.join(' | '));
+  // 钉死铺暗的光影：尊重钉死，但提醒这张多半满幅
+  const pinned = runRecipe(baiyueSheet, { pin: { light: 'ls_moonlight_pillar' } });
+  assert.equal(pinned.ok, true, pinned.errors.join(' | '));
+  assert.equal(pinned.recipes[0].visual.lighting, 'ls_moonlight_pillar');
+  assert.ok(pinned.warnings.some(w => w.startsWith('钉死的光影「天窗月光柱」文案会把背景铺暗')), pinned.warnings.join(' | '));
+  // 够大的画幅：留白那一套在，照旧按场景推荐配，不管铺暗背景（选到哪件看排序，这里不钉死具体是哪件）
+  const big = runRecipe(baiyueSheet, { canvas: BIG_CANVAS });
+  assert.equal(big.ok, true, big.errors.join(' | '));
+  assert.ok(big.recipes[0].visual.lighting && big.recipes[0].visual.marginGuard);
+  assert.ok(!big.warnings.some(w => w.includes('铺暗')), '够大的画幅不管铺暗背景');
+  // 场景只有个名字、没写地点与动态：不算有场景，不管铺暗背景
+  const bare = runRecipe(PANORAMA['玄鉴女·宗门']);
+  assert.equal(bare.ok, true, bare.errors.join(' | '));
+  assert.ok(!bare.warnings.some(w => w.includes('铺暗')), bare.warnings.join(' | '));
+});
+
+test('光影前提：文案预设了薄纱的光影只配给有薄纱的着装——着装里没有薄纱时轮换不抽它（场景推荐的也不抽），实在没有别的光影才退回并提醒；钉死的照用、只提醒；有薄纱时硬绑照旧', () => {
+  // 判据：只认写到薄纱／纱下肌肤的光影文案；真库里只有微逆光透纱轮廓光这一件（2026-12-05 白月验证图 S2：没有薄纱的着装配了它，模型照着光影句添了一层纱，把露背盖住）
+  const sheerLights = [...bank.byId.values()].filter(it => it.slot === 'light' && it.status !== 'retired' && SHEER_LIGHT.test(`${it.name}${it.zh}`)).map(it => it.id);
+  assert.deepEqual(sheerLights, ['ls_backlight_sheer']);
+  // 白月这身没有薄纱：轮换没抽到薄纱料的几套，光影都不写到薄纱（这个场景推荐的光影里就有「微逆光透纱轮廓光」）；抽到薄纱袖的那几套走硬绑，配它是对的
+  const r = runRecipe(baiyueSheet, { count: 6 });
+  assert.equal(r.ok, true, r.errors.join(' | '));
+  const sheerOutfit = rc => ['sleeve', 'hem', 'outerwear'].some(slot => (rc.slots[slot] || []).some(x => x.id && !/手套/.test(item(x.id).name) && /透纱|蝉翼|薄纱|纱袖|纱裙|sheer|gauze/i.test(`${x.id} ${item(x.id).name}${item(x.id).zh}`)));
+  let plain = 0;
+  for (const rc of r.recipes) {
+    if (sheerOutfit(rc)) { assert.equal(rc.visual.lighting, 'ls_backlight_sheer', `第 ${rc.index} 套：抽到了薄纱料，硬绑照旧`); continue; }
+    plain++;
+    assert.ok(rc.visual.lighting && !SHEER_LIGHT.test(`${item(rc.visual.lighting).name}${item(rc.visual.lighting).zh}`), `第 ${rc.index} 套：着装没有薄纱，光影「${item(rc.visual.lighting)?.name}」不该写到薄纱`);
+  }
+  assert.ok(plain >= 4, `六套里该有四套以上没抽到薄纱料（实际 ${plain}）`);
+  assert.ok(r.warnings.some(w => w.startsWith('着装里没有薄纱：场景推荐的光影「微逆光透纱轮廓光」文案预设了薄纱，没配')), r.warnings.join(' | '));
+  // 钉死：尊重钉死，但提醒提示词会写到薄纱
+  const pinned = runRecipe(baiyueSheet, { pin: { light: 'ls_backlight_sheer' } });
+  assert.equal(pinned.ok, true, pinned.errors.join(' | '));
+  assert.equal(pinned.recipes[0].visual.lighting, 'ls_backlight_sheer');
+  assert.ok(pinned.warnings.some(w => w.startsWith('钉死的光影「微逆光透纱轮廓光」文案预设了薄纱，着装里没有薄纱')), pinned.warnings.join(' | '));
+  // 有薄纱：硬绑照旧配它
+  const sheer = runRecipe({ ...base, id: 'x6', gender: 'female', identity: { tier: 'noble' }, sceneFixed: scene('sect_quiet'), attireFixed: [{ slot: 'sleeve', blockId: 'fa_slv_02', confidence: 'inferred', basis: '测试' }] });
+  assert.equal(sheer.recipes[0].visual.lighting, HARD_BIND.light);
+  // 退回：把白月这个场景其余能用的光影都排除掉，只剩这一件——才退回配它并提醒（库存再薄也要有光影）
+  const others = ['ls_cloud_slit_gold', 'ls_sunset_warm_slant', 'ls_high_window_figure', 'ls_snow_cold_moon', 'ls_dusk_soft_diffuse', 'ls_fire_spring_upglow', 'ls_mist_grey_flat', 'ls_moonlight_pillar', 'ls_rim_silhouette_void', 'ls_dusk_rim_hair'];
+  const only = runRecipe(baiyueSheet, { exclude: others });
+  assert.equal(only.ok, true, only.errors.join(' | '));
+  assert.equal(only.recipes[0].visual.lighting, 'ls_backlight_sheer');
+  assert.ok(only.warnings.some(w => w.startsWith('着装里没有薄纱，但这个场景能配的光影只剩文案预设了薄纱的「')), only.warnings.join(' | '));
 });
 
 test('确定性：同一输入两次输出逐字节相同；抖动来自 stableHash，没有随机数', () => {

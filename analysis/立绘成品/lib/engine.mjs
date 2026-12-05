@@ -47,6 +47,13 @@ export const MARGIN_CAMERA = { ink: 'ca_fullbody_distant_island' };   // 留白�
 // 「兵器尖端不触及画幅四边」这类完整性款、「头顶保留留白」（小画幅上仍是硬要求）
 export const MARGIN_CLAUSE = /(化入|消融于|消失于|散入|归于|止于|外接)[^，；。]{0,8}(宣纸|纸面|空白|留白|纸白)|宣纸留白|画幅上方留白|四边留白|四边纯白|四边纸白|四角大片留白|脚下留白/;
 export const marginKept = check => (check || []).filter(c => !MARGIN_CLAUSE.test(c));
+// 会把背景铺暗的光影文案（「光柱之外沉入暗黑」「四周夜雾底色压暗」「其余沉入青灰调」）：画幅不够大而档案写了场景时先不配——有场景的尽量不满幅
+// （用户 2026-12-05；证据见 PLAYBOOK §2.5 P8 的旁证与 N5：白月验证图 S0／S1 上半幅被「天窗月光柱」铺暗）。只认写明「四周／之外／其余」的；
+// 「背光面沉入青灰」「光带之外的身体细节沉入暗部」说的是人物受光，不算
+export const DARKENS_FRAME = /(?:四周|之外|其余)[^，；。]{0,8}(?:暗黑|压暗|沉入|青灰调)|(?:压暗|沉黑|暗黑)[^，；。]{0,4}四周/;
+// 文案预设了薄纱的光影（「薄纱衣缘被光打透」「纱下肌肤」）：着装里没有薄纱（袖型／下摆／外披三槽都没抽到）就不配——
+// 2026-12-05 白月验证图 S2：配了微逆光透纱轮廓光，模型照着光影句给人物添了一层纱，把露背盖住
+export const SHEER_LIGHT = /薄纱|透纱|纱下|纱衣|蝉翼|纱面/;
 // 画幅：'宽x高'（像素）或 { w, h }；不给按默认画幅。roomy＝够大（长边 ≥ ROOMY_MIN_LONG）；写不对返回 null，由调用方报用法错误
 export function canvasOf(v) {
   const src = v == null || v === '' ? DEFAULT_CANVAS : typeof v === 'string' ? /^(\d+)\s*[x×]\s*(\d+)$/.exec(v.trim()) : v;
@@ -416,7 +423,9 @@ export function composeRecipe(bank, sheet, opts = {}) {
   const canvas = canvasOf(opts.canvas);
   if (!canvas) { errors.push(`U: --canvas 要写成 宽x高（像素），如 1344x1792（收到 ${JSON.stringify(opts.canvas) ?? '空'}）`); return out; }
   ctx.canvas = canvas;
-  if (!canvas.roomy) notes.push(`画幅 ${canvas.label} 不够大（长边不到 ${ROOMY_MIN_LONG}）：不加留白提示词——不带留白金标句、不抽留白小景，盲审只查完整入画与头顶留白（用户 2026-12-05）`);
+  // 档案场景写了地点或动态＝有景物可画：画幅不够大时这类图请景物收边、尽量不满幅（拼草稿写收边句，这里管光影别把背景铺暗）
+  const scenePresent = Boolean(ctx.sceneFixed?.place || ctx.sceneFixed?.action);
+  if (!canvas.roomy) notes.push(`画幅 ${canvas.label} 不够大（长边不到 ${ROOMY_MIN_LONG}）：不加留白提示词——不带留白金标句、不抽留白小景，盲审只查完整入画与头顶留白（用户 2026-12-05）；档案写了场景的另请景物收边、尽量不满幅（拼草稿时写，清单里是软条款）`);
   const sceneCfg = bank.routing.scenes[ctx.scene] || {};
   const expanded = expandExtends(bank);
   if (expanded.errors.length) errors.push(...expanded.errors.map(e => `E: extends 展开：${e}`));
@@ -1368,14 +1377,42 @@ export function composeRecipe(bank, sheet, opts = {}) {
     };
     slotRules.light = lightTimeWhy;
     const lightOk = it => !(faceMatters && /剪影/.test(txt(it))) && !lightTimeWhy(it);
+    // 画幅不够大而档案写了场景：先在文案不铺暗背景的光影里挑（有场景的尽量不满幅，用户 2026-12-05）；全都不合才退回原来的挑法——是「尽量」不是硬闸
+    const frameOk = it => !(!canvas.roomy && scenePresent && DARKENS_FRAME.test(txt(it)));
+    // 光影文案预设了薄纱（微逆光透纱轮廓光：「薄纱衣缘被光打透…纱下肌肤」），着装里没有薄纱就不配：路由表里这件标的就是「纱衣施法」「透纱配逆光」，
+    // 它的清单有两款也只在有薄纱时判得出。2026-12-05 验证图 S2 实测：白月这身没有薄纱，配了它，模型照着光影句给人物添了一层纱，把露背盖住。
+    // 放开的次序：先不管铺不铺暗背景，最后才放开薄纱前提（添纱会改动着装，铺暗只是满幅）
+    const sheerOk = it => sheerPicks.length > 0 || !SHEER_LIGHT.test(txt(it));
+    const nm = it => it?.name || it?.id || '';
+    const notYetUsed = it => !usedInCall.has(it.id);
+    const pickLight = seed => {
+      // 不铺暗背景的光影里先挑本批前几套没用过的：场景推荐项里不铺暗的常常只剩一两件（白月的宗门场景只剩「暮色清润自然漫射光」），
+      // 照「推荐项排最前」套套都会撞它——防几千张同质化是硬约束。推荐项用完了才轮到不铺暗、场景也合得来的其他件，都用过才重复
+      const first = pickVisual(poolOf('light'), rec('lighting'), seed, it => lightOk(it) && sheerOk(it) && frameOk(it) && notYetUsed(it))
+        || pickVisual(poolOf('light'), rec('lighting'), seed, it => lightOk(it) && sheerOk(it) && frameOk(it));
+      if (first) return first;
+      const second = pickVisual(poolOf('light'), rec('lighting'), seed, it => lightOk(it) && sheerOk(it));
+      if (second) { localWarn(`画幅不够大且有场景，但本书这个场景能用的光影都会把背景铺暗（${nm(second)}：文案带「${(txt(second).match(DARKENS_FRAME) || [''])[0]}」），只好配它——这张多半满幅`); return second; }
+      const fallback = pickVisual(poolOf('light'), rec('lighting'), seed, lightOk);
+      if (fallback) localWarn(`着装里没有薄纱，但这个场景能配的光影只剩文案预设了薄纱的「${nm(fallback)}」，只好配它——提示词会写到薄纱，模型可能给人物添纱`);
+      return fallback;
+    };
     let lighting = itemsOf('light')[0] || null;                    // 钉死或由成套锁定的光影；指定留空时不抽
+    if (lighting && !frameOk(lighting)) localWarn(`钉死的光影「${nm(lighting)}」文案会把背景铺暗（${(txt(lighting).match(DARKENS_FRAME) || [''])[0]}）：画幅不够大且有场景，这张多半满幅——有场景的尽量不满幅`);
+    if (lighting && !sheerOk(lighting)) localWarn(`钉死的光影「${nm(lighting)}」文案预设了薄纱，着装里没有薄纱——提示词会写到薄纱，模型可能给人物添纱`);
     if (!lighting && !occupied.has('light')) {
       if (sheerPicks.length || bindLights.length) {
-        lighting = forceTake(bank.byId.get(HARD_BIND.light)) || pickVisual(poolOf('light'), rec('lighting'), i, lightOk);
+        lighting = forceTake(bank.byId.get(HARD_BIND.light)) || pickLight(i);
         localWarn(`材质联动生效：已选${sheerPicks.length ? '薄纱层次' : bindLights[0].attrs.binds.filter(id => picks.some(p => p.id === id)).join('、')} → 光影自动优先配 ${lighting?.id || HARD_BIND.light}（微逆光透纱轮廓光）`);
       } else {
-        lighting = pickVisual(poolOf('light'), rec('lighting'), i, lightOk);
-        if (lighting) take(lighting, 'light', 'rotation');
+        lighting = pickLight(i);
+        if (lighting) {
+          take(lighting, 'light', 'rotation');
+          const skipped = (rec('lighting').length ? rec('lighting') : []).map(id => bank.byId.get(id)).filter(it => it && it.id !== lighting.id && !frameOk(it) && lightOk(it) && !rejectReason(it, true));
+          if (!canvas.roomy && scenePresent && skipped.length) localWarn(`画幅不够大且有场景：场景推荐的光影「${skipped.map(nm).join('、')}」文案会把背景铺暗，先配了不铺暗的「${nm(lighting)}」——有场景的尽量不满幅`);
+          const sheerSkipped = sheerPicks.length ? [] : (rec('lighting').length ? rec('lighting') : []).map(id => bank.byId.get(id)).filter(it => it && it.id !== lighting.id && !sheerOk(it) && lightOk(it) && !rejectReason(it, true));
+          if (sheerSkipped.length) localWarn(`着装里没有薄纱：场景推荐的光影「${sheerSkipped.map(nm).join('、')}」文案预设了薄纱，没配`);
+        }
       }
     }
     // ---- 留白（画幅闸）：画幅够大时照旧——留白金标是固定项、每张必带，不参与「孤岛留白小景」槽的轮换（否则小景槽会把金标自己再抽一遍）；

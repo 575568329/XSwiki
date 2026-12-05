@@ -120,16 +120,21 @@ test('画幅闸（用户 2026-12-05「画幅不够大的，没必要加留白提
   assert.ok(d.gate?.pass, `设计闸应通过：${JSON.stringify(d.gate?.problems)}`);
   const p = paras(d.prompt);
   assert.equal(p.length, 5, `仍是五段：\n${d.prompt}`);
-  // 画风开头句是画风描述，不动；构图句换成只说完整入画与头顶空隙
+  // 画风开头句是画风描述，不动；构图句换成只说完整入画与头顶空隙。白月的档案写了场景地点与动态：人物照旧不缩小，只请景物收边、四边留一圈窄边
+  //（用户 2026-12-05「有场景的就尽量不要满幅」）；「不漫过人物头顶上方」是验证图 S3／S4 查出来的——不说这半句，模型把楼阁画到头顶以上，上方两角全满
   assert.ok(p[0].includes('保留细腻生宣纸纹质感与大片透气留白'), '画风开头句里的「透气留白」是画风描述，不随画幅闸去掉');
-  assert.ok(p[1].startsWith('全身立绘，平视视角，人物居中，自发顶至双足与衣摆完整入画，头顶上方留出空隙、不贴上缘：一位青年女性（观化道紫府女真人'), p[1].slice(0, 80));
+  assert.ok(p[1].startsWith('全身立绘，平视视角，人物居中，自发顶至双足与衣摆完整入画，头顶上方留出空隙、不贴上缘；场景景物向四周渐淡收住、不铺满画幅，不漫过人物头顶上方，画幅四边与四角留出一圈空白生宣纸边：一位青年女性（观化道紫府女真人'), p[1].slice(0, 130));
   assert.ok(p[1].includes('机位取 3/4 侧背机位'), '机位原文照进');
+  assert.ok(p[3].includes('北地寒风拂卷宽袖道氅与深紫丝绦，临风凝望远方南北战局。场景景物只画人物脚下与身后一带、不漫过人物头顶上方的空处，向画幅边缘渐淡收住、不铺到画幅四边。'), `收边小句紧跟景物描述：${p[3].slice(0, 150)}`);
   assert.ok(p[3].endsWith('主角自发顶至双足与衣摆完整入画零裁切。'), '构图完整性收尾照旧');
   assert.ok(p[4].startsWith('No seals, no red stamps'), `文末不再有留白金标句：${p[4].slice(0, 60)}`);
-  for (const w of ['远景全身', '占竖幅', '晕散消融', '四边与四角', '纯白生宣纸留白', 'Wide distant', '脚下留白', '金标']) assert.ok(!d.prompt.includes(w), `画幅不够大，提示词不该有「${w}」`);
-  // 清单：画幅写明；构图条款只查完整入画与头顶留白；没有留白小景条款；全库的要纸面留白的款一条都不出现
-  assert.ok(d.checklist.includes('- **画幅**：1344x1792（不够大，不要求四边四角留白'), d.checklist);
-  assert.ok(d.checklist.includes('[硬] 构图完整：自发顶至双足与衣摆完整入画无裁切，头顶上方留出空隙、不贴画幅上缘；画幅 1344x1792 不够大，不要求四边四角留白。'), d.checklist);
+  for (const w of ['远景全身', '占竖幅', '晕散消融', '保留大片', '纯白生宣纸留白', 'Wide distant', '脚下留白', '金标']) assert.ok(!d.prompt.includes(w), `画幅不够大，提示词不该有「${w}」`);
+  // 清单：画幅写明；构图条款只查完整入画与头顶留白；景物收边是软条款（尽量，不否决）；没有留白小景条款；全库的要纸面留白的款一条都不出现
+  assert.ok(d.checklist.includes('- **画幅**：1344x1792（不够大，不要求大片留白；有场景的尽量不满幅——景物铺到画幅边缘只记软条款。'), d.checklist);
+  assert.ok(d.checklist.includes('[硬] 构图完整：自发顶至双足与衣摆完整入画无裁切，头顶上方留出空隙、不贴画幅上缘；画幅 1344x1792 不够大，不要求大片留白。'), d.checklist);
+  assert.ok(d.checklist.includes('[软] 场景收边（尽量）：场景景物向画幅边缘渐淡收住、不铺满四边四角、不漫过人物头顶上方，画幅四边与四角留有一圈空白生宣纸边；「尽量」项——做到与否只作质量提示，不否决。'), d.checklist);
+  const softLine = d.checklist.split('\n').find(l => l.includes('场景收边'));
+  assert.ok(/^\d+\. \[软\] /.test(softLine), `收边必须是软条款：${softLine}`);
   assert.ok(!d.checklist.includes('构图完整与远景留白') && !/^\d+\. \[[硬软]\] 留白·/m.test(d.checklist), d.checklist);
   assert.ok(d.checklist.includes('[硬] 零文字零印章与画风：'), '其余条款照旧');
   for (const it of bank.byId.values()) for (const c of it.check || []) if (MARGIN_CLAUSE.test(c)) assert.ok(!d.checklist.includes(c), `画幅不够大，清单不该有留白款「${c}」（${it.id}）`);
@@ -156,6 +161,8 @@ test('画幅闸与别的件：件自己的要纸面留白的款在不够大的�
     assert.equal(d.prompt.includes('脚下留白'), canvas != null, `${label}：机位原文的「脚下留白」小句`);
     assert.ok(d.prompt.includes('水纹向外侧宣纸留白处渐渐淡去'), `${label}：特效原文照进提示词（动句会把主描述一起切掉，原文不拆）`);
     assert.equal(d.notes.filter(n => n.startsWith('画幅不够大：清单里不出')).length, canvas == null ? 2 : 0, d.notes.join(' | '));
+    // 这份合成档案的场景只有个名字、没写地点与动态：不算「有场景」，小画幅上也不请景物收边
+    assert.ok(!d.checklist.includes('场景收边') && !d.prompt.includes('向画幅边缘渐淡收住'), `${label}：没有景物可收，不该出收边句`);
   }
   const bad = make(sheet, { recipe: { canvas: 'abc' } });
   assert.equal(bad.res.ok, false);

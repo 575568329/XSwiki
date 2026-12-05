@@ -5,7 +5,7 @@
 import { checkTexts, loadLock } from '../check-design.mjs';
 import { MARGIN_CLAUSE, marginKept } from './engine.mjs';
 
-// 画风三张垫图（SKILL §4.1 垫图表）的开头句与文末风格锚
+// 画风三张垫图（SKILL §4.1 垫图表）的开头句与文末风格锚；edge＝画幅不够大、有场景时要的那圈窄边叫什么
 export const STYLE = {
   'FE-013': {
     label: '伊吹五月·水墨古风人物',
@@ -13,6 +13,7 @@ export const STYLE = {
     medium: 'FE-013 手绘水墨毛笔线稿、透明矿物颜料薄染与生宣纸肌理',
     anchor: '全图保持纯粹伊吹五月式手绘水墨古风质感，禁止现代 CG 光效、厚涂油画、赛璐璐动漫风与写实摄影感。',
     paper: '纯白生宣纸留白',
+    edge: '一圈空白生宣纸边',
     wash: '淡墨孤岛景致',
     framingEn: 'Wide distant full-body shot, figure zoomed out centered at 55-60% of canvas height, vignette ink ground fading cleanly into huge empty blank xuan-paper margins on all four sides and corners',
   },
@@ -22,6 +23,7 @@ export const STYLE = {
     medium: 'FH-040 精密钢笔交错排线与暗调羊皮纸底色',
     anchor: '全图保持复古钢笔排线·暗调羊皮纸插画风质感，禁止现代 CG 光效、厚涂油画、赛璐璐动漫风与写实摄影感。',
     paper: '纸面本色留白',
+    edge: '一圈纸面本色空白边',
     wash: '孤岛景致',
   },
   'FD-012': {
@@ -31,17 +33,24 @@ export const STYLE = {
     medium: 'FD-012 墨线与低饱和近代色',
     anchor: '全图保持怪谈墨线·近代欧陆暗调插画风质感，禁止现代 CG 光效、厚涂油画、赛璐璐动漫风与写实摄影感。',
     paper: '纸面本色留白',
+    edge: '一圈纸面本色空白边',
     wash: '孤岛景致',
   },
 };
 export const ISOLATION = '参考图仅用于提取笔触、媒介与质感，不得延续参考图的画面内容、构图与人物。';            // SKILL §4.1
 // 占幅金标（PLAYBOOK §2.3 第 2 条，防 5.0 Flash 画到 93–97% 满幅压角）；孤岛留白积木的名字不进这一句（2026-12-05 统一自测查出积木名被当括注写进提示词），{景}{纸} 按画风填。
-// tight＝画幅不够大时的构图句（用户 2026-12-05「画幅不够大的，没必要加留白提示词。够大的才留白」）：不说缩小、孤岛与四边四角留白，只说完整入画与头顶空隙
+// tight＝画幅不够大时的构图句（用户 2026-12-05「画幅不够大的，没必要加留白提示词。够大的才留白」）：不说缩小、孤岛与大片留白，只说完整入画与头顶空隙；
+// tightScene＝画幅不够大而档案场景写了地点或动态时（用户同日补充「有场景的就尽量不要满幅」）：人物照旧不缩小，只请场景景物向边缘收住、四边留一圈窄边——「尽量」，清单里是软条款。
+// 「不漫过人物头顶上方」是 2026-12-05 验证图 S3／S4 查出来的：收边句只说了「脚下与身后一带」，模型把楼阁画到头顶以上，上方两角全满；
+// 加了这半句，上边带与上方两角的墨量从 100% 降到 0%，整幅清墨 76%→43%（配不铺暗背景的光影时；配「光柱之外沉入暗黑」的天窗月光柱时上方仍全黑，见 S5——所以引擎那边还要先不配铺暗背景的光影）
 export const FRAMING = {
   zh: '远景全身立绘，平视视角，人物缩小居中约占竖幅五成半至六成高度、脚下仅一小片{景}向四周晕散消融，画幅四边与四角保留大片{纸}',
   noIsland: '远景全身立绘，平视视角，人物缩小居中约占竖幅五成半至六成高度，脚下不画立足物，画幅四边与四角保留大片{纸}，人物悬在纸面留白之中',
   tight: '全身立绘，平视视角，人物居中，自发顶至双足与衣摆完整入画，头顶上方留出空隙、不贴上缘',
+  tightScene: '全身立绘，平视视角，人物居中，自发顶至双足与衣摆完整入画，头顶上方留出空隙、不贴上缘；场景景物向四周渐淡收住、不铺满画幅，不漫过人物头顶上方，画幅四边与四角留出{边}',
 };
+// 场景句末尾的收边小句（画幅不够大、有场景时；紧挨着景物描述写，比只在构图句里说一遍管用的可能性大）
+export const SCENE_EDGE = '场景景物只画人物脚下与身后一带、不漫过人物头顶上方的空处，向画幅边缘渐淡收住、不铺到画幅四边';
 // FE-013 水墨落款钤印先验（PLAYBOOK §2.4）：英文元素级负面合同
 export const NEGATIVE = { 'FE-013': 'No seals, no red stamps, no calligraphy, no signature, no text, no watermark anywhere in the image.', default: 'No text, no watermark, no signature anywhere in the image.' };
 export const MICRO_NOTE = '提示词中凡含「微/略/轻/淡/极淡/一缕」的子句仅作生成参考，盲审不判。';                 // POSES §一
@@ -161,8 +170,10 @@ export function composeDrafts(bank, res, opts = {}) {
   const p1 = `${style.open}${palette.contractSentence || ''}${ISOLATION}`;
   const vig = rc.visual.vignette ? it(rc.visual.vignette) : null;
   if (rc.visual.vignette && !vig) notes.push(`留白积木 ${rc.visual.vignette} 在库里找不到，构图句按「脚下不画立足物」写`);
-  const fill = s => s.replace(/\{景\}/g, style.wash).replace(/\{纸\}/g, style.paper);
-  const framingZh = !roomy ? FRAMING.tight : vig ? fill(FRAMING.zh) : fill(FRAMING.noIsland);
+  const fill = s => s.replace(/\{景\}/g, style.wash).replace(/\{纸\}/g, style.paper).replace(/\{边\}/g, style.edge);
+  // 有场景＝档案场景写了地点或动态（只有个场景名的不算）：画幅不够大时这类图请景物收边，尽量不满幅（用户 2026-12-05「有场景的就尽量不要满幅」）
+  const hasScene = Boolean(scene.place || scene.action);
+  const framingZh = roomy ? (vig ? fill(FRAMING.zh) : fill(FRAMING.noIsland)) : hasScene ? fill(FRAMING.tightScene) : FRAMING.tight;
   const framing = roomy && style.framingEn ? `${framingZh}（${style.framingEn}）` : framingZh;
   const poseLine = rc.pose ? `${poseClass ? `（姿势粗类：${poseClass}）` : ''}${poseZh}${posture && handSentence ? `；${handSentence}` : ''}。` : '';
   // 机位原文也进提示词：清单里的机位条款只查提示词写明的事实（与姿势句重复之处由写词的人合并）。
@@ -179,6 +190,8 @@ export function composeDrafts(bank, res, opts = {}) {
   const propBits = [weaponText, rc.propContract?.structureZh && clean(rc.propContract.structureZh), ...entry('fx').map(x => sentence(zhOf(x)).replace(/[；。]$/, ''))].filter(Boolean);
   if (rc.weapon && handSentence && poseItem) propBits.push(handSentence);          // 道具与手位写在同一句（SKILL §4.2）；固定姿势的手位已跟在姿势句后
   const sceneLine = [scene.name ? `场景为${scene.name}` : '', scene.place].filter(Boolean).join('，');
+  const sceneSent = sceneLine ? `${sceneLine}${scene.action ? `：${scene.action}` : ''}。` : '';
+  const edgeSent = !roomy && hasScene && sceneLine ? `${SCENE_EDGE}。` : '';   // 收边小句紧跟景物描述
   // 孤岛留白小景的原文进场景段（原文自带「脚下」起头时不再叠一个）
   const vigProse = vig && rc.visual.vignette ? asProse(vig.zh).replace(/^脚下/, '') : '';
   const crowd = entry('crowd')[0];
@@ -186,7 +199,7 @@ export function composeDrafts(bank, res, opts = {}) {
   // 光影原文里「兜帽或帽檐之内没有光线进入、内部纯黑不反光」是给戴帽兜的人物写的：着装与发式里没有兜帽帽檐时这两小句不进草稿（2026-12-05 统一自测查出）
   const headCovered = /兜帽|帽檐|风帽|斗篷|披风|面纱|帽/.test(`${hairText}${attireParts.join('')}`);
   const lightLine = entry('light').map(x => asProse(x.item?.zh || zhOf(x)).split('，').filter(c => headCovered || !/兜帽|帽檐之内|内部纯黑/.test(c)).join('，')).filter(Boolean).map(z => `${z}。`).join('');
-  const p4 = `${propBits.length ? `${propBits.join('，')}。` : ''}${sceneLine ? `${sceneLine}${scene.action ? `：${scene.action}` : ''}。` : ''}${vigProse ? `脚下${vigProse}。` : ''}${crowdLine}${lightLine}${rc.weapon ? COMPLETE.armed : COMPLETE.bare}`;
+  const p4 = `${propBits.length ? `${propBits.join('，')}。` : ''}${sceneSent}${edgeSent}${vigProse ? `脚下${vigProse}。` : ''}${crowdLine}${lightLine}${rc.weapon ? COMPLETE.armed : COMPLETE.bare}`;
   const margin = rc.visual.marginGuard ? it(rc.visual.marginGuard) : null;
   if (rc.visual.marginGuard && !margin) notes.push(`留白金标 ${rc.visual.marginGuard} 在库里找不到，文末金标句没写`);
   const p5 = `${margin ? `${clean(margin.zh)}${margin.en ? `（${clean(margin.en)}）` : ''}。` : ''}${NEGATIVE[styleRef] || NEGATIVE.default} ${style.anchor}`;
@@ -202,7 +215,7 @@ export function composeDrafts(bank, res, opts = {}) {
     `- **类型标签**：${isFemale ? '女' : '男'}｜${AGE_LABEL[ctx.ageStage] || ''}${vibeText ? '｜' + vibeText : ''}${factionText ? '｜' + factionText : ''}`,
     `- **阶段锁定**：${scene.name || ctx.scene}${sceneTag}。`,
     `- **画风垫图**：${styleRef}（${style.label}）`,
-    ...(canvas && !roomy ? [`- **画幅**：${canvas.label}（不够大，不要求四边四角留白——用户 2026-12-05「画幅不够大的，没必要加留白提示词」；景物铺到画幅边缘不算错）`] : []),
+    ...(canvas && !roomy ? [`- **画幅**：${canvas.label}（不够大，不要求大片留白${hasScene ? '；有场景的尽量不满幅——景物铺到画幅边缘只记软条款' : ''}。用户 2026-12-05「画幅不够大的，没必要加留白提示词。够大的才留白」「有场景的就尽量不要满幅」）`] : []),
     `- **姿势来源与粗类**：${postureSource}${postureBasis ? `，依据：${postureBasis}` : ''}${poseClass ? `｜粗类：${poseClass}` : ''}${handSentence ? `｜手位：${handSentence}` : ''}`,
     `- **微字诀注记**：${MICRO_NOTE}`, '', RULE_LINE, '',
   ];
@@ -238,10 +251,12 @@ export function composeDrafts(bank, res, opts = {}) {
   }
   if (crowd?.item) clause.push(`${clause.length + 1}. [硬] 配角叙事填充规范·${crowd.item.name}（${crowd.id}）：${keepChecks(crowd.item.check || [], `配角·${crowd.item.name}`).join('；')}；配角与主角肢体重叠或抢正脸即 fail。`);
   if (crowd && !crowd.item) clause.push(`${clause.length + 1}. [硬] 配角叙事填充规范：${zhOf(crowd)}；配角与主角肢体重叠或抢正脸即 fail。`);
-  // 构图条款：画幅够大时查远景留白；不够大时只查完整入画与头顶留白（校准-占幅口径的硬口径），不要求四边四角留白
+  // 构图条款：画幅够大时查远景留白；不够大时只查完整入画与头顶留白（校准-占幅口径的硬口径），不要求大片留白。
+  // 不够大而档案写了场景：另列一条软条款请景物收边（用户 2026-12-05「有场景的就尽量不要满幅」——「尽量」，不否决）
   clause.push(roomy
     ? `${clause.length + 1}. [硬] 构图完整与远景留白：自发顶至双足与衣摆完整入画无裁切，整体约占竖幅 55%–60%（占幅数值 [软]，不裁切＋头顶留白 [硬]），画幅四边与四角保持${style.paper}，无封闭边框或压角景物。`
-    : `${clause.length + 1}. [硬] 构图完整：自发顶至双足与衣摆完整入画无裁切，头顶上方留出空隙、不贴画幅上缘；画幅 ${canvas.label} 不够大，不要求四边四角留白。`);
+    : `${clause.length + 1}. [硬] 构图完整：自发顶至双足与衣摆完整入画无裁切，头顶上方留出空隙、不贴画幅上缘；画幅 ${canvas.label} 不够大，不要求大片留白。`);
+  if (!roomy && hasScene) clause.push(`${clause.length + 1}. [软] 场景收边（尽量）：场景景物向画幅边缘渐淡收住、不铺满四边四角、不漫过人物头顶上方，画幅四边与四角留有${style.edge}；「尽量」项——做到与否只作质量提示，不否决。`);
   clause.push(`${clause.length + 1}. [硬] 零文字零印章与画风：全图无印章、红戳、题字、签名或水印；保留 ${style.medium}，禁止厚涂 CG 或赛璐璐风。`);
   if (inferredNames.length) clause.push(`${clause.length + 1}. [软] 推定补足细节：${inferredNames.join('、')}均为依档案推定补足，协调即可。`);
   const checklist = head.join('\n') + clause.join('\n') + '\n';
