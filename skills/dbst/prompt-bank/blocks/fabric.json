@@ -394,8 +394,7 @@
           "any"
         ],
         "books": [
-          "xuanjianxianzu",
-          "fanrenxiuxianzhuan"
+          "shared_eastern"
         ]
       },
       "attrs": {
@@ -415,7 +414,7 @@
         "织纹细密、整体哑光",
         "褶皱硬朗成折线"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "work",
@@ -437,8 +436,7 @@
           "any"
         ],
         "books": [
-          "xuanjianxianzu",
-          "fanrenxiuxianzhuan"
+          "shared_eastern"
         ]
       },
       "attrs": {
@@ -458,7 +456,7 @@
         "色泽灰褐发暗",
         "边缝毛糙"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "work",
@@ -1341,7 +1339,9 @@
         ],
         "books": [
           "wojiazaileshenmixuemianban",
-          "fanrenxiuxianzhuan"
+          "fanrenxiuxianzhuan",
+          "limingzhijian",
+          "guimizhizhu"
         ]
       },
       "attrs": {
@@ -1361,7 +1361,7 @@
         "毛纱杂色灰白",
         "料面厚重"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "work",

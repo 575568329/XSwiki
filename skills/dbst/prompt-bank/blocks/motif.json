@@ -25,14 +25,18 @@
         "meaningClass": "sect_identity",
         "minStatusTier": "commoner",
         "scope": "book_exclusive",
-        "sourceKind": "original"
+        "sourceKind": "original",
+        "identity": [
+          "李家",
+          "鉴族"
+        ]
       },
       "check": [
         "袖口有弯月形绘纹",
         "弯月下方配湖波线条",
         "纹样为线稿绘纹不满铺"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "original",
@@ -249,14 +253,18 @@
         "meaningClass": "sect_identity",
         "minStatusTier": "commoner",
         "scope": "book_exclusive",
-        "sourceKind": "original"
+        "sourceKind": "original",
+        "identity": [
+          "李家",
+          "鉴族"
+        ]
       },
       "check": [
         "有圆形铜镜",
         "镜身青灰色带铜锈",
         "镜为手持或腰间镜袋佩带"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "original",
@@ -286,14 +294,17 @@
         "meaningClass": "sect_identity",
         "minStatusTier": "commoner",
         "scope": "book_exclusive",
-        "sourceKind": "original"
+        "sourceKind": "original",
+        "identity": [
+          "七玄门"
+        ]
       },
       "check": [
         "袖口有火焰形绣纹",
         "衣领有树叶形绣线",
         "绣纹为线绣不满铺"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "original",
@@ -542,17 +553,22 @@
       },
       "attrs": {
         "kind": "motif",
-        "meaningClass": "sect_identity",
+        "meaningClass": "religion_ward",
         "minStatusTier": "commoner",
         "scope": "book_exclusive",
-        "sourceKind": "original"
+        "sourceKind": "original",
+        "identity": [
+          "异火",
+          "火印",
+          "焰眸"
+        ]
       },
       "check": [
         "有环形排布的符文",
         "符文环绕一团火焰",
         "火焰为单色"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "original",
@@ -582,14 +598,27 @@
         "meaningClass": "sect_identity",
         "minStatusTier": "commoner",
         "scope": "book_exclusive",
-        "sourceKind": "original"
+        "sourceKind": "original",
+        "identity": [
+          "斗之气",
+          "斗者",
+          "斗师",
+          "大斗师",
+          "斗灵",
+          "斗王",
+          "斗皇",
+          "斗宗",
+          "斗尊",
+          "斗圣",
+          "斗帝"
+        ]
       },
       "check": [
         "胸前佩有徽章",
         "徽章上有金星镶嵌",
         "星为金属镶嵌非绘描"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "original",
@@ -619,14 +648,24 @@
         "meaningClass": "sect_identity",
         "minStatusTier": "commoner",
         "scope": "book_exclusive",
-        "sourceKind": "original"
+        "sourceKind": "original",
+        "identity": [
+          "古族",
+          "萧族",
+          "魂族",
+          "药族",
+          "雷族",
+          "炎族",
+          "石族",
+          "灵族"
+        ]
       },
       "check": [
         "有族纹符记图案",
         "笔画折角硬朗",
         "笔画似不可识读的古怪文字"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "original",
@@ -1471,14 +1510,17 @@
         "meaningClass": "heraldry",
         "minStatusTier": "commoner",
         "scope": "book_exclusive",
-        "sourceKind": "original"
+        "sourceKind": "original",
+        "identity": [
+          "巡查总署"
+        ]
       },
       "check": [
         "徽记含齿轮形",
         "齿轮与荆棘枝交叉咬合",
         "机械与植物元素并存于同一徽记"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "original",
@@ -1545,14 +1587,17 @@
         "meaningClass": "sect_identity",
         "minStatusTier": "commoner",
         "scope": "book_exclusive",
-        "sourceKind": "original"
+        "sourceKind": "original",
+        "identity": [
+          "古典学会"
+        ]
       },
       "check": [
         "有月桂枝环形的佩件",
         "材质为金色金属",
         "作胸针佩于胸前"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "original",
@@ -1693,14 +1738,17 @@
         "meaningClass": "sect_identity",
         "minStatusTier": "commoner",
         "scope": "book_exclusive",
-        "sourceKind": "original"
+        "sourceKind": "original",
+        "identity": [
+          "塔罗会"
+        ]
       },
       "check": [
         "有塔罗牌形牌面",
         "牌面为符号图案不写字",
         "属灰雾之上圆桌系器物"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "original",
@@ -1767,14 +1815,18 @@
         "meaningClass": "sect_identity",
         "minStatusTier": "commoner",
         "scope": "book_exclusive",
-        "sourceKind": "original"
+        "sourceKind": "original",
+        "identity": [
+          "风暴之主",
+          "风暴教会"
+        ]
       },
       "check": [
         "圣徽含波浪或旋风构形",
         "其中有闪电纹样",
         "作金属圣徽件或袍绣"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "original",

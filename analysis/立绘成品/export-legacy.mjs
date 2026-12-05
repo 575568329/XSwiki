@@ -97,7 +97,9 @@ const GROUP_FIELDS = {
   // fabrics 补 worlds（2026-12-04 时代闸整改）：旧文件面料条目本无 worlds 键，"any" 仍按既有规则省键，
   // 改标成具体世界的条目（fb_victorian_lace 等）worlds 才随导出可见，round-trip 才能逐条对出来。
   fabrics: ['id', 'name', 'en', 'worlds', 'texture', 'books', 'note'],
-  motifs: ['id', 'name', 'en', 'books', 'note'],
+  // motifs 的 identity（2026-12-05 登记归属词条）：旧文件纹样条目本无 identity 键，没有的仍省键；登记了的原名原值直出，
+  // 旧入口读到它就按身份词条闸放行，round-trip 也能把改过账的纹样逐条对出来
+  motifs: ['id', 'name', 'en', 'books', 'note', 'identity'],
   silhouettes: ['id', 'name', 'zh', 'en', 'worlds', 'scenes', 'vibes', 'bodyFocus', 'level', 'quotaPerBatch', 'books', 'verified', 'family', 'identity'],
   necklines_back: ['id', 'name', 'zh', 'en', 'worlds', 'scenes', 'vibes', 'bodyFocus', 'level', 'conflicts', 'books', 'verified', 'families', 'identity'],
   sleeves_layers: ['id', 'name', 'zh', 'en', 'worlds', 'scenes', 'vibes', 'bodyFocus', 'level', 'conflicts', 'books', 'verified', 'families', 'bareArm', 'identity'],

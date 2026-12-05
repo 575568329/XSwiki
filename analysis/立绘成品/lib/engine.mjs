@@ -544,7 +544,10 @@ export function composeRecipe(bank, sheet, opts = {}) {
     if (slot === 'fabric' && fabricRank !== null && (TIER_RANK[a.minStatusTier] ?? 0) > fabricRank) return 'tier_fabric_gate';
     if (slot === 'motif') {
       if (motifRank !== null && (TIER_RANK[a.minStatusTier] ?? 0) > motifRank) return 'tier_motif_gate';
-      if ((a.meaningClass === 'sect_identity' || a.meaningClass === 'heraldry') && !orgMatch(it)) return '归属校验';
+      // 归属校验：制度符号类（宗门标识、纹章）须有人物事实放行——事实对得上文案里出现的组织名，或对得上条目自己登记的身份词条（attrs.identity）。
+      // 第二步打标时有的制度符号文案里不带组织名（李家的弯月湖波纹、塔罗会的纹章、风暴教会的圣徽），只认文案就永久挡住了
+      // （新旧并行对比查出来；用户 2026-12-05 批准给这些条目登记归属词条）
+      if ((a.meaningClass === 'sect_identity' || a.meaningClass === 'heraldry') && !orgMatch(it) && !(Array.isArray(a.identity) && a.identity.length > 0 && identityAllowed(it))) return '归属校验';
     }
     return null;
   };

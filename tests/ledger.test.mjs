@@ -319,7 +319,10 @@ test('ledger-status 命令行：总览 0、--check 有错 1、--block 状态卡�
   r = run('ledger-status.mjs', ['--json']);
   assert.equal(r.status, 0, r.stderr);
   const j = JSON.parse(r.stdout);
-  assert.equal(j.counts.byType.baseline, 788);
+  // baseline 逐件落过账（788 件积木，另有成套也各有一条起点）：数台账本身，不写死
+  const ledgerLines = fs.readdirSync(path.join(TOOLS, 'ledger')).filter(f => /^events-\d{4}\.jsonl$/.test(f)).flatMap(f => fs.readFileSync(path.join(TOOLS, 'ledger', f), 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)));
+  assert.equal(j.counts.byType.baseline, ledgerLines.filter(e => e.type === 'baseline').length);
+  assert.equal(ledgerLines.filter(e => e.type === 'baseline' && e.block?.kind !== 'ensemble').length, 788, '788 件存量积木每件一条 baseline');
   assert.ok(Array.isArray(j.blocks) && j.blocks.length > 700 && 'pending' in j && 'ready' in j);
   r = run('ledger-status.mjs', ['--bogus']);
   assert.equal(r.status, 2);

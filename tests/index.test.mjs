@@ -16,6 +16,9 @@ const TOOLS = path.join(ROOT, 'analysis', '立绘成品');
 const bank = loadBank();
 const run = args => spawnSync('node', [path.join(TOOLS, 'build-index.mjs'), ...args], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
 const inTemp = label => fs.mkdtempSync(path.join(os.tmpdir(), label));
+// 真台账的最大 seq（台账会随修订长大，不能写死）
+const ledgerMaxSeq = () => fs.readdirSync(path.join(TOOLS, 'ledger')).filter(f => /^events-\d{4}\.jsonl$/.test(f))
+  .flatMap(f => fs.readFileSync(path.join(TOOLS, 'ledger', f), 'utf8').split('\n').filter(Boolean)).reduce((m, l) => Math.max(m, JSON.parse(l).seq || 0), 0);
 const BOOKS = Object.keys(bank.routing.bookWorlds.books);
 const OPTS = { scenes: ['sect_quiet', 'battle_melee'], genders: ['female'] };
 
@@ -115,7 +118,7 @@ test('build-index 命令行：默认出 9 本书＋汇总、--book 只出一本�
     assert.equal(Object.keys(ix.coverage).length, SCENES.length * 2, '十个场景 × 两性');
     const sum = JSON.parse(fs.readFileSync(path.join(out, '_summary.json'), 'utf8'));
     assert.equal(sum.builtFrom.combos, BOOKS.length * SCENES.length * 2);
-    assert.equal(sum.builtFrom.ledgerSeq, 791);
+    assert.equal(sum.builtFrom.ledgerSeq, ledgerMaxSeq(), '汇总记的台账位点的 seq 应是台账里最大的 seq');
     // --book 只出一本（汇总也只含这一本）
     const one = path.join(tmp, 'one');
     r = run(['--book', 'guimizhizhu', '--out', one]);
