@@ -382,7 +382,7 @@ test('本书禁用词与境界服色：命中 design-lock 禁用词拒绝；玄�
   assert.ok(redRobe.recipes[0].warnings.some(w => w.includes('境界服色核对') && w.includes('紫府')));
 });
 
-test('档案不合规、没有场景、搭配方式没接入：都是拒绝并说清原因', () => {
+test('档案不合规、没有场景、搭配方式不认识或没有可用成套：都是拒绝并说清原因', () => {
   const bad = composeRecipe(bank, { id: 'x16', book: 'xuanjianxianzu' }, {});
   assert.equal(bad.ok, false);
   assert.ok(bad.errors[0].startsWith('E: 档案不合规'));
@@ -394,7 +394,10 @@ test('档案不合规、没有场景、搭配方式没接入：都是拒绝并�
   assert.ok(tagged.errors.some(e => e.includes('appearance.hair.style') && e.includes('中文短语')), tagged.errors.join(' | '));
   const unknown = composeRecipe(bank, baiyueSheet, { strategy: 'no_such' });
   assert.ok(unknown.errors[0].startsWith('E: 未知搭配方式'));
-  for (const s of ['ensemble_first', 'formula', 'stylist_loop', 'pair_scoring']) assert.ok(composeRecipe(bank, baiyueSheet, { strategy: s }).errors[0].includes('第四步接入'));
+  // 方式 2、5：这本书、这个性别、这个场景下没有可用成套时拒绝并说清（细的在 tests/strategies.test.mjs）；方式 4、6 照常出配方
+  assert.ok(composeRecipe(bank, baiyueSheet, { strategy: 'ensemble_first' }).errors[0].includes('没有可用的成套'));
+  assert.ok(composeRecipe(bank, baiyueSheet, { strategy: 'formula' }).errors[0].includes('没有可用的搭配公式'));
+  for (const s of ['stylist_loop', 'pair_scoring']) assert.equal(composeRecipe(bank, baiyueSheet, { strategy: s }).ok, true, s);
   assert.equal(composeRecipe(bank, baiyueSheet, { strategy: 'context_first' }).ok, true);
 });
 

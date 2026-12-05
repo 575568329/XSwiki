@@ -8,17 +8,18 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { loadBank } from './lib/bank.mjs';
 import { readLedger, recompute, healthCheck, blockKey, PROMOTE_PASS_IMAGES, PARTIAL_PER_FAIL } from './lib/ledger.mjs';
+import { effectiveStatus } from './lib/ensembles.mjs';
 import { WORK } from './lib/layout.mjs';
 
 export const USAGE = `用法：
-  node analysis/立绘成品/ledger-status.mjs [--ledger <dir>] [--block <积木id>] [--pending] [--ready] [--impact] [--check] [--json]
+  node analysis/立绘成品/ledger-status.mjs [--ledger <dir>] [--block <积木id或成套id>] [--pending] [--ready] [--impact] [--ensembles] [--check] [--json]
 
-  默认打印总览：事件与积木状态计数、候选件转正进度、待归因队列、等人工点头的转正、降级后待处置的受影响图。
-  --block <积木id>  一件积木的状态卡：时间线、按模型段的计数与逐款条款、用过它的图
-  --pending／--ready／--impact  只打其中一段
-  --check   台账体检：行损坏、seq、孤儿引用、降级先归因确认、转正先满足口径、本体与台账对账、探索配额对账；有错误退出码 1
+  默认打印总览：事件与积木状态计数、候选件转正进度、待归因队列、等人工点头的转正、降级后待处置的受影响图、成套库与潮流包。
+  --block <id>  一件积木（或一套成套）的状态卡：时间线、按模型段的计数与逐款条款、用过它的图
+  --pending／--ready／--impact／--ensembles  只打其中一段
+  --check   台账体检：行损坏、seq、孤儿引用、降级先归因确认、转正先满足口径、本体与台账对账、成套状态联动、成套与潮流包骨架、探索配额对账；有错误退出码 1
   --json    机器可读的完整重算结果`;
-const FLAGS = ['--pending', '--ready', '--impact', '--check', '--json'];
+const FLAGS = ['--pending', '--ready', '--impact', '--ensembles', '--check', '--json'];
 const VALUES = ['--ledger', '--block', '--bank'];
 const STATUS_ZH = { candidate: '候选', verified: '已转正', suspect: '可疑（暂停使用）', retired: '已停用' };
 
@@ -27,10 +28,18 @@ export function printHuman(bank, ledger, rc, { block, sections, check } = {}) {
   const name = id => bank.byId.get(id)?.name || id;
   const out = [];
   const p = s => out.push(s);
-  const only = sections.length ? sections : ['pending', 'ready', 'impact'];
+  const only = sections.length ? sections.map(s => String(s).replace(/^--/, '')) : ['pending', 'ready', 'impact', 'ensembles'];
   if (block) {
-    const st = rc.blocks.get(blockKey('block', block));
-    if (!st) { p(`${block}（${name(block)}）：台账里没有它的事件${bank.byId.has(block) ? `，本体 status=${bank.byId.get(block).status}、rev=${bank.byId.get(block).rev}` : '，积木库里也没有这件'}`); return out.join('\n'); }
+    const ens = bank.ensembleById?.get(block);
+    const st = rc.blocks.get(blockKey(ens ? 'ensemble' : 'block', block));
+    if (!st && !ens) { p(`${block}（${name(block)}）：台账里没有它的事件${bank.byId.has(block) ? `，本体 status=${bank.byId.get(block).status}、rev=${bank.byId.get(block).rev}` : '，积木库里也没有这件'}`); return out.join('\n'); }
+    if (ens) {                                                   // 成套的状态卡：有效状态由成员现算（成员可疑整套就不可用）
+      p(`=== 成套 ${block} · rev ${ens.rev} · 文件状态 ${STATUS_ZH[ens.status] || ens.status} · 整套 ${STATUS_ZH[effectiveStatus(bank, ens)] || effectiveStatus(bank, ens)} ===`);
+      p(`${ens.type} · ${ens.book} · ${[ens.gender].flat().join('／')} · ${(ens.scenes || []).join('、')}${ens.vibes?.length ? ` · ${ens.vibes.join('、')}` : ''} · 出处：${ens.provenance?.channel === 'original' ? '原文' : '过审作品'}·${ens.provenance?.source || '未写'}`);
+      p(`成员：${Object.entries(ens.slots || {}).map(([slot, x]) => `${slot} ${name(x.id)}（${STATUS_ZH[bank.byId.get(x.id)?.status] || '不在库里'}${x.rev !== bank.byId.get(x.id)?.rev ? `，成套记 rev ${x.rev}≠积木 ${bank.byId.get(x.id)?.rev}` : ''}）`).join('、')}`);
+      p(`留空：${(ens.leaveEmpty || []).join('、') || '无'}　台账事件：${st ? st.history.length : 0} 条${st ? `；用过它的配方：${st.usageImages.length ? st.usageImages.join('、') : '无'}` : ''}`);
+      return out.join('\n');
+    }
     p(`=== ${block}（${name(block)}）· rev ${st.rev} · ${STATUS_ZH[st.status] || st.status}${st.fallback ? '（台账里没有状态事件，取本体现状）' : ''} ===`);
     if (st.timeline.length) {
       p('时间线：');
@@ -73,6 +82,11 @@ export function printHuman(bank, ledger, rc, { block, sections, check } = {}) {
     p(`\n降级后待处置的受影响图（逐图落 impactReview：re-review／exempt／keep）：${rc.impacted.length ? `${rc.impacted.length} 张` : '无'}`);
     for (const x of rc.impacted) p(`  - ${x.id}（${name(x.id)}）rev ${x.rev}·图 ${x.imageId}${x.character ? `（${x.character}）` : ''}`);
   }
+  if (only.includes('ensembles')) {
+    const ens = bank.ensembles || [], trends = bank.trends || [];
+    p(`\n成套库：${ens.length ? `${ens.length} 套` : '空'}；潮流包：${trends.length ? `${trends.length} 包（开着 ${trends.filter(t => t.enabled).length}）` : '空'}`);
+    for (const e of ens) p(`  ${e.id}（${e.type}·整套 ${STATUS_ZH[effectiveStatus(bank, e)] || effectiveStatus(bank, e)}）${e.book}·${[e.gender].flat().join('／')}·${(e.scenes || []).join('、')}：${Object.values(e.slots || {}).map(x => name(x.id)).join('、')}`);
+  }
   if (check) {
     p(`\n台账体检：${check.errors.length ? `✗ ${check.errors.length} 项错误` : '✓ 无错误'}${check.warnings.length ? `，${check.warnings.length} 项提醒` : ''}`);
     for (const w of check.warnings) p(`  ${w}`);
@@ -98,7 +112,7 @@ export function main(argv) {
   const rc = recompute(ledger.events, { bank });
   const check = has('--check') ? healthCheck(ledger, { bank, quota: bank.compatibility?.exploration?.unverifiedPerImage ?? 1 }) : null;
   const block = get('--block');
-  const sections = ['--pending', '--ready', '--impact'].filter(has);
+  const sections = ['--pending', '--ready', '--impact', '--ensembles'].filter(has);
   if (has('--json')) {
     console.log(JSON.stringify({ ledger: { dir: ledger.dir, files: ledger.files, events: ledger.events.length, problems: ledger.problems, dropped: ledger.dropped },
       counts: rc.counts,

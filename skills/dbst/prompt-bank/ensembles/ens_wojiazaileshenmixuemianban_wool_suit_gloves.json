@@ -1,0 +1,51 @@
+{
+  "id": "ens_wojiazaileshenmixuemianban_wool_suit_gloves",
+  "book": "wojiazaileshenmixuemianban",
+  "gender": "female",
+  "scenes": [
+    "western_society"
+  ],
+  "vibes": [
+    "端庄"
+  ],
+  "type": "outfit",
+  "rev": 1,
+  "slots": {
+    "garment": {
+      "kind": "block",
+      "id": "fa_sil_21",
+      "rev": 1
+    },
+    "sleeve": {
+      "kind": "block",
+      "id": "fa_slv_12",
+      "rev": 1
+    },
+    "hair": {
+      "kind": "block",
+      "id": "ha_fem_19",
+      "rev": 1
+    },
+    "fabric": {
+      "kind": "block",
+      "id": "fb_wool_broadcloth",
+      "rev": 1
+    },
+    "motif": {
+      "kind": "block",
+      "id": "mo_eagle_spread",
+      "rev": 1
+    },
+    "pose": {
+      "kind": "block",
+      "id": "ps_76",
+      "rev": 1
+    }
+  },
+  "provenance": {
+    "channel": "work",
+    "source": "第三轮配方测试卡 e（我加载了神秘学面板·女·western_society，2026-12-04 独立盲审通过；测试图未入库，配方见当轮记录）"
+  },
+  "status": "candidate",
+  "note": "写词时：ps_76 的「盒」在「小匣／卷册」里选小匣；fa_slv_12 删去「与低领口形成平衡」半句（本卡是高领套裙）；纸面写暖米白，不用 FH-040 式暗调羊皮纸。"
+}

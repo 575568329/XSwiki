@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "note": "成套搭配骨架（设计稿第九节）。一套一文件，放 skills/dbst/prompt-bank/ensembles/<id>.json。成套以单品属性为前提：每个槽位引用积木 { kind, id, rev }，整套仍过 compatibility 的互斥／保暖／焦点闸。有效状态取成员里最保守的（成员 suspect 则整套 suspect，由 lib/ensembles.mjs 现算，不写回文件）；本文件的 status 只记成套自己的生命周期（台账事件，kind=ensemble）。来源两种：原文写明的整套（channel=original，必附章节）、过审立绘里认可的组合（channel=work，附立绘编号或测试卡号）。引擎在方式 2（ensemble_first）与方式 5（formula）里消费它：成员当骨架，没被成套锁住的通配槽照常轮换，leaveEmpty 里的槽位留空不配。校验在 analysis/立绘成品/lib/ensembles.mjs（validateEnsembles）。",
+  "keyOrder": [
+    "id",
+    "book",
+    "gender",
+    "scenes",
+    "vibes",
+    "type",
+    "rev",
+    "slots",
+    "leaveEmpty",
+    "provenance",
+    "status",
+    "note"
+  ],
+  "required": [
+    "id",
+    "book",
+    "gender",
+    "scenes",
+    "type",
+    "rev",
+    "slots",
+    "provenance",
+    "status"
+  ],
+  "idPattern": "^ens_[a-z0-9_]+$",
+  "types": [
+    "outfit",
+    "formula"
+  ],
+  "channels": [
+    "original",
+    "work"
+  ],
+  "statuses": [
+    "candidate",
+    "verified",
+    "suspect",
+    "retired"
+  ],
+  "fields": {
+    "id": {
+      "type": "string",
+      "note": "成套 id，与文件名一致（<id>.json）；新登记的一律 ens_ 前缀"
+    },
+    "book": {
+      "type": "string",
+      "vocab": "book",
+      "note": "书 id（词表 book 值里的一本）。成套是某本书里认可的穿法，不跨书共用"
+    },
+    "gender": {
+      "type": "string | string[]",
+      "vocab": "gender",
+      "note": "适用的性别，一个或两个"
+    },
+    "scenes": {
+      "type": "string[]",
+      "vocab": "scene",
+      "note": "适用的场景规范键（至少一个）。整套是按场景成立的，引擎不放宽这一道"
+    },
+    "vibes": {
+      "type": "string[]",
+      "vocab": "vibe",
+      "optional": true,
+      "note": "适用的气质；缺省＝不限。对得上只是排前面，不是硬滤"
+    },
+    "type": {
+      "type": "string",
+      "note": "outfit＝整套（锁住衣饰与造型骨干）；formula＝搭配公式（只锁几件，其余轮换，如「甲＋短甲裙＋护胫＋战靴」）"
+    },
+    "rev": {
+      "type": "integer",
+      "note": "成套的版本号，从 1 起；改成员或场景时经台账 edit 事件加 1（计数清零）"
+    },
+    "slots": {
+      "type": "object",
+      "note": "锁住的槽位 → { kind: 'block', id, rev }。槽位名取 rules/slots.json 的通配槽；kind 现在只有 block。rev 记登记时积木的版本：成员后来改版（积木 rev 变大）时引擎不再使用这套，先更新成套"
+    },
+    "leaveEmpty": {
+      "type": "string[]",
+      "optional": true,
+      "note": "成套明确留空的槽位（整套成立的前提是不配这一槽），引擎跳过不配。没列在 slots 也没列在这里的通配槽照常轮换"
+    },
+    "provenance": {
+      "type": "object",
+      "note": "channel＝original（原文写明，source 写章节出处）或 work（过审立绘里认可的组合，source 写立绘编号或测试卡号与过审日期）"
+    },
+    "status": {
+      "type": "string",
+      "note": "成套自己的生命周期状态，与积木同一套取值；新登记一律 candidate"
+    },
+    "note": {
+      "type": "string",
+      "optional": true,
+      "note": "给维护的人看的备注（写词时要顺手改的地方、未过审的原因之类）"
+    }
+  },
+  "upgrade": "新增字段向后兼容直接加；删字段先标 deprecated 一个版本再移除；成员积木 id 不改（改 id 等于换件）"
+}

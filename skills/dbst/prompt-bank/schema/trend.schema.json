@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "note": "潮流包骨架（设计稿第十节）。一个包一个文件，放 skills/dbst/prompt-bank/blocks/trend/<id>.json。潮流包是偏好叠加层：不复制积木本体，只给主库积木加权重（boost）或指向已经是候选的积木（newCandidates）。按 asOf 做版本，enabled 是总开关，关掉即恢复原排序。候选由 AI 提炼、用户看图定；规则层保证潮流包不破第一红线（世界观）——被加权的积木照样要过引擎的全部闸，权重只调排序，不放宽任何准入。引擎的 least-used 排序用「有效使用次数 = usage / weight」，weight>1 的积木更容易被抽中。校验在 analysis/立绘成品/lib/trends.mjs（validateTrends）。",
+  "keyOrder": [
+    "id",
+    "kind",
+    "asOf",
+    "enabled",
+    "boost",
+    "newCandidates",
+    "note"
+  ],
+  "required": [
+    "id",
+    "kind",
+    "asOf",
+    "enabled"
+  ],
+  "idPattern": "^trend_[a-z0-9_-]+$",
+  "asOfPattern": "^[0-9]{4}-(0[1-9]|1[0-2])$",
+  "fields": {
+    "id": {
+      "type": "string",
+      "note": "潮流包 id，与文件名一致（<id>.json）；建议带年月，如 trend_2026-12_s_curve"
+    },
+    "kind": {
+      "type": "string",
+      "note": "固定填 trend"
+    },
+    "asOf": {
+      "type": "string",
+      "note": "适用年月，YYYY-MM"
+    },
+    "enabled": {
+      "type": "boolean",
+      "note": "总开关。false 时整包不生效；新提炼的包先关着，用户看图点头后再开"
+    },
+    "boost": {
+      "type": "object[]",
+      "optional": true,
+      "note": "加权清单：ref 是主库积木 id，weight 是大于 0 的数（>1 更容易抽中，<1 压低），why 写依据。同一积木被多个开着的包加权时取乘积"
+    },
+    "newCandidates": {
+      "type": "object[]",
+      "optional": true,
+      "note": "指向候选件（主库里 status=candidate 的积木）：ref＋note。本身不产生新积木，只是登记「这一批潮流带来的候选」；指向的积木转正后这一条就成了普通引用，校验只提醒"
+    },
+    "note": {
+      "type": "string",
+      "optional": true,
+      "note": "给维护的人看的备注（参考来源、适用范围）"
+    }
+  },
+  "boostItem": {
+    "required": [
+      "ref",
+      "weight",
+      "why"
+    ]
+  },
+  "newCandidateItem": {
+    "required": [
+      "ref",
+      "note"
+    ]
+  },
+  "upgrade": "新增字段向后兼容直接加；删字段先标 deprecated 一个版本再移除；过期潮流包整个文件保留（enabled=false），不删，便于回看"
+}

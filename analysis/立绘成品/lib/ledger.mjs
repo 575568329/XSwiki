@@ -6,6 +6,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import { effectiveStatus } from './ensembles.mjs';
+import { validateEnsembles } from './ensembles.mjs';
+import { validateTrends } from './trends.mjs';
 
 export const EVENT_TYPES = ['baseline', 'recipe', 'review', 'finalReview', 'override', 'attributed', 'promote', 'autoSuspect', 'verdict', 'reinstate', 'impactReview', 'edit', 'retire'];
 export const STATUS = ['candidate', 'verified', 'suspect', 'retired'];
@@ -124,6 +127,7 @@ export function recompute(events, { bank } = {}) {
       im.character ||= ev.character || null;
       im.recipes.push(ev);
       for (const it of Array.isArray(ev.items) ? ev.items : []) if (it?.id) state(blockKey(it.kind, it.id), it.kind, it.id).usages.push({ imageId: ev.imageId, character: ev.character || null, rev: it.rev ?? null, seq: ev.seq, strategy: ev.strategy });
+      if (ev.ensemble?.id) state(blockKey('ensemble', ev.ensemble.id), 'ensemble', ev.ensemble.id).usages.push({ imageId: ev.imageId, character: ev.character || null, rev: ev.ensemble.rev ?? null, seq: ev.seq, strategy: ev.strategy });   // 以成套为骨架的配方：成套的使用也记一笔
       continue;
     }
     if (ev.type === 'finalReview') { const im = image(ev.imageId); im.character ||= ev.character || null; im.finalReviews.push(ev); continue; }
@@ -268,7 +272,11 @@ export function healthCheck(ledger, { bank, quota = 1 } = {}) {
   if (ledger.dropped) W(`台账里有 ${ledger.dropped} 行 eventId 重复，重算时已去重`);
   for (const ev of ledger.events) {
     if (!EVENT_TYPES.includes(ev.type)) E(`未知事件类型 ${ev.type}（seq ${ev.seq}）`);
-    if (ev.block?.id && bank && !bank.byId.has(ev.block.id)) E(`${ev.type}（seq ${ev.seq}）引用了积木库里没有的 ${ev.block.kind || 'block'}：${ev.block.id}`);
+    if (ev.block?.id && bank) {
+      const kind = ev.block.kind || 'block';
+      const known = kind === 'block' ? bank.byId.has(ev.block.id) : kind === 'ensemble' ? Boolean(bank.ensembleById?.has(ev.block.id)) : false;
+      if (!known) E(`${ev.type}（seq ${ev.seq}）引用了积木库里没有的 ${kind}：${ev.block.id}`);
+    }
   }
   const rc = recompute(ledger.events, { bank });
   for (const st of rc.blocks.values()) {
@@ -277,7 +285,6 @@ export function healthCheck(ledger, { bank, quota = 1 } = {}) {
       if (!st.history.some(x => x.type === 'attributed' && x.attribution === 'block' && x.block?.rev === e.block.rev && x.seq < e.seq)) E(`${label(st)} rev ${e.block.rev}：autoSuspect（seq ${e.seq}）之前没有归因到积木的 attributed 事件——降级须先归因、人工确认`);
     }
     for (const p of st.promoteChecks) if (!p.ok) E(`${label(st)} rev ${p.rev}：promote（seq ${p.seq}，模型 ${p.model}）落下时不满足转正口径——按图 pass ${p.passImages} 个（要 ${PROMOTE_PASS_IMAGES} 个）${p.dirtyClauses ? `，${p.dirtyClauses} 款有计败` : ''}`);
-    if (st.kind !== 'block') W(`${label(st)}：成套（ensemble）事件已记，成套库还没有落地，状态按成员另算`);
     // 条款对不上积木 check 数组（旧版条款或抄录出入）：只提醒
     if (bank && st.segments) for (const seg of Object.values(st.segments)) for (const c of seg.clauses) if (isTextKey(c.key)) W(`${label(st)} rev ${st.rev}：评审条款不在这一版的 check 数组里，按原文当键计数：「${c.text}」`);
   }
@@ -289,10 +296,27 @@ export function healthCheck(ledger, { bank, quota = 1 } = {}) {
     if (st.rev !== it.rev) E(`${it.id}：rev 对不上——本体 ${it.rev}，台账最新 ${st.rev}`);
     if (st.status !== it.status) E(`${it.id}：status 对不上——本体 ${it.status}，台账重算 ${st.status}`);
   }
+  // 成套的状态联动（设计稿第九节）：台账里记了成套事件的，台账重算的状态与 rev 要和成套文件对平；
+  // 有效状态（成套自己的 status 与成员现状态里最保守的）由 lib/ensembles.mjs 现算，成员可疑或停用时整套不可用，这里提醒
+  if (bank?.ensembleById) for (const ens of bank.ensembles || []) {
+    const st = rc.blocks.get(blockKey('ensemble', ens.id));
+    if (!st) continue;
+    if (st.rev !== ens.rev) E(`${label(st)}：rev 对不上——成套文件 ${ens.rev}，台账最新 ${st.rev}`);
+    if (st.status !== ens.status) E(`${label(st)}：status 对不上——成套文件 ${ens.status}，台账重算 ${st.status}`);
+    const eff = effectiveStatus(bank, ens);
+    if (eff === 'suspect' || eff === 'retired') W(`${label(st)}：成员里有${eff === 'suspect' ? '可疑' : '停用'}的，整套不可用（有效状态 ${eff}）`);
+  }
+  // 成套与潮流包的骨架校验：设计稿把它归给 validate-bank（孤儿引用那一类）；并行期那个文件由别的会话在改，这里先一并跑，接线后挪过去
+  if (bank && (bank.ensembles || bank.trends)) {
+    for (const [name, v] of [['成套', validateEnsembles(bank)], ['潮流包', validateTrends(bank)]]) {
+      for (const e of v.errors) E(`${name}：${e}`);
+      for (const w of v.warnings) W(`${name}：${w}`);
+    }
+  }
   const q = reconcileQuota(rc, { bank, quota });
   errors.push(...q.errors);
   warnings.push(...q.warnings);
-  return { errors, warnings, rc, stats: { events: ledger.events.length, blocks: rc.blocks.size, recipesChecked: q.checked } };
+  return { errors, warnings, rc, stats: { events: ledger.events.length, blocks: rc.blocks.size, ensembles: bank?.ensembles?.length ?? 0, trends: bank?.trends?.length ?? 0, recipesChecked: q.checked } };
 }
 const label = st => `${st.kind === 'block' ? '' : st.kind + ':'}${st.id}`;
 

@@ -1,0 +1,56 @@
+{
+  "id": "ens_limingzhijian_knight_charge",
+  "book": "limingzhijian",
+  "gender": "male",
+  "scenes": [
+    "western_combat"
+  ],
+  "vibes": [
+    "英气"
+  ],
+  "type": "outfit",
+  "rev": 1,
+  "slots": {
+    "garment": {
+      "kind": "block",
+      "id": "ma_wes_28",
+      "rev": 1
+    },
+    "body": {
+      "kind": "block",
+      "id": "ma_bod_17",
+      "rev": 1
+    },
+    "hair": {
+      "kind": "block",
+      "id": "ha_mal_29",
+      "rev": 1
+    },
+    "footwear": {
+      "kind": "block",
+      "id": "ha_wai_12",
+      "rev": 1
+    },
+    "fabric": {
+      "kind": "block",
+      "id": "fb_velvet_western",
+      "rev": 2
+    },
+    "motif": {
+      "kind": "block",
+      "id": "mo_arcane_sigil_ring",
+      "rev": 1
+    },
+    "pose": {
+      "kind": "block",
+      "id": "ps_06",
+      "rev": 1
+    }
+  },
+  "provenance": {
+    "channel": "work",
+    "source": "第三轮配方测试卡 b（黎明之剑·男·western_combat，2026-12-04 独立盲审通过；测试图未入库，配方见当轮记录）"
+  },
+  "status": "candidate",
+  "note": "写词时：全覆式头盔把面甲掀起，让脸、胡须与目光露出来；fb_velvet_western 天鹅绒只能落在披风／内衬这类软件上；皮靴按及膝翻边写死（测试时出成只到脚踝）。"
+}

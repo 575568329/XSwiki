@@ -42,7 +42,35 @@ export function loadBank(bankDir = BANK_DIR) {
     }
   }
   for (const it of bank.byId.values()) if (it.extends) bank.templates.add(it.extends);
+  // 成套（设计稿第九节，一套一文件 ensembles/<id>.json）与潮流包（第十节，blocks/trend/<id>.json）：目录可缺（旧副本、沙箱副本），有就读；
+  // 坏 JSON、缺 id、id 重复记进 problems，由校验器与体检报告。两份骨架旧副本可能没有，调用方缺了要自己兜底
+  bank.ensembleSchema = readOptional(path.join(bankDir, 'schema', 'ensemble.schema.json'));
+  bank.trendSchema = readOptional(path.join(bankDir, 'schema', 'trend.schema.json'));
+  const ens = readPackDir(path.join(bankDir, 'ensembles'));
+  const tr = readPackDir(path.join(bankDir, 'blocks', 'trend'));
+  bank.ensembles = ens.list;
+  bank.ensembleById = ens.byId;
+  bank.ensembleProblems = ens.problems;
+  bank.trends = tr.list;
+  bank.trendById = tr.byId;
+  bank.trendProblems = tr.problems;
   return bank;
+}
+
+// 读「一包一文件」的目录（成套、潮流包）：只认 .json；返回 { list, byId, problems }
+function readPackDir(dir) {
+  const out = { list: [], byId: new Map(), problems: [] };
+  if (!fs.existsSync(dir)) return out;
+  for (const f of fs.readdirSync(dir).sort()) {
+    if (!f.endsWith('.json')) continue;
+    let data;
+    try { data = readJSON(path.join(dir, f)); } catch (e) { out.problems.push(`${f}：JSON 解析失败（${e.message}）`); continue; }
+    if (!data || typeof data.id !== 'string') { out.problems.push(`${f}：缺 id`); continue; }
+    if (out.byId.has(data.id)) { out.problems.push(`${f}：id 重复（${data.id}）`); continue; }
+    out.list.push({ file: f, ...data });
+    out.byId.set(data.id, { file: f, ...data });
+  }
+  return out;
 }
 
 // 场景键折叠（决策 12 的等价口径）：原值经词表 sceneAliases 折成规范键，保序去重（首现位置）。
