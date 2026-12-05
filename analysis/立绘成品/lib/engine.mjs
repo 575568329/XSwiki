@@ -413,8 +413,11 @@ export function composeRecipe(bank, sheet, opts = {}) {
   const pinEmpty = new Set(Array.isArray(opts.pinEmpty) ? opts.pinEmpty : []);
   for (const slot of pinEmpty) if (!bank.slots?.wildcard?.[slot]) { errors.push(`E: --pin-empty 的槽位不是通配槽位：${slot}`); pinEmpty.delete(slot); }
   if (errors.length) return out;
-  // 潮流包权重（第十节）：有效使用次数＝usage／weight，只调排序；被加权的积木照样要过下面的全部闸
+  // 潮流包权重（第十节）：有效使用次数＝usage／weight，只调排序；被加权的积木照样要过下面的全部闸。
+  // 只有这一项时包开着等于没开——库里几乎全是零使用，零除以任何权重还是零（2026-12-05 量过：权重 2 与 4，1152 个槽位
+  // 关着与开着选中的全一样）。所以 rankPool 里另给一项与用量无关的偏好分 6×log2(weight)，上下各封顶 12
   const boost = boostWeights(bank);
+  const TREND_UNIT = 6, TREND_CAP = 12;
   const emptyUsage = () => ({ exact: new Map(), global: new Map(), probe: new Map(), inFlight: new Set(), inFlightRecipes: new Map() });
   const usage = opts.usageEmpty || !opts.usage ? emptyUsage() : opts.usage;
   const twins = buildTwins(bank);
@@ -780,6 +783,9 @@ export function composeRecipe(bank, sheet, opts = {}) {
         const used = usedOf(it, scope);                             // least-used 轮换：用过越多次越往后排（不设低上限，几千张也不饱和）
         score -= Math.min(used * 4, 60);
         if (used > 0) why.push(`已用 ${Number(used.toFixed(2))} 次${boost.get(it.id) ? `（潮流加权 ÷${boost.get(it.id)}）` : ''}`);
+        // 潮流包偏好分：权重翻一倍加 6 分、到 4 倍封顶，小于 1 的压低。只在过了全部闸的池子里调先后，不放宽任何准入
+        const tw = boost.get(it.id);
+        if (tw && tw !== 1) { score += Math.max(-TREND_CAP, Math.min(TREND_CAP, TREND_UNIT * Math.log2(tw))); why.push(`潮流包加权 ×${tw}`); }
         if (typeof it.attrs?.quotaPerBatch === 'number' && it.attrs.quotaPerBatch <= 2) { score -= 12; why.push('批内限量件'); }
         if (usedInBatch.has(it.id) || extraUsed.has(it.id)) { score -= 80; why.push('本套已用'); }
         if (usedInCall.has(it.id)) { score -= 80; why.push('前几套候选已用过'); }

@@ -207,6 +207,34 @@ test('潮流包权重进 least-used：有效使用次数＝usage／weight，只�
   } finally { cleanup(); }
 });
 
+test('潮流包在零用量下也改得了抽选：偏好分 6×log2(weight)、封顶 12；关掉或权重 1 即原样；加权放宽不了准入', () => {
+  const { dir, cleanup } = scratchBank();
+  try {
+    const sheet = mkSheet('trendzero', 'xuanjianxianzu', 'female', 'sect_quiet', '清冷', { identity: { tier: 'noble', tierEvidence: '测试' } });
+    const base = composeRecipe(loadBank(dir), sheet, { usageEmpty: true }).recipes[0];
+    const tf = path.join(dir, 'blocks', 'trend', 'trend_2026-12_zero.json');
+    const run = (ref, weight, enabled = true) => { writeJSON(tf, { id: 'trend_2026-12_zero', kind: 'trend', asOf: '2026-12', enabled, boost: [{ ref, weight, why: '测试' }] }); return composeRecipe(loadBank(dir), sheet, { usageEmpty: true }); };
+    // 光影槽没有被档案固定、用量全零——只靠 usage／weight 时这里权重不起作用（2026-12-05 实测 1152 个槽位全一样）
+    const lightIds = bank.files.light.items.map(it => it.id);
+    const top = ids(base, 'light')[0];
+    assert.ok(lightIds.includes(top), `基线光影 ${top}`);
+    assert.equal(ids(run(top, 4, false).recipes[0], 'light')[0], top, '关着的包不生效');
+    assert.equal(ids(run(top, 1).recipes[0], 'light')[0], top, '权重 1 不加分');
+    const acc = composeRecipe(loadBank(dir), sheet, { usageEmpty: true, explainIds: lightIds }).explained;
+    const eligible = lightIds.filter(id => acc[id].strict === null);
+    const barred = lightIds.filter(id => acc[id].strict !== null);
+    assert.ok(eligible.length >= 3 && barred.length >= 1, `光影槽可进 ${eligible.length} 件、进不了 ${barred.length} 件`);
+    const flipped = w => new Set(eligible.filter(id => id !== top && ids(run(id, w).recipes[0], 'light')[0] === id));
+    const f2 = flipped(2), f4 = flipped(4);
+    assert.ok(f4.size >= 1, '权重 4 至少让一件原本没选中的可进件排到最前');
+    for (const id of f2) assert.ok(f4.has(id), `权重 2 能顶上来的 ${id}，权重 4 也该能`);
+    assert.ok(f4.size < eligible.length, `封顶 12 只是倾向，不是每件都能被顶上来（能 ${f4.size}／可进 ${eligible.length}）`);
+    const pick = [...f4][0];
+    assert.ok(run(pick, 4).recipes[0].reasons.find(t => t.slot === 'light' && t.id === pick).why.some(w => w.includes('潮流包加权 ×4')));
+    for (const id of barred) assert.ok(!ids(run(id, 1000).recipes[0], 'light').includes(id), `进不了的 ${id} 加权 1000 也进不了`);
+  } finally { cleanup(); }
+});
+
 // ---------- 六种搭配方式（5.2） ----------
 test('六种搭配方式都接入了：未知方式拒绝；方式 6 默认出 3 套候选并附理由；统一输出 outfitOf', () => {
   assert.deepEqual(STRATEGIES, ['rotation', 'context_first', 'ensemble_first', 'formula', 'stylist_loop', 'pair_scoring']);

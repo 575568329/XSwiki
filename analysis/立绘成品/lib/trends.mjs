@@ -1,6 +1,7 @@
 // 潮流包（设计稿第十节）：校验、算权重表。纯函数——读盘只在 lib/bank.mjs 的 loadBank 里做过。
 // 口径：潮流包是偏好叠加层，不复制积木本体；只有 enabled 的包生效；同一积木被多个开着的包加权时权重取乘积。
-// 引擎的 least-used 排序用「有效使用次数 = usage / weight」。权重只调排序：被加权的积木照样要过引擎的全部闸（世界观红线不破）。
+// 引擎的 least-used 排序用「有效使用次数 = usage / weight」；库里几乎全是零使用，只靠这一项时包开着等于没开，
+// 所以引擎另给一项与用量无关的偏好分 6×log2(weight)（封顶 12，见 engine.mjs rankPool）。两处都只调排序。
 const isObject = v => Boolean(v) && typeof v === 'object' && !Array.isArray(v);
 const GOLD_MARGIN = /^(vm_xuanpaper|vm_parchment)/;         // 留白金标是固定项，不参与轮换，加权没有意义
 

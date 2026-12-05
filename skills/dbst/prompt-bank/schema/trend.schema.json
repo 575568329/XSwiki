@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "note": "潮流包骨架（设计稿第十节）。一个包一个文件，放 skills/dbst/prompt-bank/blocks/trend/<id>.json。潮流包是偏好叠加层：不复制积木本体，只给主库积木加权重（boost）或指向已经是候选的积木（newCandidates）。按 asOf 做版本，enabled 是总开关，关掉即恢复原排序。候选由 AI 提炼、用户看图定；规则层保证潮流包不破第一红线（世界观）——被加权的积木照样要过引擎的全部闸，权重只调排序，不放宽任何准入。引擎的 least-used 排序用「有效使用次数 = usage / weight」，weight>1 的积木更容易被抽中。校验在 analysis/立绘成品/lib/trends.mjs（validateTrends）。",
+  "note": "潮流包骨架（设计稿第十节）。一个包一个文件，放 skills/dbst/prompt-bank/blocks/trend/<id>.json。潮流包是偏好叠加层：不复制积木本体，只给主库积木加权重（boost）或指向已经是候选的积木（newCandidates）。按 asOf 做版本，enabled 是总开关，关掉即恢复原排序。候选由 AI 提炼、用户看图定；规则层保证潮流包不破第一红线（世界观）——被加权的积木照样要过引擎的全部闸，权重只调排序，不放宽任何准入。引擎的 least-used 排序用「有效使用次数 = usage / weight」，另有与用量无关的偏好分 6×log2(weight)（封顶 12；库里几乎全是零使用，只靠前者时包开着等于没开），weight>1 的积木更容易被抽中。校验在 analysis/立绘成品/lib/trends.mjs（validateTrends）。",
   "keyOrder": [
     "id",
     "kind",
