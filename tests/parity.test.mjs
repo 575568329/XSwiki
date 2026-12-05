@@ -9,7 +9,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { loadBank, BANK_DIR, foldScenes } from '../analysis/立绘成品/lib/bank.mjs';
-import { composeRecipe } from '../analysis/立绘成品/lib/engine.mjs';
+import { composeRecipe, BIG_CANVAS } from '../analysis/立绘成品/lib/engine.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const TOOLS = path.join(ROOT, 'analysis', '立绘成品');
@@ -48,14 +48,15 @@ test('本书设计锁的禁用词：钉死带禁用词的件则整套被拒，�
 });
 
 test('探索配额在所有轮换路径里让位：抽到第 2 件候选之前就改选已转正的件或留空，不再抽完整套才拒', () => {
-  // 第一轮对比里这几处都是「本套含 2 件候选积木」整套被拒（候选出在鞋履、体型、发式、留白小景等不走 pickOne 的槽）
+  // 第一轮对比里这几处都是「本套含 2 件候选积木」整套被拒（候选出在鞋履、体型、发式、留白小景等不走 pickOne 的槽）。
+  // 「配额已满、该槽留空」那条路靠留白小景槽走到，所以按够大的画幅出（默认画幅下留白槽整槽不抽，见画幅闸）
   const cases = [
     ['limingzhijian', 'female', 'standoff'], ['guimizhizhu', 'female', 'standoff'], ['wojiazaileshenmixuemianban', 'male', 'standoff'],
     ['doupocangqiong', 'male', 'battle_aerial'], ['dafengdagengren', 'male', 'standoff'], ['limingzhijian', 'male', 'palace_court', ['将军']],
   ];
   let leftEmpty = 0;
   for (const [book, gender, scene, facts] of cases) {
-    const r = compose(sheet(`parityquota${book}${gender}`, book, gender, scene), { facts: facts || [] });
+    const r = compose(sheet(`parityquota${book}${gender}`, book, gender, scene), { facts: facts || [], canvas: BIG_CANVAS });
     assert.ok(r.ok, `${book}·${gender}·${scene}：${r.errors.join(' | ')}`);
     assert.ok(candCount(r.recipes[0]) <= 1, `${book}·${gender}·${scene}：轮换出来的套有 ${candCount(r.recipes[0])} 件候选`);
     assert.ok(!r.errors.some(e => e.includes('exploration quota')), `${book}·${gender}·${scene} 不该再因配额被拒`);

@@ -273,7 +273,9 @@ test('通配项轮换：同批在途 meta.json 命中后，下一位自动避开
   try {
     const empty = path.join(tmp, 'empty');
     fs.mkdirSync(empty, { recursive: true });
-    const first = run(['--book', 'xuanjianxianzu', '--gender', 'female', '--scene', 'battle_spell', '--vibe', '清冷', '--candidates', '1', '--work', empty, '--json']);
+    // 按够大的画幅出：这条查的是「池子够大的槽必须避开在途已用的件」，留白金标机位在默认画幅下不进轮换（画幅闸），
+    // 这个语境的机位池会从 5 件掉到 4 件、剔完只剩 3 件，够不着「剔完还剩 4 条」的安全余量——那是机位库存薄，不是这条要查的
+    const first = run(['--book', 'xuanjianxianzu', '--gender', 'female', '--scene', 'battle_spell', '--vibe', '清冷', '--candidates', '1', '--work', empty, '--canvas', '2688x3584', '--json']);
     assert.equal(first.status, 0, first.stderr);
     const r0 = JSON.parse(first.stdout).recipes[0];
     assert.ok(Array.isArray(r0.items) && r0.items.length >= 10, `应产出完整积木清单，实际 ${r0.items?.length}`);
@@ -282,7 +284,7 @@ test('通配项轮换：同批在途 meta.json 命中后，下一位自动避开
       fs.mkdirSync(path.join(busy, 'books', 'xuanjianxianzu', cid), { recursive: true });
       fs.writeFileSync(path.join(busy, 'books', 'xuanjianxianzu', cid, 'meta.json'), JSON.stringify({ book: 'xuanjianxianzu', recipeIds: r0.items.map(x => x.id) }), 'utf8');
     }
-    const second = run(['--book', 'xuanjianxianzu', '--gender', 'female', '--scene', 'battle_spell', '--vibe', '清冷', '--candidates', '1', '--work', busy, '--json']);
+    const second = run(['--book', 'xuanjianxianzu', '--gender', 'female', '--scene', 'battle_spell', '--vibe', '清冷', '--candidates', '1', '--work', busy, '--canvas', '2688x3584', '--json']);
     assert.equal(second.status, 0, second.stderr);
     const r1 = JSON.parse(second.stdout).recipes[0];
     const used = new Set(r0.items.map(x => x.id));

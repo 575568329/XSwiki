@@ -642,10 +642,13 @@ test('命令行：--strategy 六种、--pin、--pin-empty、--outfit、--validat
     assert.ok(r.stdout.includes('重试一次'));
     r = run([...common, '--validate-outfit', f, '--json']);
     assert.equal(JSON.parse(r.stdout).ok, false);
-    // --pin 简写与 JSON、--pin-empty
+    // --pin 简写与 JSON、--pin-empty（默认画幅不够大，留白小景槽整槽不抽：指定留空只得到一句「不必再指定」；够大的画幅才走「只写金标句」）
     r = run([...common, '--pin', 'crowd=cs_05', '--pin-empty', 'vignette']);
     assert.equal(r.status, 0, r.stdout + r.stderr);
-    assert.ok(r.stdout.includes('钉死不轮换：crowd') && r.stdout.includes('按指定留空：vignette') && r.stdout.includes('留白小景按指定留空'));
+    assert.ok(r.stdout.includes('钉死不轮换：crowd') && r.stdout.includes('按指定留空：vignette') && r.stdout.includes('画幅不够大：留白小景槽整槽不抽，不必再指定留空'), r.stdout);
+    r = run([...common, '--pin', 'crowd=cs_05', '--pin-empty', 'vignette', '--canvas', '2688x3584']);
+    assert.equal(r.status, 0, r.stdout + r.stderr);
+    assert.ok(r.stdout.includes('留白小景按指定留空：提示词只写留白金标句'), r.stdout);
     r = run([...common, '--pin', '{"garment":"fa_sil_01","light":"ls_moonlight_pillar"}']);
     assert.equal(r.status, 0, r.stdout + r.stderr);
     assert.ok(r.stdout.includes('钉死'));

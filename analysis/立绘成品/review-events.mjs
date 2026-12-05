@@ -7,13 +7,14 @@
 // 本工具只产出待写事件（JSONL）；写台账仍只有 ledger-write 一个入口（--write 时由本工具转交）。
 // 用法：node analysis/立绘成品/review-events.mjs --image <imageId> --character <书id/人物id> --checklist <checklist.md> --report <report.md>
 //            [--reviewer <名>] [--model <模型>] [--map <对位.json>] [--only image|blocks] [--out <events.jsonl>] [--write] [--ledger <dir>]
-//   --map 的写法：{ "<清单序号>": ["pass","fail",…] }（款数＝积木 check 的条数）；多张图合写一份时外层按 imageId 再包一层
+//   --map 的写法：{ "<清单序号>": ["pass","fail",…] }（款数＝清单里这一条实际出的款数；画幅不够大时积木的要纸面留白的款不出，见 engine.mjs 画幅闸）；多张图合写一份时外层按 imageId 再包一层
 // 退出码：0 成功；1 报告与清单对不上；2 用法错误；3 环境错误（文件读不出、积木库读不出）
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { loadBank } from './lib/bank.mjs';
+import { MARGIN_CLAUSE } from './lib/engine.mjs';
 import { readLedger } from './lib/ledger.mjs';
 import { WORK } from './lib/layout.mjs';
 
@@ -84,22 +85,26 @@ export function buildEvents({ bank, items, report, imageId, character, model, re
     const blk = bank.byId.get(it.blockId);
     const check = Array.isArray(blk.check) ? blk.check : [];
     if (!check.length) { problems.push(`第 ${it.n} 条指向的积木 ${it.blockId} 没有盲审条款（check 为空）`); continue; }
-    const stale = check.filter(c => !it.text.includes(c));
+    // 这一条实际出了哪几款：清单是按画幅拼的——画幅不够大时，要纸面留白的款不进清单（engine.mjs 的画幅闸），评审员没判、这里也不落。
+    // 库里的款没出现在清单正文时，只有本来就是留白款的才当作按画幅拿掉的；别的仍按积木改过版处理。款的序号照积木的 check 数，不重排
+    const absent = check.filter(c => !it.text.includes(c));
+    const stale = absent.filter(c => !MARGIN_CLAUSE.test(c));
     if (stale.length) { problems.push(`第 ${it.n} 条的条款与积木库当前版本的 check 对不上（积木 ${it.blockId} 改过版？）：库里多出「${stale[0].slice(0, 40)}」`); continue; }
+    const play = check.map((clause, k) => ({ clause, k })).filter(x => !absent.includes(x.clause));
     let per = null;
-    if (r.verdict === 'pass') per = check.map(() => 'pass');
+    if (r.verdict === 'pass') per = play.map(() => 'pass');
     else {
       per = map[it.n] || null;
-      if (!per) problems.push(`第 ${it.n} 条（${blk.name}）判 ${r.verdict}，但没有逐款对位——评审员按条判、一条含 ${check.length} 款，请在 --map 里照证据写第 ${it.n} 条各款的判定`);
-      else if (per.length !== check.length) problems.push(`第 ${it.n} 条（${blk.name}）的逐款对位有 ${per.length} 项，积木 check 有 ${check.length} 款`);
+      if (!per) problems.push(`第 ${it.n} 条（${blk.name}）判 ${r.verdict}，但没有逐款对位——评审员按条判、一条含 ${play.length} 款，请在 --map 里照证据写第 ${it.n} 条各款的判定`);
+      else if (per.length !== play.length) problems.push(`第 ${it.n} 条（${blk.name}）的逐款对位有 ${per.length} 项，清单里这一条出了 ${play.length} 款`);
       else if (per.some(v => !VERDICTS.includes(v))) problems.push(`第 ${it.n} 条的逐款对位里有不是 pass／fail／partial 的值：${per.filter(v => !VERDICTS.includes(v)).join('、')}`);
       else if (r.verdict === 'fail' && !per.includes('fail')) problems.push(`第 ${it.n} 条判 fail，逐款对位里却没有一款是 fail`);
       else if (r.verdict === 'partial' && !per.some(v => v !== 'pass')) problems.push(`第 ${it.n} 条判 partial，逐款对位里却全是 pass`);
       else if (r.verdict === 'partial' && per.includes('fail')) problems.push(`第 ${it.n} 条判 partial，逐款对位里却有 fail（有 fail 的条评审员该判 fail）`);
     }
     if (!per || problems.length > before) continue;
-    check.forEach((clause, k) => events.push({ ...base, block: { kind: 'block', id: blk.id, rev: blk.rev }, clause, verdict: per[k] }));
-    rows.push({ n: it.n, hard: it.hard, label: '积木', name: `${blk.name}（${blk.id}）`, verdict: r.verdict, per });
+    play.forEach((x, j) => events.push({ ...base, block: { kind: 'block', id: blk.id, rev: blk.rev }, clause: x.clause, verdict: per[j] }));
+    rows.push({ n: it.n, hard: it.hard, label: '积木', name: `${blk.name}（${blk.id}）`, verdict: r.verdict, per, perAt: play.map(x => x.k) });
   }
   for (const n of report.items.keys()) if (!seen.has(n)) problems.push(`报告里的第 ${n} 条在清单里没有对应条款`);
   return { events: problems.length ? [] : events, problems, rows };
@@ -142,7 +147,7 @@ export function main(argv) {
   const { events, problems, rows } = buildEvents({ bank, items, report: parseReport(report), imageId, character: get('--character'), model: get('--model') || '_', reviewer: get('--reviewer') || 'R', map, only, ts: new Date().toISOString() });
 
   const out = [];
-  for (const r of rows) out.push(`  第 ${String(r.n).padStart(2)} 条 ${r.hard ? '[硬]' : '[软]'} ${r.label} ${r.name}：${r.verdict}${r.per ? ` → ${r.per.map((v, k) => `款${k + 1} ${v}`).join('／')}` : ''}`);
+  for (const r of rows) out.push(`  第 ${String(r.n).padStart(2)} 条 ${r.hard ? '[硬]' : '[软]'} ${r.label} ${r.name}：${r.verdict}${r.per ? ` → ${r.per.map((v, j) => `款${(r.perAt ? r.perAt[j] : j) + 1} ${v}`).join('／')}` : ''}`);
   const nImage = events.filter(e => e.scope === 'image').length, nBlock = events.length - nImage;
   out.push(`清单 ${items.length} 条${only && only !== 'all' ? `（只取 ${only === 'image' ? '整图级' : '积木级'} ${rows.length} 条）` : ''} → 评审事件 ${events.length} 条：积木级 ${nBlock}、整图级 ${nImage}`);
   const overall = parseReport(report).overall;

@@ -10,7 +10,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { loadBank, foldScenes } from '../analysis/立绘成品/lib/bank.mjs';
-import { composeRecipe, buildTwins, handFit, poseView, weaponView, stableHash, lintRecipeText, STRATEGIES, MARGIN_GUARD, HARD_BIND } from '../analysis/立绘成品/lib/engine.mjs';
+import { composeRecipe, buildTwins, handFit, poseView, weaponView, stableHash, lintRecipeText, STRATEGIES, MARGIN_GUARD, HARD_BIND, BIG_CANVAS, MARGIN_CLAUSE, marginKept } from '../analysis/立绘成品/lib/engine.mjs';
 import { loadUsage, probeKeys } from '../analysis/立绘成品/lib/usage.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -50,7 +50,7 @@ const first = k => RESULTS[k].recipes[0];
 // 白月：档案固定项（原文＋推定）、关键词约束、固定姿势、零描写料子——各类固定方式都用上
 const baiyueSheet = JSON.parse(fs.readFileSync(path.join(TOOLS, 'books', 'xuanjianxianzu', 'baiyue', 'sheet.json'), 'utf8'));
 
-test('全景：十一份档案都出得来配方，自检零失败，每套都有主装束、姿势、金标', () => {
+test('全景：十一份档案都出得来配方，自检零失败，每套都有主装束、姿势、机位与光影；默认画幅（1344x1792）不够大，不带留白金标句、不抽留白小景', () => {
   for (const [k, r] of Object.entries(RESULTS)) {
     assert.equal(r.ok, true, `${k}：${r.errors.join(' | ')}`);
     assert.equal(r.recipes.length, 1);
@@ -58,9 +58,59 @@ test('全景：十一份档案都出得来配方，自检零失败，每套都�
     assert.deepEqual(rc.selfCheck.failed, [], `${k} 自检未过：${rc.selfCheck.failed.join('、')}`);
     assert.ok(ids(rc, 'garment').length, `${k} 没有主装束`);
     assert.ok(rc.pose, `${k} 没有姿势`);
-    assert.equal(rc.visual.marginGuard, MARGIN_GUARD[PANORAMA[k].book === 'guimizhizhu' || PANORAMA[k].book === 'limingzhijian' || PANORAMA[k].book === 'wojiazaileshenmixuemianban' ? 'pen' : 'ink'], `${k} 金标按垫图通道`);
+    // 画幅闸（用户 2026-12-05「画幅不够大的，没必要加留白提示词。够大的才留白」）：默认画幅不够大
+    assert.equal(rc.canvas, '1344x1792', `${k} 默认画幅`);
+    assert.equal(rc.roomy, false, `${k} 默认画幅不该算够大`);
+    assert.equal(rc.visual.marginGuard, null, `${k} 画幅不够大不该带留白金标句`);
+    assert.equal(rc.visual.vignette, null, `${k} 画幅不够大不该抽留白小景`);
+    assert.ok(!rc.slots.vignette, `${k} 配方里不该有留白小景`);
+    assert.ok(rc.visual.camera !== 'ca_fullbody_distant_island' && rc.visual.lighting !== 'ls_ink_blank_contrast', `${k} 只服务留白的件不该进配方`);
+    assert.ok(r.notes.some(n => n.startsWith('画幅 1344x1792 不够大')), `${k} 要说明画幅闸：${r.notes.join(' | ')}`);
     assert.ok(item(rc.visual.camera) && item(rc.visual.lighting), `${k} 机位与光影必带`);
+    // 够大的画幅：留白那一套照旧，金标按垫图通道
+    const big = runRecipe(PANORAMA[k], { canvas: BIG_CANVAS });
+    assert.equal(big.ok, true, `${k} 大画幅：${big.errors.join(' | ')}`);
+    const bc = big.recipes[0];
+    assert.equal(bc.roomy, true);
+    assert.equal(bc.visual.marginGuard, MARGIN_GUARD[PANORAMA[k].book === 'guimizhizhu' || PANORAMA[k].book === 'limingzhijian' || PANORAMA[k].book === 'wojiazaileshenmixuemianban' ? 'pen' : 'ink'], `${k} 金标按垫图通道`);
+    assert.ok(big.notes.every(n => !n.startsWith('画幅')), `${k} 够大的画幅不该报画幅闸`);
   }
+});
+
+test('画幅闸：够大的线是长边 2560；金标句与小景只在够大的画幅上出；钉死的留白件在不够大的画幅上被拒并说明；覆盖度不因画幅闸变薄', () => {
+  // 线的两侧：1728x2304（2K 的 3:4）不够大，2560x1440（长边正好 2560）够大；横竖只看长边
+  for (const [c, roomy] of [['1344x1792', false], ['1728x2304', false], ['2560x1440', true], ['2688x3584', true], ['1792×1344', false]]) {
+    const r = runRecipe(PANORAMA['玄鉴女·宗门'], { canvas: c });
+    assert.equal(r.ok, true, `${c}：${r.errors.join(' | ')}`);
+    assert.equal(r.context.canvas.roomy, roomy, c);
+    assert.equal(Boolean(r.recipes[0].visual.marginGuard), roomy, `${c} 金标句${roomy ? '该带' : '不该带'}`);
+    assert.equal('vignette' in r.recipes[0].slots, roomy, `${c} 留白小景槽${roomy ? '该抽' : '不该抽'}`);
+  }
+  // 写错的画幅是用法错
+  const bad = runRecipe(PANORAMA['玄鉴女·宗门'], { canvas: 'abc' });
+  assert.equal(bad.ok, false);
+  assert.ok(bad.errors[0].startsWith('U: --canvas'), bad.errors[0]);
+  // 钉死的留白件在不够大的画幅上被拒：说得出是画幅闸、够大的线在哪
+  for (const pin of [{ vignette: 'vm_stone_steps_inkfade' }, { camera: 'ca_fullbody_distant_island' }, { light: 'ls_ink_blank_contrast' }]) {
+    const r = runRecipe(PANORAMA['玄鉴女·宗门'], { pin });
+    assert.equal(r.ok, false, JSON.stringify(pin));
+    const msg = r.errors.find(e => e.includes('画幅闸'));
+    assert.ok(msg && msg.includes('1344x1792') && msg.includes('2560'), r.errors.join(' | '));
+    assert.ok(runRecipe(PANORAMA['玄鉴女·宗门'], { pin, canvas: BIG_CANVAS }).ok, `${JSON.stringify(pin)} 够大的画幅上该钉得进去：${r.errors.join(' | ')}`);
+  }
+  // 归因：点名这些件，严格／放宽两档都报「画幅闸」
+  const ex = runRecipe(PANORAMA['玄鉴女·宗门'], { explainIds: ['vm_stone_steps_inkfade', 'ca_fullbody_distant_island', 'ls_ink_blank_contrast'] }).explained;
+  for (const id of Object.keys(ex)) assert.equal(ex[id].strict, '画幅闸', id);
+  // 覆盖度是查库存：画幅闸不计入，留白槽照常报可选几条
+  const small = runRecipe(PANORAMA['玄鉴女·宗门']), big = runRecipe(PANORAMA['玄鉴女·宗门'], { canvas: BIG_CANVAS });
+  assert.equal(small.coverage.find(c => c.slot === 'vignette').eligible, big.coverage.find(c => c.slot === 'vignette').eligible);
+  assert.ok(small.coverage.find(c => c.slot === 'vignette').eligible > 0);
+  // 留白款判据：只认要纸面留白的款，不碰技法留白、兵器与身体的「空白处」间距、「不触及画幅四边」的完整性款、「头顶保留留白」
+  for (const c of ['画幅四边与四角保留大片纯白生宣纸留白', '雾气上端渐淡、化入宣纸留白', '脚下留白、双脚完整入画', '台阶之外归于纯白宣纸留白']) assert.ok(MARGIN_CLAUSE.test(c), c);
+  for (const c of ['光带以淡青墨与留白交织绘成', '光束内夹羊皮纸本色留白', '霜白以留白点出', '锤身位于身前外侧空白处', '兵器尖端不触及画幅四边', '头顶保留留白、头部不触画幅上缘', '四角垂穗', '人物出手一侧的前方留出空白画面空间']) assert.ok(!MARGIN_CLAUSE.test(c), c);
+  // 真库里条款全是留白款的件只有留白反差光一件（留白小景另算整槽）
+  const only = [...bank.byId.values()].filter(it => it.status !== 'retired' && it.slot !== 'vignette' && (it.check || []).length && !marginKept(it.check).length).map(it => it.id);
+  assert.deepEqual(only, ['ls_ink_blank_contrast']);
 });
 
 test('确定性：同一输入两次输出逐字节相同；抖动来自 stableHash，没有随机数', () => {
@@ -453,12 +503,22 @@ test('命令行 pick-recipe --character：成功 0，拒绝 1，用法错 2，�
     let r = run(['--character', 'xuanjianxianzu/baiyue', '--work', tmp, '--no-usage']);
     assert.equal(r.status, 0, r.stderr);
     assert.ok(r.stdout.includes('=== 配方：玄鉴仙族／baiyue'));
-    assert.ok(r.stdout.includes('金标 纯白宣纸四边留白金标'));
+    // 画幅闸：不给 --canvas 按默认画幅 1344x1792（不够大，不留白）；给了够大的画幅才有留白金标句
+    assert.ok(r.stdout.includes('画幅 1344x1792（不够大，不留白）') && r.stdout.includes('留白 不抽（画幅 1344x1792 不够大：不带留白金标句、不抽留白小景）'), r.stdout);
+    assert.ok(!r.stdout.includes('纯白宣纸四边留白金标'), r.stdout);
     assert.ok(r.stdout.includes('手位合同：'), '人读输出要有手位合同');
+    const big = run(['--character', 'xuanjianxianzu/baiyue', '--work', tmp, '--no-usage', '--canvas', '2688x3584']);
+    assert.equal(big.status, 0, big.stderr);
+    assert.ok(big.stdout.includes('画幅 2688x3584（够大，带留白）') && big.stdout.includes('金标 纯白宣纸四边留白金标'), big.stdout);
+    r = run(['--character', 'xuanjianxianzu/baiyue', '--work', tmp, '--no-usage', '--canvas', 'abc']);
+    assert.equal(r.status, 2);
+    assert.ok(r.stderr.startsWith('U: --canvas'), r.stderr);
     r = run(['--character', 'xuanjianxianzu/baiyue', '--work', tmp, '--no-usage', '--json']);
     assert.equal(r.status, 0, r.stderr);
     const j = JSON.parse(r.stdout);
     assert.equal(j.ok, true);
+    assert.equal(j.context.canvas.label, '1344x1792');
+    assert.equal(j.recipes[0].canvas, '1344x1792');
     assert.equal(j.recipes[0].slots.garment[0].id, 'fa_sil_01');
     assert.equal(j.recipes[0].slots.outerwear[0].kind, 'text');
     assert.ok(Array.isArray(j.coverage) && j.coverage.length > 10);

@@ -9,7 +9,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { loadBank } from '../analysis/立绘成品/lib/bank.mjs';
-import { composeRecipe } from '../analysis/立绘成品/lib/engine.mjs';
+import { composeRecipe, BIG_CANVAS, MARGIN_CLAUSE, marginKept } from '../analysis/立绘成品/lib/engine.mjs';
 import { composeDrafts, freeDesignGuide } from '../analysis/立绘成品/lib/compose.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -19,8 +19,9 @@ const run = args => spawnSync('node', [path.join(TOOLS, 'pick-recipe.mjs'), ...a
 const inTemp = label => fs.mkdtempSync(path.join(os.tmpdir(), label));
 const baiyueSheet = JSON.parse(fs.readFileSync(path.join(TOOLS, 'books', 'xuanjianxianzu', 'baiyue', 'sheet.json'), 'utf8'));
 const scene = (key, extra = {}) => [{ name: '测试场景', confidence: 'inferred', basis: '测试', sceneKey: key, ...extra }];
-// 出配方再拼草稿；opts.recipe 给引擎、opts.compose 给拼草稿（name／realName／index／lock）
-const make = (sheet, opts = {}) => { const { recipe, compose } = opts; return { res: composeRecipe(bank, sheet, { usageEmpty: true, ...recipe }), sheet }; };
+// 出配方再拼草稿；opts.recipe 给引擎、opts.compose 给拼草稿（name／realName／index／lock）。
+// 这里的用例多数查的是留白那一套，默认按够大的画幅出（画幅闸：默认画幅 1344x1792 不够大、不留白，见下面「画幅闸」用例）；要小画幅写 recipe: { canvas: undefined }
+const make = (sheet, opts = {}) => { const { recipe, compose } = opts; return { res: composeRecipe(bank, sheet, { usageEmpty: true, canvas: BIG_CANVAS, ...recipe }), sheet }; };
 const draftOf = (made, opts = {}) => composeDrafts(bank, made.res, { sheet: made.sheet, ...opts.compose });
 const paras = prompt => prompt.trim().split(/\n\n/);
 const ids = (rc, slot) => (rc.slots[slot] || []).filter(x => x.kind === 'block').map(x => x.id);
@@ -106,6 +107,59 @@ test('盲审清单：书目辨识度排第一（check-design 依赖的格式）�
     assert.ok(strip(d.prompt).includes(strip(x.text?.zh || bank.byId.get(x.id).zh)), `${slot} ${x.id} 的原文没进提示词`);
   }
   for (const id of [rc.visual.camera, rc.visual.lighting, rc.visual.vignette].filter(Boolean)) assert.ok(strip(d.prompt).includes(strip(bank.byId.get(id).zh)), `视觉积木 ${id} 的原文没进提示词`);
+});
+
+test('画幅闸（用户 2026-12-05「画幅不够大的，没必要加留白提示词。够大的才留白」）：默认画幅下构图句只说完整入画与头顶空隙，不带金标句、不抽留白小景；清单不出现要纸面留白的款，构图条款只查完整与头顶留白', () => {
+  const made = make(baiyueSheet, { recipe: { canvas: undefined } });          // 不给画幅＝引擎按默认画幅 1344x1792
+  assert.equal(made.res.ok, true, made.res.errors.join(' | '));
+  assert.equal(made.res.context.canvas.roomy, false);
+  const rc = made.res.recipes[0];
+  assert.equal(rc.visual.marginGuard, null, '画幅不够大不带留白金标句');
+  assert.equal(rc.visual.vignette, null, '画幅不够大不抽留白小景');
+  const d = draftOf(made, { compose: { name: '白月', realName: '殷白月' } });
+  assert.ok(d.gate?.pass, `设计闸应通过：${JSON.stringify(d.gate?.problems)}`);
+  const p = paras(d.prompt);
+  assert.equal(p.length, 5, `仍是五段：\n${d.prompt}`);
+  // 画风开头句是画风描述，不动；构图句换成只说完整入画与头顶空隙
+  assert.ok(p[0].includes('保留细腻生宣纸纹质感与大片透气留白'), '画风开头句里的「透气留白」是画风描述，不随画幅闸去掉');
+  assert.ok(p[1].startsWith('全身立绘，平视视角，人物居中，自发顶至双足与衣摆完整入画，头顶上方留出空隙、不贴上缘：一位青年女性（观化道紫府女真人'), p[1].slice(0, 80));
+  assert.ok(p[1].includes('机位取 3/4 侧背机位'), '机位原文照进');
+  assert.ok(p[3].endsWith('主角自发顶至双足与衣摆完整入画零裁切。'), '构图完整性收尾照旧');
+  assert.ok(p[4].startsWith('No seals, no red stamps'), `文末不再有留白金标句：${p[4].slice(0, 60)}`);
+  for (const w of ['远景全身', '占竖幅', '晕散消融', '四边与四角', '纯白生宣纸留白', 'Wide distant', '脚下留白', '金标']) assert.ok(!d.prompt.includes(w), `画幅不够大，提示词不该有「${w}」`);
+  // 清单：画幅写明；构图条款只查完整入画与头顶留白；没有留白小景条款；全库的要纸面留白的款一条都不出现
+  assert.ok(d.checklist.includes('- **画幅**：1344x1792（不够大，不要求四边四角留白'), d.checklist);
+  assert.ok(d.checklist.includes('[硬] 构图完整：自发顶至双足与衣摆完整入画无裁切，头顶上方留出空隙、不贴画幅上缘；画幅 1344x1792 不够大，不要求四边四角留白。'), d.checklist);
+  assert.ok(!d.checklist.includes('构图完整与远景留白') && !/^\d+\. \[[硬软]\] 留白·/m.test(d.checklist), d.checklist);
+  assert.ok(d.checklist.includes('[硬] 零文字零印章与画风：'), '其余条款照旧');
+  for (const it of bank.byId.values()) for (const c of it.check || []) if (MARGIN_CLAUSE.test(c)) assert.ok(!d.checklist.includes(c), `画幅不够大，清单不该有留白款「${c}」（${it.id}）`);
+  assert.ok(made.res.notes.some(n => n.startsWith('画幅 1344x1792 不够大')), '引擎要说明画幅闸');
+  // 同一份档案给够大的画幅：留白那一套照旧
+  const big = draftOf(make(baiyueSheet), { compose: { name: '白月', realName: '殷白月' } });
+  assert.ok(big.prompt.includes('远景全身立绘，平视视角，人物缩小居中约占竖幅五成半至六成高度') && big.prompt.includes('画幅四边与四角保留大片纯白生宣纸留白'));
+  assert.ok(big.checklist.includes('[硬] 构图完整与远景留白：') && !big.checklist.includes('- **画幅**'));
+});
+
+test('画幅闸与别的件：件自己的要纸面留白的款在不够大的画幅上不进清单（提示词里机位的「脚下留白」小句也不进），够大时照旧；写错的画幅是用法错', () => {
+  // 钉死特效「踏波浅青水墨涟漪」（第 3 款「消失于宣纸留白」）与机位「正向居中平视全身」（第 4 款「脚下留白、双脚完整入画」）
+  const sheet = { ...ZERO_BOTH, identity: { tier: 'noble' } };
+  const clauseOf = (d, id) => { const line = d.checklist.split('\n').find(l => l.includes(`（${id}）`)); assert.ok(line, `清单缺 ${id} 的条款`); return { line, parts: line.slice(line.indexOf('：') + 1).replace(/；任一条不符即 fail。$/, '').split('；') }; };
+  for (const [canvas, label, fxN, camN] of [[undefined, '小画幅', 2, 3], [BIG_CANVAS, '大画幅', 3, 4]]) {
+    const made = make(sheet, { recipe: { canvas, pin: { fx: 'fx_06', camera: 'ca_frontal_centered' } } });
+    assert.equal(made.res.ok, true, `${label}：${made.res.errors.join(' | ')}`);
+    const d = draftOf(made);
+    const fx = clauseOf(d, 'fx_06'), cam = clauseOf(d, 'ca_frontal_centered');
+    assert.equal(fx.parts.length, fxN, `${label} 特效条款 ${fx.parts.length} 款：${fx.line}`);
+    assert.equal(cam.parts.length, camN, `${label} 机位条款 ${cam.parts.length} 款：${cam.line}`);
+    assert.equal(fx.line.includes('消失于宣纸留白'), canvas != null, `${label}：${fx.line}`);
+    assert.equal(cam.line.includes('脚下留白'), canvas != null, `${label}：${cam.line}`);
+    assert.equal(d.prompt.includes('脚下留白'), canvas != null, `${label}：机位原文的「脚下留白」小句`);
+    assert.ok(d.prompt.includes('水纹向外侧宣纸留白处渐渐淡去'), `${label}：特效原文照进提示词（动句会把主描述一起切掉，原文不拆）`);
+    assert.equal(d.notes.filter(n => n.startsWith('画幅不够大：清单里不出')).length, canvas == null ? 2 : 0, d.notes.join(' | '));
+  }
+  const bad = make(sheet, { recipe: { canvas: 'abc' } });
+  assert.equal(bad.res.ok, false);
+  assert.ok(bad.res.errors[0].startsWith('U: --canvas'), bad.res.errors[0]);
 });
 
 test('档案骨架：读者可见，不带生图技术词与推定依据；原文／推定／库配分得清；备注只给写词的人', () => {
@@ -211,6 +265,7 @@ test('命令行 --record 与 --draft 一起给：先落账再拼草稿——草�
     assert.equal(recipes().length, 1);
     assert.equal(recipes()[0].imageId, 'baiyue-r1');
     assert.equal(recipes()[0].character, 'xuanjianxianzu/baiyue');
+    assert.equal(recipes()[0].canvas, '1344x1792', '配方事件记下画幅（画幅闸：之后归因、评审对款都看它）');
     assert.equal(JSON.parse(fs.readFileSync(path.join(dir, 'meta.json'), 'utf8')).recipeIds[0].imageId, 'baiyue-r1');
     assert.ok(fs.existsSync(path.join(out, 'prompt.txt')), '草稿照样拼出来');
     // 再跑一次、指定同一 imageId：已有配方，落账拒绝、不重复入账，也就不往下拼草稿（不指定 imageId 时默认顺延成 r2，是另一份配方）

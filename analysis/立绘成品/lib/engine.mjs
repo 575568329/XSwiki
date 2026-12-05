@@ -34,6 +34,28 @@ const LEVEL_TIER = ['T0', 'T1', 'T2', 'T3'];
 // 留白金标二选一（按垫图通道，固定项，不参与轮换）；露背→机位、薄纱→光影两条硬绑
 export const MARGIN_GUARD = { ink: 'vm_xuanpaper_pure_margin', pen: 'vm_parchment_blank_margin' };
 export const HARD_BIND = { camera: 'ca_back_34_glance', light: 'ls_backlight_sheer' };
+// 画幅闸（用户 2026-12-05「画幅不够大的，没必要加留白提示词。够大的才留白」）：留白是给够大的画幅用的——人物缩到五六成、四边四角留出纸面，
+// 在现在这个画幅上既做不到也没意义（潮流包对比 8 张里 7 张整图因「构图完整与远景留白」计败，占幅照旧 80%–95%）。画幅不够大时：
+// 留白金标句不带、留白小景槽整槽不抽、只服务留白的件（金标机位、留白反差光）不进配方、清单里要纸面留白的款不出（compose.mjs）；
+// 完整入画与头顶留白照旧是硬要求。「够大」的线是我定的默认（用户没给数）：长边 ≥ 2560——1344×1792 上人物缩到五六成，脸只有百来像素高
+export const DEFAULT_CANVAS = { w: 1344, h: 1792 };      // Seedream 5.0 Flash／5.5 直出的尺寸（PLAYBOOK §2.3），现在唯一在用的画幅
+export const ROOMY_MIN_LONG = 2560;
+export const BIG_CANVAS = '2688x3584';                   // 4K 3:4：要走留白那一套的测试与对账工具传它
+export const MARGIN_CAMERA = { ink: 'ca_fullbody_distant_island' };   // 留白金标机位（钢笔通道没有对应的件）
+// 留白款判据（画幅不够大时清单里不出这些款）：只认「景物／特效向纸面空白消散、宣纸留白、脚下留白」这一族；
+// 不认技法留白（剑罡与留白交织、光束夹纸色留白、霜白以留白点出）、兵器与身体的「空白处」间距、
+// 「兵器尖端不触及画幅四边」这类完整性款、「头顶保留留白」（小画幅上仍是硬要求）
+export const MARGIN_CLAUSE = /(化入|消融于|消失于|散入|归于|止于|外接)[^，；。]{0,8}(宣纸|纸面|空白|留白|纸白)|宣纸留白|画幅上方留白|四边留白|四边纯白|四边纸白|四角大片留白|脚下留白/;
+export const marginKept = check => (check || []).filter(c => !MARGIN_CLAUSE.test(c));
+// 画幅：'宽x高'（像素）或 { w, h }；不给按默认画幅。roomy＝够大（长边 ≥ ROOMY_MIN_LONG）；写不对返回 null，由调用方报用法错误
+export function canvasOf(v) {
+  const src = v == null || v === '' ? DEFAULT_CANVAS : typeof v === 'string' ? /^(\d+)\s*[x×]\s*(\d+)$/.exec(v.trim()) : v;
+  if (!src) return null;
+  const w = Number(src.w ?? src[1]), h = Number(src.h ?? src[2]);
+  if (!(Number.isInteger(w) && Number.isInteger(h) && w > 0 && h > 0)) return null;
+  const long = Math.max(w, h);
+  return { w, h, long, roomy: long >= ROOMY_MIN_LONG, label: `${w}x${h}` };
+}
 // 场景件（配角／留白／特效／光影）里写死的强地点词：档案场景文本里没有就算对不上（只调排序不清空槽位；选上了仍对不上在成套闸里提醒）。
 // 临时语境（lib/adhoc-cli.mjs）与新旧对比没有场景原文，把档案的地点栏填上全部强地点词来抵消这道降权
 export const SCENE_LOC = /灵舟|舟|船首|船尾|甲板|渡口|大殿|宫殿|宫廷|城头|山巅|街市|暗巷|大漠|雪原|湖畔|池边|海面|法坛|祭坛|擂台|战场|洞府|山门|楼阁|书斋|市集|码头|石板街/g;
@@ -363,6 +385,7 @@ function evalGlobalConflicts(rules, text, ctx, picks, minor) {
 //   opts.usageEmpty 不读用量（测试与对账用）                     opts.full  精简档关闭（发饰印记照抽）
 //   opts.weapon／opts.element／opts.facts／opts.exclude／opts.maxLevel   与旧抽取器同名参数同义（maxLevel＝露肤档上限 0–3，与档案 exposureCap 取低）
 //   opts.bannedWords 本书 design-lock 的禁用词（提前拦在配方层）
+//   opts.canvas     '宽x高' 像素（默认 1344x1792）；画幅够大（长边 ≥ ROOMY_MIN_LONG）才带留白那一套，见文件头「画幅闸」
 //   opts.pin        { 槽位: 积木id } 钉死的槽位不轮换（档案固定项优先于它）；opts.pinEmpty＝[槽位] 留空不配
 //   opts.explainIds [积木id]：报告这些积木在这个人物下的准入结果（新旧并行对比归因用），结果在 out.explained
 export function composeRecipe(bank, sheet, opts = {}) {
@@ -389,6 +412,11 @@ export function composeRecipe(bank, sheet, opts = {}) {
     if (!ctx.exposureCap || TIER[cap] < TIER[ctx.exposureCap]) { notes.push(`--max-level ${opts.maxLevel}：露肤档上限按 ${cap} 执行${ctx.exposureCap ? `（档案写的是 ${ctx.exposureCap}，取低）` : ''}`); ctx.exposureCap = cap; }
     else notes.push(`--max-level ${opts.maxLevel}：档案的露肤档上限 ${ctx.exposureCap} 更严或相同，按档案执行`);
   }
+  // 画幅闸：画幅跟档案场景一样挂在 context 上，拼草稿、落账、打印都从这儿取
+  const canvas = canvasOf(opts.canvas);
+  if (!canvas) { errors.push(`U: --canvas 要写成 宽x高（像素），如 1344x1792（收到 ${JSON.stringify(opts.canvas) ?? '空'}）`); return out; }
+  ctx.canvas = canvas;
+  if (!canvas.roomy) notes.push(`画幅 ${canvas.label} 不够大（长边不到 ${ROOMY_MIN_LONG}）：不加留白提示词——不带留白金标句、不抽留白小景，盲审只查完整入画与头顶留白（用户 2026-12-05）`);
   const sceneCfg = bank.routing.scenes[ctx.scene] || {};
   const expanded = expandExtends(bank);
   if (expanded.errors.length) errors.push(...expanded.errors.map(e => `E: extends 展开：${e}`));
@@ -478,7 +506,9 @@ export function composeRecipe(bank, sheet, opts = {}) {
   };
   const whyText = (why, it) => why === 'book_ban'
     ? `命中本书设计锁的禁用词「${bookBanned.filter(w => txtAll(it).includes(w)).join('、')}」（book_ban）`
-    : (WHY_ZH[why] || why) === why ? why : `${WHY_ZH[why]}（${why}）`;
+    : why === '画幅闸'
+      ? `画幅 ${canvas.label} 不够大，不加留白——留白小景与只服务留白的件不进配方；要留白请给够大的画幅，长边 ≥ ${ROOMY_MIN_LONG}（画幅闸）`
+      : (WHY_ZH[why] || why) === why ? why : `${WHY_ZH[why]}（${why}）`;
   const weaponPoolAll = poolOf('weapon').filter(it => it.attrs?.kind === 'weapon');      // safety_rule 是合同句，不是兵器
 
   const identityAllowed = it => { const w = it.attrs?.identity; return !Array.isArray(w) || !w.length || w.some(m => factMatch(m, facts)); };
@@ -526,8 +556,9 @@ export function composeRecipe(bank, sheet, opts = {}) {
     return ks.length ? DRESS_PICK_ORDER[Math.min(...ks)] : null;
   };
 
-  // 单条积木能不能进这个人物/场景的候选（只管准入，不含打分）。strict＝场景打标硬过滤；放宽只松这一道
-  const rejectReason = (it, strict, lenient = false) => {
+  // 单条积木能不能进这个人物/场景的候选（只管准入，不含打分）。strict＝场景打标硬过滤；放宽只松这一道；
+  // ignoreCanvas＝不看画幅闸（覆盖度与索引是查库存，留白槽在小画幅上整槽不抽不算库存缺口）
+  const rejectReason = (it, strict, lenient = false, ignoreCanvas = false) => {
     const slot = it.slot, f = it.facets || {}, a = it.attrs || {};
     if (it.status === 'suspect' || it.status === 'retired') return `status=${it.status}`;
     if (exclude.has(it.id)) return 'exclude';
@@ -587,9 +618,12 @@ export function composeRecipe(bank, sheet, opts = {}) {
       // （新旧并行对比查出来；用户 2026-12-05 批准给这些条目登记归属词条）
       if ((a.meaningClass === 'sect_identity' || a.meaningClass === 'heraldry') && !orgMatch(it) && !(Array.isArray(a.identity) && a.identity.length > 0 && identityAllowed(it))) return '归属校验';
     }
+    // ⑫ 画幅闸：画幅不够大时留白小景整槽不抽；留白金标机位与条款全是留白款的件（留白反差光）也不进配方——选上了清单里无款可查
+    if (!ignoreCanvas && !canvas.roomy && (slot === 'vignette' || it.id === MARGIN_CAMERA[channel] || marginOnly(it))) return '画幅闸';
     return null;
   };
-  const isLocked = it => rejectReason(it, true) === 'identity';
+  const marginOnly = it => { const check = it.check || []; return check.length > 0 && marginKept(check).length === 0; };
+  const isLocked = it => rejectReason(it, true, false, true) === 'identity';
   const rawUsedOf = (it, scope) => {
     const book = Math.max(usage.exact.get(it.id) || 0, usage.probe.get(it.id) || 0);
     return scope === 'global' ? Math.max(book, usage.global.get(it.id) || 0) : book;
@@ -613,13 +647,13 @@ export function composeRecipe(bank, sheet, opts = {}) {
   if (penaltyFamilies.size) notes.push(`批内流派配额：在途已有 ≥${familyQuota} 人属 ${[...penaltyFamilies].join('、')} 流派，主装束强降权`);
   if (batchSlitUsed >= slitQuota) notes.push(`批内开衩配额：在途已有 ${batchSlitUsed} 人高开衩，本批不再出`);
 
-  // 覆盖度：这个人物/场景下每个通配槽位真正可选的积木有几条（与抽取同一套准入，口径一致）；
+  // 覆盖度：这个人物/场景下每个通配槽位真正可选的积木有几条（与抽取同一套准入，口径一致；画幅闸不计入——那是「不抽」不是「没有」）；
   // lockedIds＝只因身份词条被挡的（档案给出事实就放行），给索引与体检用
   const wildcardSlots = Object.keys(bank.slots?.wildcard || {});
   const compositeItems = wildcardSlots.flatMap(s => (expanded.items[s] || []).filter(c => coversOf(c).length));   // 登记了 attrs.covers 的组合件（展开后）
   for (const slot of wildcardSlots) {
     const live = poolOf(slot).filter(it => it && it.id && !exclude.has(it.id) && (slot !== 'weapon' || it.attrs?.kind === 'weapon'));
-    const okIds = live.filter(it => !rejectReason(it, true)).map(it => it.id);
+    const okIds = live.filter(it => !rejectReason(it, true, false, true)).map(it => it.id);
     const lockedIds = live.filter(isLocked).map(it => it.id);
     out.coverage.push({ slot, total: live.length, eligible: okIds.length, identityLocked: lockedIds.length, ids: okIds, lockedIds });
   }
@@ -1297,7 +1331,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
     // 机位文案预设了画面前缘有对手（过肩机位）时，本套得有对手类配角、或档案场景里写着对手
     // （2026-12-05 统一自测：单人独处的星空古路场面抽到了「过肩对手景机位」，清单却把「虚化对手肩背」列成硬条款）
     const hasFoe = Boolean((crowdItem && /对手|敌手|敌人|敌修|对峙/.test(txt(crowdItem))) || /对手|敌手|敌人|对峙|迎战/.test(`${ctx.sceneFixed?.action || ''}${ctx.sceneFixed?.place || ''}`));
-    const camOk = it => !/半身构图/.test(txt(it)) && CAMERA_POSE_NEED.every(([need, cue]) => !need.test(txt(it)) || cue.test(poseTxt)) && (hasFoe || !/过肩|对手|敌手/.test(txt(it)));
+    const camOk = it => !/半身构图/.test(txt(it)) && CAMERA_POSE_NEED.every(([need, cue]) => !need.test(txt(it)) || cue.test(poseTxt)) && (hasFoe || !/过肩|对手|敌手/.test(txt(it)));   // 留白金标机位由准入的画幅闸拦（rejectReason ⑫）
     let camera = null;
     if (occupied.has('camera')) {
       // 机位被钉死或由成套锁定：不抽，只核对前提（只提醒——选它的人已经定了）
@@ -1344,28 +1378,32 @@ export function composeRecipe(bank, sheet, opts = {}) {
         if (lighting) take(lighting, 'light', 'rotation');
       }
     }
-    // 留白金标是固定项、每张必带，不参与「孤岛留白小景」槽的轮换——否则小景槽会把金标自己再抽一遍
+    // ---- 留白（画幅闸）：画幅够大时照旧——留白金标是固定项、每张必带，不参与「孤岛留白小景」槽的轮换（否则小景槽会把金标自己再抽一遍）；
+    // 画幅不够大时金标句不带、小景槽整槽不抽（准入已拦，钉死的也会在钉死那一步被拒），这里只管别报「只写金标句」这类留白的提醒 ----
     const isGoldMargin = it => !GOLD_MARGIN.has(it.id);
     const airborne = Boolean(poseV) && AIRBORNE_POSE.test(poseTxt) && !GROUNDED_CUE.test(poseTxt);
     const airFooting = airborne && AIR_FOOTING.test(poseTxt);
     const vigOk = it => isGoldMargin(it) && (!airborne || (airFooting && !GROUND_VIG.test(txt(it))));
-    let vignette = itemsOf('vignette')[0] || null;                 // 钉死或由成套锁定的留白小景
+    let vignette = canvas.roomy ? (itemsOf('vignette')[0] || null) : null;   // 钉死或由成套锁定的留白小景
     if (vignette) {
       if (!isGoldMargin(vignette)) pinIssue('warn', `锁定的「${vignette.name}」是留白金标：金标是每图必带的固定项，不该占孤岛留白小景槽`);
       else if (airborne && !(airFooting && !GROUND_VIG.test(txt(vignette)))) pinIssue('warn', `锁定的留白小景「${vignette.name}」与空中姿势相抵：空中姿势脚下不画地面小景`);
       if (!isEnvCompatible(crowdItem, vignette)) pinIssue('warn', `锁定的留白小景「${vignette.name}」与配角「${crowdItem.name}」的空间环境域对不上`);
-    } else if (!occupied.has('vignette')) {
+    } else if (canvas.roomy && !occupied.has('vignette')) {
       vignette = pickVisual(poolOf('vignette'), rec('vignette'), i, it => vigOk(it) && isEnvCompatible(crowdItem, it));
       if (!vignette && !airborne) vignette = pickVisual(poolOf('vignette'), rec('vignette'), i + 7, vigOk);
       if (vignette) take(vignette, 'vignette', 'rotation');
     }
-    if (!vignette && !airborne && pinEmpty.has('vignette')) localWarn('留白小景按指定留空：提示词只写留白金标句');
-    if (airborne && !vignette) localWarn(airFooting
-      ? '空中姿势脚下不画地面小景，只留纸面留白：本书没有可用的云朵立足点，孤岛留白槽留空，提示词只写留白金标句'
-      : '空中姿势（跳跃/俯冲/凌空击技）脚下不画任何立足物，只留纸面留白：孤岛留白槽留空，提示词只写留白金标句，人物悬在纸面留白之中');
-    const marginGuard = bank.byId.get(MARGIN_GUARD[channel]) || null;
-    if (!marginGuard) localRefuse('marginGuard', `库里找不到本书通道的留白金标 ${MARGIN_GUARD[channel]}`);
-    if (/高空|浮云|云隙|乌云|天光/.test(`${txt(crowdItem)}${txt(lighting)}`)) {
+    if (!canvas.roomy && pinEmpty.has('vignette')) localWarn('画幅不够大：留白小景槽整槽不抽，不必再指定留空');
+    if (canvas.roomy && !vignette && !airborne && pinEmpty.has('vignette')) localWarn('留白小景按指定留空：提示词只写留白金标句');
+    if (airborne && !vignette) localWarn(!canvas.roomy
+      ? '空中姿势（跳跃/俯冲/凌空击技）脚下不画任何立足物'
+      : airFooting
+        ? '空中姿势脚下不画地面小景，只留纸面留白：本书没有可用的云朵立足点，孤岛留白槽留空，提示词只写留白金标句'
+        : '空中姿势（跳跃/俯冲/凌空击技）脚下不画任何立足物，只留纸面留白：孤岛留白槽留空，提示词只写留白金标句，人物悬在纸面留白之中');
+    const marginGuard = canvas.roomy ? (bank.byId.get(MARGIN_GUARD[channel]) || null) : null;
+    if (canvas.roomy && !marginGuard) localRefuse('marginGuard', `库里找不到本书通道的留白金标 ${MARGIN_GUARD[channel]}`);
+    if (canvas.roomy && /高空|浮云|云隙|乌云|天光/.test(`${txt(crowdItem)}${txt(lighting)}`)) {
       localWarn(channel === 'ink'
         ? '顶部留白护栏：含高空/云隙元素，写词须声明「云墨与天光仅收束于画面中上部孤岛云带，顶边与四角保持大片纯白生宣留白」'
         : '顶部留白护栏：含高空/云隙元素，写词须声明「云线与天光仅收束于画面中上部一小片，顶边与四角保持大片纸面本色留白」');
@@ -1484,6 +1522,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
     for (const p of live()) if (p.item) { usedInCall.add(p.id); for (const t of twins.get(p.id) || []) usedInCall.add(t); }   // 记下本套选过的件，后面的候选避开
     recipes.push({
       index: i + 1, strategy, styleFamily: mainFamily, focusAnchor: focusAnchor || 'silhouette_only',
+      canvas: canvas.label, roomy: canvas.roomy,
       slots,
       items: live().filter(p => p.kind === 'block').map(p => ({ kind: 'block', id: p.id, rev: p.rev })),
       pose: poseItem ? { id: poseItem.id, fixed: false } : posture ? { id: null, fixed: true } : null,

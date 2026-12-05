@@ -7,7 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { loadBank, SCENES, foldScenes } from './bank.mjs';
-import { composeRecipe, SCENE_LOC_WORDS } from './engine.mjs';
+import { composeRecipe, SCENE_LOC_WORDS, canvasOf } from './engine.mjs';
 import { loadUsage } from './usage.mjs';
 import { foldVibe } from './sheet.mjs';
 import { coverageOf } from './index.mjs';
@@ -16,7 +16,7 @@ import { WORK } from './layout.mjs';
 
 export const USAGE = `用法：
   node analysis/立绘成品/pick-recipe.mjs --book <书id> --gender <female|male> --scene <场景id> [--vibe 气质] [--facts "原文事实,逗号分隔"]
-      [--weapon 兵器词] [--element 元素] [--max-level 0-3] [--tier commoner|merchant|noble|royal|n/a] [--candidates 3] [--exclude id1,id2] [--full] [--json] [--out <文件>]
+      [--weapon 兵器词] [--element 元素] [--max-level 0-3] [--tier commoner|merchant|noble|royal|n/a] [--candidates 3] [--exclude id1,id2] [--canvas 宽x高] [--full] [--json] [--out <文件>]
   node analysis/立绘成品/pick-recipe.mjs --coverage [--book <书id> --gender <female|male> --scene <场景id> [--facts "原文事实"] [--tier 身份档]]    槽位覆盖度：每个通配槽位在本书真正可选几条
   node analysis/立绘成品/pick-recipe.mjs --stats [--json]                                                                            新库的健康总览
   node analysis/立绘成品/pick-recipe.mjs --character <书id>/<人物id> …                                                     读人物档案出配方（正式流程，参数见该用法）
@@ -25,8 +25,9 @@ export const USAGE = `用法：
 只读、不落账；要落账（台账 recipe 事件＋meta.json.recipeIds）先建 sheet.json，走 --character … --record。
 固定项不抽：年龄／性别／发色瞳色／体型／族群阵营／标志器物、原文明写的衣色衣型与成名场景招式、书目垫图色彩谱专属锚、手位合同与安全握持。
 通配项自动轮换（新库槽位）：主装束／领口／袖型／下摆／鞋履／外披／发型／头面／腰饰／配饰／体态／面料／纹样／姿势／兵器／特效／配角／机位／光影／留白。
---facts：给出原文事实才会放行身份类词条（如 "白发,老者,僧侣,眉心朱砂"）；含幼／童／少年等事实自动进入幼态模式。`;
-const VALUE_FLAGS = ['--book', '--gender', '--scene', '--vibe', '--facts', '--weapon', '--element', '--max-level', '--tier', '--candidates', '--exclude', '--out', '--work', '--bank'];
+--facts：给出原文事实才会放行身份类词条（如 "白发,老者,僧侣,眉心朱砂"）；含幼／童／少年等事实自动进入幼态模式。
+--canvas：出图像素，默认 1344x1792；画幅不够大（长边不到 2560）不加留白提示词——不带留白金标句、不抽留白小景（用户 2026-12-05）。`;
+const VALUE_FLAGS = ['--book', '--gender', '--scene', '--vibe', '--facts', '--weapon', '--element', '--max-level', '--tier', '--candidates', '--exclude', '--canvas', '--out', '--work', '--bank'];
 const FLAGS = ['--coverage', '--stats', '--json', '--full', '--no-usage', '-h', '--help'];
 
 // 临时档案：成年、没有外貌与固定项；场景名取路由里的标签，地点栏填上全部强地点词——临时语境没有场景原文，
@@ -161,6 +162,8 @@ export function main(argv) {
   if (!count.ok) { console.error(`U: ${count.msg}\n${USAGE}`); return 2; }
   const maxLevel = intArg('--max-level', 0, 3);
   if (!maxLevel.ok) { console.error(`U: ${maxLevel.msg}\n${USAGE}`); return 2; }
+  const canvasArg = get('--canvas');
+  if (canvasArg !== undefined && !canvasOf(canvasArg)) { console.error(`U: --canvas 要写成 宽x高（像素），如 1344x1792（收到 ${canvasArg}）\n${USAGE}`); return 2; }
   // 本书设计锁的禁用词与锚词（与 lib/character-cli.mjs 同一份输入）
   let bannedWords = [], anchorWords = [];
   try {
@@ -169,7 +172,7 @@ export function main(argv) {
     anchorWords = [...(b?.prompt_keys || []), ...Object.values(b?.anchors || {}).flat()];
   } catch { /* 没有设计锁就不拦 */ }
   const opts = {
-    strategy: 'rotation', count: count.n ?? 3, weapon: get('--weapon'), element: get('--element'), facts: get('--facts'), maxLevel: maxLevel.n,
+    strategy: 'rotation', count: count.n ?? 3, weapon: get('--weapon'), element: get('--element'), facts: get('--facts'), maxLevel: maxLevel.n, canvas: canvasArg,
     exclude: (get('--exclude') || '').split(',').filter(Boolean), full: has('--full'), bannedWords, anchorWords,
   };
   if (!has('--no-usage')) {

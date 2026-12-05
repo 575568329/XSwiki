@@ -8,6 +8,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { loadBank } from '../analysis/立绘成品/lib/bank.mjs';
+import { marginKept } from '../analysis/立绘成品/lib/engine.mjs';
 import { parseChecklist, parseReport, buildEvents, impliedOverall } from '../analysis/立绘成品/review-events.mjs';
 import { buildAttributions } from '../analysis/立绘成品/ledger-attribute.mjs';
 
@@ -58,6 +59,31 @@ test('review-events：清单条款对积木、报告行读判定；整图级条�
   assert.ok(helm.every(e => e.block.rev === HELM.rev && e.item === 3 && e.evidence.includes('盔沿没压到眉上')));
   assert.deepEqual(events.filter(e => e.block?.id === SHOE.id).map(e => e.verdict), ['fail', 'fail']);
   assert.deepEqual(impliedOverall(rows), { result: 'fail', partial: 1 });
+});
+
+test('review-events 认画幅闸：画幅不够大拼的清单里，要纸面留白的款本来就不出——判 pass 只落出了的款，判 fail／partial 的对位数按出了的款算；款照旧在清单里时照常落', () => {
+  const FX = bank.byId.get('fx_06'), CAM = bank.byId.get('ca_frontal_centered');
+  assert.equal(marginKept(FX.check).length, 2, '踏波浅青水墨涟漪 3 款里 1 款要纸面留白');
+  assert.equal(marginKept(CAM.check).length, 3, '正向居中平视全身 4 款里 1 款要脚下留白');
+  const line = (n, label, it, checks) => `${n}. [硬] ${label}·${it.name}（${it.id}）：${checks.join('；')}；任一条不符即 fail。`;
+  const checklist = [line(1, '法术特效', FX, marginKept(FX.check)), line(2, '机位', CAM, marginKept(CAM.check)), line(3, '法术特效', FX, FX.check)].join('\n');
+  const report = ['1. [硬] 法术特效：pass｜证据：涟漪对。', '2. [硬] 机位：fail｜证据：不是正面。', '3. [硬] 法术特效：pass｜证据：涟漪对。'].join('\n');
+  const mk = (map) => buildEvents({ bank, items: parseChecklist(checklist), report: parseReport(report), imageId: 'img-t', character: 'x/t', model: 'm', reviewer: 'R', map, ts: '2026-12-05T10:00:00+08:00' });
+  // 对位按出了的款算：机位 3 款（第 4 款「脚下留白」没出，评审员没判）
+  let r = mk({ 2: ['fail', 'pass', 'pass'] });
+  assert.deepEqual(r.problems, [], r.problems.join('；'));
+  const cam = r.events.filter(e => e.block?.id === CAM.id);
+  assert.deepEqual(cam.map(e => e.clause), marginKept(CAM.check), '只落出了的款，条款原文取积木的 check');
+  assert.deepEqual(cam.map(e => e.verdict), ['fail', 'pass', 'pass']);
+  assert.ok(!r.events.some(e => e.clause === CAM.check[3]), '没出的留白款不落事件');
+  assert.deepEqual(r.rows[1].perAt, [0, 1, 2], '款号照积木的 check 数');
+  assert.deepEqual(r.events.filter(e => e.block?.id === FX.id && e.item === 1).map(e => e.clause), marginKept(FX.check));
+  // 同一件的留白款照旧在清单里（够大的画幅拼的）：照常落
+  assert.deepEqual(r.events.filter(e => e.block?.id === FX.id && e.item === 3).map(e => e.clause), FX.check);
+  // 对位仍按积木 check 的全款数写 → 对不上
+  r = mk({ 2: ['fail', 'pass', 'pass', 'pass'] });
+  assert.equal(r.events.length, 0);
+  assert.ok(r.problems.some(p => p.includes('逐款对位有 4 项，清单里这一条出了 3 款')), r.problems.join('；'));
 });
 
 test('review-events：对不上就一条都不出——缺逐款对位、对位款数不对、判 fail 却没有 fail 款、判 partial 却全是 pass、清单条款与积木库当前版本对不上、报告缺条', () => {

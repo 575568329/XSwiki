@@ -13,7 +13,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { loadBank, SCENES } from './lib/bank.mjs';
-import { composeRecipe, SCENE_LOC_WORDS } from './lib/engine.mjs';
+import { composeRecipe, SCENE_LOC_WORDS, BIG_CANVAS } from './lib/engine.mjs';
 import { loadUsage } from './lib/usage.mjs';
 import { ROOT } from './lib/layout.mjs';
 
@@ -73,7 +73,8 @@ const sheetOf = (c, tier) => ({ id: 'compare', book: c.book, gender: c.gender, a
 const usageCache = new Map();
 const usageOf = book => { if (!usageCache.has(book)) usageCache.set(book, loadUsage(bank, book)); return usageCache.get(book); };
 function newRun(c, tier) {
-  const r = composeRecipe(bank, sheetOf(c, tier), { facts: c.facts, usage: usageOf(c.book), explainIds: oldRun(c).ids, ...lockOf(c.book) });
+  // 旧抽取器没有画幅概念、每张都带留白金标句与留白小景；对比时新引擎按够大的画幅出（画幅闸放开），两边口径才对齐
+  const r = composeRecipe(bank, sheetOf(c, tier), { facts: c.facts, usage: usageOf(c.book), explainIds: oldRun(c).ids, canvas: BIG_CANVAS, ...lockOf(c.book) });
   const rc = r.recipes[0];
   const bySlot = {};
   if (rc) for (const [slot, list] of Object.entries(rc.slots)) { const b = list.filter(x => x.kind === 'block').map(x => x.id); if (b.length) bySlot[slot] = b; }

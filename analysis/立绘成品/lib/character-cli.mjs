@@ -2,13 +2,14 @@
 // 只在这里读盘与打印；引擎 lib/engine.mjs 是纯函数，用量统计在 lib/usage.mjs。入口挂在 pick-recipe.mjs（命中 --character 即转来，其余参数面不变）。
 // 用法：node pick-recipe.mjs --character <书id>/<人物id> [--scene <场景键>] [--stage <阶段标签>] [--count 1-6] [--strategy <六种之一>]
 //        [--weapon <兵器词>] [--element <元素>] [--facts "a,b"] [--exclude id1,id2] [--full] [--json] [--out <文件>]
+//        [--canvas <宽x高>]（画幅闸：默认 1344x1792 不够大、不加留白；长边 ≥ 2560 才带留白金标句与留白小景，见 engine.mjs 文件头）
 //        [--ensemble <成套id>] [--allow-fallback] [--pin <json|"槽=id,…">] [--pin-empty a,b] [--outfit] [--validate-outfit <文件>]
 // 退出码：0 成功；1 配方有拒绝级问题（档案不合规、主装束无候选、命中本书禁用词、候选超额、成套用不了、--validate-outfit 没过…）；2 用法错误；3 环境错误（档案读不出、库加载失败）
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { loadBank, SCENES } from './bank.mjs';
-import { composeRecipe, outfitOf, validateOutfit, STRATEGIES, STRATEGY_ZH } from './engine.mjs';
+import { composeRecipe, outfitOf, validateOutfit, STRATEGIES, STRATEGY_ZH, canvasOf, ROOMY_MIN_LONG } from './engine.mjs';
 import { loadUsage } from './usage.mjs';
 import { SHEET_FILE } from './sheet.mjs';
 import { WORK, ROOT } from './layout.mjs';
@@ -19,8 +20,10 @@ import { serialize } from '../ser-bank.mjs';
 export const USAGE = `用法：
   node analysis/立绘成品/pick-recipe.mjs --character <书id>/<人物id> [--scene <场景键>] [--stage <阶段标签>] [--count 1-6] [--strategy <六种之一>]
       [--weapon <兵器词>] [--element <元素>] [--facts "原文事实,逗号分隔"] [--exclude id1,id2] [--max-level 0-3] [--full] [--no-usage] [--json] [--out <文件>] [--work <dir>] [--record [--image-id <id>] [--ledger <dir>] [--force]]
+      [--canvas <宽x高>]（出图像素，默认 1344x1792）
 
   读人物工作目录的 sheet.json（事实与固定项），其余槽位按档案约束去积木库轮换；配方与提醒打到 stdout。
+  --canvas：这张图实际出多大的画幅。画幅不够大（长边不到 ${ROOMY_MIN_LONG}）不加留白提示词——不带留白金标句、不抽留白小景，盲审只查完整入画与头顶留白（用户 2026-12-05）
   --strategy：rotation 槽位轮换（默认）／context_first 上下文先行／ensemble_first 整套优先／formula 搭配公式／stylist_loop 造型师在环（默认出 3 套）／pair_scoring 成对打分（只跑两道硬闸）
       --ensemble <成套id>：方式 2、5 指定用哪一套      --allow-fallback：没有可用成套时退回槽位轮换（默认拒绝）
       --pin：钉死槽位不轮换，写 '{"garment":"fa_sil_01"}' 或 "garment=fa_sil_01,pose=ps_03"（造型师在环的校验、填空回归用）
@@ -34,7 +37,7 @@ export const USAGE = `用法：
   --draft：把第 1 套配方拼成三件套草稿（prompt.txt／checklist.md／archive.md＋给写词人的 NOTES.md）并过设计闸；
           默认写到 _tmp/work/drafts/<书id>/<人物id>/，--out-dir <dir> 另指，--in-place 写进人物目录（已有文件不覆盖，除非 --force）；--name 中文名`;
 const TARGET = /^[a-z0-9]+\/[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/;
-const VALUE_FLAGS = ['--character', '--work', '--image-id', '--ledger', '--out-dir', '--name', '--real-name', '--scene', '--stage', '--count', '--strategy', '--weapon', '--element', '--facts', '--exclude', '--out', '--bank', '--max-level',
+const VALUE_FLAGS = ['--character', '--work', '--image-id', '--ledger', '--out-dir', '--name', '--real-name', '--scene', '--stage', '--count', '--strategy', '--weapon', '--element', '--facts', '--exclude', '--out', '--bank', '--max-level', '--canvas',
   '--ensemble', '--pin', '--pin-empty', '--validate-outfit', '--as-ensemble', '--ensemble-scenes', '--ensemble-type', '--ensemble-lock'];
 const FLAGS = ['--full', '--no-usage', '--json', '--record', '--force', '--draft', '--in-place', '--allow-fallback', '--outfit'];
 
@@ -90,6 +93,9 @@ export function main(argv) {
   const maxLevelArg = get('--max-level');
   const maxLevel = maxLevelArg === undefined ? undefined : Number(maxLevelArg);
   if (maxLevel !== undefined && (!Number.isInteger(maxLevel) || maxLevel < 0 || maxLevel > 3)) { console.error(`U: --max-level 须为 0–3 的整数\n${USAGE}`); return 2; }
+  // --canvas：宽x高（像素）。不给按默认画幅（1344x1792，不够大、不留白）
+  const canvasArg = get('--canvas');
+  if (canvasArg !== undefined && !canvasOf(canvasArg)) { console.error(`U: --canvas 要写成 宽x高（像素），如 1344x1792（收到 ${canvasArg}）\n${USAGE}`); return 2; }
   // 本书设计锁：禁用词（generic_banned＋banned_template）提前拦在配方层；锚词与提示词键给轮换加分（带本书设计锚的积木优先）
   // 锁跟着书走、不跟库副本走：先找库旁边的 books/design-lock.json（正式库的位置），--bank 指临时副本时旁边没有锁，就用仓库里那份。
   // 原先是读不到就静默跳过——临时副本上抽出来的配方不拦禁用词、不加设计锚分，到拼草稿才被设计闸拦下（潮流包演练 2026-12-05 查出）
@@ -107,7 +113,7 @@ export function main(argv) {
   }
   const opts = {
     strategy, scene: get('--scene'), stage: get('--stage'), count,
-    weapon: get('--weapon'), element: get('--element'), facts: get('--facts'), maxLevel,
+    weapon: get('--weapon'), element: get('--element'), facts: get('--facts'), maxLevel, canvas: canvasArg,
     exclude: (get('--exclude') || '').split(',').filter(Boolean), full: has('--full'), bannedWords, anchorWords, work,
     ensemble: get('--ensemble'), allowFallback: has('--allow-fallback'), pin, pinEmpty,
   };
@@ -234,7 +240,7 @@ function record({ work, bid, cid, r, strategy, imageId, ledgerDir, force }) {
   const rc = r.recipes[0];
   const ensRef = rc.ensemble ? { kind: 'ensemble', id: rc.ensemble.id, rev: r.ensembles?.find(e => e.id === rc.ensemble.id)?.rev ?? 1 } : null;   // 以成套为骨架时连成套一起记（成套的使用次数从台账重算）
   const ts = new Date().toISOString();
-  const ev = { type: 'recipe', ts, imageId: id, character: `${bid}/${cid}`, strategy, scene: r.context.scene, items: rc.items.map(x => ({ kind: 'block', id: x.id, rev: x.rev })), ...(ensRef ? { ensemble: ensRef } : {}) };
+  const ev = { type: 'recipe', ts, imageId: id, character: `${bid}/${cid}`, strategy, scene: r.context.scene, canvas: r.context.canvas?.label, items: rc.items.map(x => ({ kind: 'block', id: x.id, rev: x.rev })), ...(ensRef ? { ensemble: ensRef } : {}) };
   const w = spawnSync(process.execPath, [path.join(WORK, 'ledger-write.mjs'), '--stdin', '--ledger', ledgerDir], { input: JSON.stringify(ev), encoding: 'utf8' });
   if (w.status !== 0) { console.error(`E: 台账写入失败：${(w.stderr || w.stdout || '').trim()}`); return 3; }
   const indent = raw ? ((raw.split('\n')[1] || '').match(/^\s+/) || ['  '])[0].length : 2;   // 沿用 meta.json 原有的缩进（存量是 1 空格）
@@ -254,7 +260,7 @@ export function printHuman(bank, r, opts = {}) {
   if (!ctx) { for (const e of r.errors) console.log('  ✗ ' + e); return; }
   const sceneLabel = bank.routing.scenes?.[ctx.scene]?.label || ctx.scene;
   const strategy = opts.strategy || 'rotation';
-  console.log(`=== 配方：${ctx.bookTitle || ctx.book}／${ctx.id} · 场景 ${sceneLabel}（${ctx.scene}）· ${ctx.climate}/${ctx.season} · 方式 ${STRATEGY_ZH[strategy]}（${strategy}） ===`);
+  console.log(`=== 配方：${ctx.bookTitle || ctx.book}／${ctx.id} · 场景 ${sceneLabel}（${ctx.scene}）· ${ctx.climate}/${ctx.season} · 方式 ${STRATEGY_ZH[strategy]}（${strategy}）${ctx.canvas ? ` · 画幅 ${ctx.canvas.label}${ctx.canvas.roomy ? '（够大，带留白）' : '（不够大，不留白）'}` : ''} ===`);
   if (r.ensembles?.length) console.log(`可用成套：${r.ensembles.map(e => `${e.id}（${e.status}）`).join('、')}`);
   if (r.recipes.length > 1) console.log(`共 ${r.recipes.length} 套候选（各套槽位错开）`);
   for (const rc of r.recipes) {
@@ -278,7 +284,10 @@ export function printHuman(bank, r, opts = {}) {
     if (rc.weapon) console.log(`  ${'兵器'.padEnd(8)} ${label(rc.weapon.id)} (${rc.weapon.id})${rc.weapon.carryText ? `  免手形态：${rc.weapon.carryText}` : ''}`);
     if (rc.propContract) console.log(`  ${'持物形制'.padEnd(7)} ${rc.propContract.refId ? `${label(rc.propContract.refId)} (${rc.propContract.refId})` : `库外持物「${rc.propContract.name}」：${rc.propContract.note || ''}`}${rc.propContract.safetyNote ? `  安全合同：${rc.propContract.safetyNote}` : ''}`);
     if (rc.handContract) console.log(`  手位合同：${rc.handContract.sentence}`);
-    console.log(`  视觉：机位 ${label(rc.visual.camera)} · 光影 ${label(rc.visual.lighting)} · 留白 ${rc.visual.vignette ? label(rc.visual.vignette) : '（留空，只写金标句）'} · 金标 ${label(rc.visual.marginGuard)}`);
+    const noMargin = rc.canvas && !rc.roomy;
+    console.log(noMargin
+      ? `  视觉：机位 ${label(rc.visual.camera)} · 光影 ${label(rc.visual.lighting)} · 留白 不抽（画幅 ${rc.canvas} 不够大：不带留白金标句、不抽留白小景）`
+      : `  视觉：机位 ${label(rc.visual.camera)} · 光影 ${label(rc.visual.lighting)} · 留白 ${rc.visual.vignette ? label(rc.visual.vignette) : '（留空，只写金标句）'} · 金标 ${label(rc.visual.marginGuard)}`);
     console.log('  自检：' + rc.checks.map(c => `${c.ok ? '✓' : '✗'}${c.name}${c.detail && c.detail !== '—' ? `（${c.detail}）` : ''}`).join('  '));
     if (rc.warnings.length) { console.log('  提醒：'); for (const w of rc.warnings) console.log('    - ' + w); }
   }
@@ -287,7 +296,7 @@ export function printHuman(bank, r, opts = {}) {
   if (r.notes.length) { console.log('\n说明：'); for (const w of r.notes) console.log('  - ' + w); }
   if (r.errors.length) { console.log('\n拒绝：'); for (const w of r.errors) console.log('  ✗ ' + w); }
   if (r.coverage.length) {
-    console.log(`\n槽位覆盖度（严格按场景打标、同一套准入）：✗ 不足 3 条同批必撞款　⚠ 不足 6 条几十人即重复　✓ 暂够用`);
+    console.log(`\n槽位覆盖度（严格按场景打标、同一套准入${ctx.canvas && !ctx.canvas.roomy ? '；画幅闸不计入——留白槽在这个画幅上整槽不抽，不算库存缺口' : ''}）：✗ 不足 3 条同批必撞款　⚠ 不足 6 条几十人即重复　✓ 暂够用`);
     for (const c of r.coverage) {
       const mark = c.eligible < 3 ? '✗' : c.eligible < 6 ? '⚠' : '✓';
       console.log(`  ${mark} ${c.slot.padEnd(10)} 可选 ${String(c.eligible).padStart(3)} / 共 ${String(c.total).padStart(3)}${c.identityLocked ? `｜身份锁 ${c.identityLocked}（档案给出事实才放行）` : ''}`);
