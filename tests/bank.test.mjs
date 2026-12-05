@@ -533,3 +533,31 @@ test('词表修订二：蕴含规则接进校验器——tags 含 fleece 而 war
   const pending = setHemAttr(a => ({ ...a, tags: ['fleece'] }), 'fleece 未打 warmth');
   assert.ok(!pending.lines.some(l => l.includes('蕴含规则')), `warmth 还没打不算违反（归待第二步补管）：${pending.lines.join(' | ')}`);
 });
+
+// ---------- 2026-12-04 晚 项目评审后的适配：盲审条款的结构进校验器 ----------
+
+test('盲审条款的结构：不足 2 款、超过 4 款、空款、重复款、不是数组各报错；缺 check 仍只算待补；真库每条都是 2–4 款的非空不重复字符串', () => {
+  const E = (lines, kw) => lines.some(l => l.includes(kw));
+  const one = withTmpBlock('hair', (d) => { d.items[0].check = ['只有一款']; }, '一款');
+  assert.equal(one.r.status, 1, '只有一款应报错');
+  assert.ok(E(one.lines, '盲审条款应 2–4 款'), `错误行应说明款数：${one.lines.join(' | ')}`);
+  const five = withTmpBlock('hair', (d) => { d.items[0].check = ['一', '二', '三', '四', '五']; }, '五款');
+  assert.ok(E(five.lines, '盲审条款应 2–4 款'), `五款应报错：${five.lines.join(' | ')}`);
+  const empty = withTmpBlock('hair', (d) => { d.items[0].check = ['一', '  ']; }, '空款');
+  assert.ok(E(empty.lines, '第 2 款不是非空字符串'), `空款应报错：${empty.lines.join(' | ')}`);
+  const dup = withTmpBlock('hair', (d) => { d.items[0].check = ['同一款', '同一款', '第三款']; }, '重复款');
+  assert.ok(E(dup.lines, '盲审条款有重复款'), `重复款应报错：${dup.lines.join(' | ')}`);
+  const str = withTmpBlock('hair', (d) => { d.items[0].check = '不是数组'; }, '字符串');
+  assert.ok(E(str.lines, '应是字符串数组'), `不是数组应报错：${str.lines.join(' | ')}`);
+  const okFour = withTmpBlock('hair', (d) => { d.items[0].check = ['一', '二', '三', '四']; }, '四款');
+  assert.ok(!okFour.lines.some(l => l.includes(':check ')), `四款合规不该报错：${okFour.lines.join(' | ')}`);
+  // 真库：写死在 2–4 款内，存量一条不落
+  const items = [...bank.byId.values()].filter(it => it.slot);
+  assert.ok(items.length >= 788, `积木条数应不少于 788（现在 ${items.length}）`);
+  for (const it of items) {
+    assert.ok(Array.isArray(it.check), `${it.id} 应有条款`);
+    assert.ok(it.check.length >= 2 && it.check.length <= 4, `${it.id} 的条款应在 2–4 款（现在 ${it.check.length} 款）`);
+    assert.ok(it.check.every(c => typeof c === 'string' && c.trim()), `${it.id} 的条款有空款`);
+    assert.equal(new Set(it.check.map(c => c.trim())).size, it.check.length, `${it.id} 的条款有重复`);
+  }
+});

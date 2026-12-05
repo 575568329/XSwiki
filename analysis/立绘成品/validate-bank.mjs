@@ -185,6 +185,18 @@ export function validateBank(bankDir, opts = {}) {
         if (f.startsWith('attrs.')) err(rel, it.id, '-', `step2Pending 不该再列属性（${f}）：属性的必填改由 slotAttrs 管`);
         else if (miss(f)) step2[rel][f] = (step2[rel][f] || 0) + 1;
       }
+      // 盲审条款的结构（2026-12-04 晚复核式抽查后补）：每条积木 2–4 款、每款是非空字符串、不重复。
+      // 缺 check 归上面的「待第二步补」管，不算结构错。条款写什么（事实只取自 name／zh／en）机器查不了，靠复核式抽查。
+      if (it.check !== undefined) {
+        const cl = it.check;
+        if (!Array.isArray(cl)) err(rel, it.id, 'check', `应是字符串数组（现在是 ${typeof cl}）`);
+        else {
+          if (cl.length < 2 || cl.length > 4) err(rel, it.id, 'check', `盲审条款应 2–4 款（现在 ${cl.length} 款）`);
+          cl.forEach((c, i) => { if (typeof c !== 'string' || !c.trim()) err(rel, it.id, 'check', `第 ${i + 1} 款不是非空字符串`); });
+          const texts = cl.filter(c => typeof c === 'string').map(c => c.trim());
+          if (new Set(texts).size !== texts.length) err(rel, it.id, 'check', '盲审条款有重复款');
+        }
+      }
       const sa = schema.slotAttrs?.[slot];
       const applicable = new Set(sa ? [...(sa.required || []), ...(sa.optional || []), 'realmNote'] : []);   // realmNote 任何衣饰与纹样槽位都可标（自由设计的境界对应依据）
       for (const k of ATTR_FAMILY) {
