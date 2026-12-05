@@ -11,7 +11,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { loadBank, foldScenes, deriveOccasion, BANK_DIR } from '../analysis/立绘成品/lib/bank.mjs';
-import { serializeLegacy, GROUP_FIELDS, legacyKeysOf } from '../analysis/立绘成品/export-legacy.mjs';
+import { exportLegacy, serializeLegacy, GROUP_FIELDS, legacyKeysOf } from '../analysis/立绘成品/export-legacy.mjs';
 import { serialize } from '../analysis/立绘成品/ser-bank.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -73,7 +73,7 @@ test('validate-bank：仓库里的新库退出码 0，第二步打标已完成�
   } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
 });
 
-test('新库积木 id 集合与旧 10 文件条目 id 集合完全相同（788 条积木 + 14 条 globalConflicts，一条不多一条不少）', () => {
+test('新库积木 id 集合：旧 10 文件的条目一条不少；多出来的（迁移后新增的候选件）每条都要有台账 baseline 事件，且旧格式导出只漏掉它们', () => {
   const oldIds = [];
   for (const f of LEGACY_FILES) {
     const d = JSON.parse(fs.readFileSync(oldFile(f), 'utf8'));
@@ -82,10 +82,24 @@ test('新库积木 id 集合与旧 10 文件条目 id 集合完全相同（788 �
   const blockIds = [];
   for (const [, fileData] of Object.entries(bank.files)) for (const it of fileData.items || []) blockIds.push(it.id);
   const gcIds = bank.compatibility.globalConflicts.map(x => x.id);   // 14 条冲突规则随 compatibility 迁移，也算旧数组条目
-  assert.equal(blockIds.length, 788, `新库积木应为 788 条，实际 ${blockIds.length}`);
   assert.equal(new Set(blockIds).size, blockIds.length, '新库内部有重复 id');
-  assert.deepEqual([...new Set(blockIds)].sort(), [...new Set(oldIds)].filter(id => !gcIds.includes(id)).sort(), '积木 id 集合与旧库不等（多了或改名）');
+  const oldSet = new Set(oldIds.filter(id => !gcIds.includes(id))), newSet = new Set(blockIds);
+  assert.deepEqual([...oldSet].filter(id => !newSet.has(id)), [], '旧库里有、新库里没有的积木（丢了或改名）');
+  // 2026-12-04 迁移时这里是「788 条一条不多一条不少」；迁移完成后新库是源头，按设计稿第八节「持续长大」会进候选件，
+  // 所以改成：旧库迁来的仍须 788 条；多出来的每条都要经台账单一写入口进的库（baseline 事件）
+  const added = blockIds.filter(id => !oldSet.has(id));
+  assert.equal(blockIds.length - added.length, 788, `旧库迁来的积木应为 788 条，实际 ${blockIds.length - added.length}`);
+  const ledgerDir = path.join(ROOT, 'analysis', '立绘成品', 'ledger');
+  const baselineIds = new Set();
+  for (const lf of fs.readdirSync(ledgerDir)) {
+    if (!/^events-\d{4}\.jsonl$/.test(lf)) continue;
+    for (const line of fs.readFileSync(path.join(ledgerDir, lf), 'utf8').split('\n')) { if (!line.trim()) continue; const ev = JSON.parse(line); if (ev.type === 'baseline' && ev.block?.kind === 'block') baselineIds.add(ev.block.id); }
+  }
+  for (const id of added) assert.ok(baselineIds.has(id), `迁移后新增的积木 ${id} 在台账里没有 baseline 事件`);
+  // 旧格式导出漏掉的应当恰好是这些新增件：回吐表（legacyGroups）里没登记是有意的，但要报出来
+  assert.deepEqual(exportLegacy(BANK_DIR, '').notExported.sort(), added.slice().sort(), '旧格式导出漏掉的应当恰好是迁移后新增的这些');
   assert.deepEqual(gcIds.slice().sort(), oldIds.filter(id => id.startsWith('gc_')).sort(), 'globalConflicts 14 条应原样随 compatibility 迁移');
+  if (added.length) console.log('  迁移后新增的积木（各有台账 baseline 事件，旧格式不回吐）：' + added.join('、'));
 });
 
 test('round-trip：export-legacy 导出到临时目录，10 个文件与现存 10 个文件按台账规则等价——rev=1 积木逐条等价一条不差；rev>1 允许不一样但须逐条列出、每条能在台账找到对应 edit 事件；改过账的积木要么现差异、要么改的字段全不在旧格式回吐表里（2026-12-04 起新库是源头，被改过的积木本就该和旧文件不一样）', () => {

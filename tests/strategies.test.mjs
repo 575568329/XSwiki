@@ -152,6 +152,7 @@ test('潮流包：只有开着的包生效、同一积木多包取乘积；坏�
   const { dir, cleanup } = scratchBank();
   try {
     const tdir = path.join(dir, 'blocks', 'trend');
+    for (const f of fs.readdirSync(tdir)) if (f.endsWith('.json')) fs.unlinkSync(path.join(tdir, f));   // 真库里的候选包不参与这个测试（2026-12-05 起真库有四份关着的候选包）
     writeJSON(path.join(tdir, 'trend_2026-12_a.json'), { id: 'trend_2026-12_a', kind: 'trend', asOf: '2026-12', enabled: true, boost: [{ ref: 'ps_03', weight: 2, why: '测试' }, { ref: 'fa_sil_01', weight: 3, why: '测试' }] });
     writeJSON(path.join(tdir, 'trend_2026-12_b.json'), { id: 'trend_2026-12_b', kind: 'trend', asOf: '2026-12', enabled: false, boost: [{ ref: 'ps_03', weight: 10, why: '测试' }] });
     writeJSON(path.join(tdir, 'trend_2026-11_c.json'), { id: 'trend_2026-11_c', kind: 'trend', asOf: '2026-11', enabled: true, boost: [{ ref: 'ps_03', weight: 1.5, why: '测试' }], newCandidates: [{ ref: 'ma_bod_04', note: '候选' }, { ref: 'fa_sil_01', note: '已转正' }] });
@@ -166,7 +167,8 @@ test('潮流包：只有开着的包生效、同一积木多包取乘积；坏�
     assert.equal(w.get('ps_03'), 3);                                         // 2 × 1.5；关着的包不算
     assert.equal(w.get('fa_sil_01'), 3);
     assert.equal(w.size, 2);
-    assert.deepEqual(boostWeights(bank), new Map());                         // 真库还没有潮流包
+    assert.deepEqual(boostWeights(bank), new Map());                         // 真库的潮流包（如果有）都该是关着的（用户看图点头才开），权重表为空
+    assert.ok(bank.trends.every(t => t.enabled === false), '真库不该有开着的潮流包');
     writeJSON(path.join(tdir, 'trend_bad.json'), { id: 'trend_bad', kind: 'pack', asOf: '2026-13', enabled: 'yes', boost: [{ ref: 'no_such_block', weight: 0, why: '' }], newCandidates: [{ ref: 'ps_03', note: '' }] });
     b = loadBank(dir);
     v = validateTrends(b);
@@ -207,7 +209,7 @@ test('潮流包权重进 least-used：有效使用次数＝usage／weight，只�
   } finally { cleanup(); }
 });
 
-test('潮流包在零用量下也改得了抽选：偏好分 6×log2(weight)、封顶 12；关掉或权重 1 即原样；加权放宽不了准入', () => {
+test('潮流包在零用量下也改得了抽选：偏好分 8×log2(weight)、封顶 24；关掉或权重 1 即原样；到顶后权重再大也一样；加权放宽不了准入', () => {
   const { dir, cleanup } = scratchBank();
   try {
     const sheet = mkSheet('trendzero', 'xuanjianxianzu', 'female', 'sect_quiet', '清冷', { identity: { tier: 'noble', tierEvidence: '测试' } });
@@ -228,11 +230,27 @@ test('潮流包在零用量下也改得了抽选：偏好分 6×log2(weight)、�
     const f2 = flipped(2), f4 = flipped(4);
     assert.ok(f4.size >= 1, '权重 4 至少让一件原本没选中的可进件排到最前');
     for (const id of f2) assert.ok(f4.has(id), `权重 2 能顶上来的 ${id}，权重 4 也该能`);
-    assert.ok(f4.size < eligible.length, `封顶 12 只是倾向，不是每件都能被顶上来（能 ${f4.size}／可进 ${eligible.length}）`);
+    const f16 = flipped(16), f1000 = flipped(1000);
+    assert.deepEqual([...f1000], [...f16], '权重 16 已到封顶 24，再大也不多加分');
+    assert.ok(f16.size < eligible.length, `封顶 24 只是倾向，不是每件都能被顶上来（到顶能 ${f16.size}／可进 ${eligible.length}）`);
     const pick = [...f4][0];
     assert.ok(run(pick, 4).recipes[0].reasons.find(t => t.slot === 'light' && t.id === pick).why.some(w => w.includes('潮流包加权 ×4')));
     for (const id of barred) assert.ok(!ids(run(id, 1000).recipes[0], 'light').includes(id), `进不了的 ${id} 加权 1000 也进不了`);
   } finally { cleanup(); }
+});
+
+test('命令行 --bank 指临时副本时照样读得到设计锁：本书禁用词仍拦在配方层（原先读不到就静默跳过，到设计闸才拦）', () => {
+  const { dir, cleanup } = scratchBank();                 // 临时库旁边没有 books/design-lock.json
+  const work = fs.mkdtempSync(path.join(os.tmpdir(), 'lock-fallback-'));
+  try {
+    // 遮天禁用「交领」：把一件交领领口当原文固定项——库里挡不下固定项，但成套闸要硬拒并报出是哪一件
+    fs.mkdirSync(path.join(work, 'books', 'zhetian', 'lockcase'), { recursive: true });
+    writeJSON(path.join(work, 'books', 'zhetian', 'lockcase', 'sheet.json'), mkSheet('lockcase', 'zhetian', 'female', 'sect_quiet', '清冷', { attireFixed: [{ slot: 'neckline', blockId: 'fa_nec_11', confidence: 'stated', evidence: '测试' }] }));
+    const r = run(['--character', 'zhetian/lockcase', '--work', work, '--bank', dir, '--no-usage']);
+    assert.notEqual(r.status, 0, '命中本书禁用词的固定项该让配方被拒');
+    assert.match(`${r.stdout}${r.stderr}`, /禁用词/);
+    assert.doesNotMatch(`${r.stdout}${r.stderr}`, /找不到设计锁/);
+  } finally { cleanup(); fs.rmSync(work, { recursive: true, force: true }); }
 });
 
 // ---------- 六种搭配方式（5.2） ----------

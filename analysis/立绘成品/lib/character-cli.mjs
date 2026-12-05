@@ -90,15 +90,21 @@ export function main(argv) {
   const maxLevelArg = get('--max-level');
   const maxLevel = maxLevelArg === undefined ? undefined : Number(maxLevelArg);
   if (maxLevel !== undefined && (!Number.isInteger(maxLevel) || maxLevel < 0 || maxLevel > 3)) { console.error(`U: --max-level 须为 0–3 的整数\n${USAGE}`); return 2; }
-  // 本书设计锁的禁用词（generic_banned＋banned_template）：提前拦在配方层；check-design 仍是对提示词成稿的闸
   // 本书设计锁：禁用词（generic_banned＋banned_template）提前拦在配方层；锚词与提示词键给轮换加分（带本书设计锚的积木优先）
+  // 锁跟着书走、不跟库副本走：先找库旁边的 books/design-lock.json（正式库的位置），--bank 指临时副本时旁边没有锁，就用仓库里那份。
+  // 原先是读不到就静默跳过——临时副本上抽出来的配方不拦禁用词、不加设计锚分，到拼草稿才被设计闸拦下（潮流包演练 2026-12-05 查出）
   let bannedWords = [], anchorWords = [], lock = null;
-  try {
-    lock = JSON.parse(fs.readFileSync(path.join(bank.dir, '..', 'books', 'design-lock.json'), 'utf8'));
+  const lockFiles = [path.join(bank.dir, '..', 'books', 'design-lock.json'), path.resolve(import.meta.dirname, '..', '..', '..', 'skills', 'dbst', 'books', 'design-lock.json')];
+  const lockFile = lockFiles.find(f => fs.existsSync(f));
+  if (!lockFile) console.error('W: 找不到设计锁 design-lock.json，这次不拦禁用词、不加设计锚分');
+  else {
+    try { lock = JSON.parse(fs.readFileSync(lockFile, 'utf8')); } catch { lock = null; console.error('W: 设计锁读不出来（JSON 损坏），这次不拦禁用词、不加设计锚分'); }
+  }
+  if (lock) {
     const b = lock.books?.[bid];
     bannedWords = [...(b?.banned_template || []), ...(b?.generic_banned || [])];
     anchorWords = [...(b?.prompt_keys || []), ...Object.values(b?.anchors || {}).flat()];
-  } catch { /* 没有设计锁就不拦 */ }
+  }
   const opts = {
     strategy, scene: get('--scene'), stage: get('--stage'), count,
     weapon: get('--weapon'), element: get('--element'), facts: get('--facts'), maxLevel,

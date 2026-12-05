@@ -415,9 +415,11 @@ export function composeRecipe(bank, sheet, opts = {}) {
   if (errors.length) return out;
   // 潮流包权重（第十节）：有效使用次数＝usage／weight，只调排序；被加权的积木照样要过下面的全部闸。
   // 只有这一项时包开着等于没开——库里几乎全是零使用，零除以任何权重还是零（2026-12-05 量过：权重 2 与 4，1152 个槽位
-  // 关着与开着选中的全一样）。所以 rankPool 里另给一项与用量无关的偏好分 6×log2(weight)，上下各封顶 12
+  // 关着与开着选中的全一样）。所以 rankPool 里另给一项与用量无关的偏好分 8×log2(weight)，上下各封顶 24。
+  // 刻度：封顶 12 时太保守（四份候选包在真实档案上每个只改得动 0–1 个槽：候选件没有「已转正 8」，带设计锚的件是 8＋6）；
+  // 24 让权重 4 压得过「转正＋设计锚」，但仍低于「气质相合 22＋转正 8」与放宽后的「场景命中 30」——潮流压得过归属倾向，压不过人物气质与场景
   const boost = boostWeights(bank);
-  const TREND_UNIT = 6, TREND_CAP = 12;
+  const TREND_UNIT = 8, TREND_CAP = 24;
   const emptyUsage = () => ({ exact: new Map(), global: new Map(), probe: new Map(), inFlight: new Set(), inFlightRecipes: new Map() });
   const usage = opts.usageEmpty || !opts.usage ? emptyUsage() : opts.usage;
   const twins = buildTwins(bank);

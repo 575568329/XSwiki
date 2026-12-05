@@ -222,7 +222,16 @@ export function exportLegacy(bankDir, outDir) {
       if (files[file][g].length !== expect) throw new Error(`${file}#${g} 导出条数 ${files[file][g].length} ≠ 登记 ${expect}`);
     }
   }
-  return { bank, files };
+  // 迁移后新增、旧格式回吐表（legacyGroups）里没登记的积木：导不出来是有意的（冻结的旧抽取器不认识它们），
+  // 但要报出来，别让人对着旧文件以为库小了（2026-12-05 第一件潮流候选件入库时补）
+  const byFile = Object.fromEntries(Object.values(bank.files).map(fd => [path.basename(fd.file), fd.items]));
+  const covered = new Set();
+  for (const [file, groups] of Object.entries(FILE_GROUPS)) for (const g of groups) for (const seg of groupsReg[file][g]) {
+    const src = byFile[path.basename(seg.file)] || [];
+    for (let k = 0; k < seg.count; k++) covered.add(src[seg.start + k]?.id);
+  }
+  const notExported = [...bank.byId.keys()].filter(id => !bank.templates.has(id) && !covered.has(id));
+  return { bank, files, notExported };
 }
 
 function main(argv) {
@@ -234,12 +243,13 @@ function main(argv) {
   const outDir = outArg ? path.resolve(argv[argv.indexOf('--out') + 1]) : DEFAULT_OUT;
   if (bankDir !== undefined && !fs.existsSync(bankDir)) { console.error(`E: 库目录不存在：${bankDir}`); return 3; }
   if (fs.existsSync(outDir) && fs.readdirSync(outDir).length) { console.error(`E: output dir not empty：${outDir}（防覆盖，先清空或换目录）`); return 1; }
-  let files;
+  let files, notExported;
   try {
-    files = exportLegacy(bankDir, outDir).files;
+    ({ files, notExported } = exportLegacy(bankDir, outDir));
   } catch (e) {
     console.error(`E: ${e.message}`); return 1;
   }
+  if (notExported.length) console.log(`旧格式不回吐的积木 ${notExported.length} 条（迁移后新增，回吐表里没登记；旧抽取器不认识它们）：${notExported.join('、')}`);
   fs.mkdirSync(outDir, { recursive: true });
   for (const [file, data] of Object.entries(files)) {
     const text = serializeLegacy(data, file);
