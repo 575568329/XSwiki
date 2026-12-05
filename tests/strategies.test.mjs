@@ -148,11 +148,13 @@ test('从配方起草成套：默认锁衣饰与造型骨干、视觉槽与留�
 });
 
 // ---------- 潮流包（第十节） ----------
+// 临时库里只留本测试写的潮流包：真库从 2026-12-05 起开着三份包，不清掉的话同一件会被再乘一层权重，基线也带着真库的潮流
+const onlyOwnTrends = dir => { const tdir = path.join(dir, 'blocks', 'trend'); for (const f of fs.readdirSync(tdir)) if (f.endsWith('.json')) fs.unlinkSync(path.join(tdir, f)); return tdir; };
 test('潮流包：只有开着的包生效、同一积木多包取乘积；坏条目逐条报；指向已转正件只提醒', () => {
   const { dir, cleanup } = scratchBank();
   try {
     const tdir = path.join(dir, 'blocks', 'trend');
-    for (const f of fs.readdirSync(tdir)) if (f.endsWith('.json')) fs.unlinkSync(path.join(tdir, f));   // 真库里的候选包不参与这个测试（2026-12-05 起真库有四份关着的候选包）
+    for (const f of fs.readdirSync(tdir)) if (f.endsWith('.json')) fs.unlinkSync(path.join(tdir, f));   // 真库里的潮流包不参与这个测试（2026-12-05 起真库有三份开着、一份关着）
     writeJSON(path.join(tdir, 'trend_2026-12_a.json'), { id: 'trend_2026-12_a', kind: 'trend', asOf: '2026-12', enabled: true, boost: [{ ref: 'ps_03', weight: 2, why: '测试' }, { ref: 'fa_sil_01', weight: 3, why: '测试' }] });
     writeJSON(path.join(tdir, 'trend_2026-12_b.json'), { id: 'trend_2026-12_b', kind: 'trend', asOf: '2026-12', enabled: false, boost: [{ ref: 'ps_03', weight: 10, why: '测试' }] });
     writeJSON(path.join(tdir, 'trend_2026-11_c.json'), { id: 'trend_2026-11_c', kind: 'trend', asOf: '2026-11', enabled: true, boost: [{ ref: 'ps_03', weight: 1.5, why: '测试' }], newCandidates: [{ ref: 'ma_bod_04', note: '候选' }, { ref: 'fa_sil_01', note: '已转正' }] });
@@ -167,8 +169,12 @@ test('潮流包：只有开着的包生效、同一积木多包取乘积；坏�
     assert.equal(w.get('ps_03'), 3);                                         // 2 × 1.5；关着的包不算
     assert.equal(w.get('fa_sil_01'), 3);
     assert.equal(w.size, 2);
-    assert.deepEqual(boostWeights(bank), new Map());                         // 真库的潮流包（如果有）都该是关着的（用户看图点头才开），权重表为空
-    assert.ok(bank.trends.every(t => t.enabled === false), '真库不该有开着的潮流包');
+    // 真库（2026-12-05 用户按推荐定：三份开着、宽袖大摆关着）：权重表只含开着那三份的成员，权重都收在轻偏好档（主力 2、其余 1.5）
+    const rw = boostWeights(bank);
+    const onIds = bank.trends.filter(t => t.enabled).flatMap(t => t.boost.map(b => b.ref));
+    assert.deepEqual([...rw.keys()].sort(), [...onIds].sort(), '真库的权重表该正好是开着的三份包的成员');
+    assert.deepEqual([...new Set(rw.values())].sort((a, b) => a - b), [1.5, 2], '真库的潮流权重只该有 2 与 1.5 两档（用户 12-05「光影要有约束不要滥用」）');
+    assert.equal(bank.trends.filter(t => !t.enabled).map(t => t.id).join(), 'trend_2026-12_wide_drape', '真库里只有宽袖大摆这一份关着');
     writeJSON(path.join(tdir, 'trend_bad.json'), { id: 'trend_bad', kind: 'pack', asOf: '2026-13', enabled: 'yes', boost: [{ ref: 'no_such_block', weight: 0, why: '' }], newCandidates: [{ ref: 'ps_03', note: '' }] });
     b = loadBank(dir);
     v = validateTrends(b);
@@ -179,23 +185,36 @@ test('潮流包：只有开着的包生效、同一积木多包取乘积；坏�
   } finally { cleanup(); }
 });
 
-test('潮流包权重进 least-used：有效使用次数＝usage／weight，只调排序、不放宽准入；关掉即恢复原排序', () => {
+test('潮流包权重进 least-used：没领先时有效使用次数＝usage／weight；比池内最少用的多用 2 次后权重再大也救不回来（潮流加权暂停）；只调排序、不放宽准入；关掉即恢复原排序', () => {
   const { dir, cleanup } = scratchBank();
   try {
+    const tdir = onlyOwnTrends(dir);
     const sheet = mkSheet('trendcase', 'xuanjianxianzu', 'female', 'sect_quiet', '清冷', { identity: { tier: 'noble', tierEvidence: '测试' } });
     const base = composeRecipe(loadBank(dir), sheet, { usageEmpty: true }).recipes[0];
     const top = ids(base, 'garment')[0];
     assert.equal(top, 'fa_sil_24');
-    const usage = () => ({ exact: new Map([[top, 15]]), global: new Map(), probe: new Map(), inFlight: new Set(), inFlightRecipes: new Map() });
-    assert.equal(ids(composeRecipe(loadBank(dir), sheet, { usage: usage() }).recipes[0], 'garment')[0], 'fa_sil_11', '用量 15 次后排第一的主装束应掉下去');
-    const tf = path.join(dir, 'blocks', 'trend', 'trend_2026-12_test.json');
+    const usage = entries => ({ exact: new Map(entries), global: new Map(), probe: new Map(), inFlight: new Set(), inFlightRecipes: new Map() });
+    assert.equal(ids(composeRecipe(loadBank(dir), sheet, { usage: usage([[top, 15]]) }).recipes[0], 'garment')[0], 'fa_sil_11', '用量 15 次后排第一的主装束应掉下去');
+    const garmentIds = bank.files.garment.items.filter(it => !bank.templates.has(it.id)).map(it => it.id);
+    const eligible = garmentIds.filter(id => composeRecipe(bank, sheet, { usageEmpty: true, explainIds: garmentIds }).explained[id].strict === null);
+    assert.ok(eligible.length >= 5 && eligible.includes(top), `可进的主装束太少，测试没有分辨力：${eligible.length}`);
+    const tf = path.join(tdir, 'trend_2026-12_test.json');
     writeJSON(tf, { id: 'trend_2026-12_test', kind: 'trend', asOf: '2026-12', enabled: true, boost: [{ ref: top, weight: 1000, why: '测试：本月偏好' }] });
-    const on = composeRecipe(loadBank(dir), sheet, { usage: usage() }).recipes[0];
-    assert.equal(ids(on, 'garment')[0], top, '加权后有效用量降到 0.015，应回到最前');
+    // 别的件一次没用、它已经用了 15 次：权重 1000 也不拉回来（用户 2026-12-05「光影要有约束不要滥用」）
+    assert.equal(ids(composeRecipe(loadBank(dir), sheet, { usage: usage([[top, 15]]) }).recipes[0], 'garment')[0], 'fa_sil_11', '比池内最少用的多用了 15 次：潮流加权暂停，排序与不加权一字不差');
+    // 大家都用了 15 次、它没领先：有效用量降到 0.015，回到最前
+    const on = composeRecipe(loadBank(dir), sheet, { usage: usage(eligible.map(id => [id, 15])) }).recipes[0];
+    assert.equal(ids(on, 'garment')[0], top, '没领先时加权后有效用量降到 0.015，应回到最前');
     assert.ok(on.reasons.find(t => t.slot === 'garment' && t.id === top).why.some(w => w.includes('潮流加权 ÷1000')), JSON.stringify(on.reasons.find(t => t.slot === 'garment')));
     assert.equal(on.usage.find(u => u.id === top).used, 0.015);
+    // 只领先 1 次：偏好分与轮换提速都按一半折算
+    const half = composeRecipe(loadBank(dir), sheet, { usage: usage(eligible.map(id => [id, id === top ? 16 : 15])) }).recipes[0];
+    assert.equal(ids(half, 'garment')[0], top, '领先 1 次：提携减半，仍在前头');
+    const hw = half.reasons.find(t => t.slot === 'garment' && t.id === top).why.join('，');
+    assert.ok(hw.includes('领先 1 次，按 0.5 折算') && hw.includes('潮流加权 ÷31.62'), hw);
+    assert.ok(Math.abs(half.usage.find(u => u.id === top).used - 16 / Math.sqrt(1000)) < 1e-9, `领先 1 次时的有效用量应是 16÷√1000：${half.usage.find(u => u.id === top).used}`);
     writeJSON(tf, { id: 'trend_2026-12_test', kind: 'trend', asOf: '2026-12', enabled: false, boost: [{ ref: top, weight: 1000, why: '测试' }] });
-    assert.equal(ids(composeRecipe(loadBank(dir), sheet, { usage: usage() }).recipes[0], 'garment')[0], 'fa_sil_11', '关掉就恢复原排序');
+    assert.equal(ids(composeRecipe(loadBank(dir), sheet, { usage: usage([[top, 15]]) }).recipes[0], 'garment')[0], 'fa_sil_11', '关掉就恢复原排序');
     // 加权放宽不了准入：给一件这个人物进不了的积木（别的书的专属主装束）加权，它照样不进配方
     writeJSON(tf, { id: 'trend_2026-12_test', kind: 'trend', asOf: '2026-12', enabled: true, boost: [{ ref: 'fa_sil_21', weight: 1000, why: '测试' }] });
     const still = composeRecipe(loadBank(dir), sheet, { usageEmpty: true, explainIds: ['fa_sil_21', top] });
@@ -210,10 +229,11 @@ test('潮流包权重进 least-used：有效使用次数＝usage／weight，只�
 });
 
 test('潮流包在零用量下也改得了抽选：偏好分 8×log2(weight)、封顶 24；关掉或权重 1 即原样；到顶后权重再大也一样；加权放宽不了准入', () => {
-  const { dir, cleanup } = scratchBank();
-  try {
-    const sheet = mkSheet('trendzero', 'xuanjianxianzu', 'female', 'sect_quiet', '清冷', { identity: { tier: 'noble', tierEvidence: '测试' } });
-    const base = composeRecipe(loadBank(dir), sheet, { usageEmpty: true }).recipes[0];
+    const { dir, cleanup } = scratchBank();
+    try {
+      const sheet = mkSheet('trendzero', 'xuanjianxianzu', 'female', 'sect_quiet', '清冷', { identity: { tier: 'noble', tierEvidence: '测试' } });
+      onlyOwnTrends(dir);
+      const base = composeRecipe(loadBank(dir), sheet, { usageEmpty: true }).recipes[0];
     const tf = path.join(dir, 'blocks', 'trend', 'trend_2026-12_zero.json');
     const run = (ref, weight, enabled = true) => { writeJSON(tf, { id: 'trend_2026-12_zero', kind: 'trend', asOf: '2026-12', enabled, boost: [{ ref, weight, why: '测试' }] }); return composeRecipe(loadBank(dir), sheet, { usageEmpty: true }); };
     // 光影槽没有被档案固定、用量全零——只靠 usage／weight 时这里权重不起作用（2026-12-05 实测 1152 个槽位全一样）
@@ -251,6 +271,98 @@ test('命令行 --bank 指临时副本时照样读得到设计锁：本书禁用
     assert.match(`${r.stdout}${r.stderr}`, /禁用词/);
     assert.doesNotMatch(`${r.stdout}${r.stderr}`, /找不到设计锁/);
   } finally { cleanup(); fs.rmSync(work, { recursive: true, force: true }); }
+});
+
+test('潮流包防滥用：领先折算——加权件比轮换队首多用了 2 次，偏好分与轮换提速一起归零、回到原排序；只看相对领先；权重到顶档与半个槽被加权时校验器提醒', () => {
+  const { dir, cleanup } = scratchBank();
+  try {
+    const sheet = mkSheet('trendlead', 'xuanjianxianzu', 'female', 'sect_quiet', '清冷', { identity: { tier: 'noble', tierEvidence: '测试' } });
+    const tf = path.join(onlyOwnTrends(dir), 'trend_2026-12_lead.json');
+    const lightIds = bank.files.light.items.filter(it => !bank.templates.has(it.id)).map(it => it.id);
+    const acc = composeRecipe(bank, sheet, { usageEmpty: true, explainIds: lightIds }).explained;
+    const eligible = lightIds.filter(id => acc[id].strict === null);
+    const usageOf = entries => ({ exact: new Map(entries), global: new Map(), probe: new Map(), inFlight: new Set(), inFlightRecipes: new Map() });
+    const pickWith = (ref, usage) => { writeJSON(tf, { id: 'trend_2026-12_lead', kind: 'trend', asOf: '2026-12', enabled: true, boost: [{ ref, weight: 4, why: '测试' }] }); const r = composeRecipe(loadBank(dir), sheet, { usage }); return r.recipes[0]; };
+    const top = ids(composeRecipe(loadBank(dir), sheet, { usageEmpty: true }).recipes[0], 'light')[0];   // 原排序：临时库此刻没有潮流包（真库开着包，不能拿真库当原排序）
+    // 找一件原本不在最前、零用量时权重 4 能顶到最前的可进件（原本就在最前的那件测不出「回到原排序」）
+    const pick = eligible.find(id => id !== top && ids(pickWith(id, usageOf([])), 'light')[0] === id);
+    assert.ok(pick, '应有一件原本不在最前、能被权重 4 顶上来');
+    const whyOf = rc => (rc.reasons.find(t => t.slot === 'light' && t.id === pick)?.why || []).join('，');
+    assert.ok(whyOf(pickWith(pick, usageOf([]))).includes('潮流包加权 ×4') && !/暂停|折算/.test(whyOf(pickWith(pick, usageOf([])))), '用量持平时提携全额');
+    // 两处一起归零才回得去：只归零偏好分的话，「有效用量＝用量÷权重」还让这件把 2 次用量记成 0.5 次、少扣 6 分（2026-12-05 补漏前的形态）
+    assert.equal(ids(pickWith(pick, usageOf([[pick, 2]])), 'light')[0], top, '比轮换队首多用了 2 次：偏好分与轮换提速都归零，回到原排序（这件没被选中，所以配方理由里也不会有它）');
+    const half = pickWith(pick, usageOf([[pick, 1]]));
+    if (ids(half, 'light')[0] === pick) assert.match(whyOf(half), /领先 1 次，按 0\.5 折算/);
+    assert.equal(ids(pickWith(pick, usageOf(eligible.map(id => [id, 2]))), 'light')[0], pick, '只看相对领先：大家都用了 2 次，提携照常');
+    // 自己就是队首时拿第二件当基准：自然排最前的件被加权、比别的件多用 1 次，提携按一半算（拿自己当基准的话永远「没领先」、提携全额）
+    writeJSON(tf, { id: 'trend_2026-12_lead', kind: 'trend', asOf: '2026-12', enabled: true, boost: [{ ref: top, weight: 4, why: '测试' }] });
+    const selfLead = composeRecipe(loadBank(dir), sheet, { usage: usageOf(eligible.map(id => [id, id === top ? 5 : 4])) }).recipes[0];
+    assert.equal(ids(selfLead, 'light')[0], top, '领先队首 1 次的件提携减半，仍排最前');
+    assert.match((selfLead.reasons.find(t => t.slot === 'light' && t.id === top)?.why || []).join('，'), /潮流包加权 ×4（领先 1 次，按 0\.5 折算）/);
+    // 校验器的防滥用提醒
+    const waist = bank.files.waist.items.filter(it => !bank.templates.has(it.id)).slice(0, 7).map(it => ({ ref: it.id, weight: 2, why: '测试' }));
+    writeJSON(tf, { id: 'trend_2026-12_lead', kind: 'trend', asOf: '2026-12', enabled: true, boost: [{ ref: 'ps_03', weight: 8, why: '测试' }, ...waist] });
+    const v = validateTrends(loadBank(dir));
+    assert.ok(v.warnings.some(w => w.includes('权重 8 已到顶档')), v.warnings.join('；'));
+    assert.ok(v.warnings.some(w => /把 waist 槽的 7\/\d+ 件都加了权/.test(w)), v.warnings.join('；'));
+    assert.deepEqual(validateTrends(bank).warnings, [], '真库开着的三份潮流包不该触发防滥用提醒');
+  } finally { cleanup(); }
+});
+
+test('潮流包有约束：按用量轮换模拟 60 回，加权件只在领先轮换队首 0–1 次时被提携、连着最多两回，被提携的回数不超过一半；其余时候与不开包一样按排序轮换', () => {
+  const { dir, cleanup } = scratchBank();
+  try {
+    const sheet = mkSheet('trendshare', 'xuanjianxianzu', 'female', 'sect_quiet', '清冷', { identity: { tier: 'noble', tierEvidence: '测试' } });
+    const tf = path.join(onlyOwnTrends(dir), 'trend_2026-12_share.json');
+    const lightIds = bank.files.light.items.filter(it => !bank.templates.has(it.id)).map(it => it.id);
+    const eligible = lightIds.filter(id => composeRecipe(bank, sheet, { usageEmpty: true, explainIds: lightIds }).explained[id].strict === null);
+    assert.ok(eligible.length >= 6, `光影槽可进的件太少，模拟没有分辨力：${eligible.length}`);
+    const pack = (ref, weight, enabled) => { writeJSON(tf, { id: 'trend_2026-12_share', kind: 'trend', asOf: '2026-12', enabled, boost: [{ ref, weight, why: '测试' }] }); return loadBank(dir); };
+    const first = b => ids(composeRecipe(b, sheet, { usageEmpty: true }).recipes[0], 'light')[0];
+    const baseTop = first(pack(eligible[0], 4, false));
+    const pick = eligible.find(id => id !== baseTop && first(pack(id, 4, true)) === id);
+    assert.ok(pick, '应有一件原本不在最前、权重 4 能顶上来');
+    // 一回出一套、只把光影槽的选用记进用量，60 回。被提携＝这一回抽到加权件、且理由里带「潮流包加权 ×」（不带「暂停」）
+    const run = enabled => {
+      const b = pack(pick, 4, enabled);
+      const usage = { exact: new Map(), global: new Map(), probe: new Map(), inFlight: new Set(), inFlightRecipes: new Map() };
+      const count = new Map(); let firstAt = -1, assisted = 0, streak = 0, maxStreak = 0;
+      for (let i = 0; i < 60; i++) {
+        const rc = composeRecipe(b, sheet, { usage }).recipes[0];
+        const id = ids(rc, 'light')[0];
+        usage.exact.set(id, (usage.exact.get(id) || 0) + 1);
+        count.set(id, (count.get(id) || 0) + 1);
+        if (id === pick && firstAt < 0) firstAt = i;
+        const helped = id === pick && (rc.reasons.find(t => t.slot === 'light' && t.id === pick)?.why || []).some(w => /^潮流包加权 ×/.test(w));
+        streak = helped ? streak + 1 : 0;
+        maxStreak = Math.max(maxStreak, streak);
+        if (helped) assisted++;
+      }
+      return { count, firstAt, assisted, maxStreak };
+    };
+    const off = run(false), on = run(true);
+    const nOff = off.count.get(pick) || 0, nOn = on.count.get(pick) || 0;
+    assert.equal(on.firstAt, 0, '零用量时开着包：第一回就该抽到加权件（否则这个测试没在测潮流）');
+    assert.notEqual(off.firstAt, 0, '关着包时第一回不该是它（它原本不在最前）');
+    assert.ok(on.maxStreak <= 2, `不该连着被提携超过 2 回（实际最多连着 ${on.maxStreak} 回）`);
+    assert.ok(on.assisted <= 30, `被提携的回数不该超过一半（60 回里 ${on.assisted} 回；加权件共抽到 关 ${nOff} 回、开 ${nOn} 回）`);
+  } finally { cleanup(); }
+});
+
+test('光影与场面时辰对位：档案场面写明夜晚就不配黄昏／夕阳的光，写明黄昏或白昼就不配月光；没写的照旧；钉死也过这一条', () => {
+  const mk = (id, name) => mkSheet(id, 'xuanjianxianzu', 'female', 'standoff', '清冷', { identity: { tier: 'noble', tierEvidence: '测试' }, sceneFixed: [{ name, confidence: 'inferred', basis: '测试', sceneKey: 'standoff' }] });
+  const night = mk('tonnight', '星河古路夜行'), day = mk('tonday', '残阳如血的城头'), plain = mk('tonplain', '城头对峙');
+  const DUSK = /黄昏|夕阳|日落|残阳|暮色/, MOON = /月光|冷月|月色|夜雾|星辉/;
+  const lightsOf = sheet => { const out = new Set(); for (const scene of ['standoff', 'sect_quiet', 'travel_water_wind']) for (const rc of composeRecipe(bank, sheet, { usageEmpty: true, count: 3, scene }).recipes) { const id = ids(rc, 'light')[0]; if (id) out.add(id); } return [...out]; };
+  const text = id => bank.byId.get(id).name + bank.byId.get(id).zh;
+  const lNight = lightsOf(night), lDay = lightsOf(day), lPlain = lightsOf(plain);
+  assert.ok(lNight.length >= 3 && lDay.length >= 3 && lPlain.length >= 5, `抽到的光影太少，测试没有分辨力：夜 ${lNight.length}、昼 ${lDay.length}、无时辰 ${lPlain.length}`);
+  assert.deepEqual(lNight.filter(id => DUSK.test(text(id))), [], '夜晚的场面不该抽到黄昏／夕阳的光');
+  assert.deepEqual(lDay.filter(id => MOON.test(text(id))), [], '黄昏或白昼的场面不该抽到月光的光');
+  assert.ok(lPlain.some(id => DUSK.test(text(id))) && lPlain.some(id => MOON.test(text(id))), '没写时辰的场面两类都抽得到');
+  const pinned = composeRecipe(bank, night, { usageEmpty: true, pin: { light: 'ls_sunset_warm_slant' } });
+  assert.equal(pinned.ok, false);
+  assert.ok(pinned.errors.some(e => /过不了 light 槽的搭配条件：场面是夜晚/.test(e)), pinned.errors.join('；'));
 });
 
 // ---------- 六种搭配方式（5.2） ----------

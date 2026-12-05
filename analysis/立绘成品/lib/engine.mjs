@@ -16,6 +16,11 @@ export const STRATEGIES = ['rotation', 'context_first', 'ensemble_first', 'formu
 export const STRATEGY_ZH = { rotation: '槽位轮换', context_first: '上下文先行', ensemble_first: '整套优先', formula: '搭配公式', stylist_loop: '造型师在环', pair_scoring: '成对打分（只跑硬闸）' };
 const ENSEMBLE_STRATEGY = { ensemble_first: 'outfit', formula: 'formula' };   // 以成套为骨架的两种方式各取哪一类成套
 const OCCASION_GAP = 3;                     // 方式 4 硬闸：场合差 ≥3（compatibility.pairScoring.hardGates 的 occasion_gap_ge_3）
+// 光影与场面时辰对位（2026-12-05）：只认档案场面文案与光影文案里都写明的时辰词——夜晚的场面不配黄昏／夕阳的光，黄昏或白昼的场面不配月光的光
+const SCENE_NIGHT = /夜|月下|月色|月光|星空|星河|星辰|繁星|星斗|子夜|午夜|入夜|更深|宵/;
+const SCENE_DUSK_DAY = /黄昏|夕阳|日落|残阳|暮色|傍晚|清晨|拂晓|破晓|正午|白昼|朝阳|晨光|日照/;
+const LIGHT_DUSK = /黄昏|夕阳|日落|残阳|暮色/;
+const LIGHT_NIGHT = /月光|冷月|月色|夜雾|星辉/;
 const OCCASION_SLOTS = ['garment', 'neckline', 'sleeve', 'hem', 'footwear', 'outerwear', 'accessories', 'waist', 'hair', 'headwear'];
 const PALETTE_SLOTS = new Set(['garment', 'neckline', 'sleeve', 'hem', 'footwear', 'outerwear', 'body', 'hair', 'headwear', 'waist', 'accessories', 'fabric']);
 const EASTERN_WORLD_TAGS = ['eastern_xianxia', 'eastern_wuxia', 'eastern_imperial', 'eastern_tribal'];
@@ -419,7 +424,12 @@ export function composeRecipe(bank, sheet, opts = {}) {
   // 刻度：封顶 12 时太保守（四份候选包在真实档案上每个只改得动 0–1 个槽：候选件没有「已转正 8」，带设计锚的件是 8＋6）；
   // 24 让权重 4 压得过「转正＋设计锚」，但仍低于「气质相合 22＋转正 8」与放宽后的「场景命中 30」——潮流压得过归属倾向，压不过人物气质与场景
   const boost = boostWeights(bank);
-  const TREND_UNIT = 8, TREND_CAP = 24;
+  // 领先折算（用户 2026-12-05「光影要有约束不要滥用」）：潮流对一件的提携程度按「这件比轮换队首（不提携时排在最前的那件）领先了多少次」折算，
+  // 领先 TREND_LEAD 次就归零。两处一起折算：①与用量无关的偏好分 8×log2(权重)；②least-used 轮换的「有效用量＝用量÷权重」（只折算①的话，②仍让潮流件长期多抽）。
+  // 不折算的话，使用量罚分封顶 60 之后偏好分会永久压过轮换，几千张后光影槽全是它；折算后潮流件最多领先队首两回、连着最多被提携两回，
+  // 归零后的排序与不开包一字不差——潮流件被抽到的频率顶多跟槽里最热门的件持平：原本就热门的开了包几乎不变，原本排中游的被提到热门件的频率
+  // （基准不取池内最少用的：见 rankPool 里的说明）
+  const TREND_UNIT = 8, TREND_CAP = 24, TREND_LEAD = 2;
   const emptyUsage = () => ({ exact: new Map(), global: new Map(), probe: new Map(), inFlight: new Set(), inFlightRecipes: new Map() });
   const usage = opts.usageEmpty || !opts.usage ? emptyUsage() : opts.usage;
   const twins = buildTwins(bank);
@@ -580,12 +590,12 @@ export function composeRecipe(bank, sheet, opts = {}) {
     return null;
   };
   const isLocked = it => rejectReason(it, true) === 'identity';
-  const usedOf = (it, scope) => {
+  const rawUsedOf = (it, scope) => {
     const book = Math.max(usage.exact.get(it.id) || 0, usage.probe.get(it.id) || 0);
-    const used = scope === 'global' ? Math.max(book, usage.global.get(it.id) || 0) : book;
-    const w = boost.get(it.id);
-    return w ? used / w : used;
+    return scope === 'global' ? Math.max(book, usage.global.get(it.id) || 0) : book;
   };
+  // 成套之间按气质相合与成员平均用量排；潮流提携不进这里（成套没锁的槽照常在 rankPool 里受潮流影响）
+  const ensembleUsedOf = (it, scope) => rawUsedOf(it, scope);
   const inFlight = usage.inFlight;
   const garmentFamily = id => { const g = bank.byId.get(id); return g?.slot === 'garment' ? familyOf(g) : null; };
   // 批内配额：同批在途（meta.json 未 ingested）角色里，某流派已满 3 人则主装束强降权；高开衩满 2 人后本批不再出
@@ -632,7 +642,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
     const planScore = ens => {
       const members = Object.values(ens.slots || {}).map(ref => bank.byId.get(ref.id)).filter(Boolean);
       const vibeHit = (ens.vibes || []).filter(v => vibes.includes(v)).length;
-      const used = members.length ? members.reduce((n, it) => n + usedOf(it, 'book'), 0) / members.length : 0;
+      const used = members.length ? members.reduce((n, it) => n + ensembleUsedOf(it, 'book'), 0) / members.length : 0;
       return vibeHit * 20 - used * 4 + (stableHash(`${ens.id}:${ctx.book}:${ctx.id}`) % 5);
     };
     for (const ens of bank.ensembles || []) {
@@ -709,6 +719,8 @@ export function composeRecipe(bank, sheet, opts = {}) {
     const picks = [];                                              // { slot, kind: block|text, id?, rev?, item?, fixed?, confidence?, source, text? }
     const occupied = new Set();                                    // 被固定项占住的槽位，不轮换（钉死、成套成员、留空的槽也都记在这里）
     const whyOf = new Map();                                       // 轮换选中某件的理由：id → 打分因素（统一输出 outfit.reasons 用）
+    const rowUsed = new Map();                                     // 轮换选中某件时算出来的有效用量：id → 次数（outfit.usage 用；潮流提携已按领先折算）
+    const noteRow = row => { whyOf.set(row.it.id, row.why); rowUsed.set(row.it.id, row.used); };
     const pinIssues = [];                                          // 钉死／成套锁定的积木过闸时的问题，按级别归类（validateOutfit 用）
     const droppedPicks = [];                                       // 成套后被闸丢弃的积木（器物防复制、手位冲突、接不住的兵器）
     const pinIssue = (level, m) => { pinIssues.push({ level, message: m }); if (level === 'reject') localRefuse('locked', m); else localWarn(m); };
@@ -750,10 +762,10 @@ export function composeRecipe(bank, sheet, opts = {}) {
       const verified = rows.filter(r => r.it.status !== 'candidate');
       return verified.length || !candidateUsed ? (verified.length ? verified : rows) : [];
     };
-    const rankPool = (pool, { extraUsed = new Set(), seedOffset = 0, scope = 'book', strict = true, lenient = false } = {}) => {
-      const scored = [];
-      for (const it of pool) {
-        if (rejectReason(it, strict, lenient)) continue;
+    // rankPool：给一池积木打分排序。pre＝调用方随后拿来 filter 的那一槽搭配条件——过不了它的件不进排序，也不进「轮换队首」
+    const rankPool = (pool, { extraUsed = new Set(), seedOffset = 0, scope = 'book', strict = true, lenient = false, pre = null } = {}) => {
+      const eligible = pool.filter(it => !rejectReason(it, strict, lenient) && (!pre || pre(it)));
+      const scoreOf = it => {
         let score = 0;
         const why = [];                                             // 加减分的因素：选中后进 outfit.reasons
         if (!strict && pieceOk(it, sceneOk)) { score += 30; why.push('场景命中'); }   // 放宽后仍带本场景打标的排前面
@@ -782,20 +794,39 @@ export function composeRecipe(bank, sheet, opts = {}) {
           }
         }
         if (it.status === 'verified') score += 8;
-        const used = usedOf(it, scope);                             // least-used 轮换：用过越多次越往后排（不设低上限，几千张也不饱和）
-        score -= Math.min(used * 4, 60);
-        if (used > 0) why.push(`已用 ${Number(used.toFixed(2))} 次${boost.get(it.id) ? `（潮流加权 ÷${boost.get(it.id)}）` : ''}`);
-        // 潮流包偏好分：权重翻一倍加 6 分、到 4 倍封顶，小于 1 的压低。只在过了全部闸的池子里调先后，不放宽任何准入
-        const tw = boost.get(it.id);
-        if (tw && tw !== 1) { score += Math.max(-TREND_CAP, Math.min(TREND_CAP, TREND_UNIT * Math.log2(tw))); why.push(`潮流包加权 ×${tw}`); }
         if (typeof it.attrs?.quotaPerBatch === 'number' && it.attrs.quotaPerBatch <= 2) { score -= 12; why.push('批内限量件'); }
         if (usedInBatch.has(it.id) || extraUsed.has(it.id)) { score -= 80; why.push('本套已用'); }
         if (usedInCall.has(it.id)) { score -= 80; why.push('前几套候选已用过'); }
         if (penaltyFamilies.has(familyOf(it))) { score -= 50; why.push('批内流派配额已满'); }
         score += (stableHash(`${it.id}:${ctx.book}:${ctx.scene}:${vibeStr}:${seedOffset}`) % 9) * 0.5;
-        scored.push({ it, score, used, scope, why });
+        return { score, why };
+      };
+      const rows = eligible.map(it => ({ it, raw: rawUsedOf(it, scope), ...scoreOf(it) }));
+      // 轮换队首＝不提携时排在最前的那件，它用了几次就是潮流件「领先几次」的基准（这件自己就是队首时拿第二件当基准）。
+      // 不拿池内最少用的当基准：有些件底分差得多、轮换里基本抽不到，拿它当基准的话潮流件一用满两次就永久归零，一个月的潮流成了两次性的
+      const plain = r => r.score - Math.min(r.raw * 4, 60);          // 不提携时的分：least-used 罚分按真实用量算
+      const order = [...rows].sort((a, b) => plain(b) - plain(a) || (a.it.id < b.it.id ? -1 : 1));
+      const refOf = r => (r === order[0] ? order[1] : order[0]);
+      for (const r of rows) {
+        const { it, raw } = r;
+        const front = refOf(r);
+        const tw = boost.get(it.id);                                // 潮流包权重（没有、或等于 1：不提携）
+        const lead = tw && tw !== 1 ? Math.max(0, raw - (front ? front.raw : raw)) : 0;
+        const factor = tw && tw !== 1 ? Math.min(1, Math.max(0, 1 - lead / TREND_LEAD)) : 0;
+        const div = tw && tw !== 1 ? tw ** factor : 1;              // 轮换提速（有效用量＝用量÷权重）与偏好分按同一个比例折算
+        r.used = raw / div;                                         // least-used 轮换：用过越多次越往后排（不设低上限，几千张也不饱和）
+        r.score -= Math.min(r.used * 4, 60);
+        if (r.used > 0) r.why.push(`已用 ${Number(r.used.toFixed(2))} 次${factor > 0 ? `（潮流加权 ÷${factor === 1 ? tw : Number(div.toFixed(2))}）` : ''}`);
+        // 潮流包偏好分：权重翻一倍加 8 分、到顶 24，小于 1 的压低。只在过了全部闸的池子里调先后，不放宽任何准入。
+        // 领先折算（用户 2026-12-05「光影要有约束不要滥用」）：这件比轮换队首每多用一次，提携按 1 − 领先次数／TREND_LEAD 折算，领先到
+        // TREND_LEAD 次就归零——此后只凭不提携时的排序，与不开包一字不差；提携只发生在领先 0、1 次时，连着最多两回（见 composeRecipe 开头的说明）
+        if (tw && tw !== 1) {
+          r.score += Math.max(-TREND_CAP, Math.min(TREND_CAP, TREND_UNIT * Math.log2(tw))) * factor;
+          r.why.push(factor === 1 ? `潮流包加权 ×${tw}` : factor === 0 ? `潮流包加权暂停（已比轮换队首多用了 ${lead} 次）` : `潮流包加权 ×${tw}（领先 ${lead} 次，按 ${factor} 折算）`);
+        }
+        r.scope = scope;
       }
-      return scored.sort((a, b) => b.score - a.score || (a.it.id < b.it.id ? -1 : 1));
+      return rows.sort((a, b) => b.score - a.score || (a.it.id < b.it.id ? -1 : 1));
     };
     // 方式 4 硬闸 occasion_gap_ge_3：这件衣饰与已选衣饰的场合差 ≥3 就不选（区间有交叠算 0）
     const occasionClash = it => picks.some(p => p.item && p.item !== it && OCCASION_SLOTS.includes(p.slot) && occasionGap(p.item, it) >= OCCASION_GAP);
@@ -805,11 +836,11 @@ export function composeRecipe(bank, sheet, opts = {}) {
       const gated = strategy === 'pair_scoring' && OCCASION_SLOTS.includes(slot);
       const poolAll = pool.length ? [...pool, ...earlyComposites(slot)] : pool;     // 组合件提前到它占的第一个槽参与（与本级候选同场排序，同一套准入）
       const pass = r => (!extra || extra(r.it)) && !(gated && occasionClash(r.it)) && !coversBlocked(r.it);
-      let rows = rankPool(poolAll, { seedOffset, scope, extraUsed }).filter(pass);
+      let rows = rankPool(poolAll, { seedOffset, scope, extraUsed, pre: extra }).filter(pass);
       if (rows.length < THIN_POOL) {
         // 场景打标既是约束也是轮换范围：严格池不足 3 条时再硬滤就必撞款，放宽到全池（场景命中的带 +30 分排前面），库存缺口照报
         const strictN = rows.length;
-        const relaxed = rankPool(poolAll, { seedOffset, scope, strict: false, extraUsed }).filter(pass);
+        const relaxed = rankPool(poolAll, { seedOffset, scope, strict: false, extraUsed, pre: extra }).filter(pass);
         if (relaxed.length > strictN) {
           rows = relaxed;
           warnThin(slot, strictN, relaxed.length);
@@ -817,12 +848,12 @@ export function composeRecipe(bank, sheet, opts = {}) {
       }
       if (!rows.length && gated) {
         // 硬闸把池子筛空了：不放水也不硬凑，本套这一槽留空（与探索配额满时同一处理）
-        const ungated = rankPool(poolAll, { seedOffset, scope, strict: false, lenient: true, extraUsed }).filter(r => (!extra || extra(r.it)) && !coversBlocked(r.it));
+        const ungated = rankPool(poolAll, { seedOffset, scope, strict: false, lenient: true, extraUsed, pre: extra }).filter(r => (!extra || extra(r.it)) && !coversBlocked(r.it));
         if (ungated.length) { localWarn(`场合差硬闸：${slot} 槽的候选都与已选衣饰场合差 ≥${OCCASION_GAP}，本套该槽留空`); return null; }
       }
       if (!rows.length) {
         // 保暖窗口／季节内没有候选：窗口数值占位待校准，不清空槽位，放宽后提醒写词时自行补齐
-        const loose = rankPool(poolAll, { seedOffset, scope, strict: false, lenient: true, extraUsed }).filter(pass);
+        const loose = rankPool(poolAll, { seedOffset, scope, strict: false, lenient: true, extraUsed, pre: extra }).filter(pass);
         if (!loose.length) return null;
         rows = loose;
         warnLoose(slot);
@@ -833,7 +864,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
       const base = fresh.length >= MIN_FRESH ? fresh : rows;
       const novel = base.filter(r => !usedInBatch.has(r.it.id));
       const row = (novel.length ? novel : base)[0];
-      whyOf.set(row.it.id, row.why);
+      noteRow(row);
       if (coversOf(row.it).length) row.why.push(`组合件：一并占了 ${coversOf(row.it).join('、')} 槽`);
       return row.it;
     };
@@ -1073,7 +1104,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
     const novel = rows => { const n = rows.filter(r => !usedInBatch.has(r.it.id)); return n.length ? n : rows; };
     // 姿势走联合选取，不经 pickOne：这里同样做「严格池不足 3 条就放宽场景过滤」，最后过探索配额
     const rankRows = (pool, filter, seed, scope, extraUsed = []) => {
-      const run = strict => rankPool(pool, { extraUsed: new Set(extraUsed), seedOffset: seed, scope, strict }).filter(r => !filter || filter(r.it));
+      const run = strict => rankPool(pool, { extraUsed: new Set(extraUsed), seedOffset: seed, scope, strict, pre: filter }).filter(r => !filter || filter(r.it));
       const rows = run(true);
       const relaxed = rows.length >= THIN_POOL ? rows : run(false);
       if (relaxed.length > rows.length) warnThin(pool[0]?.slot || '', rows.length, relaxed.length);
@@ -1081,7 +1112,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
     };
     const pickPoseOnly = seed => {
       const row = rankRows(posePool, poseBaseOk, seed, 'global')[0] || rankRows(posePool, kindOk, seed + 7, 'global')[0] || null;
-      if (row) whyOf.set(row.it.id, row.why);
+      if (row) noteRow(row);
       return row?.it || null;
     };
     let poseItem = null, weaponItem = null, fit = { ok: true, mode: 'none' }, propContract = null, carryText = null;
@@ -1122,7 +1153,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
       } else {
         // 只锁了兵器：姿势照常在接得住它的里面选（与档案固定兵器同一处理）
         const pr = rankRows(posePool, it => poseBaseOk(it) && handFit(poseView(it), weaponView(weaponItem)).ok, i, 'global')[0];
-        if (pr) { poseItem = take(pr.it, 'pose', 'rotation'); whyOf.set(pr.it.id, pr.why); fit = handFit(poseView(poseItem), weaponView(weaponItem)); }
+        if (pr) { poseItem = take(pr.it, 'pose', 'rotation'); noteRow(pr); fit = handFit(poseView(poseItem), weaponView(weaponItem)); }
         else {
           poseItem = pickPoseOnly(i);
           if (poseItem) take(poseItem, 'pose', 'rotation');
@@ -1159,14 +1190,14 @@ export function composeRecipe(bank, sheet, opts = {}) {
       if (fixedWeapon) {
         // 档案固定了兵器（没固定姿势）：姿势只取接得住这件兵器的
         const pr = rankRows(posePool, it => poseBaseOk(it) && handFit(poseView(it), weaponView(fixedWeapon)).ok, i, 'global')[0];
-        if (pr) { poseItem = take(pr.it, 'pose', 'rotation'); whyOf.set(pr.it.id, pr.why); weaponItem = fixedWeapon; fit = handFit(poseView(poseItem), weaponView(weaponItem)); }
+        if (pr) { poseItem = take(pr.it, 'pose', 'rotation'); noteRow(pr); weaponItem = fixedWeapon; fit = handFit(poseView(poseItem), weaponView(weaponItem)); }
         else { poseItem = pickPoseOnly(i); if (poseItem) take(poseItem, 'pose', 'rotation'); weaponItem = null; localWarn(`档案固定的兵器「${fixedWeapon.name}」没有接得住的姿势：本套改空手姿势，固定兵器不进本套（原文明写兵器时改用 postureFixed 写清持握手位）`); }
       } else {
         let best = null;
         // 有不带候选的组合就先省着配额（留给真正只有候选的槽）；再按原先的代价排序
         const zeroCand = combos.filter(c => !c.cands);
         for (const c of (zeroCand.length ? zeroCand : combos)) if (!best || c.cost < best.cost) best = c;
-        if (best) { poseItem = take(best.pr.it, 'pose', 'rotation'); whyOf.set(best.pr.it.id, best.pr.why); if (best.wr) { weaponItem = best.wr.it; whyOf.set(best.wr.it.id, best.wr.why); fit = handFit(poseView(poseItem), weaponView(weaponItem)); } }
+        if (best) { poseItem = take(best.pr.it, 'pose', 'rotation'); noteRow(best.pr); if (best.wr) { weaponItem = best.wr.it; noteRow(best.wr); fit = handFit(poseView(poseItem), weaponView(weaponItem)); } }
         else { poseItem = pickPoseOnly(i); if (poseItem) take(poseItem, 'pose', 'rotation'); localWarn('未找到手位接得住的兵器组合，本套改为空手姿势（原文明写兵器时须改写姿势手位）'); }
       }
     } else {
@@ -1248,7 +1279,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
     // ---- 机位 / 光影 / 孤岛留白（强绑规则＋空间域对齐）：场景推荐项排前面，但候选不够 3 套不重样时自动放宽到全表 ----
     // 视觉槽位：本轮没出现过的优先，其中场景推荐项排最前；候选不够时自然放宽到全表
     const pickVisual = (all, recIds, seed, filter = null) => {
-      const rows = rankPool(all, { seedOffset: seed, scope: 'global' }).filter(r => !filter || filter(r.it));
+      const rows = rankPool(all, { seedOffset: seed, scope: 'global', pre: filter }).filter(r => !filter || filter(r.it));
       if (!rows.length) return null;
       const quotaOk = withinQuota(rows);
       if (!quotaOk.length) { localWarn(`探索配额已满：${all[0]?.slot || '视觉'} 槽只剩候选积木，本套该槽留空`); return null; }
@@ -1258,6 +1289,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
       const poolRows = novelRows.length ? novelRows : base;
       const row = poolRows.find(r => recIds.includes(r.it.id)) || poolRows[0];
       whyOf.set(row.it.id, [...row.why, ...(recIds.includes(row.it.id) ? ['场景推荐项'] : [])]);
+      rowUsed.set(row.it.id, row.used);
       return row.it;
     };
     const rec = key => ((key === 'vignette' ? sceneCfg.vignette : sceneCfg.recommendedDimensions?.[ctx.gender]?.[key]) || []).map(x => String(x).split('（')[0]);
@@ -1291,7 +1323,17 @@ export function composeRecipe(bank, sheet, opts = {}) {
     const bindLights = poolOf('light').filter(l => (l.attrs?.binds || []).some(id => picks.some(p => p.id === id)));
     // 档案写死了面容（appearance.face），或视线要看观者时，不配把人物压成剪影的光影（2026-12-05 统一自测查出：叶凡「眉目英挺、直视观者」配了「强逆光剪影」）
     const faceMatters = Boolean(typeof ctx.appearance?.face === 'string' && ctx.appearance.face.trim()) || /直视观者|直视|回眸|回望|回首|看向观者|凝望观者/.test(`${postureText}${poseTxt || ''}`);
-    const lightOk = it => !(faceMatters && /剪影/.test(txt(it)));
+    // 光影与场面时辰对位（用户 2026-12-05「光影要有约束不要滥用」）：档案场面写明了夜晚，就不配黄昏／夕阳这类光；
+    // 写明了黄昏或白昼，就不配月光这类光。只认两边文案里都写明的时辰词，没写的照旧抽；钉死的光影也过这一条（slotRules.light）
+    const sceneText = `${ctx.sceneFixed?.name || ''}${ctx.sceneFixed?.place || ''}${ctx.sceneFixed?.action || ''}`;
+    const lightTimeWhy = it => {
+      const t = txt(it);
+      if (SCENE_NIGHT.test(sceneText) && LIGHT_DUSK.test(t)) return '场面是夜晚，不配黄昏／夕阳这类光';
+      if (SCENE_DUSK_DAY.test(sceneText) && LIGHT_NIGHT.test(t)) return '场面是黄昏或白昼，不配月光这类光';
+      return null;
+    };
+    slotRules.light = lightTimeWhy;
+    const lightOk = it => !(faceMatters && /剪影/.test(txt(it))) && !lightTimeWhy(it);
     let lighting = itemsOf('light')[0] || null;                    // 钉死或由成套锁定的光影；指定留空时不抽
     if (!lighting && !occupied.has('light')) {
       if (sheerPicks.length || bindLights.length) {
@@ -1450,7 +1492,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
       visual: { camera: camera?.id || null, lighting: lighting?.id || null, vignette: vignette?.id || null, marginGuard: marginGuard?.id || null },
       textConflicts, checks, selfCheck: { passed: checks.length - failed.length, total: checks.length, failed: failed.map(c => c.name) },
       warnings: rw,
-      usage: live().filter(p => p.item).map(p => ({ id: p.id, used: usedOf(p.item, ['pose', 'fx', 'crowd', 'camera', 'light', 'vignette'].includes(p.slot) ? 'global' : 'book') })),
+      usage: live().filter(p => p.item).map(p => ({ id: p.id, used: rowUsed.has(p.id) ? rowUsed.get(p.id) : rawUsedOf(p.item, ['pose', 'fx', 'crowd', 'camera', 'light', 'vignette'].includes(p.slot) ? 'global' : 'book') })),
       strategyUsed: ens || !ENSEMBLE_STRATEGY[strategy] ? strategy : 'rotation',   // 成套用不上、退回轮换时如实记
       ensemble: ens ? { id: ens.id, type: ens.type, status: effectiveStatus(bank, ens) } : null,
       candidate: strategy === 'stylist_loop' ? i + 1 : null,        // 方式 6：这是给造型师挑的第几套

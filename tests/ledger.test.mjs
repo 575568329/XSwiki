@@ -306,7 +306,7 @@ test('collectRecipes：台账 recipe 优先，meta.json 新旧格式都认，同
 test('ledger-status 命令行：总览 0、--check 有错 1、--block 状态卡、--json 可机读、用法错 2、台账目录没有 3', () => {
   let r = run('ledger-status.mjs', []);
   assert.equal(r.status, 0, r.stderr);
-  assert.ok(r.stdout.includes('=== 评审台账：events-2026.jsonl ===') && r.stdout.includes('候选件转正进度：') && r.stdout.includes('待归因队列：空'), r.stdout.slice(0, 400));
+  assert.ok(r.stdout.includes('=== 评审台账：events-2026.jsonl ===') && r.stdout.includes('候选件转正进度：') && /\n待归因队列：(空|\d+ 项)/.test(r.stdout), r.stdout.slice(0, 400));   // 队列空不空跟着真台账走（2026-12-05 起真台账里有计败的评审），不写死
   r = run('ledger-status.mjs', ['--check']);
   assert.equal(r.status, 0, r.stderr + r.stdout);
   assert.ok(r.stdout.includes('台账体检：✓ 无错误'));

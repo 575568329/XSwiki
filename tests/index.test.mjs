@@ -109,7 +109,7 @@ test('build-index 命令行：默认出 9 本书＋汇总、--book 只出一本�
     const out = path.join(tmp, 'out');
     let r = run(['--out', out]);
     assert.equal(r.status, 0, r.stderr);
-    assert.ok(r.stdout.includes('=== 每书索引：9 本') && r.stdout.includes('薄槽位（严格按场景打标') && r.stdout.includes('共现统计：已落账配方 0 份'), r.stdout.slice(0, 600));
+    assert.ok(r.stdout.includes('=== 每书索引：9 本') && r.stdout.includes('薄槽位（严格按场景打标') && /\n共现统计：已落账配方 \d+ 份/.test(r.stdout), r.stdout.slice(0, 600));   // 已落账配方数跟着真台账走（2026-12-05 起真台账里有对比图的配方事件），不写死
     const files = fs.readdirSync(out).sort();
     assert.deepEqual(files, [...BOOKS.map(b => `${b}.json`), '_summary.json'].sort());
     const ix = JSON.parse(fs.readFileSync(path.join(out, 'xuanjianxianzu.json'), 'utf8'));
