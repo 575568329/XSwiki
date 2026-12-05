@@ -32,6 +32,8 @@
 | **[SwotAtmk/infinite-creation](https://github.com/SwotAtmk/infinite-creation)**（`skills/prompt-bozo`） | 即梦 AI 优化：女性汉服朝代详解＋男性秦汉唐宋明战甲/武将装备细节＋运镜 | ✅ 同上，已提炼入 `prompt-bank/` |
 | **[irenerachel/fight-prompt-director](https://github.com/irenerachel/fight-prompt-director)** | 战斗动作导演框架（单人突围/双人攻防/远程能量对抗/以一敌多＋动作阶段镜头） | ✅ 同上，已提炼入 `prompt-bank/` |
 
+> **2026-12-05 积木库切换**：上面五行来源提炼出的条目，现在都在 `skills/dbst/prompt-bank/blocks/` 的各槽位文件里（按槽位分文件的新库：`blocks/`＋`rules/`＋`schema/`）；`prompt-bank/` 根下那 10 张旧格式 JSON 冻结只读，只给旧抽取器冻结件（`analysis/立绘成品/legacy/`）与回环测试用。再提炼新词一律写进对应槽位文件，走台账。
+
 ## 透纱与材质（Seedream 提示词写法；2026-12-01 透纱专项时检索）
 
 **结论先说**：网上没有专门讲「薄纱透肤」的 Seedream 提示词页面；能用的是官方指南里的编辑／多图机制和时装向的材质写法。项目内部的写法与边界以 POSES §九–十 + `docs/透纱专项实测-20261201.md` 为准，下表只作外部依据。
@@ -53,16 +55,16 @@
 
 ## 组合兼容与防打架（2026-12-03 调研；结论：没有现成成品，只有方法可借）
 
-**结论先说**：没有哪个开源项目直接解决「几千张立绘提示词的流派/手位/身份/世界观互斥」——最接近的是「提示词属性绑定」研究和游戏数据表的互斥字段。本项目落地的四层防打架（流派锁 / 手位合同 / 身份词条闸 / 世界观闸 + 静态互斥表）是自研，下面是依据来源。项目内部规则以 `SKILL.md` Step 2 §5、`prompt-bank/scene-routing.json → compatibilityRules/slots/bookWorlds` 为准。
+**结论先说**：没有哪个开源项目直接解决「几千张立绘提示词的流派/手位/身份/世界观互斥」——最接近的是「提示词属性绑定」研究和游戏数据表的互斥字段。本项目落地的四层防打架（流派锁 / 手位合同 / 身份词条闸 / 世界观闸 + 静态互斥表）是自研，下面是依据来源。项目内部规则以 `SKILL.md` Step 2 §5、`prompt-bank/rules/`（`routing.json` 的场景路由与 `bookWorlds`、`compatibility.json` 的流派互斥与 `textConflictPairs`、`slots.json` 的槽位表）为准。
 
 | 资源 | 借了什么 | 状态 |
 |---|---|---|
 | [StructureDiffusion（arXiv 2212.05032）](https://arxiv.org/abs/2212.05032) | 用句法结构把属性绑定到对应名词，治「红方块蓝球」串色——对应本项目「一件积木只管一件结构」+ 兵器与姿势按器物名词配对（念珠≠灵珠） | 方法参考 |
 | [SynGen / Linguistic-Structured Diffusion（arXiv 2306.02586）](https://arxiv.org/abs/2306.02586) | 同上思路的实例级绑定；反面教材是「一句里塞两个互相抢占的属性」——对应「单焦点预算」「姿势自带器物时兵器槽不另抽」 | 方法参考 |
 | 提示词自相矛盾研究（arXiv 2506.01929 一类，检索词：contradictory prompts text-to-image） | 自相矛盾的提示词会让模型随机偏向一方、结果不可复现——对应「出图前静态互斥闸」，把矛盾挡在生图之前 | 结论参考 |
-| Stellaris（`opposites` 字段）/ RimWorld（`excludedTraits`）Trait 数据表 | 游戏行业成熟做法：每个条目自带「与谁互斥」字段，由通用校验器统一判——对应 `compatibilityRules.textConflictPairs` + `styleFamilies.excludes`，而不是把规则散落在代码里 | 数据结构参考 |
+| Stellaris（`opposites` 字段）/ RimWorld（`excludedTraits`）Trait 数据表 | 游戏行业成熟做法：每个条目自带「与谁互斥」字段，由通用校验器统一判——对应 `prompt-bank/rules/compatibility.json` 的 `textConflictPairs` + `styleFamilies`，而不是把规则散落在代码里 | 数据结构参考 |
 | 穿搭兼容性研究（type-aware fashion compatibility，检索词：outfit compatibility learning typed items） | 兼容性按「品类对」判（上装×下装、鞋×裙型），不按单件判——对应女装「主服 family × 子件 families」流派锁 | 方法参考 |
-| [promptfoo](https://www.promptfoo.dev/)（echo provider + llm-rubric 断言） | 「先让规则引擎吐结果，再用断言批量验」的测试思路——对应 `tests/prompt-bank.test.mjs` 用 432 套模拟配方做不变量断言（自检全过、战斗必持械、零身份乱抽、零世界观串味） | 测试思路参考 |
+| [promptfoo](https://www.promptfoo.dev/)（echo provider + llm-rubric 断言） | 「先让规则引擎吐结果，再用断言批量验」的测试思路——对应 `tests/prompt-bank.test.mjs` 用临时语境出的配方做不变量断言（自检全过、战斗必持械、零身份乱抽、零世界观串味；2026-12-05 切换前是 432 套模拟配方） | 测试思路参考 |
 | json-rules-engine 一类规则引擎 | ❌ 未引入：规则量级（十几条互斥 + 七流派）用 JSON 表 + 一个纯函数足够，引引擎只增加依赖 | 不采 |
 
 ## 明确不采清单（防未来会话误拉）

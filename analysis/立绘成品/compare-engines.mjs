@@ -1,18 +1,19 @@
 // 新旧引擎并行对比（设计稿十一节第四步的做完标志：新引擎与现行工具输出等价或更好，差异逐条归因并有台账）。
-// 旧引擎＝本目录的 pick-recipe.mjs 不带 --character（读旧库）；新引擎＝lib/engine.mjs（读新库）。同语境两边各出 1 套，逐槽比对、逐处归因。
+// 旧引擎＝legacy/pick-recipe-v2.1.mjs（旧抽取器 v2.1 冻结件，读旧 10 张 JSON；第五步切换前是 pick-recipe.mjs 不带 --character）；新引擎＝lib/engine.mjs（读新库）。
+// 同语境两边各出 1 套，逐槽比对、逐处归因。第四步的并行对比已做完、差异台账在 docs/新旧引擎并行对比-20261205.md；切换后本工具留给统一自测复跑。
 // 语境：九本书 × 两性 × 十个场景（180 个，不带气质与事实）＋第三轮五张测试卡（带气质与事实）。
 // 新引擎出两版：N1 与旧引擎同样的信息（身份档未填＝按平民取严）；N2 把身份档放到皇室（抵消身份档闸，看引擎机制本身的差异）。
 // 归因：同槽同一件＝相同；旧件新引擎也准入＝「都可选、排位不同」；旧件被新引擎挡住＝按拒绝理由归类；某一边没出这一槽。
 // 用法：node analysis/立绘成品/compare-engines.mjs [--out <目录>] [--only grid|card]
 //   --out   产物目录，默认 _tmp/work/compare-engines/（临时区，不进 git）：compare-engines.json（全部差异）、compare-engines.md（汇总）、
-//           old-cache.json（旧引擎结果的缓存：旧库与旧入口不动就可以复用，重跑只要几秒）
+//           old-cache.json（旧引擎结果的缓存：旧库与冻结件不动就可以复用，重跑只要几秒）
 //   --only  只跑全景（grid）或只跑测试卡（card）
 // 退出码：0 跑完；2 用法错误；3 环境错误（旧引擎一个语境都跑不出来）。只读：不落账、不写人物目录。
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { loadBank, SCENES } from './lib/bank.mjs';
-import { composeRecipe } from './lib/engine.mjs';
+import { composeRecipe, SCENE_LOC_WORDS } from './lib/engine.mjs';
 import { loadUsage } from './lib/usage.mjs';
 import { ROOT } from './lib/layout.mjs';
 
@@ -53,7 +54,7 @@ const oldCache = new Map(Object.entries(fs.existsSync(path.join(OUT, 'old-cache.
 function oldRun(c) {
   const key = JSON.stringify([c.book, c.gender, c.scene, c.vibe, c.facts]);
   if (oldCache.has(key)) return oldCache.get(key);
-  const args = [path.join(ROOT, 'analysis', '立绘成品', 'pick-recipe.mjs'), '--book', c.book, '--gender', c.gender, '--scene', c.scene, '--candidates', '1', '--json'];
+  const args = [path.join(ROOT, 'analysis', '立绘成品', 'legacy', 'pick-recipe-v2.1.mjs'), '--book', c.book, '--gender', c.gender, '--scene', c.scene, '--candidates', '1', '--json'];
   if (c.vibe) args.push('--vibe', c.vibe);
   if (c.facts.length) args.push('--facts', c.facts.join(','));
   const r = spawnSync(process.execPath, args, { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, cwd: ROOT });
@@ -65,9 +66,9 @@ function oldRun(c) {
   fs.writeFileSync(path.join(OUT, 'old-cache.json'), JSON.stringify(Object.fromEntries(oldCache)), 'utf8');
   return res;
 }
-// 对比档案的地点栏填上全部强地点词：抵消「场景件原文的地点与档案场景对不上」的降权（第三步定的规则，看的是档案信息；
-// 对比用的是空档案，不抵消的话带地点词的场景件会一律排到最后，那是档案带来的差异，不是引擎机制的差异）
-const ALL_PLACES = '灵舟 舟 船首 船尾 甲板 渡口 大殿 宫殿 宫廷 城头 山巅 街市 暗巷 大漠 雪原 湖畔 池边 海面 法坛 祭坛 擂台 战场 洞府 山门 楼阁 书斋 市集 码头 石板街';
+// 对比档案的地点栏填上全部强地点词（词表与 lib/adhoc-cli.mjs 同取引擎的 SCENE_LOC_WORDS）：抵消「场景件原文的地点与档案场景对不上」的降权
+// （第三步定的规则，看的是档案信息；对比用的是空档案，不抵消的话带地点词的场景件会一律排到最后，那是档案带来的差异，不是引擎机制的差异）
+const ALL_PLACES = SCENE_LOC_WORDS.join(' ');
 const sheetOf = (c, tier) => ({ id: 'compare', book: c.book, gender: c.gender, ageStage: 'young_adult', ...(c.vibe ? { vibes: [c.vibe] } : {}), identity: tier ? { tier, tierEvidence: '并行对比' } : {}, sceneFixed: [{ name: '并行对比场景', place: ALL_PLACES, confidence: 'inferred', basis: '并行对比', sceneKey: c.scene }] });
 const usageCache = new Map();
 const usageOf = book => { if (!usageCache.has(book)) usageCache.set(book, loadUsage(bank, book)); return usageCache.get(book); };
@@ -155,7 +156,7 @@ fs.writeFileSync(path.join(OUT, 'compare-engines.json'), JSON.stringify({ date: 
 // 人读报告
 const L = [];
 L.push(`# 新旧引擎并行对比（${DATE}）`, '');
-L.push('语境：九本书 × 两性 × 十个场景共 180 个（不带气质与事实），加第三轮五张测试卡（带气质与事实）。旧引擎＝现行 `pick-recipe.mjs`（旧库），新引擎＝`lib/engine.mjs`（新库）。');
+L.push('语境：九本书 × 两性 × 十个场景共 180 个（不带气质与事实），加第三轮五张测试卡（带气质与事实）。旧引擎＝`legacy/pick-recipe-v2.1.mjs`（旧抽取器 v2.1 冻结件，读旧库），新引擎＝`lib/engine.mjs`（新库）。');
 L.push('新引擎出两版：**N1** 与旧引擎拿同样的信息（身份档未填，按平民取严）；**N2** 把身份档放到皇室，抵消身份档闸，看引擎机制本身的差异。两边都读真用量。', '');
 L.push('## 汇总', '');
 L.push('| 语境 | 版本 | 语境数 | 两边都出配方 | 旧出新拒 | 同槽同一件 | 都可选、排位不同 | 探索配额让位 | 旧件被新闸挡住 | 旧件只被严格场景滤掉 | 新引擎没出这一槽 | 新引擎多出的件 |');

@@ -1,7 +1,8 @@
 // 引擎（迁移步 3，设计稿第五、六节；身份闸按 docs/服饰纹理与身份-资料汇集-20261204.md 6.5）：读人物档案出配方。
 // 纯函数：不读盘、不用随机数，同一输入同一输出（「随机感」只来自 stableHash 的确定性抖动）。用量统计由 lib/usage.mjs 读好传进来。
-// 与旧 pick-recipe.mjs 的关系：语义平移——手位合同四级判定、least-used 轮换、世界观三层闸、批内去重、机位前提闸、
-// 空中姿势×地面小景闸照旧；数据源换成新库的结构化字段与 sheet.json。旧脚本一行不动（第五步切换前并行）。
+// 与旧抽取器 v2.1 的关系：语义平移——手位合同四级判定、least-used 轮换、世界观三层闸、批内去重、机位前提闸、
+// 空中姿势×地面小景闸照旧；数据源换成新库的结构化字段与 sheet.json。第五步切换（2026-12-05）起本引擎是唯一的出配方入口，
+// 旧脚本冻结在 legacy/pick-recipe-v2.1.mjs，只给新旧对比与统一自测复跑旧配方用。
 // 本步新增：固定项来自档案、槽位按 scenes 打标硬过滤、身份档闸、通用纹样三限制、零描写不配积木、同件拆条不重复抽、探索配额硬闸。
 // 第四步（设计稿 5.2、第九、十节）：六种搭配方式全部接入——rotation 槽位轮换、context_first 上下文先行（先换算约束对象）、
 // ensemble_first／formula 以成套为骨架、stylist_loop 出 N 套候选＋validateOutfit 校验造型师改写后的那套、pair_scoring 只跑两道硬闸（权重未校准）；
@@ -20,6 +21,7 @@ const PALETTE_SLOTS = new Set(['garment', 'neckline', 'sleeve', 'hem', 'footwear
 const EASTERN_WORLD_TAGS = ['eastern_xianxia', 'eastern_wuxia', 'eastern_imperial', 'eastern_tribal'];
 const WESTERN_FAMILIES = new Set(['western_combat', 'western_formal']);
 const COMBAT_SCENES = new Set(['battle_melee', 'battle_spell', 'battle_aerial', 'standoff', 'western_combat']);
+const CIVIL_CROWD = /渡口舟子|执笔录册|宫娥|侍女|请安|宾客/;   // 文戏配角：战斗场景不进（见 rejectReason ④b）
 const MIN_FRESH = 4;                       // 批内硬去重的安全余量：剔除在途已用后至少剩 4 个候选才硬剔除
 const THIN_POOL = 3;                       // 槽位过薄线：严格池不足 3 条就放宽场景过滤（与覆盖度报告的 ✗ 线一致）
 const TIER = { T0: 0, T1: 1, T2: 2, T3: 3 };
@@ -27,6 +29,10 @@ const LEVEL_TIER = ['T0', 'T1', 'T2', 'T3'];
 // 留白金标二选一（按垫图通道，固定项，不参与轮换）；露背→机位、薄纱→光影两条硬绑
 export const MARGIN_GUARD = { ink: 'vm_xuanpaper_pure_margin', pen: 'vm_parchment_blank_margin' };
 export const HARD_BIND = { camera: 'ca_back_34_glance', light: 'ls_backlight_sheer' };
+// 场景件（配角／留白／特效／光影）里写死的强地点词：档案场景文本里没有就算对不上（只调排序不清空槽位；选上了仍对不上在成套闸里提醒）。
+// 临时语境（lib/adhoc-cli.mjs）与新旧对比没有场景原文，把档案的地点栏填上全部强地点词来抵消这道降权
+export const SCENE_LOC = /灵舟|舟|船首|船尾|甲板|渡口|大殿|宫殿|宫廷|城头|山巅|街市|暗巷|大漠|雪原|湖畔|池边|海面|法坛|祭坛|擂台|战场|洞府|山门|楼阁|书斋|市集|码头|石板街/g;
+export const SCENE_LOC_WORDS = SCENE_LOC.source.split('|');
 const GOLD_MARGIN = new Set(Object.values(MARGIN_GUARD));
 // 场景 → 姿势 kind 白名单
 export const KINDS_BY_SCENE = {
@@ -414,8 +420,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
   const allowedWorlds = new Set(ctx.world.startsWith('eastern') ? [...EASTERN_WORLD_TAGS, ...(ctx.worldTags || [])] : [ctx.world, ...(ctx.worldTags || [])]);
   const sharedTag = ctx.world.startsWith('eastern') ? 'shared_eastern' : 'shared_western';
   const isFemale = ctx.gender === 'female';
-  // 场景件（配角／留白／特效／光影）原文里写死的强地点词：档案场景文本里没有就算对不上。只调排序不清空槽位；选上了仍对不上在成套闸里提醒
-  const SCENE_LOC = /灵舟|舟|船首|船尾|甲板|渡口|大殿|宫殿|宫廷|城头|山巅|街市|暗巷|大漠|雪原|湖畔|池边|海面|法坛|祭坛|擂台|战场|洞府|山门|楼阁|书斋|市集|码头|石板街/g;
+  // 场景件的强地点词对不对得上档案场景（词表与说明见文件头 SCENE_LOC）
   const SCENE_FIT_SLOTS = new Set(['crowd', 'vignette', 'fx', 'light']);
   const sceneTextAll = ctx.sceneFixed ? `${ctx.sceneFixed.name || ''}${ctx.sceneFixed.place || ''}${ctx.sceneFixed.action || ''}` : '';
   const sceneKeyLoc = ctx.scene === 'travel_water_wind' ? /^舟|^船|^渡口|^甲板/ : ctx.scene === 'palace_court' ? /^大殿|^宫殿|^宫廷/ : null;   // 场景键自带的地点不算对不上
@@ -452,7 +457,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
     books: '书目白名单不含本书', worlds: '世界观闸不放行', styleChannel: '水墨／钢笔通道不符', gender: '性别闸',
     identity: '身份词条闸（人物事实里没有这条词条）', scenes: '场景打标硬滤', season: '季节闸',
     tier_fabric_gate: '身份档料子闸（要更高的身份档）', tier_motif_gate: '身份档纹样闸（要更高的身份档）',
-    '归属校验': '纹样归属校验（人物事实里没有这个门派／组织）', exclude: '被 --exclude 排除',
+    '归属校验': '纹样归属校验（人物事实里没有这个门派／组织）', exclude: '被 --exclude 排除', '文戏配角': '战斗场景不出文戏配角（请安、侍女、舟子一类）',
   };
   const whyText = (why, it) => why === 'book_ban'
     ? `命中本书设计锁的禁用词「${bookBanned.filter(w => txtAll(it).includes(w)).join('、')}」（book_ban）`
@@ -516,6 +521,9 @@ export function composeRecipe(bank, sheet, opts = {}) {
     // ④ 语境守卫：僧侣词条须事实/气质含僧佛禅；坐姿/玉台件不进战斗场景
     if (/僧侣|戒疤|光头/.test(txt(it)) && !/僧|佛|禅/.test(factStr) && !/僧|佛|禅/.test(vibeStr)) return '语境';
     if (/battle|combat/.test(ctx.scene) && SEATED_WORDS.test(txt(it))) return '语境';
+    // ④b 战斗场景不出文戏配角（旧测试守的口径，切换时平移成准入）：配角的场景打标偏宽——「渡口舟子」的空战与对峙标是旧别名 arrival
+    //    折过来时带上的，「请安族人」的对峙标旧库里就有——配角池一薄放宽就会漏进战斗画面。按文案兜底；打标收紧后这条自然不再触发
+    if (isCombat && slot === 'crowd' && CIVIL_CROWD.test(txt(it))) return '文戏配角';
     // ⑤ 场景打标
     if (strict && !pieceOk(it, sceneOk)) return 'scenes';
     // ⑥ 露肤档：幼态一律 T0；不超档案上限
@@ -656,6 +664,9 @@ export function composeRecipe(bank, sheet, opts = {}) {
   const postureViewOf = p => (p ? { id: null, name: '档案固定姿势', zh: [p.facing, p.legs, p.hands, p.gaze, p.held].filter(Boolean).join('；'), left: null, right: null, held: p.held || null, needsSleeves: false } : null);
   const postureV = postureViewOf(posture);
   const postureText = postureV ? postureV.zh : '';
+  // 同次候选不重样（旧抽取器的口径，切换时补上）：本次调用前几套候选选过的积木，后面的候选降权避开——只靠抖动时各套会几乎一样
+  // （切换时实测两套里 18 个槽 14 个相同）；池子里实在没有别的才重复。固定项、钉死、成套成员不受影响（它们本来就不轮换）
+  const usedInCall = new Set();
 
   for (let i = 0; i < count; i++) {
     const rw = [];                                                 // 本套的提醒
@@ -736,6 +747,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
         if (used > 0) why.push(`已用 ${Number(used.toFixed(2))} 次${boost.get(it.id) ? `（潮流加权 ÷${boost.get(it.id)}）` : ''}`);
         if (typeof it.attrs?.quotaPerBatch === 'number' && it.attrs.quotaPerBatch <= 2) { score -= 12; why.push('批内限量件'); }
         if (usedInBatch.has(it.id) || extraUsed.has(it.id)) { score -= 80; why.push('本套已用'); }
+        if (usedInCall.has(it.id)) { score -= 80; why.push('前几套候选已用过'); }
         if (penaltyFamilies.has(familyOf(it))) { score -= 50; why.push('批内流派配额已满'); }
         score += (stableHash(`${it.id}:${ctx.book}:${ctx.scene}:${vibeStr}:${seedOffset}`) % 9) * 0.5;
         scored.push({ it, score, used, scope, why });
@@ -1047,19 +1059,29 @@ export function composeRecipe(bank, sheet, opts = {}) {
         }
       }
     } else if (isCombat || opts.weapon) {
+      // --weapon：原文指明的兵器是硬约束，不是加分（切换时改：只当加分时，第二套起会被「同次候选不重样」降权挤成别的兵器）。
+      // 兵器只在文案含这个词的件里选；姿势自带器物的组合也只认姿势文案带这个词的（挥锤的姿势就算「锤」）；库里没有对得上的就拒绝
+      const wanted = opts.weapon ? weaponPoolAll.filter(it => txtAll(it).includes(opts.weapon)) : null;
+      if (wanted && !wanted.length) localRefuse('weapon', `E: --weapon「${opts.weapon}」在兵器库里没有文案对得上的兵器（query-bank --slot weapon 可查）`);
+      // 组合代价里给「前几套候选已用过」的姿势／兵器各记 5：位次差最多 8＋0.03，5 足以让用过 ps_41×兵器#1 的组合让位（同次候选不重样）
+      const again = it => (it && usedInCall.has(it.id) ? 5 : 0);
       const combos = [];
-      if (!fixedWeapon && !opts.weapon) {
-        novel(rankRows(posePool, it => poseBaseOk(it) && Boolean(posePropOf(poseView(it))), i, 'global')).slice(0, 4)
-          .forEach((pr, pi) => combos.push({ wr: null, pr, cands: pr.it.status === 'candidate' ? 1 : 0, cost: (inFlight.has(pr.it.id) ? 10 : 0) + 0.5 + pi * 0.01 }));
+      const propPoseOk = it => poseBaseOk(it) && Boolean(posePropOf(poseView(it))) && (!wanted || txtAll(it).includes(opts.weapon));
+      if (!fixedWeapon && !wanted) {
+        novel(rankRows(posePool, propPoseOk, i, 'global')).slice(0, 4)
+          .forEach((pr, pi) => combos.push({ wr: null, pr, cands: pr.it.status === 'candidate' ? 1 : 0, cost: (inFlight.has(pr.it.id) ? 10 : 0) + 0.5 + pi * 0.01 + again(pr.it) }));
+      } else if (wanted) {
+        novel(rankRows(posePool, propPoseOk, i, 'global')).slice(0, 2)
+          .forEach((pr, pi) => combos.push({ wr: null, pr, cands: pr.it.status === 'candidate' ? 1 : 0, cost: (inFlight.has(pr.it.id) ? 10 : 0) + 0.5 + pi * 0.01 + again(pr.it) }));
       }
-      const wRows = fixedWeapon ? [] : novel(rankRows(weaponPoolAll, opts.element ? (it => !it.attrs?.element || it.attrs.element === opts.element) : null, i, 'book')).slice(0, 8);
+      const wRows = fixedWeapon || (wanted && !wanted.length) ? [] : novel(rankRows(wanted || weaponPoolAll, opts.element ? (it => !it.attrs?.element || it.attrs.element === opts.element) : null, i, 'book')).slice(0, 8);
       wRows.forEach((wr, wi) => {
         const pRows = novel(rankRows(posePool, it => poseBaseOk(it) && !posePropOf(poseView(it)) && handFit(poseView(it), weaponView(wr.it)).ok, i, 'global', [wr.it.id])).slice(0, 4);
         pRows.forEach((pr, pi) => {
           const cands = (wr.it.status === 'candidate' ? 1 : 0) + (pr.it.status === 'candidate' ? 1 : 0);
           if (cands > (candidateUsed ? 0 : 1)) return;               // 一对里两件都是候选就超了每图配额：这种组合不进候选
           const tier = (inFlight.has(wr.it.id) ? 1 : 0) + (inFlight.has(pr.it.id) ? 1 : 0);
-          combos.push({ wr, pr, cands, cost: tier * 10 + (handFit(poseView(pr.it), weaponView(wr.it)).mode === 'handsfree' ? 2 : 0) + (wi + pi) * 0.01 });
+          combos.push({ wr, pr, cands, cost: tier * 10 + (handFit(poseView(pr.it), weaponView(wr.it)).mode === 'handsfree' ? 2 : 0) + (wi + pi) * 0.01 + again(wr.it) + again(pr.it) });
         });
       });
       if (fixedWeapon) {
@@ -1330,6 +1352,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
         : { kind: 'block', id: p.id, rev: p.rev, status: p.item.status, source: p.source, fixed: Boolean(p.fixed), confidence: p.confidence ?? null, ...(p.text ? { text: p.text } : {}) });
       if (p.kind === 'text') slots[p.slot][slots[p.slot].length - 1].source = p.source;
     }
+    for (const p of live()) if (p.item) { usedInCall.add(p.id); for (const t of twins.get(p.id) || []) usedInCall.add(t); }   // 记下本套选过的件，后面的候选避开
     recipes.push({
       index: i + 1, strategy, styleFamily: mainFamily, focusAnchor: focusAnchor || 'silhouette_only',
       slots,

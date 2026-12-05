@@ -189,7 +189,8 @@ const WORK_ROOT_OK = new Set(['audit.mjs', 'gen-batch.mjs', 'ingest-images.py', 
   'ser-bank.mjs', 'validate-bank.mjs', 'query-bank.mjs', 'export-legacy.mjs', 'ledger-write.mjs', 'ledger',   // 积木库步 1 新工具与台账目录（设计稿第十一节）
   'validate-sheet.mjs',                                                             // 人物档案校验器（迁移步 3，设计稿第六节；引擎与新入口在 lib/）
   'ledger-status.mjs', 'build-index.mjs',                                           // 台账状态与体检（第七节）、每书索引生成器（第八节；索引产物在 _tmp/）
-  'compare-engines.mjs']);                                                          // 新旧引擎并行对比（迁移步 4；产物在 _tmp/，差异台账在 docs/）
+  'compare-engines.mjs',                                                           // 新旧引擎并行对比（迁移步 4；产物在 _tmp/，差异台账在 docs/）
+  'legacy']);                                                                      // 冻结件（迁移步 5 切换）：旧抽取器 v2.1 与说明，只给新旧对比与统一自测复跑旧配方用
 for (const e of fs.readdirSync(WORK)) if (!WORK_ROOT_OK.has(e)) warns.push(`成品目录根多了清单外的条目：${e}（规则 35：临时物进 _tmp/；长期工具先登记进 audit §8 的 WORK_ROOT_OK）`);
 {
   const um = path.join(TMP, 'work', '待处置');

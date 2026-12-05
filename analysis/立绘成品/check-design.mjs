@@ -12,7 +12,7 @@ import { fs, bookTitle, parseTarget, charDir, readText, readJSON, exists, WORK }
 
 const ROOT = path.resolve(import.meta.dirname, '..', '..');
 const LOCK_FILE = path.join(ROOT, 'skills', 'dbst', 'books', 'design-lock.json');
-const ROUTING_FILE = path.join(ROOT, 'skills', 'dbst', 'prompt-bank', 'scene-routing.json');
+const ROUTING_FILE = path.join(ROOT, 'skills', 'dbst', 'prompt-bank', 'rules', 'compatibility.json');   // 第五步切换：互斥对落点从旧 scene-routing.json 改到新库规则层
 const ENTRY_DIR = path.join(ROOT, 'skills', 'dbst', 'books');
 export const CIRCLED = /[①②③④⑤⑥⑦⑧⑨⑩]/;
 
@@ -20,7 +20,7 @@ export const loadLock = () => readJSON(LOCK_FILE);
 let RULES_CACHE = null;
 export const loadConflictRules = () => {
   if (RULES_CACHE) return RULES_CACHE;
-  try { RULES_CACHE = readJSON(ROUTING_FILE)?.compatibilityRules?.textConflictPairs || []; } catch { RULES_CACHE = []; }
+  try { RULES_CACHE = readJSON(ROUTING_FILE)?.textConflictPairs || []; } catch { RULES_CACHE = []; }
   return RULES_CACHE;
 };
 
@@ -42,7 +42,7 @@ function positiveRegex(text, re) {
   return n;
 }
 
-// 静态防打架校验（一表两用：复用 scene-routing.json compatibilityRules.textConflictPairs，带否定句豁免与原文豁免）
+// 静态防打架校验（一表两用：复用新库 rules/compatibility.json 的 textConflictPairs，带否定句豁免与原文豁免）
 // 原文豁免：原文确系如此着装时，在 checklist.md 写一行「[原文豁免: <规则id>]」（或 all），对应规则不再计入——
 // 标记只认 checklist.md（不进提示词，免得被模型画成文字）
 export function checkConflicts(prompt, rules = loadConflictRules(), checklist = '') {

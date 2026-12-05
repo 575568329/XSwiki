@@ -501,11 +501,19 @@ test('落账 --record：配方进台账 recipe 事件与 meta.json.recipeIds（�
   } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
 });
 
-test('旧入口不受影响：不带 --character 时 pick-recipe 仍是旧管线（旧测试 16 项另测），带 --character 才进新引擎', () => {
-  const r = run(['--book', 'xuanjianxianzu', '--gender', 'female', '--scene', 'battle_spell', '--json']);
+test('第五步切换后的入口：不带 --character 时 pick-recipe 走新引擎的临时语境模式（读新库），带 --character 才读档案；旧抽取器只在 legacy/ 冻结件里', () => {
+  const r = run(['--book', 'xuanjianxianzu', '--gender', 'female', '--scene', 'battle_spell', '--vibe', '清冷', '--candidates', '1', '--json']);
   assert.equal(r.status, 0, r.stderr);
-  const legacy = JSON.parse(r.stdout);
-  assert.ok(Array.isArray(legacy.recipes) && legacy.recipes[0].attire, '旧输出结构不变');
+  const out = JSON.parse(r.stdout);
+  assert.ok(Array.isArray(out.recipes) && out.recipes[0].slots && out.recipes[0].items, '临时语境：新引擎的输出结构（slots／items／selfCheck），不再有旧的 attire');
+  assert.equal(out.context.id, 'adhoc');
+  assert.equal(out.context.scene, 'battle_spell');
+  const c = run(['--character', 'xuanjianxianzu/baiyue', '--no-usage', '--json']);
+  assert.equal(c.status, 0, c.stderr);
+  assert.equal(JSON.parse(c.stdout).context.id, 'baiyue');
+  const legacy = spawnSync('node', [path.join(TOOLS, 'legacy', 'pick-recipe-v2.1.mjs'), '--book', 'xuanjianxianzu', '--gender', 'female', '--scene', 'battle_spell', '--candidates', '1', '--json'], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
+  assert.equal(legacy.status, 0, legacy.stderr);
+  assert.ok(JSON.parse(legacy.stdout).recipes[0].attire, '冻结件仍是旧输出结构');
 });
 
 test('用量统计 loadUsage：新格式、旧格式、台账去重、在途、文本探针三层都算到', () => {
