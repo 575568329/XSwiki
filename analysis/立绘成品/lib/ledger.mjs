@@ -306,7 +306,8 @@ export function healthCheck(ledger, { bank, quota = 1 } = {}) {
     const eff = effectiveStatus(bank, ens);
     if (eff === 'suspect' || eff === 'retired') W(`${label(st)}：成员里有${eff === 'suspect' ? '可疑' : '停用'}的，整套不可用（有效状态 ${eff}）`);
   }
-  // 成套与潮流包的骨架校验：设计稿把它归给 validate-bank（孤儿引用那一类）；并行期那个文件由别的会话在改，这里先一并跑，接线后挪过去
+  // 成套与潮流包的骨架校验：设计稿把它归给 validate-bank（孤儿引用那一类）。2026-12-05 接线后由 validate-bank 命令行的台账对账
+  // （checkLedger）调到这里；ledger-status --check 与 audit 第 10 节调的也是同一个 healthCheck——规则只在这份文件里写一份。
   if (bank && (bank.ensembles || bank.trends)) {
     for (const [name, v] of [['成套', validateEnsembles(bank)], ['潮流包', validateTrends(bank)]]) {
       for (const e of v.errors) E(`${name}：${e}`);

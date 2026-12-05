@@ -13,12 +13,18 @@
 // facets.implications 蕴含规则此前没有代码查，现接进来；warmth/formality 按词表取值。
 // 铺开修订与服饰纹理规则（2026-12-04 晚）：属性必填改看 item.schema.json slotAttrs（按槽位，不再对衣饰槽位一刀切）；
 // 身份档、料子类别、寓意类别、范围、来源过词表；境界对应衣着——玄鉴照原著、其余书自由发挥但须标明是设定（rules/routing.json realmDressGate）；体纹积木不得 any。
+// 台账对账（2026-12-05 接线，设计稿第七节 5、第十节、十四节）：命令行在库校验之后跑一遍台账体检（lib/ledger.mjs healthCheck，
+// 与 ledger-status --check、audit 第 10 节是同一个函数）——本体与台账对平（rev、status）、配方配额（每图最多 N 件候选、
+// 可疑与停用件不得进配方）、成套与潮流包骨架。只对默认库默认开：--bank 指的是临时副本时没有自己的台账，不带；
+// --ledger <dir> 另指台账目录；--no-ledger 跳过。validateBank() 本身只管库，不读台账。
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadBank, expandExtends, deriveOccasion, SCENES } from './lib/bank.mjs';
+import { readLedger, healthCheck } from './lib/ledger.mjs';
+import { WORK } from './lib/layout.mjs';
 
-const USAGE = '用法：node validate-bank.mjs [--bank <dir>] [--strict] [--era-warn]';
+const USAGE = '用法：node validate-bank.mjs [--bank <dir>] [--strict] [--era-warn] [--ledger <dir> | --no-ledger]（台账对账只对默认库默认开）';
 const THIS_FILE = fileURLToPath(import.meta.url);
 // 步 2 打的属性全家（slotAttrs 按，槽位列必填与选填；没列的槽位写了算错）
 const ATTR_FAMILY = ['warmth', 'formality', 'layer', 'season', 'exposure', 'figure', 'minStatusTier', 'materialClass', 'meaningClass', 'scope', 'sourceKind', 'wealthMin', 'realmNote'];
@@ -244,10 +250,24 @@ export function validateBank(bankDir, opts = {}) {
   return { errors, warns, step2, stats: { items: bank.byId.size, files: Object.keys(bank.files).length } };
 }
 
+// 台账对账（设计稿第七节 5「配额对账」「全库体检」、第十节探索配额、十四节「validate-bank 同时承担配额对账与 baseline 核对」）。
+// 读 ledgerDir 的台账，对着 bankDir 的积木库跑 lib/ledger.mjs 的 healthCheck；errors 非空即数据错误。
+// 返回 { missing, dir, errors, warnings, stats }：missing＝台账目录不存在（环境错误，由调用方定退出码）。
+export function checkLedger(bankDir, { ledgerDir, quota } = {}) {
+  const dir = ledgerDir ?? path.join(WORK, 'ledger');
+  if (!fs.existsSync(dir)) return { missing: true, dir, errors: [], warnings: [], stats: {} };
+  const bank = loadBank(bankDir);
+  const h = healthCheck(readLedger(dir), { bank, quota: quota ?? bank.compatibility?.exploration?.unverifiedPerImage ?? 1 });
+  return { missing: false, dir, errors: h.errors, warnings: h.warnings, stats: h.stats };
+}
+
 function main(argv) {
-  const bad = argv.filter(a => a !== '--strict' && a !== '--era-warn' && a !== '--bank' && argv[argv.indexOf(a) - 1] !== '--bank');
+  const VALUES = ['--bank', '--ledger'];
+  const FLAGS = ['--strict', '--era-warn', '--no-ledger'];
+  const bad = argv.filter((a, i) => !FLAGS.includes(a) && !VALUES.includes(a) && !VALUES.includes(argv[i - 1]));
   if (bad.length) { console.error('U: ' + USAGE); return 2; }
-  const bankDir = argv.includes('--bank') ? path.resolve(argv[argv.indexOf('--bank') + 1]) : undefined;
+  const get = flag => (argv.includes(flag) ? argv[argv.indexOf(flag) + 1] : undefined);
+  const bankDir = get('--bank') !== undefined ? path.resolve(get('--bank')) : undefined;
   const strict = argv.includes('--strict');
   const eraWarn = argv.includes('--era-warn');
   if (bankDir !== undefined && !fs.existsSync(bankDir)) { console.error(`E: 库目录不存在：${bankDir}`); return 3; }
@@ -270,9 +290,21 @@ function main(argv) {
   }
   const step2Total = Object.values(r.step2 || {}).flatMap(c => Object.values(c)).reduce((a, b) => a + b, 0);
   if (strict && step2Total) console.error(`E: --strict：待第二步补的缺失字段 ${step2Total} 处已升为错误`);
-  if (!r.errors.length && !(strict && step2Total)) console.log(`\n✅ 校验通过${r.warns.length ? `（${r.warns.length} 条提醒）` : ''}`);
-  else console.log(`\n✗ ${r.errors.length + (strict ? step2Total : 0)} 条错误`);
-  return r.errors.length || (strict && step2Total) ? 1 : 0;
+  const bankBad = r.errors.length + (strict ? step2Total : 0);
+  if (!bankBad) console.log(`\n✅ 校验通过${r.warns.length ? `（${r.warns.length} 条提醒）` : ''}`);
+  else console.log(`\n✗ ${bankBad} 条错误`);
+  // 台账对账：只对默认库默认开（--bank 指临时副本时没有自己的台账）；--ledger 另指目录；--no-ledger 跳过
+  const ledgerDir = argv.includes('--ledger') ? path.resolve(get('--ledger')) : (bankDir === undefined ? path.join(WORK, 'ledger') : undefined);
+  if (argv.includes('--no-ledger') || ledgerDir === undefined) return bankBad ? 1 : 0;
+  if (!fs.existsSync(ledgerDir)) { console.error(`E: 台账目录不存在：${ledgerDir}`); return 3; }
+  const h = checkLedger(bankDir, { ledgerDir });
+  console.log(`\n—— 台账对账（${path.relative(process.cwd(), ledgerDir).replace(/\\/g, '/')}）——`);
+  for (const e of h.errors) console.error(e);
+  for (const w of h.warnings) console.log(`  ${w}`);
+  const s = h.stats;
+  if (h.errors.length) console.log(`✗ 台账对账 ${h.errors.length} 条错误`);
+  else console.log(`✅ 台账对账通过（${s.events} 条事件、${s.blocks} 件积木、${s.ensembles} 份成套、${s.trends} 个潮流包、核对配方 ${s.recipesChecked} 份${h.warnings.length ? `，${h.warnings.length} 条提醒` : ''}）`);
+  return bankBad || h.errors.length ? 1 : 0;
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === THIS_FILE) {
