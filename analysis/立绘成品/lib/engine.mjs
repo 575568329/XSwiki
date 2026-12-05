@@ -898,10 +898,13 @@ export function composeRecipe(bank, sheet, opts = {}) {
     // 主装束＝主装束槽里的件；主装束槽被组合件占了（配饰槽的整套行头）时，组合件就是主装束
     const garmentPicksAll = () => [...picksOf('garment'), ...picks.filter(p => p.item && p.slot !== 'garment' && coversOf(p.item).includes('garment'))];
     const mainItem = garmentPicksAll()[0]?.item || null;
-    const mainText = mainItem ? txt(mainItem) : '';
+    // 原文只写了一句衣色衣型（「身穿青衣」）、库里没有对得上的积木：固定句就是主装束（2026-12-05 统一自测查出这里曾误报「主装束槽没有可用积木」）
+    const garmentTextPick = () => picks.find(p => p.slot === 'garment' && p.kind === 'text') || null;
+    const mainFixedText = mainItem ? '' : (garmentTextPick()?.text?.zh || '');
+    const mainText = mainItem ? txt(mainItem) : mainFixedText;
     const mainFamily = mainItem ? familyOf(mainItem) : 'neutral';
     focusAnchor = bodyFocusAnchorOf(mainItem);
-    if (!mainItem) {
+    if (!mainItem && !mainFixedText) {
       // 拒绝时把原因说全：库里的主装束要是都挂在身份词条后（黎明之剑男的 7 件全要「骑士」这类事实），给出事实才放行
       const cov = out.coverage.find(c => c.slot === 'garment');
       const lockedWords = [...new Set((cov?.lockedIds || []).flatMap(id => bank.byId.get(id)?.attrs?.identity || []))];
@@ -986,12 +989,23 @@ export function composeRecipe(bank, sheet, opts = {}) {
     const bodyText = bodyItem ? txt(bodyItem) : '';
     const beardType = t => (/络腮胡|长须|满髯|连鬓/.test(t) ? 'full' : /胡茬|短须/.test(t) ? 'stubble' : null);
     const attireHasHelm = attireAll().some(x => /头盔|兜鍪|凤翅盔/.test(txt(x)));
+    // 档案外貌的发色与发长是事实（2026-12-05 统一自测查出：遮天叶凡档案写黑发长发，发式槽抽到了「兜鍪顿项」）：
+    // 发式件写明了别的发色、或发长对不上（长发的人配短发件、短发的人配长发件）的不选；头盔件是甲胄的一部分，只在着装带甲铠时才配
+    const hairFact = ctx.appearance?.hair || {};
+    const HAIR_COLOR_TEXT = { black: /黑发|乌黑|墨黑|黑亮|青丝|乌发/, dark_brown: /深棕|褐发/, brown: /棕发|栗色/, chestnut: /栗色/, auburn: /赤褐|红褐/, grey: /灰发|花白|灰白|斑白/, silver: /银发|银白|银灰/, white: /白发|霜白|雪白|莹白|皎白/ };
+    const HAIR_COLOR_ANY = /黑发|乌黑|墨黑|黑亮|青丝|乌发|深棕|褐发|栗色|赤褐|红褐|灰发|花白|灰白|斑白|银发|银白|银灰|白发|霜白|雪白|莹白|皎白|金发|淡金|紫发|红发|赤发|蓝发|绿发|碧发/;
+    const HAIR_SHORT = /短发|齐耳|剪短|剪得|背头|板寸|寸头|光头|剃度/;
+    const HAIR_LONG = /长发|披发|散发|披头|披肩|垂腰|过腰|过膝|及腰|垂过|至臀|披散|披垂/;
     slotRules.hair = it => {
       const h = txt(it);
       if (/胡|须/.test(bodyText) && /无须|净面|面颊干净/.test(h)) return '体型仪态写了胡须，发式却写无须';
       if (/无须|净面|面颊干净/.test(bodyText) && /胡|须/.test(h)) return '体型仪态写了无须，发式却带胡须';
       if (beardType(bodyText) && beardType(h) && beardType(bodyText) !== beardType(h)) return '两处的胡型不一致（全须对胡茬）';
       if (attireHasHelm && /盔|兜鍪/.test(h)) return '着装里已自带头盔，发式槽不再配第二顶盔';
+      if (HAIR_COLOR_ANY.test(h) && hairFact.color && !HAIR_COLOR_TEXT[hairFact.color]?.test(h)) return `发色与档案不符（档案 ${hairFact.color}）`;
+      if (['long', 'waist'].includes(hairFact.length) && HAIR_SHORT.test(h)) return '档案是长发，发式槽不配短发、光头件';
+      if (['short', 'buzz'].includes(hairFact.length) && HAIR_LONG.test(h)) return '档案是短发，发式槽不配长发、披发件';
+      if (/兜鍪|头盔|凤翅盔|盔沿|盔缨/.test(h) && !/甲|铠/.test(mainText)) return '头盔件是甲胄的一部分，着装里没有甲铠就不配';
       return null;
     };
     const beardOk = x => !slotRules.hair(x);
@@ -1009,7 +1023,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
     if (!occupied.has('accessories')) { const it = pickOne(poolOf('accessories'), { extra: footOk, seedOffset: i + 9 }); if (it) take(it, 'accessories', 'rotation'); }
 
     // ---- 料子 / 纹样 ----
-    const garmentText = garmentPicksAll().map(p => p.text?.zh || txt(p.item)).join('；') + itemsOf('neckline').map(p => txt(p.item)).join('；');     // 衣色只看主服与领口
+    const garmentText = [...garmentPicksAll().map(p => p.text?.zh || txt(p.item)), ...(mainFixedText ? [mainFixedText] : [])].join('；') + itemsOf('neckline').map(p => txt(p.item)).join('；');     // 衣色只看主服与领口（原文固定句的主装束也算）
     slotRules.fabric = it => {
       const t = txt(it);
       if ((mainFamily === 'martial' || (!isFemale && /英气|妖异/.test(vibeStr))) && /妆花缎|蝉翼|鲛绡|薄纱|蕾丝|软缎|罗/.test(t)) return '武修（或英气、妖异的男角）不配轻薄丝纱料子';
@@ -1264,13 +1278,16 @@ export function composeRecipe(bank, sheet, opts = {}) {
     // 把主装束、领口、料子也算上时，男装束配了鲛绡料子就被强绑逆光，12 个语境的光影全成了同一件
     const sheerPicks = picks.filter(p => p.item && ['sleeve', 'hem', 'outerwear'].includes(p.slot) && !/手套|gloves/i.test(effText(p)) && /透纱|蝉翼|薄纱|纱袖|纱裙|sheer|gauze/i.test(effText(p)));
     const bindLights = poolOf('light').filter(l => (l.attrs?.binds || []).some(id => picks.some(p => p.id === id)));
+    // 档案写死了面容（appearance.face），或视线要看观者时，不配把人物压成剪影的光影（2026-12-05 统一自测查出：叶凡「眉目英挺、直视观者」配了「强逆光剪影」）
+    const faceMatters = Boolean(typeof ctx.appearance?.face === 'string' && ctx.appearance.face.trim()) || /直视观者|直视|回眸|回望|回首|看向观者|凝望观者/.test(`${postureText}${poseTxt || ''}`);
+    const lightOk = it => !(faceMatters && /剪影/.test(txt(it)));
     let lighting = itemsOf('light')[0] || null;                    // 钉死或由成套锁定的光影；指定留空时不抽
     if (!lighting && !occupied.has('light')) {
       if (sheerPicks.length || bindLights.length) {
-        lighting = forceTake(bank.byId.get(HARD_BIND.light)) || pickVisual(poolOf('light'), rec('lighting'), i);
+        lighting = forceTake(bank.byId.get(HARD_BIND.light)) || pickVisual(poolOf('light'), rec('lighting'), i, lightOk);
         localWarn(`材质联动生效：已选${sheerPicks.length ? '薄纱层次' : bindLights[0].attrs.binds.filter(id => picks.some(p => p.id === id)).join('、')} → 光影自动优先配 ${lighting?.id || HARD_BIND.light}（微逆光透纱轮廓光）`);
       } else {
-        lighting = pickVisual(poolOf('light'), rec('lighting'), i);
+        lighting = pickVisual(poolOf('light'), rec('lighting'), i, lightOk);
         if (lighting) take(lighting, 'light', 'rotation');
       }
     }

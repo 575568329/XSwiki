@@ -136,8 +136,13 @@ export function main(argv) {
     console.log(JSON.stringify(r.recipes.map(outfitOf), null, 2));
   } else if (has('--json')) console.log(JSON.stringify(r, null, 2));
   else printHuman(bank, r, opts);
+  // 先落账再拼草稿（2026-12-05 统一自测查出：原先 --draft 排在前面并直接返回，两个一起给时落账被跳过，草稿因待补占位判未就绪时更是落不了账）。
+  // 配方本身有效就该入账；草稿就绪与否是另一回事，由 --draft 自己的退出码说
+  if (has('--record')) {
+    const recCode = record({ work, bid, cid, r, strategy, imageId: get('--image-id'), ledgerDir: get('--ledger') ? path.resolve(get('--ledger')) : path.join(work, 'ledger'), force: has('--force') });
+    if (recCode) return recCode;
+  }
   if (has('--draft')) return draft({ bank, r, sheet, work, bid, cid, lock, name: get('--name'), realName: get('--real-name'), outDir: get('--out-dir'), inPlace: has('--in-place'), force: has('--force') });
-  if (has('--record')) return record({ work, bid, cid, r, strategy, imageId: get('--image-id'), ledgerDir: get('--ledger') ? path.resolve(get('--ledger')) : path.join(work, 'ledger'), force: has('--force') });
   if (has('--as-ensemble')) return asEnsemble({ bank, r, sheet, bid, cid, id: get('--as-ensemble'), scenes: get('--ensemble-scenes'), type: get('--ensemble-type'), lock: get('--ensemble-lock'), strategy, imageId: get('--image-id') });
   return r.ok ? 0 : 1;
 }

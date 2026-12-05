@@ -345,6 +345,34 @@ test('同件拆条 5 对已并成一条（2026-12-05）：库里不再有同件�
   }
 });
 
+test('档案外貌的发色发长是事实；原文只写一句衣色衣型、库里没有对应积木时，固定句就是主装束（2026-12-05 统一自测查出）', () => {
+  // 照遮天叶凡的档案：原文「身穿青衣」、黑发、长发（发长是推定）
+  const sheet = { ...base, id: 'x16', book: 'zhetian', gender: 'male', ageStage: 'young_adult', vibes: ['端庄', '英气'], appearance: { hair: { color: 'black', length: 'long' } }, identity: { tier: 'noble' }, sceneFixed: scene('standoff'), attireFixed: [{ slot: 'garment', type: '长袍', color: '青色', confidence: 'stated', evidence: '#1360' }] };
+  const r = runRecipe(sheet, { count: 6 });
+  assert.equal(r.ok, true, r.errors.join(' | '));
+  assert.ok(!r.errors.some(e => e.includes('主装束槽没有可用积木')), '固定句占了主装束槽，不该再报没有可用积木');
+  for (const rc of r.recipes) {
+    assert.equal(rc.slots.garment.length, 1);
+    assert.equal(rc.slots.garment[0].kind, 'text');
+    assert.equal(rc.slots.garment[0].text.zh, '青色长袍');
+    assert.deepEqual(rc.selfCheck.failed, []);
+    for (const id of ids(rc, 'hair')) {
+      const t = `${item(id).name}${item(id).zh}`;
+      assert.ok(!/白发|金发|淡金|花白|银发|紫发|短发|齐耳|剪短|光头|背头|兜鍪|盔/.test(t), `黑发长发、穿青色长袍的人不该配 ${id}「${item(id).name}」`);
+    }
+  }
+  assert.ok(r.recipes.some(rc => ids(rc, 'hair').length), '发式槽照常抽得到件');
+  // 短发的人不配长发件；着装带甲时头盔件才进得来
+  const shortHair = runRecipe({ ...sheet, id: 'x18', appearance: { hair: { color: 'black', length: 'short' } } }, { count: 6 });
+  assert.equal(shortHair.ok, true, shortHair.errors.join(' | '));
+  for (const rc of shortHair.recipes) for (const id of ids(rc, 'hair')) assert.ok(!/长发|披发|披头|垂腰|及腰/.test(item(id).zh), `短发的人不该配 ${id}「${item(id).name}」`);
+  // 主装束槽真空着时照旧拒绝，理由说全
+  const allGarments = [...bank.byId.values()].filter(it => it.slot === 'garment').map(it => it.id);
+  const none = runRecipe({ ...base, id: 'x17', gender: 'male', identity: { tier: 'noble' }, sceneFixed: scene('standoff') }, { exclude: allGarments });
+  assert.equal(none.ok, false);
+  assert.ok(none.errors.some(e => e.includes('主装束槽没有可用积木')), none.errors.join(' | '));
+});
+
 test('幼态模式：全槽 T0＋F0，姿势不取 leisure；露肤上限按档案 exposureCap', () => {
   const child = { ...base, id: 'x10', book: 'fanrenxiuxianzhuan', gender: 'female', ageStage: 'child', vibes: ['娇柔'], identity: { tier: 'commoner', role: '女童' }, sceneFixed: scene('standoff') };
   const r = runRecipe(child);

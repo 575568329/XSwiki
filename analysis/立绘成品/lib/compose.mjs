@@ -34,9 +34,9 @@ export const STYLE = {
   },
 };
 export const ISOLATION = '参考图仅用于提取笔触、媒介与质感，不得延续参考图的画面内容、构图与人物。';            // SKILL §4.1
-// 占幅金标（PLAYBOOK §2.3 第 2 条，防 5.0 Flash 画到 93–97% 满幅压角）；{小景} 填孤岛留白积木名，{景}{纸} 按画风填
+// 占幅金标（PLAYBOOK §2.3 第 2 条，防 5.0 Flash 画到 93–97% 满幅压角）；孤岛留白积木的名字不进这一句（2026-12-05 统一自测查出积木名被当括注写进提示词），{景}{纸} 按画风填
 export const FRAMING = {
-  zh: '远景全身立绘，平视视角，人物缩小居中约占竖幅五成半至六成高度、脚下仅一小片{景}（{小景}）向四周晕散消融，画幅四边与四角保留大片{纸}',
+  zh: '远景全身立绘，平视视角，人物缩小居中约占竖幅五成半至六成高度、脚下仅一小片{景}向四周晕散消融，画幅四边与四角保留大片{纸}',
   noIsland: '远景全身立绘，平视视角，人物缩小居中约占竖幅五成半至六成高度，脚下不画立足物，画幅四边与四角保留大片{纸}，人物悬在纸面留白之中',
 };
 // FE-013 水墨落款钤印先验（PLAYBOOK §2.4）：英文元素级负面合同
@@ -71,6 +71,7 @@ const sentence = z => { const s = clean(z); return s ? (/[。！？]$/.test(s) ?
 const asProse = z => clean(z).replace(/；/g, '，').replace(/[。；]$/, '');
 const SKIN_ZH = { fair: '肤色白皙', fair_warm: '肤色白皙带暖', olive: '肤色橄榄', tan: '肤色偏深', bronzed: '肤色古铜', dark: '肤色黝黑' };
 const BUILD_ZH = { slender_tall: '身段修长', slender: '身形纤细', average: '身形匀称', sturdy: '体格结实', broad: '肩背宽厚', plump: '体态丰腴' };
+const BUILD_ZH_MALE = { slender_tall: '身形颀长', slender: '身形清瘦', plump: '体态富态' };   // 「身段修长」「身形纤细」是写女角的说法，男角换词
 const EYE_ZH = { black: '黑瞳', dark: '深色眼瞳', dark_blue: '深蓝眼瞳', grey: '灰色眼瞳', amber: '琥珀色眼瞳', green: '绿色眼瞳', hazel: '榛色眼瞳' };
 const HAIR_ZH = { black: '乌黑', dark_brown: '深棕', brown: '棕', chestnut: '栗色', auburn: '赤褐', grey: '花白', silver: '银白', white: '雪白' };
 const HAIR_LEN_ZH = { bald: '', buzz: '短发贴头', short: '短发', shoulder: '及肩发', long: '长发', waist: '及腰长发' };
@@ -125,7 +126,7 @@ export function composeDrafts(bank, res, opts = {}) {
   const idn = ctx.identity || {};
   const role = prose(idn.role) || [idn.faction, idn.rank].filter(Boolean).join('，');
   const who = `一位${AGE_LABEL[ctx.ageStage] || ''}${isFemale ? '女' : '男'}性${role ? `（${role}）` : ''}`;
-  const person = [prose(a.face), [a.skin && SKIN_ZH[a.skin], a.build && BUILD_ZH[a.build]].filter(Boolean).join('，'), a.eyes && EYE_ZH[a.eyes], prose(a.makeup)].filter(Boolean);
+  const person = [prose(a.face), [a.skin && SKIN_ZH[a.skin], a.build && (isFemale ? BUILD_ZH : { ...BUILD_ZH, ...BUILD_ZH_MALE })[a.build]].filter(Boolean).join('，'), a.eyes && EYE_ZH[a.eyes], prose(a.makeup)].filter(Boolean);
   const vibeText = vibes.join('');
   const hairEntries = LOOK_SLOTS.flatMap(entry);
   const hairText = hairEntries.map(zhOf).join('');
@@ -147,11 +148,12 @@ export function composeDrafts(bank, res, opts = {}) {
   const vig = rc.visual.vignette ? it(rc.visual.vignette) : null;
   if (rc.visual.vignette && !vig) notes.push(`留白积木 ${rc.visual.vignette} 在库里找不到，构图句按「脚下不画立足物」写`);
   const fill = s => s.replace(/\{景\}/g, style.wash).replace(/\{纸\}/g, style.paper);
-  const framingZh = vig ? fill(FRAMING.zh).replace('{小景}', vig.name) : fill(FRAMING.noIsland);
+  const framingZh = vig ? fill(FRAMING.zh) : fill(FRAMING.noIsland);
   const framing = style.framingEn ? `${framingZh}（${style.framingEn}）` : framingZh;
   const poseLine = rc.pose ? `${poseClass ? `（姿势粗类：${poseClass}）` : ''}${poseZh}${posture && handSentence ? `；${handSentence}` : ''}。` : '';
-  // 机位原文也进提示词：清单里的机位条款只查提示词写明的事实（与姿势句重复之处由写词的人合并）
-  const cameraZh = rc.visual.camera ? asProse(it(rc.visual.camera)?.zh) : '';
+  // 机位原文也进提示词：清单里的机位条款只查提示词写明的事实（与姿势句重复之处由写词的人合并）。
+  // 机位原文自带的占幅与环境母题不进草稿（2026-12-05 统一自测查出「人物仅占竖幅四成上下」「环境母题（大殿立柱、青铜巨棺…）」与占幅金标、档案场景打架）
+  const cameraZh = rc.visual.camera ? asProse(it(rc.visual.camera)?.zh).split('，').filter(c => !/占(?:竖幅|画面)|环境母题|体量参照/.test(c)).join('，') : '';
   const p2 = `${framing}：${who}${person.length ? '，' + person.join('，') : ''}${vibeText ? '，气质' + vibeText : ''}。${poseLine}${cameraZh ? `机位取${/^[0-9A-Za-z]/.test(cameraZh) ? ' ' : ''}${cameraZh}。` : ''}`;
   const attireParts = [];
   if (hairLine) attireParts.push(hairLine);
@@ -162,11 +164,13 @@ export function composeDrafts(bank, res, opts = {}) {
   const propBits = [weaponText, rc.propContract?.structureZh && clean(rc.propContract.structureZh), ...entry('fx').map(x => sentence(zhOf(x)).replace(/[；。]$/, ''))].filter(Boolean);
   if (rc.weapon && handSentence && poseItem) propBits.push(handSentence);          // 道具与手位写在同一句（SKILL §4.2）；固定姿势的手位已跟在姿势句后
   const sceneLine = [scene.name ? `场景为${scene.name}` : '', scene.place].filter(Boolean).join('，');
-  // 孤岛留白小景的原文进场景段（构图句里只带了它的名字）
-  const vigProse = vig && rc.visual.vignette ? asProse(vig.zh) : '';
+  // 孤岛留白小景的原文进场景段（原文自带「脚下」起头时不再叠一个）
+  const vigProse = vig && rc.visual.vignette ? asProse(vig.zh).replace(/^脚下/, '') : '';
   const crowd = entry('crowd')[0];
   const crowdLine = crowd ? `${zhOf(crowd).replace(/[；。]$/, '')}，与主角保持明确构图间距、不抢正脸、不重叠肢体。` : '';
-  const lightLine = entry('light').map(x => `${asProse(x.item?.zh || zhOf(x))}。`).join('');
+  // 光影原文里「兜帽或帽檐之内没有光线进入、内部纯黑不反光」是给戴帽兜的人物写的：着装与发式里没有兜帽帽檐时这两小句不进草稿（2026-12-05 统一自测查出）
+  const headCovered = /兜帽|帽檐|风帽|斗篷|披风|面纱|帽/.test(`${hairText}${attireParts.join('')}`);
+  const lightLine = entry('light').map(x => asProse(x.item?.zh || zhOf(x)).split('，').filter(c => headCovered || !/兜帽|帽檐之内|内部纯黑/.test(c)).join('，')).filter(Boolean).map(z => `${z}。`).join('');
   const p4 = `${propBits.length ? `${propBits.join('，')}。` : ''}${sceneLine ? `${sceneLine}${scene.action ? `：${scene.action}` : ''}。` : ''}${vigProse ? `脚下${vigProse}。` : ''}${crowdLine}${lightLine}${rc.weapon ? COMPLETE.armed : COMPLETE.bare}`;
   const margin = rc.visual.marginGuard ? it(rc.visual.marginGuard) : null;
   if (rc.visual.marginGuard && !margin) notes.push(`留白金标 ${rc.visual.marginGuard} 在库里找不到，文末金标句没写`);

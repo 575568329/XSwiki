@@ -188,3 +188,61 @@ test('命令行 --draft：默认写 _tmp/work/drafts 或 --out-dir，已有文�
     assert.ok(src.includes("path.join(ROOT, '_tmp', 'work', 'drafts', bid, cid)"), '默认草稿目录应落在 _tmp/work/drafts');
   } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
 });
+
+test('命令行 --record 与 --draft 一起给：先落账再拼草稿——草稿因待补占位退出码 1，账照落（2026-12-05 统一自测查出原先落账被跳过）', () => {
+  const tmp = inTemp('compose-cli-rec-');
+  try {
+    const dir = path.join(tmp, 'books', 'xuanjianxianzu', 'baiyue');
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, 'sheet.json'), JSON.stringify(baiyueSheet, null, 2), 'utf8');
+    const ledgerDir = path.join(tmp, 'ledger');
+    const out = path.join(tmp, 'drafts');
+    const args = ['--character', 'xuanjianxianzu/baiyue', '--work', tmp, '--no-usage', '--ledger', ledgerDir, '--count', '1', '--record', '--image-id', 'baiyue-r1', '--draft', '--out-dir', out, '--name', '白月'];
+    const r = run(args);
+    assert.equal(r.status, 1, '占位没补，草稿仍未就绪');
+    assert.ok(r.stdout.includes('✓ 已落账：baiyue-r1'), r.stdout.slice(-400) + r.stderr);
+    assert.ok(r.stdout.includes('草稿未就绪'), r.stdout.slice(-400));
+    const ledgerFile = path.join(ledgerDir, `events-${new Date().getFullYear()}.jsonl`);
+    const recipes = () => fs.readFileSync(ledgerFile, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)).filter(e => e.type === 'recipe');
+    assert.equal(recipes().length, 1);
+    assert.equal(recipes()[0].imageId, 'baiyue-r1');
+    assert.equal(recipes()[0].character, 'xuanjianxianzu/baiyue');
+    assert.equal(JSON.parse(fs.readFileSync(path.join(dir, 'meta.json'), 'utf8')).recipeIds[0].imageId, 'baiyue-r1');
+    assert.ok(fs.existsSync(path.join(out, 'prompt.txt')), '草稿照样拼出来');
+    // 再跑一次、指定同一 imageId：已有配方，落账拒绝、不重复入账，也就不往下拼草稿（不指定 imageId 时默认顺延成 r2，是另一份配方）
+    const again = run(args);
+    assert.equal(again.status, 1);
+    assert.ok(again.stderr.includes('已有同一 imageId'), again.stderr);
+    assert.equal(recipes().length, 1);
+  } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
+});
+
+test('拼草稿里自相矛盾的地方（2026-12-05 统一自测，照遮天叶凡的档案）：机位原文的占幅与环境母题不进草稿、留白积木名不进构图句、面容是事实时不配剪影光影、没有兜帽不带兜帽小句、男角不说「身段修长」、没有「脚下脚下」', () => {
+  const sheet = {
+    id: 'yefantest', book: 'zhetian', gender: 'male', ageStage: 'young_adult', vibes: ['端庄', '英气'],
+    appearance: { hair: { color: 'black', length: 'long', style: '一头乌黑长发全然披散垂落' }, eyes: 'black', build: 'slender_tall', face: '眉目英挺，神色沉稳坚毅' },
+    identity: { tier: 'noble' }, attireFixed: [{ slot: 'garment', type: '长袍', color: '青色', confidence: 'stated', evidence: '#1360' }],
+    sceneFixed: [{ name: '星空古路·星河独立', sceneKey: 'standoff', place: '高天穹下的星空古地，脚下是平阔古路', action: '青衣青年负手独立', confidence: 'stated', evidence: '#1352' }],
+    postureFixed: { facing: '斜侧身而立，平视', legs: '双足错立', hands: '双手负于身后', gaze: '目光沉静，直视观者', held: '', confidence: 'stated', evidence: '#215' },
+  };
+  const empty = ['crowd', 'fx', 'waist', 'headwear', 'accessories', 'body'];
+  // 钉死查出问题的那两件：机位「大远景环境比例锚机位」（原文带「人物仅占竖幅四成上下」「环境母题（大殿立柱…）」）、留白「青石阶孤岛淡墨消融」（原文以「脚下」起头）
+  const made = make(sheet, { recipe: { count: 1, pinEmpty: empty, pin: { camera: 'ca_wide_arena_scale', vignette: 'vm_stone_steps_inkfade' } } });
+  assert.equal(made.res.ok, true, made.res.errors.join(' | '));
+  const d = composeDrafts(bank, made.res, { sheet, name: '叶凡' });
+  assert.equal(d.error, undefined);
+  const p = paras(d.prompt);
+  assert.equal((d.prompt.match(/占竖幅/g) || []).length, 1, `占幅只说一次（金标那一句）：${p[1].slice(-160)}`);
+  assert.ok(!/环境母题|体量参照/.test(d.prompt), '机位原文的环境母题不进草稿');
+  assert.ok(!p[1].includes('青石阶孤岛淡墨消融'), `留白积木名不当括注写进构图句：${p[1]}`);
+  assert.ok(d.prompt.includes('脚下数级青石阶'), '留白原文照进场景段');
+  assert.ok(!/脚下脚下/.test(d.prompt), '不叠「脚下脚下」');
+  assert.ok(!/兜帽|帽檐之内|内部纯黑/.test(d.prompt), '没有兜帽的人物不带兜帽小句');
+  assert.ok(p[1].includes('身形颀长') && !p[1].includes('身段修长'), '男角的体型说法');
+  // 轮换出来的 6 套里，光影都不该是把人物压成剪影的（面容与视线是档案事实）
+  const rotated = make(sheet, { recipe: { count: 6, pinEmpty: empty } }).res;
+  assert.equal(rotated.ok, true, rotated.errors.join(' | '));
+  const lights = rotated.recipes.flatMap(rc => (rc.visual.lighting ? [rc.visual.lighting] : []));
+  assert.ok(lights.length, '总得抽到光影');
+  for (const id of lights) assert.ok(!/剪影/.test(bank.byId.get(id).zh), `面容是事实，不配剪影光影：${id}`);
+});
