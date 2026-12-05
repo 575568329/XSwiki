@@ -496,6 +496,19 @@ export function composeRecipe(bank, sheet, opts = {}) {
   // 「一件」的准入＝自身或任一同件通过（同件拆条的性别/书目/世界/场景取并集）
   const pieceOk = (it, test) => test(it) || [...(twins.get(it.id) || [])].some(id => { const t = bank.byId.get(id); return t && test(t); });
 
+  // 组合件占槽（设计稿第五节 attrs.covers，2026-12-05 第五步收尾补上引擎这一半）：一件条目占了哪几个槽（女警及膝裙皮靴＝裙＋及膝皮靴＋软帽；
+  // 海盗将军整套行头记在配饰槽）。抽出组合件后，它 covers 列出的槽不再另抽——被占的槽记进 occupied，轮到时跳过。
+  // 组合件自己所在的槽排在被占的第一个槽之后的，提前到那个槽轮到时参与竞争：这样流派锁、露背件要背侧机位、坐姿件要坐姿这些判断，
+  // 看到的都是最终那套，不会出现「先按露背件选了背侧机位、后来露背件又让位」的脏状态。被占的槽里已有档案固定项、钉死、成套锁定或留空的，
+  // 组合件进不了池（事实优先）。兵器槽是特例：组合件自带兵器时本套按空手选姿势，兵器槽不另抽。
+  const coversOf = it => (Array.isArray(it?.attrs?.covers) ? it.attrs.covers.filter(s => typeof s === 'string' && s) : []);
+  // 衣饰槽逐槽轮换的先后（与下面 pickOne 的调用顺序一致）；组合件「占的第一个槽」按这个顺序算
+  const DRESS_PICK_ORDER = ['garment', 'neckline', 'sleeve', 'hem', 'body', 'footwear', 'outerwear', 'hair', 'headwear', 'waist', 'accessories', 'fabric', 'motif'];
+  const firstCovered = it => {
+    const ks = coversOf(it).map(s => DRESS_PICK_ORDER.indexOf(s)).filter(n => n >= 0);
+    return ks.length ? DRESS_PICK_ORDER[Math.min(...ks)] : null;
+  };
+
   // 单条积木能不能进这个人物/场景的候选（只管准入，不含打分）。strict＝场景打标硬过滤；放宽只松这一道
   const rejectReason = (it, strict, lenient = false) => {
     const slot = it.slot, f = it.facets || {}, a = it.attrs || {};
@@ -586,6 +599,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
   // 覆盖度：这个人物/场景下每个通配槽位真正可选的积木有几条（与抽取同一套准入，口径一致）；
   // lockedIds＝只因身份词条被挡的（档案给出事实就放行），给索引与体检用
   const wildcardSlots = Object.keys(bank.slots?.wildcard || {});
+  const compositeItems = wildcardSlots.flatMap(s => (expanded.items[s] || []).filter(c => coversOf(c).length));   // 登记了 attrs.covers 的组合件（展开后）
   for (const slot of wildcardSlots) {
     const live = poolOf(slot).filter(it => it && it.id && !exclude.has(it.id) && (slot !== 'weapon' || it.attrs?.kind === 'weapon'));
     const okIds = live.filter(it => !rejectReason(it, true)).map(it => it.id);
@@ -697,12 +711,31 @@ export function composeRecipe(bank, sheet, opts = {}) {
     const itemsOf = slot => blockPicks(slot).map(p => p.item);
     const markUsed = it => { usedInBatch.add(it.id); for (const t of twins.get(it.id) || []) usedInBatch.add(t); };
     const take = (it, slot, source, extra = {}) => {
+      const cov = coversOf(it);
+      if (cov.length && it.slot && slot !== it.slot) slot = it.slot;          // 提前参与的组合件记在它自己的槽下
       picks.push({ slot, kind: 'block', id: it.id, rev: it.rev, status: it.status, item: it, source, ...extra });
       markUsed(it);
       if (it.status === 'candidate') candidateUsed = true;
+      for (const s of cov) if (s !== slot && s !== 'weapon') occupied.add(s);   // 组合件占槽：被占的槽不再另抽（兵器槽在姿势×兵器那里按空手处理）
+      if (cov.length && slot) occupied.add(slot);                               // 自己的槽同样算占住：提前抽中的组合件，轮到它的槽时不再抽第二件
       return it;
     };
     const dropPick = (p, why) => { const at = picks.indexOf(p); if (at >= 0) picks.splice(at, 1); droppedPicks.push({ slot: p.slot, id: p.id, source: p.source, why }); localWarn(why); };   // 成套后被闸丢弃的积木留痕
+    // 组合件能不能进：被占的槽里不能有档案固定项、钉死、成套锁定、留空（occupied），也不能已经抽过件；自带兵器时本套不能另有兵器约束
+    const coversBlocked = it => {
+      const cov = coversOf(it);
+      if (!cov.length) return false;
+      if (cov.some(s => s !== it.slot && s !== 'weapon' && (occupied.has(s) || picks.some(p => p.slot === s)))) return true;
+      return cov.includes('weapon') && Boolean(opts.weapon || itemsOf('weapon')[0] || (posture && (posture.heldBlockId || String(posture.held || '').trim())));
+    };
+    // 提前参与的组合件：自己所在的槽排在「占的第一个槽」之后时，在那个槽轮到时进池（它自己的槽还没占、也没被挡）
+    const earlyComposites = slot => compositeItems.filter(c => c.slot !== slot && coversOf(c).includes(slot) && firstCovered(c) === slot && !occupied.has(c.slot) && !coversBlocked(c));
+    // 这个槽要是被前面钉死或成套锁定的组合件占的，提醒里点明是哪一件（档案固定项占的照旧说档案）
+    const compositeHolding = slot => {
+      const h = picks.find(p => p.item && p.source !== 'sheet' && coversOf(p.item).includes(slot));
+      return h ? `——占住它的是组合件「${h.item.name}」，组合件占了几个槽，那几个槽里就不再放别的件` : '';
+    };
+    const withHolders = slots => slots.map(s => `${s} 槽（已有 ${picks.filter(p => p.slot === s).map(p => p.item?.name || p.text?.zh || p.id).join('、')}）`).join('、');
     // 探索配额（第十节，每套最多 candidateQuota 件候选）：一件候选进套之后，其余槽位只在已转正的件里选，只剩候选的槽留空；
     // 还没用掉时也先省着（有已转正的就不选候选），留给真正只有候选的槽。所有轮换路径（pickOne、姿势×兵器联合选取、pickVisual）都过这一道，
     // 所以轮换出来的套不会超配额；事后复核里超了的一定是档案固定、钉死或成套锁定的件
@@ -760,12 +793,13 @@ export function composeRecipe(bank, sheet, opts = {}) {
     const pickOne = (pool, { extra = null, seedOffset = 0, scope = 'book', extraUsed } = {}) => {
       const slot = pool[0]?.slot || '';
       const gated = strategy === 'pair_scoring' && OCCASION_SLOTS.includes(slot);
-      const pass = r => (!extra || extra(r.it)) && !(gated && occasionClash(r.it));
-      let rows = rankPool(pool, { seedOffset, scope, extraUsed }).filter(pass);
+      const poolAll = pool.length ? [...pool, ...earlyComposites(slot)] : pool;     // 组合件提前到它占的第一个槽参与（与本级候选同场排序，同一套准入）
+      const pass = r => (!extra || extra(r.it)) && !(gated && occasionClash(r.it)) && !coversBlocked(r.it);
+      let rows = rankPool(poolAll, { seedOffset, scope, extraUsed }).filter(pass);
       if (rows.length < THIN_POOL) {
         // 场景打标既是约束也是轮换范围：严格池不足 3 条时再硬滤就必撞款，放宽到全池（场景命中的带 +30 分排前面），库存缺口照报
         const strictN = rows.length;
-        const relaxed = rankPool(pool, { seedOffset, scope, strict: false, extraUsed }).filter(pass);
+        const relaxed = rankPool(poolAll, { seedOffset, scope, strict: false, extraUsed }).filter(pass);
         if (relaxed.length > strictN) {
           rows = relaxed;
           warnThin(slot, strictN, relaxed.length);
@@ -773,12 +807,12 @@ export function composeRecipe(bank, sheet, opts = {}) {
       }
       if (!rows.length && gated) {
         // 硬闸把池子筛空了：不放水也不硬凑，本套这一槽留空（与探索配额满时同一处理）
-        const ungated = rankPool(pool, { seedOffset, scope, strict: false, lenient: true, extraUsed }).filter(r => !extra || extra(r.it));
+        const ungated = rankPool(poolAll, { seedOffset, scope, strict: false, lenient: true, extraUsed }).filter(r => (!extra || extra(r.it)) && !coversBlocked(r.it));
         if (ungated.length) { localWarn(`场合差硬闸：${slot} 槽的候选都与已选衣饰场合差 ≥${OCCASION_GAP}，本套该槽留空`); return null; }
       }
       if (!rows.length) {
         // 保暖窗口／季节内没有候选：窗口数值占位待校准，不清空槽位，放宽后提醒写词时自行补齐
-        const loose = rankPool(pool, { seedOffset, scope, strict: false, lenient: true, extraUsed }).filter(pass);
+        const loose = rankPool(poolAll, { seedOffset, scope, strict: false, lenient: true, extraUsed }).filter(pass);
         if (!loose.length) return null;
         rows = loose;
         warnLoose(slot);
@@ -790,6 +824,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
       const novel = base.filter(r => !usedInBatch.has(r.it.id));
       const row = (novel.length ? novel : base)[0];
       whyOf.set(row.it.id, row.why);
+      if (coversOf(row.it).length) row.why.push(`组合件：一并占了 ${coversOf(row.it).join('、')} 槽`);
       return row.it;
     };
 
@@ -810,6 +845,11 @@ export function composeRecipe(bank, sheet, opts = {}) {
         else picks.push({ slot, kind: 'text', text: { zh: fixedSentence(f), en: null }, fixed: true, confidence: f.confidence, source: 'sheet' });
       }
     }
+    // 档案同时固定了组合件和它所占的槽里的件：两件都是原文事实，都保留，提醒写词时取舍
+    for (const c of picks) {
+      const cov = coversOf(c.item || {}).filter(s => s !== c.slot && picks.some(p => p.slot === s && p !== c));
+      if (cov.length) localWarn(`档案同时固定了组合件「${c.item.name}」和它所占的 ${cov.join('、')} 槽里的件：两件都是原文事实，都保留，写词时自行取舍`);
+    }
     // 档案外貌里写死的发式／发饰（appearance.hair.style／ornament，开放文本）：发式槽、发饰槽没被 attireFixed 占住时按事实固定成句，不留给轮换——
     // 轮换出来的发式可能与原文矛盾；被 attireFixed 占住的以积木为准（积木就是照这条事实挑的）
     for (const [slot, text] of [['hair', ctx.appearance?.hair?.style], ['headwear', ctx.appearance?.hair?.ornament]]) {
@@ -820,16 +860,19 @@ export function composeRecipe(bank, sheet, opts = {}) {
     }
     // ---- 钉死的槽位（--pin：造型师在环的校验、填空回归）。档案固定项优先：槽位已被占住的钉不进去，记一条提醒 ----
     for (const [slot, id] of Object.entries(pin)) {
-      if (occupied.has(slot)) { pinIssue('warn', `钉死的 ${slot}=${id} 不生效：这个槽位已被档案固定项占住（原文事实优先）`); continue; }
+      if (occupied.has(slot)) { pinIssue('warn', `钉死的 ${slot}=${id} 不生效：这个槽位已被档案固定项占住（原文事实优先）${compositeHolding(slot)}`); continue; }
       if (slot === 'pose' && posture) { pinIssue('warn', `钉死的 ${slot}=${id} 不生效：档案固定了姿势（postureFixed）`); continue; }
       const it = bank.byId.get(id);
       const why = rejectReason(it, false);                         // 钉死的只做准入、不按场景硬滤（选它的人已经定了场景合不合）
       if (why) { pinIssue('reject', `钉死的「${it.name}」进不了这个人物的配方：${whyText(why, it)}（${slot}=${id}）`); continue; }
+      const clashCov = coversOf(it).filter(s => s !== slot && s !== 'weapon' && occupied.has(s));
+      if (clashCov.length) { pinIssue('reject', `钉死的「${it.name}」是组合件，占了 ${withHolders(clashCov)}，那里已有档案固定项或别的钉死——事实与人工指定优先，组合件不进本套`); continue; }
+      if (coversOf(it).includes('weapon') && (opts.weapon || (posture && (posture.heldBlockId || String(posture.held || '').trim())))) { pinIssue('reject', `钉死的「${it.name}」自带兵器，本套另有兵器约束，两者不能同在`); continue; }
       take(it, slot, 'pin', { fixed: true });
       occupied.add(slot);
     }
     for (const slot of pinEmpty) {
-      if (occupied.has(slot)) { pinIssue('warn', `留空的 ${slot} 槽不生效：这个槽位已被档案固定项占住`); continue; }
+      if (occupied.has(slot)) { pinIssue('warn', `留空的 ${slot} 槽不生效：这个槽位已被档案固定项占住${compositeHolding(slot)}`); continue; }
       occupied.add(slot);
     }
     // ---- 成套骨架（方式 2、5）：成员当固定项。档案固定项与钉死的积木优先于成套成员；leaveEmpty 的槽位留空 ----
@@ -840,6 +883,8 @@ export function composeRecipe(bank, sheet, opts = {}) {
         if (occupied.has(slot)) { localWarn(`成套「${ens.id}」的 ${slot} 槽让位给档案固定项或钉死的积木（原文事实与人工指定优先）`); continue; }
         const why = rejectReason(it, false);
         if (why) { pinIssue('reject', `成套「${ens.id}」的成员「${it.name}」进不了这个人物的配方：${whyText(why, it)}（${slot}=${ref.id}）`); continue; }
+        const clashCov = coversOf(it).filter(s => s !== slot && s !== 'weapon' && occupied.has(s));
+        if (clashCov.length) { localWarn(`成套「${ens.id}」的成员「${it.name}」是组合件，占了 ${withHolders(clashCov)}，那里已有档案固定项或钉死的积木——成员让位（原文事实与人工指定优先）`); continue; }
         take(it, slot, 'ensemble', { fixed: true, ensemble: ens.id });
         occupied.add(slot);
       }
@@ -848,7 +893,9 @@ export function composeRecipe(bank, sheet, opts = {}) {
     // ---- 主装束 → 流派锁与单焦点预算 ----
     let focusAnchor = null, sleeveBare = false;
     if (!occupied.has('garment')) { const it = pickOne(poolOf('garment'), { seedOffset: i }); if (it) take(it, 'garment', 'rotation'); }
-    const mainItem = itemsOf('garment')[0] || null;
+    // 主装束＝主装束槽里的件；主装束槽被组合件占了（配饰槽的整套行头）时，组合件就是主装束
+    const garmentPicksAll = () => [...picksOf('garment'), ...picks.filter(p => p.item && p.slot !== 'garment' && coversOf(p.item).includes('garment'))];
+    const mainItem = garmentPicksAll()[0]?.item || null;
     const mainText = mainItem ? txt(mainItem) : '';
     const mainFamily = mainItem ? familyOf(mainItem) : 'neutral';
     focusAnchor = bodyFocusAnchorOf(mainItem);
@@ -864,7 +911,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
     const highWaistMain = /高腰束带|宽腰封|齐胸/.test(mainText);
     const lowWaistMain = /露腰|crop|低腰/i.test(mainText);
     const DRESS_SLOTS = ['garment', 'neckline', 'sleeve', 'hem', 'outerwear', 'body'];
-    const attireAll = () => picks.filter(p => p.item && DRESS_SLOTS.includes(p.slot)).map(p => p.item);
+    const attireAll = () => picks.filter(p => p.item && (DRESS_SLOTS.includes(p.slot) || coversOf(p.item).some(s => DRESS_SLOTS.includes(s)))).map(p => p.item);   // 组合件按它占的槽算
 
     // 坐姿/玉台专属的下摆与器物：人物实际是坐姿才配。战斗场景在 rejectReason 里一律不配；其余场景看姿势——
     // 档案固定了姿势看四轴文本；没固定就先看可用姿势里有没有坐姿，选了坐姿件后面抽姿势时就必须抽坐姿
@@ -924,7 +971,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
       if (hasBootOrShoe(x) && attireAll().some(h => FLOOR_LENGTH.test(txt(h)))) return '下摆及地遮住双足，不再另配鞋履';
       if (mainFamily === 'martial' && /绣履|云头|锦履|鲛绡|赤足/.test(x.name || '')) return '武修流派不配绣履类';
       if (mainFamily === 'ethereal_boudoir' && /乌金战靴|草履|木屐/.test(x.name || '')) return '这个流派不配战靴、草履、木屐';
-      if (mainFamily === 'western_formal' && !/怀表|手杖|靴/.test(x.name || '')) return '西幻正式装只配靴（或怀表、手杖这类随身件）';
+      if (mainFamily === 'western_formal' && !/怀表|手杖|靴|帽|伞/.test(x.name || '')) return '西幻正式装只配靴、帽、伞（或怀表、手杖这类随身件）';   // 帽与伞 2026-12-05 放行：圆顶硬礼帽雨伞挪进配饰槽，礼帽配雨伞本就是西幻正式装的标配件
       if (/甲/.test(mainText) && /手套/.test(x.name || '')) return '穿甲不配薄皮手套（手上是甲拳套）';
       return null;
     };
@@ -960,7 +1007,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
     if (!occupied.has('accessories')) { const it = pickOne(poolOf('accessories'), { extra: footOk, seedOffset: i + 9 }); if (it) take(it, 'accessories', 'rotation'); }
 
     // ---- 料子 / 纹样 ----
-    const garmentText = picksOf('garment').map(p => p.text?.zh || txt(p.item)).join('；') + itemsOf('neckline').map(p => txt(p.item)).join('；');     // 衣色只看主服与领口
+    const garmentText = garmentPicksAll().map(p => p.text?.zh || txt(p.item)).join('；') + itemsOf('neckline').map(p => txt(p.item)).join('；');     // 衣色只看主服与领口
     slotRules.fabric = it => {
       const t = txt(it);
       if ((mainFamily === 'martial' || (!isFemale && /英气|妖异/.test(vibeStr))) && /妆花缎|蝉翼|鲛绡|薄纱|蕾丝|软缎|罗/.test(t)) return '武修（或英气、妖异的男角）不配轻薄丝纱料子';
@@ -1015,6 +1062,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
     };
     let poseItem = null, weaponItem = null, fit = { ok: true, mode: 'none' }, propContract = null, carryText = null;
     const fixedWeapon = itemsOf('weapon')[0] || null;
+    const weaponCovered = picks.some(p => p.item && coversOf(p.item).includes('weapon'));   // 组合件自带兵器：本套按空手选姿势（进池时已保证没有别的兵器约束）
     if (posture) {
       // 档案固定姿势：姿势槽不抽。持物走 heldBlockId 精确绑定，或按 held 文本借同名器物的形制句
       const held = String(posture.held || '').trim();
@@ -1058,7 +1106,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
           weaponItem = null;
         }
       }
-    } else if (isCombat || opts.weapon) {
+    } else if ((isCombat || opts.weapon) && !weaponCovered) {
       // --weapon：原文指明的兵器是硬约束，不是加分（切换时改：只当加分时，第二套起会被「同次候选不重样」降权挤成别的兵器）。
       // 兵器只在文案含这个词的件里选；姿势自带器物的组合也只认姿势文案带这个词的（挥锤的姿势就算「锤」）；库里没有对得上的就拒绝
       const wanted = opts.weapon ? weaponPoolAll.filter(it => txtAll(it).includes(opts.weapon)) : null;
@@ -1100,6 +1148,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
     } else {
       poseItem = pickPoseOnly(i);
       if (poseItem) take(poseItem, 'pose', 'rotation');
+      if (weaponCovered && (isCombat || opts.weapon)) localWarn(`组合件「${picks.find(p => p.item && coversOf(p.item).includes('weapon'))?.item.name || ''}」自带兵器：兵器槽不另抽，本套按空手选姿势`);
     }
     const poseV = poseItem ? poseView(poseItem) : postureV;
     const poseTxt = poseV ? `${poseV.name || ''}${poseV.zh || ''}` : '';
@@ -1277,7 +1326,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
     if (ctx.realmGate && idn.realm?.value) {
       const rule = (bank.routing.realmDressGate?.colorRules || []).find(r => r.book === ctx.book && (r.patterns || []).some(p => String(idn.realm.value).includes(p)));
       if (rule) {
-        const mainCloth = picks.filter(p => p.slot === 'garment' || p.slot === 'outerwear').map(p => p.text?.zh || txt(p.item) || '').join('；');   // 外披、主装束是档案固定句（text）时也要算进去
+        const mainCloth = [...picks.filter(p => p.slot === 'garment' || p.slot === 'outerwear'), ...picks.filter(p => p.item && p.slot !== 'garment' && coversOf(p.item).includes('garment'))].map(p => p.text?.zh || txt(p.item) || '').join('；');   // 外披、主装束是档案固定句（text）时也要算进去；占了主装束槽的组合件也算
         if (!rule.colors.some(c => mainCloth.includes(c))) localWarn(`境界服色核对：${idn.realm.value} 按书目应着${rule.colors.join('/')}色（${rule.basis}），主装束「${mainItem?.name || '—'}」里没有——原文另有明写就照原文，否则请复核`);
       }
     }
@@ -1327,6 +1376,14 @@ export function composeRecipe(bank, sheet, opts = {}) {
     if (candidateN > quotaN) localRefuse('exploration_quota', `E: exploration quota：本套含 ${candidateN} 件候选积木，超过每图上限 ${quotaN}（${live().filter(p => p.item && p.item.status === 'candidate').map(p => p.id).join('、')}）`);
     const idsNow = live().filter(p => p.item).map(p => p.id);
     check('同件不重复', idsNow.every(id => ![...(twins.get(id) || [])].some(t => idsNow.includes(t))), '');
+    // 组合件占槽：它 covers 列出的衣饰槽里不能还有别的轮换件（档案同时固定的两件都保留，不算撞）
+    const coverClash = [];
+    for (const c of live()) if (c.item) for (const s of coversOf(c.item)) {
+      if (s === c.slot || s === 'weapon') continue;
+      for (const p of blockPicks(s)) if (p !== c && !(p.fixed && c.fixed)) coverClash.push(`${c.item.name}×${p.item.name}（${s}）`);
+    }
+    const compositesNow = live().filter(p => p.item && coversOf(p.item).length);
+    check('组合件占槽', !coverClash.length, coverClash.join('、') || (compositesNow.length ? compositesNow.map(p => `${p.item.name}：${coversOf(p.item).join('、')}`).join('；') : '无组合件'));
     if (strategy === 'pair_scoring') {
       // 方式 4 的两道硬闸（compatibility.pairScoring.hardGates）：同槽位一件、衣饰两两场合差 <3。轮换侧已在 pickOne 里滤过，这里是事后复核。
       // 同槽位只管轮换出来的件：原文写死的固定项一个槽可以有几件（腰束玉带又腰悬剑），那是事实不是搭配

@@ -17,6 +17,7 @@
 // 与 ledger-status --check、audit 第 10 节是同一个函数）——本体与台账对平（rev、status）、配方配额（每图最多 N 件候选、
 // 可疑与停用件不得进配方）、成套与潮流包骨架。只对默认库默认开：--bank 指的是临时副本时没有自己的台账，不带；
 // --ledger <dir> 另指台账目录；--no-ledger 跳过。validateBank() 本身只管库，不读台账。
+// 组合件占槽（2026-12-05 第五步收尾）：attrs.covers 只能列衣饰类槽位与 weapon、不列自己的槽、不重复，且只有衣饰类槽位的条目能登记。
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -141,6 +142,19 @@ export function validateBank(bankDir, opts = {}) {
         }
       }
       for (const b of at.binds || []) if (!bank.byId.has(b)) err(rel, it.id, 'attrs.binds', `引用不存在的积木 ${b}`);
+      // 组合件占槽（设计稿第五节 attrs.covers；2026-12-05 第五步收尾补校验）：只能占衣饰类槽位或 weapon，不能列自己的槽，不重复；
+      // 只有衣饰类槽位的条目能登记（姿势、兵器、镜头这类槽位的东西不是「一件占了几个槽」）
+      if (at.covers !== undefined) {
+        if (!schema.slotAttrs?.[slot]) err(rel, it.id, 'attrs.covers', `${slot} 槽不是衣饰类槽位，不能登记组合件占槽`);
+        if (!Array.isArray(at.covers) || !at.covers.length) err(rel, it.id, 'attrs.covers', '应是至少一项的字符串数组');
+        else {
+          if (new Set(at.covers).size !== at.covers.length) err(rel, it.id, 'attrs.covers', '同一个槽重复列了');
+          for (const s of at.covers) {
+            if (typeof s !== 'string' || !(s in (schema.slotAttrs || {})) && s !== 'weapon') err(rel, it.id, 'attrs.covers', `不能占 ${JSON.stringify(s)} 槽（能占的是衣饰类槽位与 weapon）`);
+            else if (s === slot) err(rel, it.id, 'attrs.covers', `不能列自己的槽 ${s}`);
+          }
+        }
+      }
       // 时代闸（2026-12-04 步 2 试点）：worlds 里每个世界的禁用表对 name/zh/en 子串匹配；any/all/both＝全部世界
       if (Array.isArray(fa.worlds)) {
         const worldsEff = new Set();
