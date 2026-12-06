@@ -7,8 +7,8 @@
       "id": "ls_backlight_sheer",
       "slot": "light",
       "name": "微逆光透纱轮廓光",
-      "zh": "微逆光自人物身后斜上方来，薄纱衣缘被光打透显出层次，轮廓光勾出发丝与肩线，纱下肌肤与裸手同肤色、比覆在背景上的纱面更亮",
-      "en": "Soft backlight from behind and above shining through single-layer sheer gauze, rim light tracing hair and shoulders, skin beneath gauze the same tone as bare hands and brighter than the gauze over the background",
+      "zh": "带一层淡暖金亮色的微逆光自人物身后斜上方来，薄纱衣缘被光打透显出层次，发丝外缘与肩线勾出一道细亮边；纱下肌肤与裸手同肤色、比覆在背景上的纱面更亮；正面只留一层弱补光，五官清晰",
+      "en": "Soft warm-gold backlight from behind and above shining through single-layer sheer gauze, a thin bright rim along the hair and shoulders, skin beneath gauze the same tone as bare hands and brighter than the gauze over the background, a faint fill keeping the face readable",
       "facets": {
         "worlds": [
           "any"
@@ -29,18 +29,18 @@
         ]
       },
       "check": [
-        "微逆光自人物身后斜上方照来",
+        "逆光自人物身后斜上方照来、带淡暖金的亮色",
         "薄纱衣缘被光打透、呈半透明层次",
-        "轮廓光勾出发丝与肩线",
+        "发丝外缘与肩线有一道细亮边",
         "纱下肌肤与裸手同肤色、比蒙在背景上的纱面更亮"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "work",
         "source": "存量迁移：skills/dbst/prompt-bank/camera-lighting.json#lighting_sculpt"
       },
-      "note": "实证铁律：薄纱/透纱/蝉翼必配微逆光显层次，否则纱成实布（浮香 20 稿、透纱专项实测）；配 fb_cicada_gauze 类面料"
+      "note": "实证铁律：薄纱/透纱/蝉翼必配微逆光显层次，否则纱成实布（浮香 20 稿、透纱专项实测）；配 fb_cicada_gauze 类面料。2026-12-06 改词（rev 2，用户同意「改词不降级」）：不带颜色词的逆光在白底水墨下出不来（PLAYBOOK §2.5 P8：3 张 1 张未见方向、2 张弱），照已验证的黄昏逆光发丝轮廓光的写法补了亮色、细亮边与正面弱补光。新写法还没出图验证"
     },
     {
       "id": "ls_cloud_slit_gold",

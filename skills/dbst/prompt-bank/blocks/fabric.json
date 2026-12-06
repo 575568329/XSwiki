@@ -579,16 +579,15 @@
       },
       "check": [
         "布面哑白带青",
-        "织路清晰爽括",
-        "纤维长而挺"
+        "布面哑光不反光、不透光"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "work",
         "source": "存量迁移：skills/dbst/prompt-bank/fabrics-motifs.json#fabrics"
       },
-      "note": "cys：平民与修士杂役装；比细麻更粗更挺"
+      "note": "cys：平民与修士杂役装；比细麻更粗更挺。2026-12-06 改条款（rev 2，用户同意「改词不降级」）：「织路清晰爽括」「纤维长而挺」在水墨薄染下判不出（PLAYBOOK §2.5 P10：5 张 partial），换成看得见的事实——哑光、不透光（有一张右侧大袖画成了半透明）。原文没动"
     },
     {
       "id": "fb_crepe_gauze",

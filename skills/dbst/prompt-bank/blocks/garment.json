@@ -4478,8 +4478,8 @@
       "id": "ma_arm_17",
       "slot": "garment",
       "name": "神铁甲胄只露双眼",
-      "zh": "神铁甲胄覆全身只留一双眼睛在外",
-      "en": "god-iron armor covering all but a pair of eyes",
+      "zh": "神铁甲胄覆全身，头盔前垂下覆面铁帘，只留一双眼睛在外",
+      "en": "god-iron armor covering the whole body, an iron face-veil hanging from the helm, only a pair of eyes showing",
       "facets": {
         "worlds": [
           "eastern_xianxia"
@@ -4521,14 +4521,15 @@
       },
       "check": [
         "神铁甲胄覆盖全身",
-        "全身仅露出双眼"
+        "面部被覆面铁帘遮住、只露出双眼"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "work",
         "source": "存量迁移：skills/dbst/prompt-bank/male-attire.json#armor_martial"
-      }
+      },
+      "note": "2026-12-06 改词（rev 2，用户同意「改词不降级」）：原文只说「只留一双眼睛在外」，同套的兜鍪顿项不覆面，两张都整脸外露（PLAYBOOK §2.5 P7）；照「文案自带面甲」的修法补了覆面铁帘。新写法还没出图验证"
     },
     {
       "id": "ma_arm_18",

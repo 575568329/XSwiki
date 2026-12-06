@@ -1066,7 +1066,23 @@ export function composeRecipe(bank, sheet, opts = {}) {
     slotRules.accessories = slotRules.footwear;
     if (!occupied.has('footwear')) { const it = pickOne(poolOf('footwear'), { extra: footOk, seedOffset: i + 4 }); if (it) take(it, 'footwear', 'rotation'); }
     slotRules.outerwear = x => (famOk(x) ? null : '与主装束的流派不合');
-    if (!occupied.has('outerwear')) { const it = pickOne(poolOf('outerwear'), { extra: famOk, seedOffset: i + 10 }); if (it) take(it, 'outerwear', 'rotation'); }
+    // 露背剪裁 × 外披（用户 2026-12-06 同意加）：裹身遮颈的斗篷会把后背整片盖住，交叉系带一处都看不见（2026-12-05 白月 S5 整图败在这里，
+    // 潮流包底稿那张肩胛也被羽氅盖住）。选了露背时外披只配写得露出后背的（半敞／滑落／披在臂弯），没有就不配；钉死的不替用户换、只提醒；
+    // 档案固定的外披句引擎改不了，提醒写词的人
+    const needBackView = isFemale && Boolean(openBackNeck);
+    const backBaring = it => /半敞|滑落|露背|不遮背|披在臂|搭在臂|垂臂/.test(txt(it));
+    const outerOk = x => !slotRules.outerwear(x) && !(needBackView && !backBaring(x));
+    if (!occupied.has('outerwear')) {
+      const it = pickOne(poolOf('outerwear'), { extra: outerOk, seedOffset: i + 10 });
+      if (it) take(it, 'outerwear', 'rotation');
+      else if (needBackView && poolOf('outerwear').some(famOk)) localWarn('选了露背剪裁：外披件都裹住上身、会盖住后背，这套不配外披');
+    }
+    if (needBackView) {
+      const outerPicks = picks.filter(p => p.slot === 'outerwear');
+      const fixed = outerPicks.filter(p => p.kind === 'text').map(effText).join('；');
+      if (fixed) localWarn(`选了露背剪裁，档案固定的外披「${fixed.replace(/（须[^）]*）/g, '').slice(0, 24)}」披在肩上会盖住后背（白月 S5 那张整个后背被羽氅盖住）：写词时把外披写成「自肩下滑落、披在臂弯」或只搭一肩，背侧视角才看得见交叉系带`);
+      for (const p of outerPicks.filter(p => p.item && (p.source === 'pin' || p.source === 'ensemble') && !backBaring(p.item))) localWarn(`锁定的外披「${p.item.name}」裹住上身，会盖住露背剪裁（只提醒，不替你换）`);
+    }
     // 胡须一致性：体型仪态写了络腮胡/短须，发式就不能再写「无须利落」，反过来也一样；两种胡型不能同时写；甲胄已自带头盔时不再抽第二顶盔
     const bodyText = bodyItem ? txt(bodyItem) : '';
     const beardType = t => (/络腮胡|长须|满髯|连鬓/.test(t) ? 'full' : /胡茬|短须/.test(t) ? 'stubble' : null);
@@ -1138,7 +1154,6 @@ export function composeRecipe(bank, sheet, opts = {}) {
     // 联合选取（旧抽取器 L774-824）：在手位接得住的（兵器, 姿势）组合里，优先「两件都没在本批在途用过」，其次兵器仍握在手里
     // （same/free 而非免手形态），再按各自打分——通配轮换不会因为「先定了兵器、姿势只剩一个能接」而卡死。
     // 另一类组合：姿势自带器物（横戟/托珠/悬鼎/抱剑…）——姿势文本已把那件东西写全，兵器槽不再另抽
-    const needBackView = isFemale && Boolean(openBackNeck);
     const backGlance = v => /回眸|背|back/i.test(`${v?.facing || ''}${v?.name || ''}${v?.zh || ''}`);
     const kindOk = it => (KINDS_BY_SCENE[ctx.scene] || ['presence', 'leisure']).includes(it.attrs?.kind);
     const poseBaseOk = it => kindOk(it) && !(needBackView && !backGlance(poseView(it))) && !(it.attrs?.needsSleeves && sleeveBare)
@@ -1385,13 +1400,25 @@ export function composeRecipe(bank, sheet, opts = {}) {
     const sheerOk = it => sheerPicks.length > 0 || !SHEER_LIGHT.test(txt(it));
     const nm = it => it?.name || it?.id || '';
     const notYetUsed = it => !usedInCall.has(it.id);
+    // 机位的条款要轮廓光时（3/4 侧背回眸机位：「轮廓光自背后勾出背部衣料剪裁与腰臀曲线」），光影优先给写了轮廓光／逆光勾边的：
+    // 配漫射光时这一款判不出（2026-12-05 白月 S4 配暮色漫射光判不出，S5 配天窗月光柱就过了）。只调先后，不放宽任何准入
+    const cameraWantsRim = Boolean(camera && /轮廓光/.test(`${camera.zh || ''}${(camera.check || []).join('')}`));
+    const rimOk = it => /轮廓光|逆光|勾边|亮边/.test(txt(it));
     const pickLight = seed => {
+      const base = it => lightOk(it) && sheerOk(it);
+      // 挑的次序：① 本批没用过的里，机位要轮廓光就先挑写轮廓光的；② 本批没用过的；③ 用过了的里面写轮廓光的；④ 不铺暗背景的都行——
       // 不铺暗背景的光影里先挑本批前几套没用过的：场景推荐项里不铺暗的常常只剩一两件（白月的宗门场景只剩「暮色清润自然漫射光」），
       // 照「推荐项排最前」套套都会撞它——防几千张同质化是硬约束。推荐项用完了才轮到不铺暗、场景也合得来的其他件，都用过才重复
-      const first = pickVisual(poolOf('light'), rec('lighting'), seed, it => lightOk(it) && sheerOk(it) && frameOk(it) && notYetUsed(it))
-        || pickVisual(poolOf('light'), rec('lighting'), seed, it => lightOk(it) && sheerOk(it) && frameOk(it));
-      if (first) return first;
-      const second = pickVisual(poolOf('light'), rec('lighting'), seed, it => lightOk(it) && sheerOk(it));
+      const prefs = [];
+      if (cameraWantsRim) prefs.push(it => rimOk(it) && notYetUsed(it));
+      prefs.push(notYetUsed);
+      if (cameraWantsRim) prefs.push(rimOk);
+      prefs.push(() => true);
+      for (const pref of prefs) {
+        const hit = pickVisual(poolOf('light'), rec('lighting'), seed, it => base(it) && frameOk(it) && pref(it));
+        if (hit) return hit;
+      }
+      const second = pickVisual(poolOf('light'), rec('lighting'), seed, base);
       if (second) { localWarn(`画幅不够大且有场景，但本书这个场景能用的光影都会把背景铺暗（${nm(second)}：文案带「${(txt(second).match(DARKENS_FRAME) || [''])[0]}」），只好配它——这张多半满幅`); return second; }
       const fallback = pickVisual(poolOf('light'), rec('lighting'), seed, lightOk);
       if (fallback) localWarn(`着装里没有薄纱，但这个场景能配的光影只剩文案预设了薄纱的「${nm(fallback)}」，只好配它——提示词会写到薄纱，模型可能给人物添纱`);
@@ -1400,6 +1427,7 @@ export function composeRecipe(bank, sheet, opts = {}) {
     let lighting = itemsOf('light')[0] || null;                    // 钉死或由成套锁定的光影；指定留空时不抽
     if (lighting && !frameOk(lighting)) localWarn(`钉死的光影「${nm(lighting)}」文案会把背景铺暗（${(txt(lighting).match(DARKENS_FRAME) || [''])[0]}）：画幅不够大且有场景，这张多半满幅——有场景的尽量不满幅`);
     if (lighting && !sheerOk(lighting)) localWarn(`钉死的光影「${nm(lighting)}」文案预设了薄纱，着装里没有薄纱——提示词会写到薄纱，模型可能给人物添纱`);
+    if (lighting && cameraWantsRim && !rimOk(lighting)) localWarn(`钉死的光影「${nm(lighting)}」不带轮廓光，机位「${camera?.name || ''}」的条款要轮廓光——机位的「轮廓光」款多半判不出`);
     if (!lighting && !occupied.has('light')) {
       if (sheerPicks.length || bindLights.length) {
         lighting = forceTake(bank.byId.get(HARD_BIND.light)) || pickLight(i);
@@ -1412,6 +1440,16 @@ export function composeRecipe(bank, sheet, opts = {}) {
           if (!canvas.roomy && scenePresent && skipped.length) localWarn(`画幅不够大且有场景：场景推荐的光影「${skipped.map(nm).join('、')}」文案会把背景铺暗，先配了不铺暗的「${nm(lighting)}」——有场景的尽量不满幅`);
           const sheerSkipped = sheerPicks.length ? [] : (rec('lighting').length ? rec('lighting') : []).map(id => bank.byId.get(id)).filter(it => it && it.id !== lighting.id && !sheerOk(it) && lightOk(it) && !rejectReason(it, true));
           if (sheerSkipped.length) localWarn(`着装里没有薄纱：场景推荐的光影「${sheerSkipped.map(nm).join('、')}」文案预设了薄纱，没配`);
+          if (cameraWantsRim) {
+            if (rimOk(lighting)) localWarn(`机位「${camera.name}」的条款要轮廓光：光影优先配了写轮廓光的「${nm(lighting)}」`);
+            else {
+              // 防同质化排在前面：写轮廓光的那几件本批前面用过了，这套才配别的（白月这个语境写轮廓光又合格的只有一件）
+              const rims = poolOf('light').filter(it => lightOk(it) && sheerOk(it) && rimOk(it) && !rejectReason(it, true));
+              localWarn(rims.length
+                ? `机位「${camera.name}」的条款要轮廓光，写轮廓光的「${rims.map(nm).join('、')}」本批前面已用过，这套配了「${nm(lighting)}」——机位的「轮廓光」款可能判不出`
+                : `机位「${camera.name}」的条款要轮廓光，但这个场景能配的光影里没有写轮廓光的——机位的「轮廓光」款多半判不出`);
+            }
+          }
         }
       }
     }

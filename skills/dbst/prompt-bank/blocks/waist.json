@@ -160,14 +160,15 @@
       },
       "check": [
         "腰间系着紫色丝绦",
-        "丝绦垂下两支穗子"
+        "丝绦末端垂有穗子（支数不判）"
       ],
-      "rev": 1,
+      "rev": 2,
       "status": "verified",
       "provenance": {
         "channel": "work",
         "source": "存量迁移：skills/dbst/prompt-bank/hair-accessories.json#waist_footwear"
-      }
+      },
+      "note": "2026-12-06 改条款（rev 2，用户同意「改词不降级」）：「丝绦垂下两支穗子」写死了支数，三张（潮流包黄昏那张、白月 S2／S4）都只确证得了一支、第二支被绦身与裙料遮住就计败；改成不判支数。原文没动"
     },
     {
       "id": "ha_wai_05",

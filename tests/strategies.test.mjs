@@ -31,6 +31,9 @@ function copyDir(src, dst) {
 }
 // 临时库副本：改数据用（成套、潮流包、成员状态），真库不动。返回 { dir, cleanup }
 const scratchBank = () => { const root = inTemp('bank-scratch-'); const dir = path.join(root, 'prompt-bank'); copyDir(BANK_DIR, dir); return { dir, cleanup: () => fs.rmSync(root, { recursive: true, force: true }) }; };
+// 光影槽的潮流机制测试（下面「潮流包…」三条）要隔离掉「机位的条款要轮廓光时，光影先挑写轮廓光的」这条规矩（engine 的 cameraWantsRim）：
+// 这几份玄鉴女·宗门的档案轮换到的机位正是 3/4 侧背回眸机位，不隔离的话写轮廓光的那件永远排最前、权重顶不动别的件（2026-12-06 加规矩后查出）
+const composeNoRim = (b, sheet, opts) => composeRecipe(b, sheet, { exclude: ['ca_back_34_glance'], ...opts });
 const baiyueSheet = JSON.parse(fs.readFileSync(path.join(TOOLS, 'books', 'xuanjianxianzu', 'baiyue', 'sheet.json'), 'utf8'));
 const ENS_E = 'ens_wojiazaileshenmixuemianban_wool_suit_gloves';
 const royal = extra => ({ tier: 'royal', tierEvidence: '测试', ...extra });
@@ -233,16 +236,16 @@ test('潮流包在零用量下也改得了抽选：偏好分 8×log2(weight)、�
     try {
       const sheet = mkSheet('trendzero', 'xuanjianxianzu', 'female', 'sect_quiet', '清冷', { identity: { tier: 'noble', tierEvidence: '测试' } });
       onlyOwnTrends(dir);
-      const base = composeRecipe(loadBank(dir), sheet, { usageEmpty: true }).recipes[0];
+      const base = composeNoRim(loadBank(dir), sheet, { usageEmpty: true }).recipes[0];
     const tf = path.join(dir, 'blocks', 'trend', 'trend_2026-12_zero.json');
-    const run = (ref, weight, enabled = true) => { writeJSON(tf, { id: 'trend_2026-12_zero', kind: 'trend', asOf: '2026-12', enabled, boost: [{ ref, weight, why: '测试' }] }); return composeRecipe(loadBank(dir), sheet, { usageEmpty: true }); };
+    const run = (ref, weight, enabled = true) => { writeJSON(tf, { id: 'trend_2026-12_zero', kind: 'trend', asOf: '2026-12', enabled, boost: [{ ref, weight, why: '测试' }] }); return composeNoRim(loadBank(dir), sheet, { usageEmpty: true }); };
     // 光影槽没有被档案固定、用量全零——只靠 usage／weight 时这里权重不起作用（2026-12-05 实测 1152 个槽位全一样）
     const lightIds = bank.files.light.items.map(it => it.id);
     const top = ids(base, 'light')[0];
     assert.ok(lightIds.includes(top), `基线光影 ${top}`);
     assert.equal(ids(run(top, 4, false).recipes[0], 'light')[0], top, '关着的包不生效');
     assert.equal(ids(run(top, 1).recipes[0], 'light')[0], top, '权重 1 不加分');
-    const acc = composeRecipe(loadBank(dir), sheet, { usageEmpty: true, explainIds: lightIds }).explained;
+    const acc = composeNoRim(loadBank(dir), sheet, { usageEmpty: true, explainIds: lightIds }).explained;
     const eligible = lightIds.filter(id => acc[id].strict === null);
     const barred = lightIds.filter(id => acc[id].strict !== null);
     assert.ok(eligible.length >= 3 && barred.length >= 1, `光影槽可进 ${eligible.length} 件、进不了 ${barred.length} 件`);
@@ -279,11 +282,11 @@ test('潮流包防滥用：领先折算——加权件比轮换队首多用了 2
     const sheet = mkSheet('trendlead', 'xuanjianxianzu', 'female', 'sect_quiet', '清冷', { identity: { tier: 'noble', tierEvidence: '测试' } });
     const tf = path.join(onlyOwnTrends(dir), 'trend_2026-12_lead.json');
     const lightIds = bank.files.light.items.filter(it => !bank.templates.has(it.id)).map(it => it.id);
-    const acc = composeRecipe(bank, sheet, { usageEmpty: true, explainIds: lightIds }).explained;
+    const acc = composeNoRim(bank, sheet, { usageEmpty: true, explainIds: lightIds }).explained;
     const eligible = lightIds.filter(id => acc[id].strict === null);
     const usageOf = entries => ({ exact: new Map(entries), global: new Map(), probe: new Map(), inFlight: new Set(), inFlightRecipes: new Map() });
-    const pickWith = (ref, usage) => { writeJSON(tf, { id: 'trend_2026-12_lead', kind: 'trend', asOf: '2026-12', enabled: true, boost: [{ ref, weight: 4, why: '测试' }] }); const r = composeRecipe(loadBank(dir), sheet, { usage }); return r.recipes[0]; };
-    const top = ids(composeRecipe(loadBank(dir), sheet, { usageEmpty: true }).recipes[0], 'light')[0];   // 原排序：临时库此刻没有潮流包（真库开着包，不能拿真库当原排序）
+    const pickWith = (ref, usage) => { writeJSON(tf, { id: 'trend_2026-12_lead', kind: 'trend', asOf: '2026-12', enabled: true, boost: [{ ref, weight: 4, why: '测试' }] }); const r = composeNoRim(loadBank(dir), sheet, { usage }); return r.recipes[0]; };
+    const top = ids(composeNoRim(loadBank(dir), sheet, { usageEmpty: true }).recipes[0], 'light')[0];   // 原排序：临时库此刻没有潮流包（真库开着包，不能拿真库当原排序）
     // 找一件原本不在最前、零用量时权重 4 能顶到最前的可进件（原本就在最前的那件测不出「回到原排序」）
     const pick = eligible.find(id => id !== top && ids(pickWith(id, usageOf([])), 'light')[0] === id);
     assert.ok(pick, '应有一件原本不在最前、能被权重 4 顶上来');
@@ -296,7 +299,7 @@ test('潮流包防滥用：领先折算——加权件比轮换队首多用了 2
     assert.equal(ids(pickWith(pick, usageOf(eligible.map(id => [id, 2]))), 'light')[0], pick, '只看相对领先：大家都用了 2 次，提携照常');
     // 自己就是队首时拿第二件当基准：自然排最前的件被加权、比别的件多用 1 次，提携按一半算（拿自己当基准的话永远「没领先」、提携全额）
     writeJSON(tf, { id: 'trend_2026-12_lead', kind: 'trend', asOf: '2026-12', enabled: true, boost: [{ ref: top, weight: 4, why: '测试' }] });
-    const selfLead = composeRecipe(loadBank(dir), sheet, { usage: usageOf(eligible.map(id => [id, id === top ? 5 : 4])) }).recipes[0];
+    const selfLead = composeNoRim(loadBank(dir), sheet, { usage: usageOf(eligible.map(id => [id, id === top ? 5 : 4])) }).recipes[0];
     assert.equal(ids(selfLead, 'light')[0], top, '领先队首 1 次的件提携减半，仍排最前');
     assert.match((selfLead.reasons.find(t => t.slot === 'light' && t.id === top)?.why || []).join('，'), /潮流包加权 ×4（领先 1 次，按 0\.5 折算）/);
     // 校验器的防滥用提醒
@@ -315,10 +318,10 @@ test('潮流包有约束：按用量轮换模拟 60 回，加权件只在领先�
     const sheet = mkSheet('trendshare', 'xuanjianxianzu', 'female', 'sect_quiet', '清冷', { identity: { tier: 'noble', tierEvidence: '测试' } });
     const tf = path.join(onlyOwnTrends(dir), 'trend_2026-12_share.json');
     const lightIds = bank.files.light.items.filter(it => !bank.templates.has(it.id)).map(it => it.id);
-    const eligible = lightIds.filter(id => composeRecipe(bank, sheet, { usageEmpty: true, explainIds: lightIds }).explained[id].strict === null);
+    const eligible = lightIds.filter(id => composeNoRim(bank, sheet, { usageEmpty: true, explainIds: lightIds }).explained[id].strict === null);
     assert.ok(eligible.length >= 6, `光影槽可进的件太少，模拟没有分辨力：${eligible.length}`);
     const pack = (ref, weight, enabled) => { writeJSON(tf, { id: 'trend_2026-12_share', kind: 'trend', asOf: '2026-12', enabled, boost: [{ ref, weight, why: '测试' }] }); return loadBank(dir); };
-    const first = b => ids(composeRecipe(b, sheet, { usageEmpty: true }).recipes[0], 'light')[0];
+    const first = b => ids(composeNoRim(b, sheet, { usageEmpty: true }).recipes[0], 'light')[0];
     const baseTop = first(pack(eligible[0], 4, false));
     const pick = eligible.find(id => id !== baseTop && first(pack(id, 4, true)) === id);
     assert.ok(pick, '应有一件原本不在最前、权重 4 能顶上来');
@@ -328,7 +331,7 @@ test('潮流包有约束：按用量轮换模拟 60 回，加权件只在领先�
       const usage = { exact: new Map(), global: new Map(), probe: new Map(), inFlight: new Set(), inFlightRecipes: new Map() };
       const count = new Map(); let firstAt = -1, assisted = 0, streak = 0, maxStreak = 0;
       for (let i = 0; i < 60; i++) {
-        const rc = composeRecipe(b, sheet, { usage }).recipes[0];
+        const rc = composeNoRim(b, sheet, { usage }).recipes[0];
         const id = ids(rc, 'light')[0];
         usage.exact.set(id, (usage.exact.get(id) || 0) + 1);
         count.set(id, (count.get(id) || 0) + 1);

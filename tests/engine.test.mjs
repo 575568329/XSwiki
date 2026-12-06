@@ -174,6 +174,49 @@ test('光影前提：文案预设了薄纱的光影只配给有薄纱的着装�
   assert.ok(only.warnings.some(w => w.startsWith('着装里没有薄纱，但这个场景能配的光影只剩文案预设了薄纱的「')), only.warnings.join(' | '));
 });
 
+test('机位的条款要轮廓光时，光影优先给写轮廓光的（3/4 侧背回眸机位配暮色漫射光时「轮廓光」款判不出——白月 S4）；钉死的照用只提醒；机位不要轮廓光的不受影响', () => {
+  // 白月：露背剪裁强绑 3/4 侧背回眸机位（条款第三款要轮廓光）→ 第 1 套配写轮廓光的光影，并说明；后面几套防同质化先配没用过的，提醒「轮廓光」款可能判不出
+  const r = runRecipe(baiyueSheet, { count: 6 });
+  assert.equal(r.ok, true, r.errors.join(' | '));
+  assert.equal(r.recipes[0].visual.camera, HARD_BIND.camera);
+  assert.ok(/轮廓光|逆光|勾边|亮边/.test(item(r.recipes[0].visual.lighting).zh), `第 1 套该配写轮廓光的光影：${r.recipes[0].visual.lighting}`);
+  assert.ok(r.warnings.some(w => w.startsWith('机位「3/4 侧背回眸机位」的条款要轮廓光：光影优先配了写轮廓光的「')), r.warnings.join(' | '));
+  assert.ok(r.warnings.some(w => w.startsWith('机位「3/4 侧背回眸机位」的条款要轮廓光，写轮廓光的「') && w.includes('本批前面已用过')), r.warnings.join(' | '));
+  // 钉死了不写轮廓光的光影：照用，只提醒
+  const pinned = runRecipe(baiyueSheet, { pin: { light: 'ls_dusk_soft_diffuse' } });
+  assert.equal(pinned.ok, true, pinned.errors.join(' | '));
+  assert.equal(pinned.recipes[0].visual.lighting, 'ls_dusk_soft_diffuse');
+  assert.ok(pinned.warnings.some(w => w.startsWith('钉死的光影「暮色清润自然漫射光」不带轮廓光，机位「3/4 侧背回眸机位」的条款要轮廓光')), pinned.warnings.join(' | '));
+  // 十一份全景档案：机位的条款不要轮廓光的，不多这条规矩、也不提醒；要的，要么配了写轮廓光的光影，要么提醒「轮廓光」款判不出
+  for (const [k, r0] of Object.entries(RESULTS)) {
+    const cam = item(r0.recipes[0].visual.camera);
+    const wants = /轮廓光/.test(`${cam.zh}${(cam.check || []).join('')}`);
+    assert.equal(r0.warnings.some(w => w.includes('条款要轮廓光')), wants, `${k}：机位「${cam.name}」${wants ? '要' : '不要'}轮廓光`);
+    if (wants) assert.ok(/轮廓光|逆光|勾边|亮边/.test(item(r0.recipes[0].visual.lighting).zh) || r0.warnings.some(w => w.includes('「轮廓光」款')), `${k}：该配写轮廓光的，或提醒判不出`);
+  }
+});
+
+test('露背剪裁 × 外披（用户 2026-12-06 同意加）：选了露背时外披只配写得露出后背的，裹身遮颈的斗篷不配、没有就留空并说明；钉死的只提醒、不替用户换；档案固定的外披句提醒写词的人；没选露背的照旧', () => {
+  // 夜无疆女角·行旅是「黑色裘皮斗篷」进得去的语境：不露背时轮换抽得到它（白月 S5 整图败在裹身的羽氅盖住了交叉系带）
+  const yw = { ...base, id: 'x8', book: 'yewujiang', gender: 'female', vibes: ['清冷'], identity: { tier: 'commoner' }, sceneFixed: scene('travel_water_wind') };
+  const openBack = { slot: 'neckline', blockId: 'fa_nec_09', confidence: 'inferred', basis: '测试' };
+  const plain = runRecipe(yw, { count: 4 });
+  assert.equal(plain.ok, true, plain.errors.join(' | '));
+  assert.ok(plain.recipes.some(rc => ids(rc, 'outerwear').includes('fa_slv_17')), '不露背时轮换抽得到裹身斗篷');
+  assert.ok(!plain.warnings.some(w => w.includes('会盖住')), plain.warnings.join(' | '));
+  const bare = runRecipe({ ...yw, attireFixed: [openBack] }, { count: 4 });
+  assert.equal(bare.ok, true, bare.errors.join(' | '));
+  for (const rc of bare.recipes) assert.ok(!ids(rc, 'outerwear').includes('fa_slv_17'), `第 ${rc.index} 套：露背时不该配裹身斗篷`);
+  assert.ok(bare.warnings.some(w => w.includes('选了露背剪裁：外披件都裹住上身、会盖住后背，这套不配外披')), bare.warnings.join(' | '));
+  // 钉死：不替用户换，只提醒
+  const pinned = runRecipe({ ...yw, attireFixed: [openBack] }, { pin: { outerwear: 'fa_slv_17' } });
+  assert.ok(pinned.warnings.some(w => w.startsWith('锁定的外披「黑色裘皮斗篷」裹住上身，会盖住露背剪裁')), pinned.warnings.join(' | '));
+  // 档案固定的外披句（白月的羽氅）：引擎改不了，提醒写词的人写成「自肩下滑落」
+  const r = runRecipe(baiyueSheet);
+  assert.equal(r.ok, true, r.errors.join(' | '));
+  assert.ok(r.warnings.some(w => w.startsWith('选了露背剪裁，档案固定的外披「素白底暗金细边淡墨黑云玄纹羽氅式宽袖道袍」披在肩上会盖住后背') && w.includes('自肩下滑落')), r.warnings.join(' | '));
+});
+
 test('确定性：同一输入两次输出逐字节相同；抖动来自 stableHash，没有随机数', () => {
   const a = JSON.stringify(runRecipe(PANORAMA['玄鉴男·近战']));
   const b = JSON.stringify(runRecipe(PANORAMA['玄鉴男·近战']));
