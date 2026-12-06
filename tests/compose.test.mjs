@@ -312,17 +312,3 @@ test('拼草稿里自相矛盾的地方（2026-12-05 统一自测，照遮天叶
   assert.ok(lights.length, '总得抽到光影');
   for (const id of lights) assert.ok(!/剪影/.test(bank.byId.get(id).zh), `面容是事实，不配剪影光影：${id}`);
 });
-
-test('回眸时两只手都可以在身前（用户 2026-12-06「回眸的情况下，两个手都可以在身前，不用一个在前一个在后」）：手写在身前的，背身回眸的手位合同条款带一句「被躯干挡住不算不符」；不是回眸、或手不在身前的，不带', () => {
-  const withHands = (hands, facing, gaze) => ({ ...baiyueSheet, postureFixed: { ...baiyueSheet.postureFixed, hands, ...(facing ? { facing } : {}), ...(gaze ? { gaze } : {}) } });
-  const handLine = sheet => { const made = make(sheet); assert.equal(made.res.ok, true, made.res.errors.join(' | ')); return draftOf(made, { compose: { name: '白月', realName: '殷白月' } }).checklist.split('\n').find(l => l.includes('[硬] 手位合同')); };
-  const NOTE = '；回眸背身视角下，写在身前的手被躯干挡住、看不见或只露一部分不算不符';
-  // 背身回眸＋双手在身前：带
-  const front = handLine(withHands('双手在身前交叠，轻拢微敞的道氅衣襟'));
-  assert.ok(front.includes('双手在身前交叠，轻拢微敞的道氅衣襟') && front.includes(NOTE), front);
-  assert.ok(front.endsWith(`此项不设 partial${NOTE}。`), front);
-  // 白月原来的手位（一手肩畔、一手腰际，没写在身前）：不带
-  assert.ok(!handLine(baiyueSheet).includes(NOTE));
-  // 手在身前但不是回眸背身（朝向与视线都不回眸）：不带
-  assert.ok(!handLine(withHands('双手在身前交叠', '斜侧而立，重心落于画面右侧的腿', '目光平视、望向画外远方')).includes(NOTE));
-});

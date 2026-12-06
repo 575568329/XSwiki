@@ -238,11 +238,9 @@ export function composeDrafts(bank, res, opts = {}) {
   if (scene.action) clause.push(`${clause.length + 1}. ${scene.confidence === 'stated' ? '[硬]' : '[软]'} 场景动态（档案${scene.confidence === 'stated' ? '原文' : '推定'}）：${scene.action}${scene.confidence === 'stated' ? '；画面里的动作与标志性景物与这句不符即 fail' : '；协调即可'}。`);
   if (prose(a.face)) clause.push(`${clause.length + 1}. [软] 面容神态（档案）：${prose(a.face)}；神态相近即可，不以审美口味否决。`);
   if (rc.pose) clause.push(`${clause.length + 1}. [硬] 姿势粗类${poseClass ? `＝${poseClass}` : ''}：${poseZh}；画成与合同粗类不一致即 fail。`);
-  // 回眸／背身视角下写在身前的手会被躯干挡住。用户 2026-12-06「回眸的情况下，两个手都可以在身前，不用一个在前一个在后」——
-  // 这样的手看不见不算与合同不符，否则「任一只手与合同不符即 fail、不设 partial」会把这条许可判死；看得见的手画错了、多出手来照旧 fail
-  const backGlancePose = /回眸|回望|回首|背身|侧背/.test(poseZh || '');
-  const frontHand = /身前|胸前|腹前|襟前|交叠/.test(handSentence);
-  if (handSentence) clause.push(`${clause.length + 1}. [硬] 手位合同：${handSentence}；出现第三只手、或任一只手与合同不符即 fail，此项不设 partial${backGlancePose && frontHand ? '；回眸背身视角下，写在身前的手被躯干挡住、看不见或只露一部分不算不符' : ''}。`);
+  // 两只手都按合同判、不加「被挡住不算不符」之类的放宽：2026-12-06 我按用户一句看图评论加过「回眸背身时手写在身前、被躯干挡住不算不符」，
+  // 用户看图后叫停（「别加这个要求，就让它正常生成」，两只手都要正常显示），已撤
+  if (handSentence) clause.push(`${clause.length + 1}. [硬] 手位合同：${handSentence}；出现第三只手、或任一只手与合同不符即 fail，此项不设 partial。`);
   if (rc.weapon) {
     const w = it(rc.weapon.id);
     const checks = keepChecks((w?.check || []).filter(c => !rc.weapon.carryText || !/握|持|执|手/.test(c)), `兵器·${w?.name || rc.weapon.id}`);
