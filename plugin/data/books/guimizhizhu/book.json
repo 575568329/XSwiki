@@ -3649,14 +3649,85 @@
    "status": "陨落（廷根事件）",
    "oneLiner": "真实造物主阵营的核心角色，廷根事件的关键人物",
    "persona": {
-    "appearance": "二十出头，有着光洁的额头，金色的长发，碧绿的眼眸，气质忧郁而沉静，是颇为出色的美人。 戴着荷叶帽，穿着宽松的裙子（事件发生时）",
-    "personality": [],
-    "motivation": "",
-    "arc": ""
+    "appearance": "颇为出色的美人：光洁的额头、金色长发、一双与姨母相似的大眼睛；后期怀着高高隆起的肚子，神色忧郁沉静。",
+    "personality": [
+     "沉静忧郁，性情温和",
+     "执念于腹中孩子，为其不惜一切",
+     "渴望弄清兰尔乌斯欺骗背后的真相"
+    ],
+    "motivation": "保全并生下腹中的孩子，寻求兰尔乌斯之事的答案。",
+    "arc": "从廷根被介绍与兰尔乌斯相恋的平凡淑女，到被骗色怀孕、精神失常的受害者，再到沦为孕育“真实造物主”子嗣的仪式载体，最终与腹中孩子一同终结于“阳炎”之下。"
    },
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "relationships": [
+    {
+     "name": "兰尔乌斯",
+     "relation": "骗财骗色的未婚夫，“真实造物主”信徒，以她为仪式载体",
+     "relationType": "spouse"
+    },
+    {
+     "name": "克里斯蒂娜",
+     "relation": "姨母，将她介绍给兰尔乌斯并深怀歉意",
+     "relationType": "sibling"
+    },
+    {
+     "name": "兰尔乌斯的孩子",
+     "relation": "腹中“真实造物主”的子嗣，会以黑色触须保护母亲",
+     "relationType": "child"
+    },
+    {
+     "name": "因斯·赞格威尔",
+     "relation": "暗中帮助兰尔乌斯，将死神后裔特性植入她体内",
+     "relationType": "foe"
+    },
+    {
+     "name": "克莱恩·莫雷蒂",
+     "relation": "值夜者成员，最终以“阳炎”神术终结她与胎儿",
+     "relationType": "foe"
+    },
+    {
+     "name": "邓恩·史密斯",
+     "relation": "廷根值夜者队长，围攻中以血肉之躯对抗子嗣之力",
+     "relationType": "foe"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 115,
+     "event": "姨母克里斯蒂娜道出兰尔乌斯骗色往事，梅高欧丝已怀身孕"
+    },
+    {
+     "chapter": 206,
+     "event": "怀孕七月以上的梅高欧丝造访值夜者据点，伦纳德惊愕认出"
+    },
+    {
+     "chapter": 207,
+     "event": "她在据点内表示想聊聊兰尔乌斯之事，精神异常渐显"
+    },
+    {
+     "chapter": 211,
+     "event": "她失控暴走，腹中子嗣伸出黑色触须护体，激战爆发"
+    },
+    {
+     "chapter": 212,
+     "event": "婴儿啼哭欲降生护母，邓恩·史密斯遭子嗣之力侵袭"
+    },
+    {
+     "chapter": 213,
+     "event": "战斗落幕，廷根市为她与牺牲者举行葬礼"
+    },
+    {
+     "chapter": 217,
+     "event": "真相揭晓：她被用作孕育“真实造物主”子嗣的载体，因斯·赞格威尔曾植入死神后裔特性"
+    }
+   ],
+   "evidence": [
+    "这是我的外甥女梅高欧丝，她的母亲是我的长姐（第115章）",
+    "被兰尔乌斯骗色的那位年轻姑娘！她怀了兰尔乌斯的孩子（第206章）",
+    "说自己的孩子在娘胎里就会哼歌，会吹口哨（第206章）",
+    "梅高欧丝肚子里的婴儿发出了啼哭的声音（第212章）",
+    "用骗来的未婚妻梅高欧丝为载体，孕育‘真实造物主’的子嗣（第217章）",
+    "当初克莱恩用来击杀梅高欧丝和她肚子里胎儿的神术（第1298章）"
+   ],
    "mentions": 1212,
    "chapterCount": 0,
    "firstChapter": 0,
@@ -3664,7 +3735,39 @@
    "gender": "女",
    "oneLinerSafe": "真实造物主阵营的核心角色，廷根事件的关键人物",
    "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#6b3fa0\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#e8dcf5\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#e8dcf5\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">梅</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#e8dcf5\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">真实</text>\n</svg>",
-   "pinyin": "meigaoousi"
+   "pinyin": "meigaoousi",
+   "stages": [
+    {
+     "id": "meigaoousi-s1",
+     "title": "被骗色的廷根淑女",
+     "chapterStart": 115,
+     "chapterEnd": 115,
+     "situation": "姨母克里斯蒂娜向占卜家道出往事：梅高欧丝被介绍给兰尔乌斯并相恋，遭骗色怀孕，对方在订婚前逃跑；家人信奉蒸汽与机械之神，对孩子的存留为难。",
+     "cultivationAt": "普通人（信仰蒸汽与机械之神的凡人）",
+     "visual": "戴荷叶帽的金发姑娘安静立于接待台旁，忧郁而沉静地紧抿嘴唇",
+     "spoiler": false
+    },
+    {
+     "id": "meigaoousi-s2",
+     "title": "来访者",
+     "chapterStart": 206,
+     "chapterEnd": 208,
+     "situation": "怀孕七个月以上的梅高欧丝造访值夜者据点，声称腹中胎儿会哼歌、会吹口哨，精神已现异常，主动想与克莱恩等人聊聊兰尔乌斯之事。",
+     "cultivationAt": "被仪式选中的载体，精神受子嗣影响",
+     "visual": "高高鼓起肚子的年轻孕妇抚摸腹部，仿佛在倾听什么",
+     "spoiler": false
+    },
+    {
+     "id": "meigaoousi-s3",
+     "title": "啼哭之战",
+     "chapterStart": 210,
+     "chapterEnd": 217,
+     "situation": "她失控暴走、抓伤自己，被腹中子嗣的黑色触须裹护，与邓恩·史密斯、克莱恩激战；婴儿啼哭欲降生护母，最终她与胎儿一同被克莱恩以“阳炎”神术终结。事后揭晓真相：兰尔乌斯以她为载体孕育“真实造物主”子嗣，因斯·赞格威尔将死神后裔特性提前植入其身。",
+     "cultivationAt": "仪式载体（获死神后裔特性支撑，子嗣可伸出触须护体）",
+     "visual": "幽暗大厅里涌动的黑色冰冷细丝，婴儿啼哭声中明暗交错的光",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "andesenhude",
@@ -3840,14 +3943,74 @@
    "status": "在世（大地母神）",
    "oneLiner": "大地母神，七大正神之一，执掌生命、丰收与大地权柄",
    "persona": {
-    "appearance": "",
-    "personality": [],
-    "motivation": "",
-    "arc": ""
+    "appearance": "深棕色长发披至背心的女性神祇，右手摊开托着麦穗与果实，身处金黄田地、清澈湖水与果树蘑菇环绕的丰收图景。",
+    "personality": [
+     "慷慨丰饶，庇佑耕种与收获",
+     "以王后之姿统御巨人王庭的信仰",
+     "古老神秘，事迹散落于各纪传说"
+    ],
+    "motivation": "生前庇佑凡人耕种丰收，维系巨人王庭与白银之国的信仰秩序。",
+    "arc": "从巨人王庭的王后、“丰收女神”，到白银之国最初的信仰对象，再到名号被当今“大地母神”沿用数千年，真身尸骸沦为白银城封印物“大地的恩赐”，死亡真相最终于塔罗会揭晓。"
    },
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "relationships": [
+    {
+     "name": "奥尔米尔",
+     "relation": "巨人王，她的丈夫",
+     "relationType": "spouse"
+    },
+    {
+     "name": "巴德海尔",
+     "relation": "巨人王长子“晨曦之神”，与王后并称于巨人王庭记载",
+     "relationType": "ally"
+    },
+    {
+     "name": "科林·伊利亚特",
+     "relation": "白银城首席，以“耕种者”配方试探并最终揭开她的死亡真相",
+     "relationType": "ally"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 535,
+     "event": "白银之国在巨人王庭地位特殊，信仰对象是王后欧弥贝拉"
+    },
+    {
+     "chapter": 587,
+     "event": "埃姆林依据血族记载点出真名，白银城历史并无相关记载"
+    },
+    {
+     "chapter": 740,
+     "event": "克莱恩在巨人王庭壁画前见到托着麦穗果实的丰收女神形象"
+    },
+    {
+     "chapter": 1112,
+     "event": "白银城首席拿出未知的“耕种者”配方，克莱恩怀疑“月亮”的说法为真"
+    },
+    {
+     "chapter": 1153,
+     "event": "“大地母神，欧弥贝拉”被列入古史中的显赫名单"
+    },
+    {
+     "chapter": 1311,
+     "event": "克莱恩推断当今“大地母神”借“隐秘”之力扮演欧弥贝拉数千年"
+    },
+    {
+     "chapter": 1312,
+     "event": "首席揭示欧弥贝拉早已死去，尸骸就在白银城，即“大地的恩赐”"
+    },
+    {
+     "chapter": 1320,
+     "event": "戴里克在塔罗会公布真相，众成员在愚者见证下知晓"
+    }
+   ],
+   "evidence": [
+    "信仰的对象是巨人王庭的王后，欧弥贝拉（第535章）",
+    "白银之国最初信仰的不是巨人王奥尔米尔，而是祂的王后欧弥贝拉（第587章）",
+    "比如巨人王后，“丰收女神”欧弥贝拉（第679章）",
+    "右手摊开，托着麦穗、果实等物品（第740章）",
+    "大地母神，欧弥贝拉（第1153章）",
+    "欧弥贝拉早就已经死去，祂的尸骸就在白银城，就是“大地的恩赐”（第1312章）"
+   ],
    "mentions": 1168,
    "chapterCount": 0,
    "firstChapter": 0,
@@ -3855,7 +4018,49 @@
    "gender": "女",
    "oneLinerSafe": "大地母神，七大正神之一，执掌生命、丰收与大地权柄",
    "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#3a3a52\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d5d5e8\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d5d5e8\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">欧</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#d5d5e8\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">神祇</text>\n</svg>",
-   "pinyin": "oumibeila,fengshounshenjurenwanghou"
+   "pinyin": "oumibeila,fengshounshenjurenwanghou",
+   "stages": [
+    {
+     "id": "oumibeila-s1",
+     "title": "白银之国的旧信仰",
+     "chapterStart": 535,
+     "chapterEnd": 587,
+     "situation": "白银之国在巨人王庭地位特殊，不直接信奉巨人王奥尔米尔，而是崇拜王后“丰收女神”欧弥贝拉；血族记载给出真名，而白银城的历史对此毫无记载。",
+     "cultivationAt": "巨人王后、丰收女神（第二纪古神时代的附属神灵）",
+     "visual": "拜亚姆旅馆里的塔罗会交谈，血族典籍中古老的王后之名",
+     "spoiler": false
+    },
+    {
+     "id": "oumibeila-s2",
+     "title": "壁画上的丰收",
+     "chapterStart": 679,
+     "chapterEnd": 740,
+     "situation": "神战遗迹让克莱恩推测她是古神的附属神灵；巨人王庭守卫居所壁画呈现她的形象：托着麦穗果实，四周是金黄田地与清澈湖水。",
+     "cultivationAt": "执掌丰收领域的从神级存在",
+     "visual": "金黄麦田与果树环绕的壁画，深棕长发披背的王后托穗而立",
+     "spoiler": false
+    },
+    {
+     "id": "oumibeila-s3",
+     "title": "古史名单中的名号",
+     "chapterStart": 1103,
+     "chapterEnd": 1153,
+     "situation": "“精灵编年史”等古史记载将“大地母神，欧弥贝拉”列入显赫名单，与诸多天使、神灵并列，不排除祂活到第五纪的说法流传。",
+     "cultivationAt": "古史中的“大地母神”名号持有者",
+     "visual": "首席朗诵古老名单的烛光长桌，一列列神名如钟声回荡",
+     "spoiler": false
+    },
+    {
+     "id": "oumibeila-s4",
+     "title": "早已死去的真相",
+     "chapterStart": 1112,
+     "chapterEnd": 1320,
+     "situation": "白银城首席以“耕种者”途径配方试探，最终揭示：真正的欧弥贝拉早已死去，尸骸就在白银城，是封印物“大地的恩赐”；当今“大地母神”另有其人，克莱恩推断其借“隐秘”之力扮演欧弥贝拉数千年，塔罗会众成员在愚者见证下知晓此事。",
+     "cultivationAt": "已陨落（尸骸化为封印物“大地的恩赐”）",
+     "visual": "白银城地底沉眠的巨大尸骸，塔罗会长桌旁众人失语的一刻",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "yinsizangeweier",
@@ -3910,10 +4115,15 @@
    "status": "在世",
    "oneLiner": "栖宿于伦纳德体内的古老存在，索罗亚斯德家族的先祖",
    "persona": {
-    "appearance": "这男子的头发已是全白，不算太稀疏，整齐向后梳着，他额头、眼角、嘴边几乎没什么皱纹，显得不是那么苍老。看得出来，他年轻时长得应该还算不错，和莫贝特颇为相像，但整体气质比较严肃。“",
-    "personality": [],
-    "motivation": "",
-    "arc": ""
+    "appearance": "无形体的古老天使，栖宿于伦纳德脑海，只以略显苍老的嗓音现身，被唤作“老头”“老爷爷”。",
+    "personality": [
+     "老辣慵懒，惯以嘿声、呵声与感叹回应",
+     "谨慎多疑，凡事权衡利弊后行动",
+     "对宿主伦纳德随性中带着照拂",
+     "崇尚交易与契约，言辞点到即止"
+    ],
+    "motivation": "作为第四纪残存的天使，避亚当、防阿蒙，在寄生岁月中谋求自保并等待更进一步的机会。",
+    "arc": "从索罗亚斯德家族先祖、所罗门帝国大贵族，到寄生伦纳德体内沉睡自保的“老爷爷”，被克莱恩视作引诱阿蒙的筹码，最终见证阿蒙成神与陨落，在时代交替中愈发苍老。"
    },
    "relationships": [
     {
@@ -3922,8 +4132,48 @@
      "id": "lunnademiqieer"
     }
    ],
-   "timeline": [],
-   "evidence": [],
+   "timeline": [
+    {
+     "chapter": 795,
+     "event": "威尔·昂赛汀道破其状态不对、寄生于伦纳德体内"
+    },
+    {
+     "chapter": 906,
+     "event": "克莱恩定下移祸之术：以他的存在引开阿蒙的注意"
+    },
+    {
+     "chapter": 996,
+     "event": "自述提前选择沉睡，以免招惹亚当"
+    },
+    {
+     "chapter": 1020,
+     "event": "回应克莱恩的传话：“隐秘的眷者，果然”"
+    },
+    {
+     "chapter": 1098,
+     "event": "克莱恩建议伦纳德借索罗亚斯德后裔的梦境了解他"
+    },
+    {
+     "chapter": 1141,
+     "event": "追忆熟识的查拉图已在四皇之战中陨落"
+    },
+    {
+     "chapter": 1406,
+     "event": "感知阿蒙晋升序列0“错误”，“源堡”与自身建立联系"
+    },
+    {
+     "chapter": 1438,
+     "event": "告知伦纳德“错误”陨落的消息，语声愈发苍老"
+    }
+   ],
+   "evidence": [
+    "帕列斯.索罗亚斯德的状态不是太对，寄生在你的前同事身上（第795章）",
+    "你从帕列斯.索罗亚斯德那里得到的“时之虫”（第795章）",
+    "还好，我提前选择了沉睡（第996章）",
+    "我熟悉的那个查拉图已经在“四皇之战”里陨落了（第1141章）",
+    "这位“偷盗者”途径的序列1天使嗓音略显苍老（第1215章）",
+    "“错误”陨落了（第1438章）"
+   ],
    "mentions": 706,
    "chapterCount": 0,
    "firstChapter": 0,
@@ -3931,7 +4181,49 @@
    "gender": "男",
    "oneLinerSafe": "栖宿于伦纳德体内的古老存在，索罗亚斯德家族的先祖",
    "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#6b3fa0\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#e8dcf5\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#e8dcf5\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">帕</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#e8dcf5\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">错误</text>\n</svg>",
-   "pinyin": "paliesisuoluoyaside,paliesi"
+   "pinyin": "paliesisuoluoyaside,paliesi",
+   "stages": [
+    {
+     "id": "paliesisuoluoyaside-s1",
+     "title": "寄生者浮出水面",
+     "chapterStart": 795,
+     "chapterEnd": 906,
+     "situation": "“水银之蛇”威尔·昂赛汀一语道破其状态不对、寄生于伦纳德体内；克莱恩从他处得到“时之虫”，并盘算把阿蒙抵达贝克兰德的消息告知这位天使，借他引开阿蒙的注意。",
+     "cultivationAt": "“偷盗者”途径天使（第四纪存活至今）",
+     "visual": "婴儿车旁的试探对话，深夜刑讯室里盘算移祸之术的占卜家",
+     "spoiler": false
+    },
+    {
+     "id": "paliesisuoluoyaside-s2",
+     "title": "沉睡与警觉",
+     "chapterStart": 996,
+     "chapterEnd": 1020,
+     "situation": "自述因“0—08”之事终会招惹亚当而提前选择沉睡；转告克莱恩“隐秘的眷者，果然”，暗示其可向隐秘祈求庇佑。",
+     "cultivationAt": "“偷盗者”途径天使，处于蛰伏状态",
+     "visual": "脑海深处略显苍老的嗓音，深红星光笼罩的祷告场景",
+     "spoiler": true
+    },
+    {
+     "id": "paliesisuoluoyaside-s3",
+     "title": "第四纪的授课",
+     "chapterStart": 1098,
+     "chapterEnd": 1141,
+     "situation": "克莱恩建议伦纳德借索罗亚斯德后裔的梦境加深了解；他追忆所罗门帝国往事，感叹熟识的查拉图陨落于“四皇之战”；伦纳德亦识破自己留守贝克兰德是为利用他引出阿蒙。",
+     "cultivationAt": "“偷盗者”途径序列1天使",
+     "visual": "平斯特街7号的深夜低语，四皇之战的遥远烽烟",
+     "spoiler": true
+    },
+    {
+     "id": "paliesisuoluoyaside-s4",
+     "title": "成神与陨落之间",
+     "chapterStart": 1200,
+     "chapterEnd": 1438,
+     "situation": "阿蒙窃取“门”先生的成神仪式晋升序列0“错误”，“源堡”与自身建立联系，他对阿蒙的作用骤减；待“错误”主体陨落，他以愈发苍老的嗓音感慨时代变迁。",
+     "cultivationAt": "“偷盗者”途径序列1天使（感知到源堡联系）",
+     "visual": "清晨咖啡的苦涩里传来的喟叹，源堡深红星光的一线联系",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "bansenmoleidi",
@@ -4112,10 +4404,15 @@
    "status": "在世",
    "oneLiner": "克莱恩的妹妹，节俭懂事的技术大学学生",
    "persona": {
-    "appearance": "",
-    "personality": [],
-    "motivation": "",
-    "arc": ""
+    "appearance": "黑发褐眸的少女：早期身形清瘦，后期黑发润泽、脸庞添了好看血色；惯穿黑色长裙，终章头发挽起、戴着眼镜。",
+    "personality": [
+     "严谨自律，起居一丝不苟",
+     "精打细算，对物价与面包价钱格外敏感",
+     "考虑长远，行事沉稳谨慎",
+     "善良内敛，默默帮助他人"
+    ],
+    "motivation": "以努力学习改变家庭命运，考入贝克兰德技术大学，与兄长一同支撑莫雷蒂家的未来。",
+    "arc": "从廷根清贫之家的小妹，到迁居贝克兰德备战入学的新大学首届学生、机械实验室筹建者，荒年中无声赈济市民，终章以正规神秘学引导侄女，走向新的旅程。"
    },
    "relationships": [
     {
@@ -4129,8 +4426,48 @@
      "id": "bansenmoleidi"
     }
    ],
-   "timeline": [],
-   "evidence": [],
+   "timeline": [
+    {
+     "chapter": 5,
+     "event": "清晨准时醒来，周明瑞受记忆影响把她当亲妹妹看待"
+    },
+    {
+     "chapter": 84,
+     "event": "晚宴前克莱恩赠她天使羽毛簇拥的银制护身符项链"
+    },
+    {
+     "chapter": 165,
+     "event": "接待来访的伊丽莎白，被兄长称作“考虑长远的梅丽莎”"
+    },
+    {
+     "chapter": 213,
+     "event": "廷根葬礼之日，她在家中专注研究三张门票"
+    },
+    {
+     "chapter": 268,
+     "event": "统一考试法案通过，获知贝克兰德技术学院将改组为大学"
+    },
+    {
+     "chapter": 757,
+     "event": "定居贝克兰德乔伍德区，备战六月的大学入学考试"
+    },
+    {
+     "chapter": 1119,
+     "event": "成为新大学首届学生，协助莫蒙特校长筹建机械实验室"
+    },
+    {
+     "chapter": 1265,
+     "event": "荒年协助纪念日广场发放食物，把自己的份额悄悄让给一对母子"
+    }
+   ],
+   "evidence": [
+    "梅丽莎醒了……她还真是一如既往的准时啊（第5章）",
+    "作为女士，你还缺一根点缀这里的项链（第84章）",
+    "而我背后还有一个神秘的塔罗会！她在心里补充了一句（第462章）",
+    "她今天要去莫蒙特校长那里帮忙，为即将宣告成立的那个机械实验室做准备（第1119章）",
+    "我刚才没看到，还有一份……（第1265章）",
+    "那是不正规的神秘学仪式（第1440章）"
+   ],
    "mentions": 171,
    "chapterCount": 0,
    "firstChapter": 0,
@@ -4138,7 +4475,49 @@
    "gender": "女",
    "oneLinerSafe": "克莱恩的妹妹，节俭懂事的技术大学学生",
    "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#6b3fa0\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#e8dcf5\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#e8dcf5\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">梅</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#e8dcf5\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">完美者</text>\n</svg>",
-   "pinyin": "meilishamoleidi,meilisha"
+   "pinyin": "meilishamoleidi,meilisha",
+   "stages": [
+    {
+     "id": "meilishamoleidi-s1",
+     "title": "廷根的清贫岁月",
+     "chapterStart": 2,
+     "chapterEnd": 30,
+     "situation": "与兄长克莱恩、班森相依为命，起居准时、持家精打细算，为每磅面包的价钱敏感，在清贫中坚持求学。",
+     "cultivationAt": "普通人（未接触非凡世界）",
+     "visual": "红月西斜的清晨，水仙花街老宅里准时醒来的黑发少女",
+     "spoiler": false
+    },
+    {
+     "id": "meilishamoleidi-s2",
+     "title": "晚宴与成长",
+     "chapterStart": 84,
+     "chapterEnd": 165,
+     "situation": "克莱恩以“晚宴缺一条项链”为名赠她天使羽毛簇拥的银制护身符；她考虑长远、谨慎待人，与伊丽莎白等淑女交往，逐渐融入体面生活。",
+     "cultivationAt": "普通人",
+     "visual": "晚宴灯光下颈间银链微光，客厅里招待来访客人的从容少女",
+     "spoiler": false
+    },
+    {
+     "id": "meilishamoleidi-s3",
+     "title": "葬礼之后",
+     "chapterStart": 213,
+     "chapterEnd": 462,
+     "situation": "克莱恩“身故”后与班森在廷根继续生活，黑发渐润、脸庞添了血色；她默默知晓“愚者”的存在，支持班森备考并如愿通过统一考试，瞄准贝克兰德技术学院改组大学的机会。",
+     "cultivationAt": "普通人（心底藏着塔罗会的秘密）",
+     "visual": "水仙花街2号的餐桌上反复研究门票的少女，计算数学题时放下的圆腹钢笔",
+     "spoiler": true
+    },
+    {
+     "id": "meilishamoleidi-s4",
+     "title": "贝克兰德的旅程",
+     "chapterStart": 757,
+     "chapterEnd": 1440,
+     "situation": "随班森迁居贝克兰德备考入学，成为新组建大学的首届学生，协助莫蒙特校长筹建机械实验室；荒年中在纪念日广场分发食物并让出自己的份额；终章头发挽起、戴着眼镜，以正规的神秘学引导小侄女开启新的旅程。",
+     "cultivationAt": "普通人（掌握一些正规神秘学知识）",
+     "visual": "主教学楼壁钟下的大学校园，日晒屋内挽发戴镜的姑姑与小女孩布置祭台",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "amannixisi",
@@ -5433,14 +5812,80 @@
    "status": "",
    "oneLiner": "军情九处的少将副处长，“律师”途径序列4“堕落伯爵”。",
    "persona": {
-    "appearance": "",
-    "personality": [],
-    "motivation": "",
-    "arc": ""
+    "appearance": "外表冷硬、胡须大片、眼眸深蓝近黑的男子，行事低调不显山露水。",
+    "personality": [
+     "外表冷硬，心思缜密",
+     "低调谨慎，能克制动手的条件反射",
+     "经验老练，与无面人、秘偶大师等多次交手",
+     "危急关头敢于押上全部筹码"
+    ],
+    "motivation": "作为军情九处王室派系的代言人，以藏起的半神实力谋取情报机构的利益与自身晋升之路。",
+    "arc": "从深藏不露的军情九处少将副处长、“黑皇帝”途径半神，到庄园赌局中暴露于红月之下，被克莱恩秘偶化沦为傀儡，最终与恩尤尼一同悬吊于尖顶教堂，成为“欢迎归来”低语中的一员。"
    },
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "relationships": [
+    {
+     "name": "克莱恩·莫雷蒂",
+     "relation": "以“格尔曼·斯帕罗”之姿将其秘偶化并操纵的对手",
+     "relationType": "foe"
+    },
+    {
+     "name": "艾弥留斯",
+     "relation": "牌局中接受其“贿赂”、收下20镑的上将",
+     "relationType": "ally"
+    },
+    {
+     "name": "赫温·兰比斯",
+     "relation": "心理炼金会方面与其阵营交战的高序列存在",
+     "relationType": "foe"
+    },
+    {
+     "name": "恩尤尼",
+     "relation": "同为克莱恩秘偶的“赢家”，一同被悬吊于尖顶教堂",
+     "relationType": "ally"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 918,
+     "event": "灵界照片与文字揭示其真实身份：黑皇帝途径半神"
+    },
+    {
+     "chapter": 924,
+     "event": "克莱恩提请“正义”留意提防这位军情九处少将副处长"
+    },
+    {
+     "chapter": 1031,
+     "event": "庄园牌局上以腐化男爵之力“贿赂”艾弥留斯上将"
+    },
+    {
+     "chapter": 1059,
+     "event": "红月下克服条件反射，未动用“光与影的协奏曲”的禁止"
+    },
+    {
+     "chapter": 1064,
+     "event": "灵体之线被掌控，自救失败沦为秘偶"
+    },
+    {
+     "chapter": 1062,
+     "event": "被通灵盘问，交代地下遗迹中魔女教派等各方情报"
+    },
+    {
+     "chapter": 1068,
+     "event": "客卧空无一人，庄园众人发现其失踪"
+    },
+    {
+     "chapter": 1182,
+     "event": "与恩尤尼一同被悬吊于尖顶深黑教堂，齐声低语“欢迎归来”"
+    }
+   ],
+   "evidence": [
+    "他叫丘纳斯.科尔格，出身军情九处，目前是少将副处长（第918章）",
+    "表面只有序列5，实际已是“黑皇帝”途径的半神（第924章）",
+    "艾弥留斯上将应该看得出来丘纳斯使用了“腐化男爵”的力量（第1031章）",
+    "没直接动用“光与影的协奏曲”的“禁止”（第1059章）",
+    "不好……被他掌控……灵体之线了……（第1064章）",
+    "这是克莱恩另一个秘偶，“律师”途径的半神，丘纳斯.科尔格（第1089章）"
+   ],
    "mentions": 1574,
    "chapterCount": 0,
    "firstChapter": 0,
@@ -5448,7 +5893,49 @@
    "gender": "",
    "oneLinerSafe": "军情九处的少将副处长，“律师”途径序列4“堕落伯爵”。",
    "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#34597a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d0e0ee\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d0e0ee\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">丘</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#d0e0ee\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">黑皇帝</text>\n</svg>",
-   "pinyin": "qiunasikeerge,qiunasi"
+   "pinyin": "qiunasikeerge,qiunasi",
+   "stages": [
+    {
+     "id": "qiunasikeerge-s1",
+     "title": "深藏不露的副处长",
+     "chapterStart": 918,
+     "chapterEnd": 924,
+     "situation": "灵界照片映出其真容：军情九处少将副处长、王室派系在间谍机构的代言人，对外只称“律师”途径序列5，实为“黑皇帝”途径半神，执掌一件厉害的封印物；克莱恩提请塔罗会成员留意提防。",
+     "cultivationAt": "“黑皇帝”途径序列4 堕落伯爵（半神，藏于序列5表象之下）",
+     "visual": "照片中冷硬胡须、深蓝近黑眼眸的男子，灵界文字在下方浮现",
+     "spoiler": false
+    },
+    {
+     "id": "qiunasikeerge-s2",
+     "title": "赌局与禁止",
+     "chapterStart": 1031,
+     "chapterEnd": 1059,
+     "situation": "庄园牌局上以“腐化男爵”之力向艾弥留斯上将“贿赂”，故意输掉20镑配合试探；红月之中“格尔曼·斯帕罗”降临，他克服条件反射，最终没有按动“铁皮”怀表、未动用封印物“光与影的协奏曲”的“禁止”。",
+     "cultivationAt": "“黑皇帝”途径序列4 堕落伯爵（半神）",
+     "visual": "牌桌前输钱的军情少将，红月下举起六管灰色左轮的剪影",
+     "spoiler": true
+    },
+    {
+     "id": "qiunasikeerge-s3",
+     "title": "自救失败",
+     "chapterStart": 1064,
+     "chapterEnd": 1068,
+     "situation": "落入致命陷阱，灵体之线被“格尔曼·斯帕罗”掌控，自救时间不足十五秒，显露天机亦难挽回；此后被通灵盘问地下遗迹内幕，次日清晨众人发现其客卧空无一人。",
+     "cultivationAt": "“黑皇帝”途径半神（被秘偶化）",
+     "visual": "思绪滞涩的十秒自救，晨雾庄园里无人回应的客卧房门",
+     "spoiler": true
+    },
+    {
+     "id": "qiunasikeerge-s4",
+     "title": "秘偶岁月",
+     "chapterStart": 1089,
+     "chapterEnd": 1182,
+     "situation": "成为克莱恩的秘偶投入混战，以“堕落伯爵”的“放大”将牧魂所得非凡能力提升至近半神层次；塔索克河下游一役中与恩尤尼一同被“无形之手”提起，悬吊于尖顶深黑教堂，与旧尸们齐声低语“欢迎归来”。",
+     "cultivationAt": "“黑皇帝”途径半神（作为秘偶被操纵）",
+     "visual": "秘偶左掌虚握的“放大”之势，教堂内随风晃荡的悬吊身影",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "duoluomushen",
@@ -5757,14 +6244,81 @@
    "status": "",
    "oneLiner": "四王七将之一，“五海之王”。",
    "persona": {
-    "appearance": "身形巨大，能与古代巨人媲美（也可将身形缩小到一米九左右，接近正常人的身高，皇冠一类会等比缩小），留着刚过脖子的黑色胡须，头戴高高的尖塔皇冠，身披黑底银边的华丽长袍，脸庞线条坚硬深刻，充满威严，让人下意识就想埋低脑袋。在那略带皱纹的宽阔额头下方，在那高高挺起的鼻梁之上，两只深黑的眼眸流淌着暗红的光芒。……",
-    "personality": [],
-    "motivation": "",
-    "arc": ""
+    "appearance": "身高超过1米90的王者，黑色眼眸内跃动暗红光芒，胡须只到脖子下方；披黑底银边的华丽长袍，头戴比脑袋高两倍的尖塔皇冠，端坐铁黑色王座。",
+    "personality": [
+     "威严深沉，嗓音不含感情",
+     "恪守不杀害俘虏的海盗美德",
+     "野心勃勃，宣称将建立海盗国度直至称帝",
+     "务实冷静，凡事以交易衡量"
+    ],
+    "motivation": "以所罗门帝国后裔之名重建荣光：建立属于海盗的国度，由伯爵晋升大公、亲王乃至皇帝，并寻回“黑皇帝”亵渎之牌。",
+    "arc": "从罗塞尔日记里的预言之子，到纵横五海、驾驶幽灵船黑皇帝号的白枫伯爵，再向“愚者”托付寻找亵渎之牌，图谋帝业更上一层。"
    },
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "relationships": [
+    {
+     "name": "萨维尼·所罗门",
+     "relation": "其父，罗塞尔日记所记“萨维尼有个孩子，叫做纳斯特·所罗门”",
+     "relationType": "parent"
+    },
+    {
+     "name": "罗塞尔大帝",
+     "relation": "敕封其“白枫伯爵”的旧主，日记预言他将纵横五海",
+     "relationType": "master"
+    },
+    {
+     "name": "伯德·马斯坦",
+     "relation": "“恐惧子爵”，黑皇帝号上毕恭毕敬的部下",
+     "relationType": "ally"
+    },
+    {
+     "name": "克莱恩·莫雷蒂",
+     "relation": "化身海雕登船问答的访客，受托寻找“黑皇帝”亵渎之牌的交易对象",
+     "relationType": "ally"
+    },
+    {
+     "name": "贝尔纳黛·古斯塔夫",
+     "relation": "“神秘女王”，与他同为海盗王者的女士",
+     "relationType": "ally"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 55,
+     "event": "苜蓿号遭海盗洗劫，“五海之王”纳斯特恪守不杀俘虏的美德放走众人"
+    },
+    {
+     "chapter": 240,
+     "event": "罗塞尔日记揭晓纳斯特为萨维尼之子，预言他将来纵横五海"
+    },
+    {
+     "chapter": 510,
+     "event": "老水手讲述其“似乎永远活着”的传说与尖塔皇冠的形象"
+    },
+    {
+     "chapter": 576,
+     "event": "克莱恩于灵界认出纳斯特与幽灵船黑皇帝号"
+    },
+    {
+     "chapter": 590,
+     "event": "黑皇帝号现身黄金梦想号附近海域，克莱恩戒备"
+    },
+    {
+     "chapter": 930,
+     "event": "黑皇帝号罕见地公开招募船员"
+    },
+    {
+     "chapter": 1004,
+     "event": "克莱恩化身海雕登船问答，纳斯特委托寻找“黑皇帝”亵渎之牌"
+    }
+   ],
+   "evidence": [
+    "‘五海之王’纳斯特宣称自己是所罗门帝国的后裔，恪守着不杀害俘虏的美德（第55章）",
+    "萨维尼有个孩子，叫做纳斯特.所罗门，我的直觉告诉我，他将来会纵横五海（第240章）",
+    "戴着比他脑袋高两倍的尖塔皇冠，就像神灵一样俯视着周围的一切（第510章）",
+    "那戴着尖塔皇冠的“巨人”是“五海之王”纳斯特（第576章）",
+    "“五海之王”纳斯特应该是序列3的“黑皇帝”途径半神（第930章）",
+    "替我找到对应“黑皇帝”的那张“亵渎之牌”（第1004章）"
+   ],
    "mentions": 1525,
    "chapterCount": 0,
    "firstChapter": 0,
@@ -5772,7 +6326,39 @@
    "gender": "",
    "oneLinerSafe": "四王七将之一，“五海之王”。",
    "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">纳</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#d6e4f0\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">黑皇帝</text>\n</svg>",
-   "pinyin": "nasitesuoluomen,nasite"
+   "pinyin": "nasitesuoluomen,nasite",
+   "stages": [
+    {
+     "id": "nasitesuoluomen-s1",
+     "title": "五海之王的传说",
+     "chapterStart": 55,
+     "chapterEnd": 240,
+     "situation": "幸存者口中的大海盗首领：宣称是所罗门帝国后裔，洗劫苜蓿号却恪守不杀俘虏的美德；罗塞尔日记揭晓其为萨维尼之子，并预言他将纵横五海。",
+     "cultivationAt": "神秘海盗首领（后文证实为半神）",
+     "visual": "凯撒港外迷雾中的海盗船队，罗塞尔日记摊开的书页",
+     "spoiler": false
+    },
+    {
+     "id": "nasitesuoluomen-s2",
+     "title": "黑皇帝号现世",
+     "chapterStart": 510,
+     "chapterEnd": 592,
+     "situation": "水手间流传他“似乎永远活着”的传说；克莱恩经亵渎之牌在灵界目睹端坐尖塔皇冠下的纳斯特与幽灵船黑皇帝号，随后黑帆巨船逼近黄金梦想号所在海域。",
+     "cultivationAt": "“黑皇帝”途径序列3半神（狂乱法师）",
+     "visual": "灵界风雨中航行的百米黑帆船，黑色半高台上俯视众生的戴冠身影",
+     "spoiler": true
+    },
+    {
+     "id": "nasitesuoluomen-s3",
+     "title": "登船问答",
+     "chapterStart": 930,
+     "chapterEnd": 1004,
+     "situation": "黑皇帝号公开招募船员、无视客轮不事劫掠；克莱恩化身红头海雕登船问答，纳斯特以白枫伯爵之姿提出委托：替他找到对应“黑皇帝”的亵渎之牌。",
+     "cultivationAt": "“黑皇帝”途径序列3半神（狂乱法师），可扭曲炮弹轨道",
+     "visual": "铁黑色王座与隔厅对坐的高帽身影，化作海雕掠入风雨的告别",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "yuanshiyueliang",
@@ -6021,14 +6607,80 @@
    "status": "",
    "oneLiner": "被缚者途径非凡者",
    "persona": {
-    "appearance": "",
-    "personality": [],
-    "motivation": "",
-    "arc": ""
+    "appearance": "头戴陈旧三角帽、身穿暗红外套的中年男子：眼窝深陷，脸色苍白得吓人，唇上两撇黑色胡须，浅棕色眼眸，更像恶灵而非人类；成为秘偶后骨骼发响、脸部蠕动，可薄如纸人。",
+    "personality": [
+     "神秘诡异，行踪隐秘",
+     "冷酷威压，目光足以令成名冒险家低头",
+     "谨慎多疑，不轻信抛来的任何物品",
+     "重视根基，很少离开旗舰与手下簇拥"
+    ],
+    "motivation": "以恶灵般的能力威慑五海，为“血之海盗团”谋取霸业，并追逐赫尔莫修因等隐秘目标。",
+    "arc": "从七大海盗将军之一、海上仅次于四王的“血之上将”，到贝克兰德一役中计被擒、灵体沦为克莱恩的怨魂秘偶，此后以傀儡之身参与潜入、联络与探险，遗留的非凡特性最终疑似落入绝望魔女之手。"
    },
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "relationships": [
+    {
+     "name": "克莱恩·莫雷蒂",
+     "relation": "猎杀并傀儡化他的对手，此后长期操纵其灵体行动",
+     "relationType": "foe"
+    },
+    {
+     "name": "奥德尔",
+     "relation": "“银白毒蛇”，被其逼问赫尔莫修因藏身处的冒险家",
+     "relationType": "foe"
+    },
+    {
+     "name": "特莉丝",
+     "relation": "魔女，其秘偶在下水道以仪式联络的对象",
+     "relationType": "ally"
+    },
+    {
+     "name": "潘娜蒂亚",
+     "relation": "“绝望魔女”，其遗留的非凡特性疑似落入她手中",
+     "relationType": "foe"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 536,
+     "event": "达尼兹讲述其传说：疑似恶灵，面对他的人都会离奇死亡"
+    },
+    {
+     "chapter": 747,
+     "event": "贝克兰德地下室中逼问奥德尔，追问赫尔莫修因的藏身处"
+    },
+    {
+     "chapter": 752,
+     "event": "与“格尔曼·斯帕罗”交锋，中诈弱之计后逃遁"
+    },
+    {
+     "chapter": 754,
+     "event": "循沾血泥土占卜，克莱恩寻获昏迷于溪边的血之上将"
+    },
+    {
+     "chapter": 753,
+     "event": "灵体之线被操为秘偶，血之上将就此“死去”"
+    },
+    {
+     "chapter": 767,
+     "event": "其项链现身塔罗会交易，嘉德丽雅认出来历"
+    },
+    {
+     "chapter": 1012,
+     "event": "化身纸人般的秘偶于下水道为克莱恩联络特莉丝"
+    },
+    {
+     "chapter": 873,
+     "event": "其遗留于迷雾小镇的非凡特性疑似落入潘娜蒂亚之手"
+    }
+   ],
+   "evidence": [
+    "塞尼奥尔疑似恶灵，凡面对他的人，都会离奇死亡（第536章）",
+    "神秘，诡异，是大海之上仅次于四王的几位强者之一（第549章）",
+    "塞尼奥尔戴着顶陈旧的三角帽，眼窝深陷，脸色苍白得吓人（第747章）",
+    "在一条小溪的边缘找到了还处于昏迷状态的“血之上将”（第754章）",
+    "这位“血之上将”等于已经死去，灵体变成傀儡的附属（第753章）",
+    "这应该就是“血之上将”塞尼奥尔那根项链（第767章）"
+   ],
    "mentions": 1339,
    "chapterCount": 0,
    "firstChapter": 0,
@@ -6036,7 +6688,49 @@
    "gender": "",
    "oneLinerSafe": "被缚者途径非凡者",
    "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">塞</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#d6e4f0\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">被缚者</text>\n</svg>",
-   "pinyin": "sainiaoer"
+   "pinyin": "sainiaoer",
+   "stages": [
+    {
+     "id": "sainiaoer-s1",
+     "title": "血之上将的传说",
+     "chapterStart": 536,
+     "chapterEnd": 549,
+     "situation": "七大海盗将军之一“血之海盗团”的首领：疑似恶灵，凡面对他的人都会离奇死亡——掐死自己、吞枪自尽、拥抱炸弹、屠杀同伴；神秘诡异，很少离开旗舰，是大海之上仅次于四王的几位强者之一。",
+     "cultivationAt": "“血之上将”（疑似恶灵/怨魂，序列5）",
+     "visual": "海盗酒馆里压低嗓音的讲述，旗舰上被手下簇拥的苍白身影",
+     "spoiler": false
+    },
+    {
+     "id": "sainiaoer-s2",
+     "title": "猎杀血之上将",
+     "chapterStart": 747,
+     "chapterEnd": 754,
+     "situation": "在贝克兰德向“银白毒蛇”奥德尔逼问赫尔莫修因的藏身处；与“格尔曼·斯帕罗”正面交锋，尖啸刺脑却中了诈弱诱敌之计，逃离后昏迷于山林溪边，被克莱恩循沾血泥土占卜寻获。",
+     "cultivationAt": "“血之上将”（怨魂之力，类镜面跳跃、灵体尖啸）",
+     "visual": "地下室里眼窝深陷的逼问者，溪边昏迷的暗红外套身影",
+     "spoiler": true
+    },
+    {
+     "id": "sainiaoer-s3",
+     "title": "傀儡化与战利品",
+     "chapterStart": 753,
+     "chapterEnd": 767,
+     "situation": "灵体之线被操为秘偶，“血之上将”等于已经死去；其项链、金币等物易主，“世界”在塔罗会售出那条幸运天平般的项链时，被“隐者”嘉德丽雅一眼认出来历。",
+     "cultivationAt": "失去自身特异的怨魂秘偶（灵体成为傀儡附属）",
+     "visual": "灵体之线投入双掌的收线画面，塔罗会长桌上被认出的项链",
+     "spoiler": true
+    },
+    {
+     "id": "sainiaoer-s4",
+     "title": "秘偶岁月",
+     "chapterStart": 787,
+     "chapterEnd": 873,
+     "situation": "以怨魂秘偶之身四处效力：复国会潜入翻检证物、班西地下挖掘、墓葬厅充当哨兵、化身纸人于下水道联络魔女特莉丝，更在迷雾小镇顶替“格尔曼·斯帕罗”与绝望魔女周旋；其遗留的非凡特性疑似落入潘娜蒂亚之手。",
+     "cultivationAt": "怨魂秘偶（可怨魂化、狼人形态，借载体行动）",
+     "visual": "戴陈旧三角帽的骨骼发响秘偶，迷雾小镇里蠕动的脸孔",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "angeerweide",
@@ -6542,14 +7236,75 @@
    "status": "",
    "oneLiner": "灵教团高层，负责贝克兰德的所有事宜，明面身份是商人，在贝克兰德办了两家成衣工厂，表面信仰黑夜女神，是新党的支持者。",
    "persona": {
-    "appearance": "",
-    "personality": [],
-    "motivation": "",
-    "arc": ""
+    "appearance": "肖像画上颧骨高耸、蓝眼带灰、五官普通、头发整齐后梳的中年男子；明面上是开朗热情乐观的银行家。",
+    "personality": [
+     "善于伪装，人前开朗热情乐观",
+     "对神谕深信不疑的狂信徒",
+     "行事果决，危机时弃身份如弃敝履",
+     "勤于汇报请示，忠实而执着"
+    ],
+    "motivation": "追随冥界之主与人造死神的神谕，为其奔走效力，求得死神秘而不宣的恩典与庇佑。",
+    "arc": "从恶魔家族出身的连环杀人者、伪装十几年的银行家，到东拜朗染病获救改信灵教团的“不死者”，再到受神谕投效“死神之主”的狂信徒与仪式主持，成为飞向灰雾之上的常客。"
    },
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "relationships": [
+    {
+     "name": "克莱恩·莫雷蒂",
+     "relation": "其信仰的“阁下”（死神侧存在）实为克莱恩假扮，向他汇报请示并接受布道",
+     "relationType": "master"
+    },
+    {
+     "name": "蕾妮特·缇妮科尔",
+     "relation": "信使小姐，为他传递信件并取绰号“不死的傻子”",
+     "relationType": "ally"
+    },
+    {
+     "name": "贝利亚家族",
+     "relation": "出身于崇拜恶魔、被视为恶魔本身的贝利亚家，化名帕特里克·杰森",
+     "relationType": "sibling"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 430,
+     "event": "值夜者突入其宅邸搜查，贝利亚之名浮出水面"
+    },
+    {
+     "chapter": 433,
+     "event": "克莱恩建议向魔镜询问“欲望使徒”位置，验证是否被误导"
+    },
+    {
+     "chapter": 436,
+     "event": "侦探们查明其为伪装银行家十几年的恶魔，找到问题证据"
+    },
+    {
+     "chapter": 438,
+     "event": "他抛售产业丢弃身份潜逃，首相甚至考虑借此操作舆论"
+    },
+    {
+     "chapter": 1009,
+     "event": "以灵教团帕特里克·布雷恩之名受神谕拜见“阁下”"
+    },
+    {
+     "chapter": 1010,
+     "event": "接受初次布道，自述改信经历与“不死者”状态"
+    },
+    {
+     "chapter": 1051,
+     "event": "成为写信最频繁的信徒，获绰号“不死的傻子”"
+    },
+    {
+     "chapter": 1116,
+     "event": "主持灵舞仪式，唤出“死亡执政官”级天使气息"
+    }
+   ],
+   "evidence": [
+    "一个伪装成银行家十几年的恶魔，真正的恶魔（第438章）",
+    "他有序列5，却突然抛售产业，丢弃掉经营了十几年的身份（第438章）",
+    "灵教团帕特里克.布雷恩受神谕前来拜见阁下（第1009章）",
+    "我还未满50，成为“不死者”不到10年（第1010章）",
+    "“不死者”每隔六十年就会死去一次，复活一次（第1010章）",
+    "灵教团人造死神派的帕特里克布雷恩（第1051章）"
+   ],
    "mentions": 1122,
    "chapterCount": 0,
    "firstChapter": 0,
@@ -6557,7 +7312,49 @@
    "gender": "",
    "oneLinerSafe": "灵教团高层，负责贝克兰德的所有事宜，明面身份是商人，在贝克兰德办了两家成衣工厂，表面信仰黑夜女神，是新党的支持者。",
    "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#41414f\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6d6e2\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6d6e2\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">帕</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#d6d6e2\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">死神</text>\n</svg>",
-   "pinyin": "patelikebuleien,patelike"
+   "pinyin": "patelikebuleien,patelike",
+   "stages": [
+    {
+     "id": "patelikebuleien-s1",
+     "title": "伪装银行家的恶魔",
+     "chapterStart": 430,
+     "chapterEnd": 438,
+     "situation": "以帕特里克·杰森之名伪装贝克兰德银行家十几年，卷入连环杀人案后被值夜者与侦探们锁定；他突然抛售产业、丢弃经营多年的身份潜逃，甚至成为王国高层讨论“背锅”的棋子。",
+     "cultivationAt": "序列5（恶魔家族出身的非凡者）",
+     "visual": "黑色呢大衣的值夜者随银甲踏入宅邸，起居室里毫无特色的中年肖像",
+     "spoiler": false
+    },
+    {
+     "id": "patelikebuleien-s2",
+     "title": "灵教团的狂信徒",
+     "chapterStart": 1009,
+     "chapterEnd": 1010,
+     "situation": "以灵教团人造死神派信徒帕特里克·布雷恩之名受神谕拜见“阁下”；自述鲁恩出身、东拜朗经商染病濒死、被灵教团仪式救回而改信的经历，随后接受初次布道，透露成为“不死者”不到十年。",
+     "cultivationAt": "序列4 不死者（每六十年死去并复活一次）",
+     "visual": "合拢的房门后沉稳行礼的身影，布道席上回忆往事的信徒",
+     "spoiler": false
+    },
+    {
+     "id": "patelikebuleien-s3",
+     "title": "最勤勉的通信者",
+     "chapterStart": 1051,
+     "chapterEnd": 1051,
+     "situation": "成为两个月里向“阁下”写信最频繁的信徒，凡有重要之事必汇报请示，被信使小姐蕾妮特·缇妮科尔取了“不死的傻子”的绰号。",
+     "cultivationAt": "序列4 不死者",
+     "visual": "一封封飞向灰雾之上的信件，四颗脑袋轮流回应的信使",
+     "spoiler": false
+    },
+    {
+     "id": "patelikebuleien-s4",
+     "title": "归来者仪式",
+     "chapterStart": 1116,
+     "chapterEnd": 1122,
+     "situation": "主持“灵舞”仪式：诵念声中头骨染上阴绿并漂浮，深黑棺材化作深沉漩涡，唤出一位“死亡执政官”级天使的气息，参舞的信徒纷纷抽搐倒地，于冥界般的幻游中沉醉。",
+     "cultivationAt": "序列4 不死者（灵教团人造死神派仪式主持者）",
+     "visual": "阴绿头骨环绕的灵舞祭坛，高高在上俯视的漆黑棺材",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "meidiqi",
@@ -6572,14 +7369,90 @@
    "status": "",
    "oneLiner": "REDIRECT 索伦·艾因霍恩·梅迪奇 1. 参考资料 --- 来源：诡秘之主Wiki",
    "persona": {
-    "appearance": "",
-    "personality": [],
-    "motivation": "",
-    "arc": ""
+    "appearance": "噩梦中端坐深黑透暗红高背椅的年轻男子；恶灵态气势内敛却位格极高，周身透出铁与血交织的压迫感。",
+    "personality": [
+     "毒舌刻薄，惯于嘲讽敌人乃至昔日同类",
+     "偏执善谋，本能地编织阴谋",
+     "崇尚铁与血的猎人式威压",
+     "天使时期便带着抽卷烟之类的旧习惯"
+    ],
+    "motivation": "作为恶灵首要渴望解决自身“存在的问题”、恢复往日位格，并乐于借战争与阴谋重返世界舞台。",
+    "arc": "从第四纪侍奉造物主的天使之王、“救赎蔷薇”创立者，到被血皇帝图铎杀死、衍化为盘踞班西的恶灵，再到与因斯·赞格威尔、阿蒙等合纵连横，一步步谋划归来。"
    },
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "relationships": [
+    {
+     "name": "乌洛琉斯",
+     "relation": "“命运天使”，救赎蔷薇的另一位创立者，与梅迪奇地位基本等同",
+     "relationType": "ally"
+    },
+    {
+     "name": "索伦与艾因霍恩",
+     "relation": "另两位第四纪天使之王，其声音与梅迪奇恶灵共存一体、合谋行事",
+     "relationType": "ally"
+    },
+    {
+     "name": "亚利斯塔·图铎",
+     "relation": "杀死天使之王梅迪奇的“血皇帝”",
+     "relationType": "foe"
+    },
+    {
+     "name": "阿蒙",
+     "relation": "“时天使”“错误”先生，恶灵的合作与交易对象，以皇冠支付报酬",
+     "relationType": "ally"
+    },
+    {
+     "name": "亚当",
+     "relation": "“空想天使”，被梅迪奇称作“偏执狂”",
+     "relationType": "foe"
+    },
+    {
+     "name": "卡特琳娜·佩雷",
+     "relation": "“白之魔女”，被恶灵嘲讽并锁定为猎杀目标",
+     "relationType": "foe"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 468,
+     "event": "地下遗迹恶灵提出解封条件：分别取得索伦、艾因霍恩、梅迪奇家族直系后裔的血液"
+    },
+    {
+     "chapter": 497,
+     "event": "克莱恩推断梅迪奇家族拥有一位“天使之王”，称号或为“红天使”或“战争天使”"
+    },
+    {
+     "chapter": 525,
+     "event": "线索指向宾西（班西）镇：天使之王梅迪奇的血脉后裔藏身于此"
+    },
+    {
+     "chapter": 603,
+     "event": "克莱恩推测地下遗迹恶灵即“红天使”梅迪奇死后衍化，祂曾被血皇帝图铎杀死"
+    },
+    {
+     "chapter": 973,
+     "event": "恶灵索伦·艾因霍恩·梅迪奇与因斯·赞格威尔达成初步和解与有限合作"
+    },
+    {
+     "chapter": 1146,
+     "event": "恶灵与克莱恩就猎杀“白之魔女”达成约定，展示铁与血的威压"
+    },
+    {
+     "chapter": 1204,
+     "event": "揭示梅迪奇为第四纪“战争之红”军团的首领，可与团员心灵相通"
+    },
+    {
+     "chapter": 1403,
+     "event": "“错误”先生阿蒙以满是铁锈和血污的皇冠支付报酬，双方期待进一步合作"
+    }
+   ],
+   "evidence": [
+    "找到索伦、艾因霍恩和梅迪奇家族的直系后裔，分别取得10毫升的血液（第468章）",
+    "梅迪奇家族拥有一位‘天使之王’（第497章）",
+    "曾经的“天使之王”梅迪奇和祂的血脉后裔，可以去宾西镇碰碰运气（第525章）",
+    "难道那个恶灵就是“红天使”梅迪奇（第603章）",
+    "气势内敛却给人位格极高感的“红天使”恶灵（第1146章）",
+    "这个军团的首领是，天使之王梅迪奇（第1204章）"
+   ],
    "mentions": 1111,
    "chapterCount": 0,
    "firstChapter": 0,
@@ -6587,7 +7460,49 @@
    "gender": "",
    "oneLinerSafe": "REDIRECT 索伦·艾因霍恩·梅迪奇 1. 参考资料 --- 来源：诡秘之主Wiki",
    "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">梅</text>\n\n</svg>",
-   "pinyin": "meidiqi"
+   "pinyin": "meidiqi",
+   "stages": [
+    {
+     "id": "meidiqi-s1",
+     "title": "地下遗迹的线索",
+     "chapterStart": 468,
+     "chapterEnd": 497,
+     "situation": "贝克兰德地下遗迹恶灵提出解封条件：需取得索伦、艾因霍恩、梅迪奇三大家族直系后裔的血液；梅迪奇家族被描述为被污染的天使、极端隐秘组织“救赎蔷薇”的创立者之一。",
+     "cultivationAt": "传说层面的天使之王（梅迪奇家族疑似掌握“猎人”/“红祭司”途径）",
+     "visual": "昏暗地下遗迹中与恶灵对话的侦探身影，线索图纸上并列的三个古老家族姓氏",
+     "spoiler": false
+    },
+    {
+     "id": "meidiqi-s2",
+     "title": "班西港的指向",
+     "chapterStart": 525,
+     "chapterEnd": 603,
+     "situation": "“愚者”暗示班西港变故与“救赎蔷薇”和天使之王梅迪奇有关；克莱恩逐步推测地下遗迹恶灵正是“红天使”梅迪奇死后衍化，祂曾被“血皇帝”亚利斯塔·图铎杀死。",
+     "cultivationAt": "陨落的天使之王，恶灵形态初露端倪",
+     "visual": "海雾笼罩的班西港紧闭电闸大门，壁画前倒推线索的灰雾之主",
+     "spoiler": true
+    },
+    {
+     "id": "meidiqi-s3",
+     "title": "恶灵现世",
+     "chapterStart": 973,
+     "chapterEnd": 997,
+     "situation": "以“索伦·艾因霍恩·梅迪奇”为名的恶灵与因斯·赞格威尔达成初步和解与有限合作；其一体内共存索伦与艾因霍恩之声，首要谋划是解决自身“存在的问题”。",
+     "cultivationAt": "“红祭司”途径恶灵（原天使之王位格）",
+     "spoiler": true,
+     "visual": "苍白手掌翻动笔记本的书房，脸颊裂出嘴巴的诡异物体内三声部合鸣"
+    },
+    {
+     "id": "meidiqi-s4",
+     "title": "交易与归来",
+     "chapterStart": 1146,
+     "chapterEnd": 1403,
+     "situation": "恶灵与克莱恩达成猎杀“白之魔女”卡特琳娜的约定，其间毒舌尽显；旧事重提中称亚当为“偏执狂”，最终从“错误”先生阿蒙手中接过铁锈与血污的皇冠作为报酬。",
+     "cultivationAt": "位格极高的“红天使”恶灵，图谋重归",
+     "spoiler": true,
+     "visual": "气势内敛却位格极高的年轻男子身影，单片眼镜与锈血皇冠的对峙场景"
+    }
+   ]
   },
   {
    "id": "ludeweier",
@@ -7356,14 +8271,76 @@
    "status": "",
    "oneLiner": "大概30岁，没有妻子，继承了父亲的珠宝匠人事业，周薪1镑15苏勒左右，与母亲一同租住超过十年。",
    "persona": {
-    "appearance": "黑色的头发，深蓝色的眼睛，嘴巴左侧有颗全瓷假牙。 失控后：一个超过两米的人形生物，手脚关节全部不自然地反向扭曲着，像是被人硬生生折断了一样。一根又一根的白森森断骨从它的皮肤下支出，整体的灰白表面充满沟壑，如同被剥掉了“外壳”的人类大脑。……",
-    "personality": [],
-    "motivation": "",
-    "arc": ""
+    "appearance": "三十岁上下、继承父业的珠宝匠；失控后化为面容溃烂、拖垂血色唾沫的腐烂怪物，仅存一颗全瓷假牙可辨。",
+    "personality": [
+     "安分守己的市井工匠",
+     "对先祖的馈赠心存渴望",
+     "被力量冲昏头脑、趋于半疯狂",
+     "行事躲藏，未能做出最安全的选择"
+    ],
+    "motivation": "消化安提哥努斯家族笔记赐予的非凡力量，将“先祖们的馈赠”据为己有。",
+    "arc": "从廷根的普通珠宝匠，到被送入家中的古旧笔记唤醒血脉、半疯狂地抛弃母尸藏身仓库，再到消化中断失控成怪物，在值夜者围剿中殒命“自爆”，成为克莱恩早期最凶险的记忆与阴谋链条上的注脚。"
    },
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "relationships": [
+    {
+     "name": "凯蒂·斯蒂芬娜·比伯",
+     "relation": "寡居的母亲，陈尸摇椅之上",
+     "relationType": "parent"
+    },
+    {
+     "name": "克莱恩·莫雷蒂",
+     "relation": "在笔记驱使下将安提哥努斯家族笔记送到他家中，后随队围剿",
+     "relationType": "foe"
+    },
+    {
+     "name": "邓恩·史密斯",
+     "relation": "带队追踪并围剿他的值夜者队长",
+     "relationType": "foe"
+    },
+    {
+     "name": "伦纳德·米切尔",
+     "relation": "以猎魔子弹击穿其额头的值夜者成员",
+     "relationType": "foe"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 45,
+     "event": "值夜者勘察比伯母子住处：母亲陈尸摇椅，瑞尔携笔记失踪"
+    },
+    {
+     "chapter": 70,
+     "event": "克莱恩随队追踪，担忧笔记给他带来未知变化"
+    },
+    {
+     "chapter": 73,
+     "event": "仓库中瑞尔失控成怪物，中弹后“自爆”殒命"
+    },
+    {
+     "chapter": 77,
+     "event": "搜寻富集超凡的残留物，确认他未完全吸收笔记之力"
+    },
+    {
+     "chapter": 99,
+     "event": "占卜画面重现其藏身处与残留物，牵出燕尾服小丑的烙印"
+    },
+    {
+     "chapter": 155,
+     "event": "克莱恩向队长质疑：瑞尔滞留廷根等巧合实在太多"
+    },
+    {
+     "chapter": 217,
+     "event": "“故事”揭晓：笔记送入比伯家是注定的结局，绑匪藏身对门亦非偶然"
+    }
+   ],
+   "evidence": [
+    "凯蒂斯蒂芬娜比伯，55岁到60岁之间，寡妇，和儿子瑞尔比伯共同租住在这里超过十年（第45章）",
+    "被安提哥努斯家族笔记的力量吸引，希望消化掉先祖们的馈赠（第217章）",
+    "提前苏醒，失去控制，变成怪物（第77章）",
+    "瑞尔比伯并没有完全吸收笔记提供的非凡力量（第77章）",
+    "对付被打断了消化过程的瑞尔.比伯（第201章）",
+    "将它送到了瑞尔.比伯的家里，这是注定的结局（第217章）"
+   ],
    "mentions": 920,
    "chapterCount": 0,
    "firstChapter": 0,
@@ -7371,7 +8348,49 @@
    "gender": "",
    "oneLinerSafe": "大概30岁，没有妻子，继承了父亲的珠宝匠人事业，周薪1镑15苏勒左右，与母亲一同租住超过十年。",
    "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">瑞</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#d6e4f0\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">愚者</text>\n</svg>",
-   "pinyin": "ruierbibo,ruier"
+   "pinyin": "ruierbibo,ruier",
+   "stages": [
+    {
+     "id": "ruierbibo-s1",
+     "title": "比伯母子失踪案",
+     "chapterStart": 45,
+     "chapterEnd": 47,
+     "situation": "廷根三楼租屋超过一周无人出入：寡居的母亲陈尸摇椅、尸体高度腐烂，儿子瑞尔——三十岁上下的珠宝匠——带着那本古旧的安提哥努斯家族笔记不知所踪。",
+     "cultivationAt": "普通人（继承父业的珠宝匠）",
+     "visual": "安静租屋内摇椅上的死尸，警员档案里普通的姓氏与照片",
+     "spoiler": false
+    },
+    {
+     "id": "ruierbibo-s2",
+     "title": "仓库怪物之战",
+     "chapterStart": 70,
+     "chapterEnd": 73,
+     "situation": "瑞尔被笔记力量吸引、急切消化“先祖们的馈赠”，却半疯狂地抛弃母尸藏身码头仓库；消化中断、提前苏醒而失控，化作腐烂怪物与值夜者激战，被猎魔子弹击穿额头后“自爆”。",
+     "cultivationAt": "消化安提哥努斯家族笔记力量中断、失控的怪物",
+     "visual": "仓库深处的漆黑门洞，飞散腐肉与穿透额头的猎魔子弹",
+     "spoiler": true
+    },
+    {
+     "id": "ruierbibo-s3",
+     "title": "残留物与巧合疑云",
+     "chapterStart": 77,
+     "chapterEnd": 103,
+     "situation": "以“自爆”之地为圆心搜寻富集超凡的残留物；克莱恩复盘占卜，发觉他滞留廷根、封印物“2—049”轻易得手、绑匪恰巧租下对门等巧合违背常理，阿兹克先生亦对诸多巧合心存怀疑。",
+     "cultivationAt": "已殒灭（仅余富集超凡的残留物）",
+     "visual": "散落的腐烂血肉与围圈搜寻的值夜者，反复旋转的黄水晶吊坠",
+     "spoiler": true
+    },
+    {
+     "id": "ruierbibo-s4",
+     "title": "注定的结局",
+     "chapterStart": 155,
+     "chapterEnd": 217,
+     "situation": "巧合被一次次回味后真相浮现：笔记之力彻底唤醒当日韦尔奇等人丧命，克莱恩在笔记驱使下将它送到瑞尔家中——这是注定的结局；连绑匪选中比伯家对门藏身，也是链条上的一环。",
+     "cultivationAt": "已殒灭（其死亡成为阴谋链条的注脚）",
+     "visual": "炉火旁被朗诵的“故事”，对门窗口里看不见的手",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "suolunaiyinhuoenmeidiqi",
@@ -7619,20 +8638,85 @@
    "status": "",
    "oneLiner": "梅丽莎·莫雷蒂的朋友兼同学，比梅丽莎小半岁，就读于廷根市技术学校。",
    "persona": {
-    "appearance": "有一头酒红色长发",
+    "appearance": "酒红色长发、深棕眼眸的女孩，未满十六岁；家住北区法尼亚街带门廊与小草坪的联排房屋。",
     "personality": [
      "快乐、开朗、外向",
-     "天真活泼",
-     "喜欢和他人分享秘密",
-     "信仰黑夜女神",
-     "需服从男性”的观念"
+     "对神秘学充满好奇，家中存放一堆神秘学物品",
+     "胆子大却少了敬畏，敢尝试危险咒文",
+     "经一事长一智，事后心有余悸"
     ],
-    "motivation": "",
-    "arc": ""
+    "motivation": "探索神秘学的乐趣，与好友们共享体面而快乐的少女生活。",
+    "arc": "从梅丽莎最好的朋友、伍德家的掌上明珠，到十六岁生日之际因魔镜占卜险遭恶灵附身、被克莱恩化解，对神秘学生出敬畏，最终其大胆尝试被揭示为巧合链条中偶然得救的一环。"
    },
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "relationships": [
+    {
+     "name": "梅丽莎·莫雷蒂",
+     "relation": "同学兼最好的朋友",
+     "relationType": "ally"
+    },
+    {
+     "name": "伊丽莎白",
+     "relation": "一同尝试魔镜占卜的同伴，事后令她心有余悸",
+     "relationType": "ally"
+    },
+    {
+     "name": "海纳斯·凡森特",
+     "relation": "神秘学老师，占卜俱乐部结识，让她看到了魔镜占卜的真正咒文",
+     "relationType": "master"
+    },
+    {
+     "name": "老伍德先生",
+     "relation": "父亲，贝克兰德银行廷根分行资深雇员",
+     "relationType": "parent"
+    },
+    {
+     "name": "克莱恩·莫雷蒂",
+     "relation": "化解魔镜占卜事件的占卜家，梅丽莎的兄长",
+     "relationType": "ally"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 23,
+     "event": "梅丽莎提及好友赛琳娜：以圣者之名祝福命名，未满十六"
+    },
+    {
+     "chapter": 50,
+     "event": "莫雷蒂兄妹为她十六岁生日晚宴添置新裙"
+    },
+    {
+     "chapter": 84,
+     "event": "生日晚宴在伍德家举行，她拥抱赞美梅丽莎的新裙"
+    },
+    {
+     "chapter": 87,
+     "event": "魔镜占卜事发，她的神秘学老师海纳斯·凡森特浮出水面"
+    },
+    {
+     "chapter": 88,
+     "event": "克莱恩确认恶灵未彻底附身，事件以仪式魔法收尾"
+    },
+    {
+     "chapter": 110,
+     "event": "事件留下阴影，她对伊丽莎白心存畏惧、讪讪应对"
+    },
+    {
+     "chapter": 114,
+     "event": "与好友同听家庭开支讲座，嘟囔抱怨无需制定计划"
+    },
+    {
+     "chapter": 217,
+     "event": "“故事”揭晓：她的魔镜占卜是巧合链条的一环，恰逢克莱恩化解"
+    }
+   ],
+   "evidence": [
+    "以圣者赛琳娜的名字给予她祝福，她还未满十六（第23章）",
+    "是个快乐、开朗、外向的姑娘（第23章）",
+    "这位有着一头酒红色长发的女孩欣喜地给了梅丽莎一个拥抱（第84章）",
+    "她的神秘学老师是海纳斯.凡森特（第87章）",
+    "在自己家里放了一堆神秘学物品（第100章）",
+    "赛琳娜.伍德偶然间、巧合地从她的神秘学老师海纳斯.凡森特那里看到了“魔镜占卜”的真正咒文（第217章）"
+   ],
    "mentions": 896,
    "chapterCount": 0,
    "firstChapter": 0,
@@ -7640,7 +8724,49 @@
    "gender": "",
    "oneLinerSafe": "梅丽莎·莫雷蒂的朋友兼同学，比梅丽莎小半岁，就读于廷根市技术学校。",
    "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">赛</text>\n\n</svg>",
-   "pinyin": "sailinnawude,sailinna"
+   "pinyin": "sailinnawude,sailinna",
+   "stages": [
+    {
+     "id": "sailinnawude-s1",
+     "title": "梅丽莎的好友",
+     "chapterStart": 23,
+     "chapterEnd": 50,
+     "situation": "梅丽莎的同学兼最好的朋友：父母是黑夜女神信徒，以圣者赛琳娜之名祝福命名；兄为事务律师，父亲是贝克兰德银行廷根分行资深雇员。莫雷蒂兄妹为她的十六岁生日晚宴添置新裙。",
+     "cultivationAt": "普通人（神秘学爱好者）",
+     "visual": "银冠餐厅前的闲谈，酒红长发深棕眼眸的少女剪影",
+     "spoiler": false
+    },
+    {
+     "id": "sailinnawude-s2",
+     "title": "十六岁生日与魔镜占卜",
+     "chapterStart": 84,
+     "chapterEnd": 88,
+     "situation": "生日晚宴在北区法尼亚街的伍德家举行，她拥抱赞美梅丽莎的新裙；此后与伊丽莎白尝试从神秘学老师处看来的“魔镜占卜”真正咒文，险遭恶灵附身，幸得克莱恩以仪式魔法化解，昏睡片刻后无碍。",
+     "cultivationAt": "普通人（自学神秘学，家中堆满神秘学物品）",
+     "visual": "门廊联排房屋里的生日晚宴，烛光下泛起异样的占卜魔镜",
+     "spoiler": false
+    },
+    {
+     "id": "sailinnawude-s3",
+     "title": "阴影与讲座",
+     "chapterStart": 109,
+     "chapterEnd": 114,
+     "situation": "事件之后她对伊丽莎白心有余悸、言语讪讪；与好友们同去听家庭开支计划讲座，嘟囔着“我们不需要也没有资格制定这个”，少女心性依旧。",
+     "cultivationAt": "普通人",
+     "visual": "讲座教室里的低声嘀咕，好友间略显尴尬的座位",
+     "spoiler": false
+    },
+    {
+     "id": "sailinnawude-s4",
+     "title": "巧合链条的一环",
+     "chapterStart": 217,
+     "chapterEnd": 217,
+     "situation": "“故事”点破：她偶然、巧合地从神秘学老师海纳斯·凡森特那里看到了魔镜占卜的真正咒文，大胆尝试恰好遇上克莱恩·莫雷蒂，一场可能造成重大伤亡的超凡案件就此化解。",
+     "cultivationAt": "普通人",
+     "visual": "炉火旁被翻开的笔记本，巧合链条上微小的名字",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "aoerniya",
@@ -7889,14 +9015,80 @@
    "status": "",
    "oneLiner": "魔女教派的高层，“魔女”途径序列4“绝望魔女”，称号“绝望夜莺”。",
    "persona": {
-    "appearance": "",
-    "personality": [],
-    "motivation": "",
-    "arc": ""
+    "appearance": "身穿纯白长袍的明艳女郎，明艳中带着慵懒，耳朵小巧精致；黑发可化作丝线结网，能漂浮于半空。",
+    "personality": [
+     "明艳慵懒的表象下藏着重度饥饿与疯狂",
+     "神经质多疑，反复试探每个细节",
+     "擅长话术、教唆与魅惑，精于设计陷阱",
+     "半疯之后行事偏激，易被本能驱使"
+    ],
+    "motivation": "摆脱迷雾小镇的束缚与“狩猎”，逃出这座困住她半年的小镇——这在她心底胜过进食的本能。",
+    "arc": "从魔女教派驻地下遗迹的“绝望夜莺”、贝克兰德大雾霾的制造者，到困于迷雾小镇、灵性被污染走向半疯，再到与格尔曼·斯帕罗合作过门却惨遭悬吊，沦为古老宫殿中待风干的秘偶。"
    },
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "relationships": [
+    {
+     "name": "克莱恩·莫雷蒂",
+     "relation": "视作猎物的“格尔曼·斯帕罗”，后成“逃离之门”的谈判与合作对象",
+     "relationType": "foe"
+    },
+    {
+     "name": "查拉图",
+     "relation": "迷雾小镇遗留的古老存在，为其书写“开门”符号",
+     "relationType": "ally"
+    },
+    {
+     "name": "塞尼奥尔",
+     "relation": "“血之上将”，其遗留非凡特性大概率落入潘娜蒂亚之手",
+     "relationType": "foe"
+    },
+    {
+     "name": "卡特琳娜·佩雷",
+     "relation": "“白之圣女”，大雾霾之后接替其魔女教派代表职位",
+     "relationType": "ally"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 859,
+     "event": "迷雾小镇中与“格尔曼·斯帕罗”互通姓名，互相试探"
+    },
+    {
+     "chapter": 861,
+     "event": "克莱恩识破她是一手制造贝克兰德大雾霾的凶手"
+    },
+    {
+     "chapter": 862,
+     "event": "以黑发细线结网捕猎，克莱恩以纸人替身脱逃"
+    },
+    {
+     "chapter": 864,
+     "event": "散播瘟疫疾病，漂浮半空步步逼近"
+    },
+    {
+     "chapter": 868,
+     "event": "与克莱恩达成合作：以头发血肉互为制约，共谋逃离之门"
+    },
+    {
+     "chapter": 870,
+     "event": "以镜面幻术抢过“逃离之门”"
+    },
+    {
+     "chapter": 873,
+     "event": "被门后宫殿中失控的存在悬吊，沦为待风干的秘偶"
+    },
+    {
+     "chapter": 1069,
+     "event": "其魔女教派代表职位由“白之圣女”卡特琳娜接替"
+    }
+   ],
+   "evidence": [
+    "那位明艳中带着点慵懒的女子抬手撩了下发丝（第859章）",
+    "她竟然是一手制造了贝克兰德大雾霾的凶手（第861章）",
+    "潘娜蒂亚就是魔女，而且还是半神级的魔女（第862章）",
+    "“绝望魔女”潘娜蒂亚的瘟疫散播了过来（第864章）",
+    "给我你的头发和血肉（第868章）",
+    "这位半神已被悬吊在那座古老宫殿内，处于那团透明蠕虫的注视下（第873章）"
+   ],
    "mentions": 863,
    "chapterCount": 0,
    "firstChapter": 0,
@@ -7904,7 +9096,49 @@
    "gender": "",
    "oneLinerSafe": "魔女教派的高层，“魔女”途径序列4“绝望魔女”，称号“绝望夜莺”。",
    "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">潘</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#d6e4f0\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">魔女</text>\n</svg>",
-   "pinyin": "pannadiya"
+   "pinyin": "pannadiya",
+   "stages": [
+    {
+     "id": "pannadiya-s1",
+     "title": "迷雾小镇的猎手",
+     "chapterStart": 859,
+     "chapterEnd": 862,
+     "situation": "困于迷雾小镇的魔女，以话术与自身魅力一步步诱导、设计陷阱，将新来的“格尔曼·斯帕罗”视作猎物与美食；半神身份暴露后以黑发与透明细线结网捕猎，克莱恩以纸人替身与怨魂周旋脱逃。",
+     "cultivationAt": "半神级魔女（“绝望魔女”）",
+     "visual": "明艳女子抬手撩动发丝，黑发细线结成的夸张蛛网笼罩长街",
+     "spoiler": false
+    },
+    {
+     "id": "pannadiya-s2",
+     "title": "瘟疫与半疯",
+     "chapterStart": 864,
+     "chapterEnd": 866,
+     "situation": "散播瘟疫与疾病，漂浮半空步步紧逼；因小镇半年“进食”灵性遭污染，陷入理智时有时无的半疯状态，转而与克莱恩谈判“逃离之门”合作，要求以头发和血肉互相制约。",
+     "cultivationAt": "半神级魔女（灵性受污染，半疯状态）",
+     "visual": "火光中浮现的纯白长袍身影，脚下覆盖半条街道的透明丝网",
+     "spoiler": true
+    },
+    {
+     "id": "pannadiya-s3",
+     "title": "抢过逃离之门",
+     "chapterStart": 868,
+     "chapterEnd": 873,
+     "situation": "依约将黑曜石石板嵌入教堂墙凹并查验开门符号；过门瞬间以镜面幻术胜过克莱恩的替身布局，抢先通过“逃离之门”，却被门后宫殿中失控的存在注视悬吊，沦为待风干的秘偶。",
+     "cultivationAt": "半神级魔女（精于镜面幻术）",
+     "visual": "身影碎成块块镜片的明艳女子，古老宫殿中悬吊的黯淡人偶",
+     "spoiler": true
+    },
+    {
+     "id": "pannadiya-s4",
+     "title": "大雾霾真凶",
+     "chapterStart": 1062,
+     "chapterEnd": 1069,
+     "situation": "旧账被揭开：她原是魔女教派派驻地下遗迹的代表“绝望夜莺”，勾结心理炼金会贩卖人口，一手制造贝克兰德大雾霾惨案；大雾霾之后其代表职位由“白之圣女”卡特琳娜接替。",
+     "cultivationAt": "魔女教派高阶（前驻地下遗迹代表）",
+     "visual": "灰雾弥漫的贝克兰德街头，塔罗会桌前被翻开的旧档案",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "gelaxisi",
