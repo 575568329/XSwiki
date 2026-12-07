@@ -12476,10 +12476,88 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "修士（仅被提及）：战力参照——管龚霄远胜于羽威",
-   "persona": null,
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "persona": {
+    "appearance": "年近八百的白须老道，身着羽衣，出手时霞光虹雾环绕衣角。",
+    "personality": [
+     "老成持重，不愿沾惹是非",
+     "关键时刻肯把利害说破，稳住同伴阵脚",
+     "家国旧事藏于心，闲谈间偶露追忆",
+     "轻利重义，遗物宁送外甥不落外人之手"
+    ],
+    "motivation": "以残余年岁押上阵场，护住晚辈与同盟，为于家留最后的体面。",
+    "arc": "从闲谈旧事的老道，到谷中斗法、水脉潜行的战阵老修，终以重伤之躯断后殒落，遗物归甥，名留人口。"
+   },
+   "relationships": [
+    {
+     "name": "李泉涛",
+     "id": "liquantao",
+     "relation": "青池宗的外甥，其遗物最后交由外甥定夺",
+     "relationType": "parent"
+    },
+    {
+     "name": "李曦治",
+     "id": "lixizhi",
+     "relation": "同谷守阵、水脉同行的忘年之交",
+     "relationType": "ally"
+    },
+    {
+     "name": "全祎",
+     "id": "quanyi",
+     "relation": "同阵胆怯时被他以利害稳住的道友",
+     "relationType": "ally"
+    },
+    {
+     "name": "李清虹",
+     "id": "liqinghong",
+     "relation": "并肩抵御魔修的道友",
+     "relationType": "ally"
+    },
+    {
+     "name": "秋水",
+     "id": "qiushui",
+     "relation": "金羽宗真人，挥金光遏其伤势的救命人",
+     "relationType": "ally"
+    },
+    {
+     "name": "宁家",
+     "relation": "旧日通好之家，家道中落后断了联系",
+     "relationType": "foe"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 543,
+     "event": "自报家门盘气峰于羽威，与李曦治全祎同守一谷"
+    },
+    {
+     "chapter": 554,
+     "event": "拓跋压阵，运转长霞雾与朝引虹迎战"
+    },
+    {
+     "chapter": 572,
+     "event": "与李泉涛分头压制魔修，暗恨防御法器之拙"
+    },
+    {
+     "chapter": 576,
+     "event": "遭魔头偷袭重伤，得秋水真人金光遏伤"
+    },
+    {
+     "chapter": 583,
+     "event": "被断定多半没命，留下断后之物承了李家之情"
+    },
+    {
+     "chapter": 724,
+     "event": "遗物法器被送回，交李泉涛定夺"
+    }
+   ],
+   "evidence": [
+    "盘气峰，于羽威，老道还有三位弟子（第543章）",
+    "于羽威到底是老修士（第554章）",
+    "于羽威仙基『长霞雾』全力运转（第554章）",
+    "于羽威却在另里两人的围攻上险境环生（第578章）",
+    "于羽威少半是有命了…（第583章）",
+    "这是于羽威的遗物法器，你派人送回去…（第724章）"
+   ],
    "mentions": 116,
    "chapterCount": 25,
    "firstChapter": 543,
@@ -12492,7 +12570,49 @@
    ],
    "pinyin": "yuwei,yuyuwei",
    "oneLinerSafe": "修士（仅被提及）：战力参照——管龚霄远胜于羽威",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">羽</text>\n\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">羽</text>\n\n</svg>",
+   "stages": [
+    {
+     "id": "yuwei-s1",
+     "title": "盘气峰来的老道",
+     "chapterStart": 543,
+     "chapterEnd": 544,
+     "situation": "盘气峰于羽威携弟子赴险地，与李曦治、全祎同处一谷，闲谈间追忆于家旧事：家道中落、与宁家断联、月湖峰易主。",
+     "cultivationAt": "年近八百的老修士",
+     "visual": "抚须摇头的白须老道，哈哈一笑拍人肩膀，作出回忆之貌。",
+     "spoiler": false
+    },
+    {
+     "id": "yuwei-s2",
+     "title": "谷中对阵拓跋",
+     "chapterStart": 553,
+     "chapterEnd": 564,
+     "situation": "北军压谷之际说出利害稳住全祎阵脚，仙基『长霞雾』全力运转，羽衣霞虹缠敌，使出《朝霞采露诀》中罕见的杀敌术法。",
+     "cultivationAt": "筑基老修，仙基『长霞雾』",
+     "visual": "羽衣漫起霞光的老道，须发根根翘起，拔剑亦可上台面。",
+     "spoiler": false
+    },
+    {
+     "id": "yuwei-s3",
+     "title": "水脉潜行，重伤垂死",
+     "chapterStart": 571,
+     "chapterEnd": 584,
+     "situation": "与李家诸修潜行东海水脉、以壁水丹提速，对阵魔修时靠防御法器硬抗，遭魔头偷袭围攻而口吐鲜血、法力十不存一，赖金羽宗秋水真人金光遏伤方得一线生机。",
+     "cultivationAt": "筑基老修（重伤）",
+     "visual": "铠甲黯淡、面色苍白的老人，立于暴雨泽地之上一言不发。",
+     "spoiler": true
+    },
+    {
+     "id": "yuwei-s4",
+     "title": "遗物归家",
+     "chapterStart": 715,
+     "chapterEnd": 730,
+     "situation": "终究没能撑过那一劫，本就没几年活头的老人留下断后之物；李家不贪其鼎，将遗物法器送交李泉涛定夺，其名与江壶子并列为人所记。",
+     "cultivationAt": "殒落",
+     "visual": "遗鼎之上犹带拓跋家印记，老道身影化作战报里的一个名字。",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "qingzhuo",
@@ -12506,10 +12626,82 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "长怀山修士，殿内分宝五方之首（'金羽宗拿了【不语钟】，我长怀山与修越青池各得一样宝物'）",
-   "persona": null,
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "persona": {
+    "appearance": "面容俊秀的银裘男子，早年青灰衣玉冠端正，惯常低眉顺眼、不惊不怒。",
+    "personality": [
+     "温和大方，比族中长辈好说话",
+     "对寻常人委婉直言，不惯着虚礼",
+     "临危能镇定，毅然担事",
+     "敬畏上面的大人物，唇亡齿寒而自保为先"
+    ],
+    "motivation": "护住庆济方与庆氏基业，在三神通之望与长怀收手的时局里为自己谋一条出路。",
+    "arc": "从玉冠俊秀的庆氏新紫府，到驰援族叔、阶前请罪的观澜真人，再到帝争天光下心归宁静、自谋前途的务实大修。"
+   },
+   "relationships": [
+    {
+     "name": "庆济方",
+     "id": "qingjifang",
+     "relation": "口称族叔的庆氏嫡系前辈，其性命是他的底线",
+     "relationType": "ally"
+    },
+    {
+     "name": "李牧雁",
+     "id": "limuyan",
+     "relation": "同在庆济方手下共事的温和同僚",
+     "relationType": "ally"
+    },
+    {
+     "name": "天霍",
+     "id": "tianhuo",
+     "relation": "并肩北行、论及前途的同路人",
+     "relationType": "ally"
+    },
+    {
+     "name": "庆棠因",
+     "relation": "他自认道慧与之伯仲之间的庆家大真人",
+     "relationType": "ally"
+    },
+    {
+     "name": "李周巍",
+     "id": "lizhouwei",
+     "relation": "令他震惊不已的魏王",
+     "relationType": "ally"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 462,
+     "event": "持长怀山令牌现身八宗玉盒之事，分发玉盒"
+    },
+    {
+     "chapter": 1106,
+     "event": "以观澜真人之身与李牧雁论白乡局势"
+    },
+    {
+     "chapter": 1239,
+     "event": "庆济方危在旦夕，遥遥色变，极速驰援"
+    },
+    {
+     "chapter": 1244,
+     "event": "阶前请罪，族中斥其先前的亲热托底"
+    },
+    {
+     "chapter": 1408,
+     "event": "闻魏王举动与天光异象，毅然转身入宫担事"
+    },
+    {
+     "chapter": 1414,
+     "event": "随金一北上，目睹旧道子受辱，心归宁静另谋前途"
+    }
+   ],
+   "evidence": [
+    "一身青灰色，玉冠端正，独自站在西方（第462章）",
+    "这位观澜真人庆濯乃是庆氏新一代的紫府（第1106章）",
+    "庆濯在庆家之中算是温和大方的人物（第1106章）",
+    "庆济方的性命，同样是他的底线！（第1240章）",
+    "庆濯毅然转过身去，冷冰冰地落下来（第1408章）",
+    "庆濯心中渐渐归于宁静。（第1414章）"
+   ],
    "mentions": 115,
    "chapterCount": 21,
    "firstChapter": 462,
@@ -12522,7 +12714,49 @@
    ],
    "pinyin": "qingzhuo",
    "oneLinerSafe": "长怀山修士，殿内分宝五方之首（'金羽宗拿了【不语钟】，我长怀山与修越青池各得一样宝物'）",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#8a6d2f\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#f0e2bd\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#f0e2bd\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">庆</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#f0e2bd\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">金羽</text>\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#8a6d2f\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#f0e2bd\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#f0e2bd\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">庆</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#f0e2bd\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">金羽</text>\n</svg>",
+   "stages": [
+    {
+     "id": "qingzhuo-s1",
+     "title": "庆氏玉冠俊秀",
+     "chapterStart": 462,
+     "chapterEnd": 463,
+     "situation": "一身青灰、玉冠端正的庆氏子弟，持长怀山令牌现身八宗玉盒之事，分玉盒时显得好说话，面色几番喜凝交替。",
+     "cultivationAt": "庆氏年轻一辈",
+     "visual": "青灰衣、玉冠端正、面容俊秀的年轻修士，独自立于西方。",
+     "spoiler": false
+    },
+    {
+     "id": "qingzhuo-s2",
+     "title": "观澜真人将满三神通",
+     "chapterStart": 1106,
+     "chapterEnd": 1106,
+     "situation": "庆家新一代紫府观澜真人，二神通气息圆满、三神通在望，庆家不舍其出战；对李牧雁委婉道出白乡实情，比庆济方好说话得多。",
+     "cultivationAt": "紫府二神通，三神通在望",
+     "visual": "神采奕奕、摆手行礼的温和真人。",
+     "spoiler": false
+    },
+    {
+     "id": "qingzhuo-s3",
+     "title": "驰援族叔",
+     "chapterStart": 1239,
+     "chapterEnd": 1244,
+     "situation": "庆济方遇险时以恐怖速度穿越驰援而大骇，事后阶前埋头请罪；族中虽责其冷酷，庆济方性命始终是他的底线。",
+     "cultivationAt": "紫府二神通",
+     "visual": "凭空而立的银裘男子，手中光辉轻抖，阶前低头不语的请罪人。",
+     "spoiler": false
+    },
+    {
+     "id": "qingzhuo-s4",
+     "title": "帝争之下的决断",
+     "chapterStart": 1408,
+     "chapterEnd": 1414,
+     "situation": "闻魏王胆大包天的举动而彻骨震动，受命独撑危局，毅然入宫担事；随金一北上途中目睹旧道子之辱，唇亡齿寒后心归宁静，自度前途而另谋出路。",
+     "cultivationAt": "紫府三神通前后",
+     "visual": "低眉顺眼、不惊不怒地跪在掌中的银裘真人，眼中阴沉沉步入宫闱深处。",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "liyuanyun",
@@ -12689,10 +12923,87 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "火修（身上火焰熊熊），前来迎接出洞天的李周巍一行",
-   "persona": null,
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "persona": {
+    "appearance": "华冠华服的贵气男子，眉目间自带世家气象，晚年衣饰间常带丧意。",
+    "personality": [
+     "礼数周全，进退有度，善饮茶周旋",
+     "对师尊元修敬爱深切，胜过闭关的父亲",
+     "临大事则惶恐失措，六神无主",
+     "言语半是惊叹半是寒意，惯于叹息"
+    ],
+    "motivation": "以司家出身代掌青池宗务，守成宗门门户，同时报答师尊教养之恩。",
+    "arc": "从代掌宗务的体面宗主，经青池山惊变与师尊之变而心气黯淡，终成守丧周旋于李家之间的失意真人。"
+   },
+   "relationships": [
+    {
+     "name": "元修",
+     "id": "yuanxiu",
+     "relation": "六岁所拜的师尊，敬爱之深，死后为其守丧",
+     "relationType": "master"
+    },
+    {
+     "name": "宁婉",
+     "id": "ningwan",
+     "relation": "惊变时惶恐拜见的宗门定海之人",
+     "relationType": "master"
+    },
+    {
+     "name": "司元礼",
+     "id": "siyuanli",
+     "relation": "司家长辈，其闭关后由他代掌宗务",
+     "relationType": "ally"
+    },
+    {
+     "name": "李绛迁",
+     "id": "lijiangqian",
+     "relation": "周旋应对的李家人物",
+     "relationType": "ally"
+    },
+    {
+     "name": "李曦治",
+     "id": "lixizhi",
+     "relation": "对坐饮茶的李家兄长",
+     "relationType": "ally"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 688,
+     "event": "与司元礼论天石突破异象，收下桃树池塘之画"
+    },
+    {
+     "chapter": 692,
+     "event": "殿中收画之际闻太虚传音，与司元礼同震"
+    },
+    {
+     "chapter": 749,
+     "event": "代掌青池宗务，与李曦治、司通仪饮茶议事"
+    },
+    {
+     "chapter": 834,
+     "event": "青池山惊变，拜伏宁婉面前，目送紫府群升与元修之变"
+    },
+    {
+     "chapter": 1222,
+     "event": "以道号扶池自称，自九邱返，欲为元修守丧而未果"
+    },
+    {
+     "chapter": 1309,
+     "event": "与李家众人共议，惊叹李家紫府之盛"
+    },
+    {
+     "chapter": 1343,
+     "event": "与李阙宛相对叹谈，赠玉盒而退"
+    }
+   ],
+   "evidence": [
+    "华冠男子澹台近终于无话可说（第688章）",
+    "这宗内事务便由澹台近打理（第749章）",
+    "宗主澹台近几乎是连滚带爬地拜到她面前（第834章）",
+    "拜了元修为师，他敬爱这位老人多过常年闭关的父亲（第834章）",
+    "在下扶池…俗名澹台近。（第1222章）",
+    "澹台近来自九邱（第1222章）"
+   ],
    "mentions": 111,
    "chapterCount": 27,
    "firstChapter": 688,
@@ -12705,7 +13016,49 @@
    ],
    "pinyin": "dantaijin",
    "oneLinerSafe": "火修（身上火焰熊熊），前来迎接出洞天的李周巍一行",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">澹</text>\n\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">澹</text>\n\n</svg>",
+   "stages": [
+    {
+     "id": "dantaijin-s1",
+     "title": "青池宗的华服宗主",
+     "chapterStart": 688,
+     "chapterEnd": 749,
+     "situation": "紫府嫡系出身的华冠男子，六岁便拜元修为师；司元礼闭关后代掌青池宗事务，看似选贤实则司家人，与李曦治等饮茶周旋。",
+     "cultivationAt": "紫府真人",
+     "visual": "身着华服的华冠男子，殿前拱手而笑，眉目之间自有贵气。",
+     "spoiler": false
+    },
+    {
+     "id": "dantaijin-s2",
+     "title": "青池山惊变",
+     "chapterStart": 834,
+     "chapterEnd": 834,
+     "situation": "青池山钟声急骤，他连滚带爬拜到宁婉面前惶恐无措，望着数十位紫府并驾升空、师尊元修形容大变的骇人景象，脑海一片空白。",
+     "cultivationAt": "青池宗宗主",
+     "visual": "站在山顶碧雨狂风中的宗主，神色震动，沉默注视漫天神通之影。",
+     "spoiler": true
+    },
+    {
+     "id": "dantaijin-s3",
+     "title": "扶池守丧",
+     "chapterStart": 1222,
+     "chapterEnd": 1222,
+     "situation": "自九邱而来，自称扶池，原想在南海为师尊元修守丧三年而被事召回；惊叹李家已具四位紫府、直追仙宗之势。",
+     "cultivationAt": "紫府真人，道号扶池",
+     "visual": "衣饰间带着丧意的真人，面闪黯淡，对师尊犹存缅怀。",
+     "spoiler": false
+    },
+    {
+     "id": "dantaijin-s4",
+     "title": "周旋李家的失意人",
+     "chapterStart": 1309,
+     "chapterEnd": 1343,
+     "situation": "与李绛迁、李阙宛等李家人物折冲应对，言语间半是惊叹半是寒意，叹气摇头，赠玉盒而失笑，尽显失意与不安。",
+     "cultivationAt": "紫府真人",
+     "visual": "目光黯淡、频频叹息的真人，面对李家众人礼数周全而底气渐失。",
+     "spoiler": false
+    }
+   ]
   },
   {
    "id": "gulanying",
@@ -12719,17 +13072,141 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "",
-   "persona": null,
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "persona": {
+    "appearance": "杏眼明媚、碧衣姣好的女子，庄重时一身碧妆，眉眼间自有一股从容。",
+    "personality": [
+     "明媚大方，神态讨人喜欢",
+     "直言敢谏，大庭广众亦敢发难",
+     "委婉周到，传话议事留有余地",
+     "重旧情，忆灵宠旧缘而怅然"
+    ],
+    "motivation": "以一身系邻谷家兴衰，借大真人偏爱与大宋封号谋族之进路，冲击更高的神通之境。",
+    "arc": "从驾白蛇守关的邻谷女修，到江岸直言、得大真人亲传的族中希望，终成大宋封王、雪山殿前重逢故人的神通真人。"
+   },
+   "relationships": [
+    {
+     "name": "李清虹",
+     "id": "liqinghong",
+     "relation": "登门相谈的友人之家，为灵宠之事婉转传话",
+     "relationType": "ally"
+    },
+    {
+     "name": "李曦治",
+     "id": "lixizhi",
+     "relation": "江岸守备同阵的同伴，互通玉符",
+     "relationType": "ally"
+    },
+    {
+     "name": "杨锐仪",
+     "id": "yangruiyi",
+     "relation": "帐下听命的大将军，观其才而多兴趣",
+     "relationType": "master"
+    },
+    {
+     "name": "李乌梢",
+     "id": "liwushao",
+     "relation": "灵宠谷儿的旧侣，重逢时已成果通之人",
+     "relationType": "foe"
+    },
+    {
+     "name": "娄行",
+     "id": "louxing",
+     "relation": "剑仙，其事与邻谷家牵动她的突破机缘",
+     "relationType": "ally"
+    },
+    {
+     "name": "邻谷饶",
+     "relation": "同族子弟，入洞天不济后家族指望归于她",
+     "relationType": "sibling"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 564,
+     "event": "登门求见李清虹，为李乌梢与谷儿之事婉转传话"
+    },
+    {
+     "chapter": 602,
+     "event": "大乱中失去坐骑灵宠，退守江岸与李家互通声息"
+    },
+    {
+     "chapter": 615,
+     "event": "大庭广众直面司元礼，把迟炙烟之令公之于众"
+    },
+    {
+     "chapter": 869,
+     "event": "邻谷家倚重之状被青池方面道出，突破与否系于多方"
+    },
+    {
+     "chapter": 1045,
+     "event": "向大将军杨锐仪复命，与司马元礼同席"
+    },
+    {
+     "chapter": 1115,
+     "event": "以大宋封王之身引见林沉胜，自陈家世根脚"
+    },
+    {
+     "chapter": 1265,
+     "event": "雪山仙道殿前迎李阙宛，重逢李乌梢，忆谷儿旧缘"
+    }
+   ],
+   "evidence": [
+    "在下葭川邻谷家，邻谷兰映…意欲求见清虹道友。（第564章）",
+    "这女修坐骑就是一条白色钩蛇（第564章）",
+    "此女在先前的大乱中失去了坐骑灵宠（第602章）",
+    "若不是鄰谷兰映把这事情大庭广众提出来（第615章）",
+    "这是映葭，鄰谷兰映。（第1115章）",
+    "哪怕鄰谷兰映是大宋封的王（第1115章）"
+   ],
    "mentions": 111,
    "chapterCount": 33,
    "firstChapter": 564,
    "lastChapter": 1265,
    "pinyin": "gulanying",
    "oneLinerSafe": "",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#5a5a5a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#e2e2e2\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#e2e2e2\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">谷</text>\n\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#5a5a5a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#e2e2e2\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#e2e2e2\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">谷</text>\n\n</svg>",
+   "stages": [
+    {
+     "id": "gulanying-s1",
+     "title": "葭川邻谷家的女修",
+     "chapterStart": 564,
+     "chapterEnd": 615,
+     "situation": "葭川邻谷家出身的明媚女修，驾白色钩蛇坐骑镇守燕山关一带；南北之争中守备江岸，与李曦治同阵，当面平静质问司元礼。",
+     "cultivationAt": "筑基后期诸修之一",
+     "visual": "杏眼微睁、碧衣翩然的明媚女修，坐骑为一条白色钩蛇。",
+     "spoiler": false
+    },
+    {
+     "id": "gulanying-s2",
+     "title": "失坐骑而退守江岸",
+     "chapterStart": 602,
+     "chapterEnd": 602,
+     "situation": "大乱中失去坐骑灵宠，驾风归队退守江岸，为阵中邻谷子弟与破阵后百姓奔走，与李家互通玉符情报。",
+     "cultivationAt": "筑基诸修",
+     "visual": "取出玉符轻声递交的女修，急切而克制。",
+     "spoiler": false
+    },
+    {
+     "id": "gulanying-s3",
+     "title": "得大真人偏爱",
+     "chapterStart": 869,
+     "chapterEnd": 900,
+     "situation": "因血脉近似当年那位夫人而得大真人偏爱，获赐灵物、执手教授灵器神妙，并得南北之争时画的一幅画温养；邻谷饶入洞天不济，邻谷家指望尽在她一身。",
+     "cultivationAt": "冲击神通之境",
+     "visual": "被长辈执着手教灵器的年轻女修，肩上担着全族指望。",
+     "spoiler": false
+    },
+    {
+     "id": "gulanying-s4",
+     "title": "大宋封王，雪山顶故人",
+     "chapterStart": 1045,
+     "chapterEnd": 1265,
+     "situation": "受大宋封王，为杨锐仪帐下复命；于雪山仙道殿前与李阙宛相见，重逢眉眼阴鸷的李乌梢，忆起灵宠谷儿旧事，一时怔立。",
+     "cultivationAt": "神通修士，大宋封王",
+     "visual": "一身碧妆、面色微苍白的姣好女子，立于白雪石桌殿前。",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "taojiexing",
@@ -12745,10 +13222,94 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "少年（一双眼睛神光灿灿，下棋时呆呆出神），陶氏子弟——陶氏是靠近洛下、世修三阴的大族",
-   "persona": null,
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "persona": {
+    "appearance": "眼神光灿灿的少年道门子弟，忧虑时常低眉捏棋，泣时满面是泪。",
+    "personality": [
+     "年少成道而涉世未深，不通人情",
+     "谦逊单纯，素来软弱退让",
+     "重情，亲长之事念之如骨肉",
+     "情急之下能显果决，敢当面顶撞",
+     "忧心家族处境，进言殷切"
+    ],
+    "motivation": "在玄妙观与陶家之间谋一个安稳的位置，既全亲长情谊，也为投宋的家族探一条路。",
+    "arc": "从被借诓在外的懵懂少年，到亲长陨落时泣而抗言的果决弟子，再到洛下棋局旁周旋于魏王与诸真人之间的陶家子弟。"
+   },
+   "relationships": [
+    {
+     "name": "玄惟",
+     "id": "xuanwei",
+     "relation": "自家长辈，携其面见魏王并时常点拨",
+     "relationType": "master"
+    },
+    {
+     "name": "广蝉",
+     "id": "guangchan",
+     "relation": "堂兄，白邺都仙道的僧人",
+     "relationType": "sibling"
+    },
+    {
+     "name": "戚览堰",
+     "id": "qilanyan",
+     "relation": "借诓他两月、被他当面顶回的族人",
+     "relationType": "foe"
+    },
+    {
+     "name": "卫悬因",
+     "id": "weixuanyin",
+     "relation": "他关切其修为进境的落霞山人物",
+     "relationType": "ally"
+    },
+    {
+     "name": "李周巍",
+     "id": "lizhouwei",
+     "relation": "洛下会见并令他瞠目的魏王",
+     "relationType": "ally"
+    },
+    {
+     "name": "李曦明",
+     "id": "liximing",
+     "relation": "侧殿纵谈天下局势的对象",
+     "relationType": "ally"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 1068,
+     "event": "于玄妙观初露面，年少成道之名已著"
+    },
+    {
+     "chapter": 1097,
+     "event": "被戚览堰借出两月，奉命夜访白邺都仙道山门"
+    },
+    {
+     "chapter": 1109,
+     "event": "归观见上首易人，李介诣之事坐实，泣而抗言"
+    },
+    {
+     "chapter": 1256,
+     "event": "对棋盘沉思苦笑，心事重重"
+    },
+    {
+     "chapter": 1272,
+     "event": "与贾酂论灵宝道统，洛下秘境异变惊碎心境"
+    },
+    {
+     "chapter": 1283,
+     "event": "闻魏王对世家秘境之论瞠目结舌，为陶家处境进言"
+    },
+    {
+     "chapter": 1575,
+     "event": "侧殿与李曦明纵论天下局势"
+    }
+   ],
+   "evidence": [
+    "陶介杏虽涉世未深，可年少成道，极为聪慧（第1097章）",
+    "陶介杏重新回到玄妙观，神色已经截然不同（第1109章）",
+    "陶介杏与李介诣如同亲骨肉（第1109章）",
+    "一向软弱的陶介杏站起身来，眉宇中满是果决（第1109章）",
+    "陶介杏的担忧倒也情真意切（第1283章）",
+    "那陶介杏谈了谈天下的局势（第1575章）"
+   ],
    "mentions": 110,
    "chapterCount": 17,
    "firstChapter": 1068,
@@ -12761,7 +13322,49 @@
    ],
    "pinyin": "taojiexing,jiexing",
    "oneLinerSafe": "少年（一双眼睛神光灿灿，下棋时呆呆出神），陶氏子弟——陶氏是靠近洛下、世修三阴的大族",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">陶</text>\n\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">陶</text>\n\n</svg>",
+   "stages": [
+    {
+     "id": "taojiexing-s1",
+     "title": "玄妙观年少成道",
+     "chapterStart": 1068,
+     "chapterEnd": 1097,
+     "situation": "玄妙观年少的聪慧弟子，涉世未深，被戚览堰借诓两月未能回观；奉命踏风入白邺都仙道山门，与堂兄广蝉等僧众相接头。",
+     "cultivationAt": "年少成道的玄妙观弟子",
+     "visual": "从玄妙观驾风而出、心中沉沉的少年，夜色灰蒙山林间踏风而下。",
+     "spoiler": false
+    },
+    {
+     "id": "taojiexing-s2",
+     "title": "泪落玄妙观",
+     "chapterStart": 1109,
+     "chapterEnd": 1109,
+     "situation": "重返玄妙观时上首已换了人，与李介诣亲如骨肉的猜测被坐实，一向软弱的少年满面是泪，却咬牙顶回戚览堰之言，眉宇间满是果决。",
+     "cultivationAt": "玄妙观弟子",
+     "visual": "眼底浮着失落的少年，泣声中透出被冲得支离破碎的谦逊与单纯。",
+     "spoiler": false
+    },
+    {
+     "id": "taojiexing-s3",
+     "title": "洛下棋局旁的旁观者",
+     "chapterStart": 1256,
+     "chapterEnd": 1285,
+     "situation": "在洛下与贾酂论道，闻灵宝道统而眼前一亮；随长辈玄惟会见魏王李周巍，为投宋的陶家处境忧心如焚，屡屡进言。",
+     "cultivationAt": "玄妙观弟子",
+     "visual": "眼神光灿灿而面带忧虑的少年，捏着白子对棋局沉思。",
+     "spoiler": false
+    },
+    {
+     "id": "taojiexing-s4",
+     "title": "论天下局势的陶家子弟",
+     "chapterStart": 1575,
+     "chapterEnd": 1592,
+     "situation": "在侧殿与李曦明纵谈天下局势，见其兴致缺缺便识趣打住，已能周旋于诸真人之间。",
+     "cultivationAt": "玄妙观弟子",
+     "visual": "谈吐得体、知进退的年轻道门子弟。",
+     "spoiler": false
+    }
+   ]
   },
   {
    "id": "lipingyi",
@@ -12778,17 +13381,87 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "李谢文独子，年纪轻轻因郁家雷火一事愧而自裁，致谢文一脉断了后",
-   "persona": null,
+   "persona": {
+    "appearance": "少年时是机灵的孩子王，青年时身材高大，比父亲李谢文魁梧几分，唇上胡须茂密。",
+    "personality": [
+     "机灵得意，眼珠滴溜溜转的活络性子",
+     "行事恭谨，捧图册呈木盒皆一丝不苟",
+     "重情，与姑姑言笑、与家人亲近",
+     "遭厄后哀恸决绝，以死全志"
+    ],
+    "motivation": "身无灵窍而甘为家族内政奔走，愿在治家之业上做出名堂，撑起谢文一脉的体面。",
+    "arc": "从无忧的孩子王到持重干练的治家青年，一颗宝珠的雷火毁去一切，年轻自尽，只留生者长梦与一脉的没落。"
+   },
    "relationships": [
     {
      "name": "李谢文",
-     "relation": "父亲（平逸为谢文嫡长子）【wiki】",
      "id": "lixiewen",
+     "relation": "父亲，诀别之后抱憾终老",
      "relationType": "parent"
+    },
+    {
+     "name": "李叶生",
+     "id": "liyesheng",
+     "relation": "祖父，同李项平出没山越的族人",
+     "relationType": "parent"
+    },
+    {
+     "name": "李妃若",
+     "id": "lifeiruo",
+     "relation": "亲姑姑，出嫁后年节方归",
+     "relationType": "sibling"
+    },
+    {
+     "name": "李渊修",
+     "id": "liyuanxiu",
+     "relation": "跟随其左右习治家之业的主家子弟",
+     "relationType": "master"
+    },
+    {
+     "name": "李玄宣",
+     "id": "lixuanxuan",
+     "relation": "族中主事老人，其死后反复入梦欲拦",
+     "relationType": "master"
     }
    ],
-   "timeline": [],
-   "evidence": [],
+   "timeline": [
+    {
+     "chapter": 148,
+     "event": "街上做孩子王，惊见族中长辈而慌忙跪拜"
+    },
+    {
+     "chapter": 191,
+     "event": "捧图册随李渊修入宫，向李妃若问安并呈山越消息"
+    },
+    {
+     "chapter": 197,
+     "event": "在侧院接待李妃若，又从徐公明处接木盒入族正院"
+    },
+    {
+     "chapter": 201,
+     "event": "宝珠雷火房屋倒塌，重伤中与父亲诀别，自尽而终"
+    },
+    {
+     "chapter": 281,
+     "event": "其自杀令李谢文枯槁，一脉淡出权力中心"
+    },
+    {
+     "chapter": 340,
+     "event": "玉珠再现于坊市，李玄宣忆及梦中一次次拦他"
+    },
+    {
+     "chapter": 663,
+     "event": "族中盘点谢文三女一子，独念其名，叹其早逝"
+    }
+   ],
+   "evidence": [
+    "李平逸正是李谢文的嫡长子（第148章）",
+    "年前测出这孩子身无灵窍（第148章）",
+    "身后的李平逸已经长得高大（第160章）",
+    "宝珠、雷火、倒塌的房屋（第201章）",
+    "李平逸的自杀对这個老人打击太大（第281章）",
+    "谢文三女一子，唯独李平逸一人（第663章）"
+   ],
    "mentions": 109,
    "chapterCount": 20,
    "firstChapter": 148,
@@ -12813,7 +13486,49 @@
    ],
    "pinyin": "lipingyi,pingyizuxiong,pingyi",
    "oneLinerSafe": "李谢文独子，年纪轻轻因郁家雷火一事愧而自裁，致谢文一脉断了后",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">李</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#d6e4f0\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">郁家</text>\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">李</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#d6e4f0\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">郁家</text>\n</svg>",
+   "stages": [
+    {
+     "id": "lipingyi-s1",
+     "title": "孩子王的少年时",
+     "chapterStart": 148,
+     "chapterEnd": 160,
+     "situation": "李谢文嫡长子、李叶生嫡孙，因测出身无灵窍，被父亲安排从祖从父之业，跟着李渊修习治家之事，是孩群中得意的孩子王。",
+     "cultivationAt": "凡人，身无灵窍",
+     "visual": "棉衣孩群簇拥的机灵男孩，后被棕色兽皮靴的主人惊得跪倒。",
+     "spoiler": false
+    },
+    {
+     "id": "lipingyi-s2",
+     "title": "佐治家事的中坚",
+     "chapterStart": 191,
+     "chapterEnd": 199,
+     "situation": "已长成比父亲魁梧的青年，捧图册随李渊修入宫议事，接待归家的姑姑李妃若，又奉木盒将黑黝黝宝珠呈交族中。",
+     "cultivationAt": "凡人，佐理族务",
+     "visual": "唇上胡须茂密的高大青年，抖袖跨步，掌管族正院往来。",
+     "spoiler": false
+    },
+    {
+     "id": "lipingyi-s3",
+     "title": "宝珠雷火之厄",
+     "chapterStart": 201,
+     "chapterEnd": 282,
+     "situation": "宝珠引发雷火、房屋倒塌，他重伤垂死之际与父亲诀别，最终自尽；其死使其父枯槁、一脉淡出权力中心，李谢文转而联结诸支脉。",
+     "cultivationAt": "凡人（殒落）",
+     "visual": "重伤在床、与父相对垂泪的青年，记忆里只剩宝珠、雷火与倒塌的房屋。",
+     "spoiler": true
+    },
+    {
+     "id": "lipingyi-s4",
+     "title": "生者长梦里的故人",
+     "chapterStart": 340,
+     "chapterEnd": 663,
+     "situation": "那颗玉珠成了生者反复入梦的执念，梦中一次次伸手去拦他；多年后族中提起谢文一脉，仍唯独念着他的名字。",
+     "cultivationAt": "殒落",
+     "visual": "梦境中一次次被拦住的身影，玉珠黑黝黝无光无彩。",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "hengzhudao",
@@ -12935,10 +13650,68 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "近十年内将突破紫府",
-   "persona": null,
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "persona": {
+    "appearance": "白角少年模样，袍上纹浪绘蛟，浅蓝色眸子，金靴；蛟属贵种之姿。",
+    "personality": [
+     "排场浩大，礼数周全，朗声自报名号",
+     "心情好时哈哈而笑，善于宾主尽欢",
+     "深沉莫测，欲言又止，心事不轻露",
+     "重旧谊，重逢故人时低叹甚愧"
+    ],
+    "motivation": "以白龙祧太子之身广结善缘，为龙属在明阳新局中谋一条稳妥的路。",
+    "arc": "从携友深入东海暗域结纳李周巍的龙太子，到跻身紫府、于两祧分歧中代表白龙祧出面的龙属贵胄。"
+   },
+   "relationships": [
+    {
+     "name": "李周巍",
+     "id": "lizhouwei",
+     "relation": "刻意结纳的至交通称鼎矫兄，数十年后重逢感慨甚愧",
+     "relationType": "ally"
+    },
+    {
+     "name": "白榕",
+     "id": "bairong",
+     "relation": "同行引路的筑基白狐妖",
+     "relationType": "ally"
+    },
+    {
+     "name": "迟步梓",
+     "id": "chibuzi",
+     "relation": "闻其名而相见的修士",
+     "relationType": "ally"
+    },
+    {
+     "name": "东方广缶",
+     "relation": "黑龙祧代表，就明阳新君与其立场相左",
+     "relationType": "foe"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 650,
+     "event": "于朱渌海水下宫殿设宴接待李家修士，自报名号"
+    },
+    {
+     "chapter": 670,
+     "event": "携白榕引李周巍乘灵器深入幽暗水域，欲结交并取出玉瓶"
+    },
+    {
+     "chapter": 1049,
+     "event": "以白龙一族天才身份与迟步梓相见"
+    },
+    {
+     "chapter": 1336,
+     "event": "已晋紫府，与魏王李周巍重逢，白龙祧黑龙祧分歧显现"
+    }
+   ],
+   "evidence": [
+    "澄海清塘承碧白蛟，鼎矫（第650章）",
+    "这白龙祧太子恐怕是最最尊贵的几位之一了（第670章）",
+    "白榕说鼎矫要结交我（第670章）",
+    "这鼎矫乃是白龙一族的天才，龙君后裔（第1049章）",
+    "白龙祧太子，澄海清潭承碧白蛟——鼎矫！（第1336章）",
+    "以东方鼎矫、东方烈云为主的白龙祧（第1336章）"
+   ],
    "mentions": 105,
    "chapterCount": 55,
    "firstChapter": 420,
@@ -12955,7 +13728,39 @@
    ],
    "pinyin": "dingjiao,chenghaiqingtangchengbibaijiao,longzi,taizi",
    "oneLinerSafe": "近十年内将突破紫府",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#3d4a5c\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">鼎</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#c9d4e0\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">李家</text>\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#3d4a5c\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">鼎</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#c9d4e0\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">李家</text>\n</svg>",
+   "stages": [
+    {
+     "id": "dingjiao-s1",
+     "title": "白龙祧太子结纳李家",
+     "chapterStart": 650,
+     "chapterEnd": 670,
+     "situation": "以东海底龙宫接待李家修士，自报家门澄海清塘承碧白蛟，携狐妖白榕引李周巍深入幽暗水域，欲结纳这白麒麟。",
+     "cultivationAt": "蛟属贵种，紫府以下",
+     "visual": "白角少年，袍绣浪纹蛟图，浅蓝色眸子含笑，金靴踏殿。",
+     "spoiler": false
+    },
+    {
+     "id": "dingjiao-s2",
+     "title": "东海龙属天才名扬",
+     "chapterStart": 1049,
+     "chapterEnd": 1049,
+     "situation": "以白龙一族天才、龙君后裔之身与迟步梓等修士相见了，血统纯净高贵的螭裔贵种身份广为人知。",
+     "cultivationAt": "螭裔贵种",
+     "visual": "通身气派排场浩大的龙属贵胄。",
+     "spoiler": false
+    },
+    {
+     "id": "dingjiao-s3",
+     "title": "紫府龙太子再逢故人",
+     "chapterStart": 1336,
+     "chapterEnd": 1336,
+     "situation": "数十年后已成紫府，于龙属大殿重逢李周巍；身为白龙祧主心骨，与黑龙祧就明阳新君一事立场相左，欲言又止。",
+     "cultivationAt": "紫府",
+     "visual": "神通光彩璀璨、气势雄厚的龙太子，面对白麒麟时笑容一度凝固。",
+     "spoiler": false
+    }
+   ]
   },
   {
    "id": "dingyangzi",
@@ -12972,10 +13777,65 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "炼器师；李曦明当年想为李阙宛量身打造全丹灵器、几乎找到他头上，因忧其不通全丹而作罢。",
-   "persona": null,
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "persona": {
+    "appearance": "面有惊色亦常抚须的老者，居于山顶简陋小楼，身侧炉火与大鼎终年不熄。",
+    "personality": [
+     "说话板正，不善奉承闲话",
+     "行事干脆利落，收了丹药便验货",
+     "对魔修罗真人横眉冷对、冷语相讥",
+     "暗中替交易对象盘算所需，周到老练"
+    ],
+    "motivation": "以丹术与炼器技艺换取灵资材料，维持拜阳山一脉传承并精进紫府道途。",
+    "arc": "从与李家一炉丹药的交易，发展为长年受灵资供养的御用炼器师，在吴国乱局中稳坐漆泽。"
+   },
+   "relationships": [
+    {
+     "name": "李曦明",
+     "id": "liximing",
+     "relation": "交易道友，互称昭景道友，长期以丹药灵资换其炼器炼丹",
+     "relationType": "ally"
+    },
+    {
+     "name": "罗真人",
+     "relation": "交情不浅却常冷嘲热讽的魔修访客",
+     "relationType": "ally"
+    },
+    {
+     "name": "李周巍",
+     "id": "lizhouwei",
+     "relation": "受其家每年灵资供养，为其炼制缡刃",
+     "relationType": "ally"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 917,
+     "event": "将虺水悬道散主药沧州虺鳞交予李曦明，欲换一炉六枚坎水丹药"
+    },
+    {
+     "chapter": 948,
+     "event": "迎李曦明于拜阳山，收丹药并鉴看灵甲元峨与白色长羽"
+    },
+    {
+     "chapter": 961,
+     "event": "坐镇拜阳山炉火，为李家炼甲，并谈及吴国大乱之因"
+    },
+    {
+     "chapter": 989,
+     "event": "与罗真人同晤李曦明，敲定灵甲材料与小天离金交换"
+    },
+    {
+     "chapter": 1020,
+     "event": "炼成上巫灵胚缡刃，交予李曦明"
+    }
+   ],
+   "evidence": [
+    "定阳子满面惊色地来迎接他（第948章）",
+    "道友好厉害的丹术！（第948章）",
+    "定阳子那几个徒弟也已经认得他（第961章）",
+    "定阳子虽然坐在炉火旁边，一边念着咒语（第961章）",
+    "好快的速度…定阳子果真有本事！（第1020章）"
+   ],
    "mentions": 104,
    "chapterCount": 27,
    "firstChapter": 900,
@@ -13000,7 +13860,39 @@
    ],
    "pinyin": "dingyangzi,dingyangzizhenren,dingyangziqianbei",
    "oneLinerSafe": "炼器师；李曦明当年想为李阙宛量身打造全丹灵器、几乎找到他头上，因忧其不通全丹而作罢。",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">定</text>\n\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">定</text>\n\n</svg>",
+   "stages": [
+    {
+     "id": "dingyangzi-s1",
+     "title": "拜阳山炼丹真人",
+     "chapterStart": 917,
+     "chapterEnd": 948,
+     "situation": "居于吴国漆泽拜阳山的散修真人，以丹术与炼器闻名，将主药沧州虺鳞交予李曦明开炉炼制虺水悬道散，又托其鉴定灵甲元峨。",
+     "cultivationAt": "紫府真人",
+     "visual": "山顶大鼎烈焰汹汹的老者，居于被火燎过的简陋小楼，行事板正利落，言谈间常抚须。",
+     "spoiler": false
+    },
+    {
+     "id": "dingyangzi-s2",
+     "title": "吴国乱局中炼器换资",
+     "chapterStart": 961,
+     "chapterEnd": 989,
+     "situation": "吴地因问武平清觯碎裂而大乱，漆泽赖散修紫府坐镇得以收敛；他坐镇炉火为李家炼制灵甲，以灵资换取所需，与来访的罗真人相互讥讽。",
+     "cultivationAt": "紫府真人",
+     "visual": "负手绕炉而行，掐诀操控灵焰，神色萧索、似有心事的老者。",
+     "spoiler": false
+    },
+    {
+     "id": "dingyangzi-s3",
+     "title": "炼成上巫灵胚缡刃",
+     "chapterStart": 1020,
+     "chapterEnd": 1020,
+     "situation": "每年从李家领取大量灵资，快速炼成上巫灵胚缡刃，交到李曦明手中，被李周巍赞其本事。",
+     "cultivationAt": "紫府真人",
+     "visual": "炉边炼器的老者，所出灵胚为象牙刃、玉石柄的紫光短刀。",
+     "spoiler": false
+    }
+   ]
   },
   {
    "id": "yandushui",
@@ -13052,17 +13944,134 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "",
-   "persona": null,
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "persona": {
+    "appearance": "费家人姿容不差，因修行寒炁而多几分冷凛；筑基后修成『松上雪』，不再出汗。",
+    "personality": [
+     "对李氏自上而下心存敬畏，成筑基亦未缓和",
+     "善挤出笑容周旋，口中事事尽善尽美",
+     "遇事惊惧、连声表忠，胆气其实有限",
+     "生死关头孤注一掷，终至通敌身死"
+    ],
+    "motivation": "为费家谋一条安稳向上的路，先求丹筑基立足，危急时不惜性命自保并保全族人。",
+    "arc": "由求丹筑基的归附家族新贵，到被李家提防的疑子，最终勾结北释事败，落得夷族押送太阳的下场。"
+   },
+   "relationships": [
+    {
+     "name": "费桐财",
+     "relation": "叔父辈族人，随行办差，同被李家拿问",
+     "relationType": "sibling"
+    },
+    {
+     "name": "费清伊",
+     "relation": "攀上高枝的同辈族人，事后管不着、得免于难",
+     "relationType": "sibling"
+    },
+    {
+     "name": "李绛迁",
+     "id": "lijiangqian",
+     "relation": "李家主事者，扶他亦防他",
+     "relationType": "master"
+    },
+    {
+     "name": "陈鸯",
+     "id": "chenyang",
+     "relation": "奉命阵前截他的李家护法，素无好感",
+     "relationType": "foe"
+    },
+    {
+     "name": "李周洛",
+     "id": "lizhouluo",
+     "relation": "接见其求丹的李家子弟",
+     "relationType": "master"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 788,
+     "event": "入殿拜见李周洛，求遂元丹以突破筑基"
+    },
+    {
+     "chapter": 847,
+     "event": "修成『松上雪』，出阵时被陈鸯截住盘问"
+    },
+    {
+     "chapter": 876,
+     "event": "费家白库郡干系事发，跪求李绛迁宽恕"
+    },
+    {
+     "chapter": 908,
+     "event": "自北方逃回湖上泣求救援，李阙宛心生疑忌"
+    },
+    {
+     "chapter": 910,
+     "event": "湖上大战中被魔修所伤带过江，垂死于李周巍戟前"
+    },
+    {
+     "chapter": 911,
+     "event": "罪名定为入魔并勾结北释，被判游街传首、三族夷灭"
+    },
+    {
+     "chapter": 916,
+     "event": "押送太阳道统处置，费氏镗刀山一脉受其牵连"
+    }
+   ],
+   "evidence": [
+    "费清翊修行寒炁，更是多了几分冷凛（第847章）",
+    "费家的费清翊已经有突破筑基的心思（第788章）",
+    "若不是修成『松上雪』不再出汗（第847章）",
+    "费清翊从北方逃回，前来求援！（第908章）",
+    "费清翊入魔，费家勾结北释（第911章）",
+    "费清翊临阵脱逃，害死了叔父（第916章）"
+   ],
    "mentions": 104,
    "chapterCount": 22,
    "firstChapter": 710,
    "lastChapter": 945,
    "pinyin": "feiqingyi",
    "oneLinerSafe": "",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#5a5a5a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#e2e2e2\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#e2e2e2\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">费</text>\n\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#5a5a5a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#e2e2e2\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#e2e2e2\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">费</text>\n\n</svg>",
+   "stages": [
+    {
+     "id": "feiqingyi2-s1",
+     "title": "求丹谋突破",
+     "chapterStart": 788,
+     "chapterEnd": 788,
+     "situation": "归附李氏一代的费家子弟，入殿拜见李周洛，盼得一枚遂元丹以图突破筑基，口称费家忠厚老实、绝无二心。",
+     "cultivationAt": "炼气巅峰，修行寒炁",
+     "visual": "姿容不差却因修行寒炁而带几分冷凛的青年，立于殿中恭敬应答。",
+     "spoiler": false
+    },
+    {
+     "id": "feiqingyi2-s2",
+     "title": "筑基成而被截北岸",
+     "chapterStart": 847,
+     "chapterEnd": 876,
+     "situation": "修成『松上雪』晋升筑基；李绛迁疑其北去，特遣陈鸯阵前截住，又查出费家在白库郡留有干系，他惶恐表忠。",
+     "cultivationAt": "筑基前期",
+     "visual": "修成『松上雪』后不再出汗的筑基修士，面对李家之人敬畏有加。",
+     "spoiler": false
+    },
+    {
+     "id": "feiqingyi2-s3",
+     "title": "北岸事发身败名裂",
+     "chapterStart": 908,
+     "chapterEnd": 911,
+     "situation": "自北方逃回求援，被李阙宛借仙鉴查幽而心生疑忌；镗刀山之变后坐实入魔与勾结北释之罪，被判游街传首，三族被夷。",
+     "cultivationAt": "筑基前期",
+     "visual": "跪地泣求、言辞恳切的筑基修士，双目泪流，身负通敌之罪。",
+     "spoiler": true
+    },
+    {
+     "id": "feiqingyi2-s4",
+     "title": "押送太阳了局",
+     "chapterStart": 916,
+     "chapterEnd": 916,
+     "situation": "定罪临阵脱逃、害死叔父、勾结魔释，押送太阳道统处置，成为费氏一族心有余悸的教训。",
+     "cultivationAt": "筑基前期",
+     "visual": "被押解赴刑的罪修，家族因他一脉几乎倾覆。",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "fuxia",
@@ -13076,10 +14085,66 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "当年的怜愍，曾来望月湖",
-   "persona": null,
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "persona": {
+    "appearance": "面色如金漆的老和尚，双目泛铜色光彩，怒时满面金漆、点点明亮纹路浮现，手中一根长棍。",
+    "personality": [
+     "性如烈火，闻逆耳之言便勃然大怒",
+     "恪守众生平等的教义，见轻贱众生之论必斥",
+     "孤傲倔强，禁锢加身亦不躲不避"
+    ],
+    "motivation": "以北降魔寺忿怒相之身护持教义、降伏外道，纵被镇压也不肯折了法身威仪。",
+    "arc": "从北降魔寺气势如虹的忿怒相怜愍，到与李曦明、空衡连番交手被镇压跌落为法师，最终忿怒显相殒灭，只余当年湖上金漆法躯的旧影被人忆起。"
+   },
+   "relationships": [
+    {
+     "name": "李曦明",
+     "id": "liximing",
+     "relation": "以煌元关镇压其身、后与其空衡联手将之压服的对手",
+     "relationType": "foe"
+    },
+    {
+     "name": "空衡",
+     "id": "kongheng",
+     "relation": "同出释门却与之对峙、并参与镇压的怜愍",
+     "relationType": "foe"
+    },
+    {
+     "name": "李玄宣",
+     "id": "lixuanxuan",
+     "relation": "其驾临望月湖时出面应对的李家族老",
+     "relationType": "foe"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 674,
+     "event": "自报北降魔寺伏匣，怒斥轻贱众生之论，长棍撞金锁开战"
+    },
+    {
+     "chapter": 676,
+     "event": "脱出煌元关镇压，在彩雨禁锢中与空衡对峙不动"
+    },
+    {
+     "chapter": 679,
+     "event": "李家众人议其来意，疑他扯七扯八实为冲着自家而来"
+    },
+    {
+     "chapter": 809,
+     "event": "被李曦明与空衡联手镇压，跌落为法师"
+    },
+    {
+     "chapter": 862,
+     "event": "忿怒显相已死，其当年法躯之强仍被李曦明忆及"
+    }
+   ],
+   "evidence": [
+    "北降魔寺，伏匣。（第674章）",
+    "不但满面金漆，更有点点明亮纹路浮现（第674章）",
+    "他起初不知伏匣厉害，用『煌元关』镇压过此人（第676章）",
+    "这老和尚依旧在彩雨中巍然不动（第676章）",
+    "与空衡联手镇压过【忿怒相】伏匣怜愍（第809章）",
+    "若是忿怒显相未死，伏匣怎么也是怜愍之中的佼佼者（第862章）"
+   ],
    "mentions": 103,
    "chapterCount": 9,
    "firstChapter": 674,
@@ -13092,7 +14157,39 @@
    ],
    "pinyin": "fuxia",
    "oneLinerSafe": "当年的怜愍，曾来望月湖",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">伏</text>\n\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">伏</text>\n\n</svg>",
+   "stages": [
+    {
+     "id": "fuxia-s1",
+     "title": "北降魔寺忿怒相",
+     "chapterStart": 674,
+     "chapterEnd": 680,
+     "situation": "北降魔寺的忿怒相怜愍，自报名号与人对峙，闻轻贱众生之论便勃然大怒，满面金漆、纹路浮现，长棍如白虹撞上金锁开战；其后被煌元关镇压又脱身，在彩雨禁锢中与空衡对峙，岿然不动。",
+     "cultivationAt": "怜愍法身，忿怒显相",
+     "visual": "面色如金漆的老和尚，双目泛铜色光彩，手中长棍冲霄而起。",
+     "spoiler": false
+    },
+    {
+     "id": "fuxia-s2",
+     "title": "联手镇压，跌落法师",
+     "chapterStart": 809,
+     "chapterEnd": 809,
+     "situation": "被李曦明与空衡联手镇压，跌落为法师；法躯虽勉强挪动、攻伐手段加身毫发无伤，终究大势已去。",
+     "cultivationAt": "跌落为法师，仅余坚韧法躯",
+     "visual": "镇压之下巍然的金漆法躯，声势不复当年。",
+     "spoiler": true
+    },
+    {
+     "id": "fuxia-s3",
+     "title": "忿怒显相之死",
+     "chapterStart": 862,
+     "chapterEnd": 862,
+     "situation": "忿怒显相已死，李曦明忆及当年湖上之伏匣，若其未死，本可为怜愍之中的佼佼者；后来的金身法躯在他眼中也不及当年伏匣。",
+     "cultivationAt": "忿怒显相已殒",
+     "visual": "记忆中湖上彩雨里岿然不动的金漆老僧。",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "jidengqi",
@@ -13108,17 +14205,73 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "修士（仅被提及）：司徒末的舅舅，'也是个人物'",
-   "persona": null,
+   "persona": {
+    "appearance": "手持长刀的悍厉家主，神色冷峻，临敌时眯眼凝望，出手一刀势沉力猛。",
+    "personality": [
+     "凶悍好斗，屡屡兴兵冒犯邻家",
+     "冷厉寡言，对敌毫不留情",
+     "倚仗权门而不察大势，终为弃子"
+    ],
+    "motivation": "以汲家兵威并吞邻地、劫夺宝器，倚家中联镗金门之势坐大家业。",
+    "arc": "从兵威赫赫、屠戮万家夺取镇家之宝的汲家家主，到被青池宗与镗金门暗中舍弃而不自知，华芊山一役持刀独战围杀，身死族灭，首级成了万家血仇的交代。"
+   },
    "relationships": [
     {
-     "name": "玉儿",
-     "relation": "兄弟姐妹【wiki】",
-     "id": "yuer",
-     "relationType": "sibling"
+     "name": "李通崖",
+     "id": "litongya",
+     "relation": "灭汲家、取其首级的对手",
+     "relationType": "foe"
+    },
+    {
+     "name": "万天仇",
+     "id": "wantianchou",
+     "relation": "万家遗孤，屠家之仇的苦主",
+     "relationType": "foe"
+    },
+    {
+     "name": "镗金门",
+     "relation": "因其家中有女侍于门中大人物身旁而有所倚仗，终被弃",
+     "relationType": "ally"
     }
    ],
-   "timeline": [],
-   "evidence": [],
+   "timeline": [
+    {
+     "chapter": 29,
+     "event": "汲家屡犯万家领地，练气在身的汲登齐令万家难以匹敌"
+    },
+    {
+     "chapter": 63,
+     "event": "万家遣万元凯前来商讨伏击汲登齐之事"
+    },
+    {
+     "chapter": 98,
+     "event": "情报称汲登齐练气中期，汲家有一女侍于镗金门大人物身旁"
+    },
+    {
+     "chapter": 99,
+     "event": "华芊山被围，持刀应战，方知自己已被青池宗与镗金门舍弃"
+    },
+    {
+     "chapter": 100,
+     "event": "被围杀身死，尸身被卢思嗣等人提走，汲家人尽数被押"
+    },
+    {
+     "chapter": 135,
+     "event": "李通崖携其首级予万天仇，万天仇入赘李家"
+    },
+    {
+     "chapter": 727,
+     "event": "安鹧言追述当年曾与汲老家主交谈、并参与围杀汲登齐"
+    }
+   ],
+   "evidence": [
+    "那汲家家主汲登齐前些年一身修为已然练气（第29章）",
+    "昨日万家派了万元凯前来商讨伏击汲登齐之事（第63章）",
+    "家主汲登齐练气中期，应在五六层左右（第98章）",
+    "万家被汲登齐所屠戮，伏尸遍野，一片血污（第285章）",
+    "为首者手持长刀，神色凝重，正是那汲登齐（第99章）",
+    "自从李通崖灭了汲家，带着汲登齐的脑袋丢在他面前（第135章）"
+   ],
    "mentions": 103,
    "chapterCount": 22,
    "firstChapter": 29,
@@ -13135,7 +14288,39 @@
    ],
    "pinyin": "jidengqi,jijiajiazhu",
    "oneLinerSafe": "修士（仅被提及）：司徒末的舅舅，'也是个人物'",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#3d4a5c\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">汲</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#c9d4e0\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">李家</text>\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#3d4a5c\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">汲</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#c9d4e0\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">李家</text>\n</svg>",
+   "stages": [
+    {
+     "id": "jidengqi-s1",
+     "title": "汲家家主，兵威压邻",
+     "chapterStart": 29,
+     "chapterEnd": 63,
+     "situation": "身为汲家家主，屡屡出击冒犯万家领地，万家苦不堪言；其修为练气在身，万家难以匹敌，只能暗中谋划伏击之事。",
+     "cultivationAt": "练气修士，据情报在练气中期五六层左右",
+     "visual": "持长刀压境的汲家家主，兵锋直指邻家领地。",
+     "spoiler": false
+    },
+    {
+     "id": "jidengqi-s2",
+     "title": "屠万家，夺镇家之宝",
+     "chapterStart": 285,
+     "chapterEnd": 285,
+     "situation": "当年万家遭汲登齐屠戮，伏尸遍野、一片血污；万家镇家之宝白羽紫梓旗也几经辗转落入汲家之手，成为其赫赫凶名的注脚。",
+     "cultivationAt": "练气中期",
+     "visual": "血污遍地的万家故地，与其夺得的紫梓白羽之旗。",
+     "spoiler": true
+    },
+    {
+     "id": "jidengqi-s3",
+     "title": "华芊山覆灭",
+     "chapterStart": 99,
+     "chapterEnd": 135,
+     "situation": "青池宗与镗金门私下交易，将其弃作弃子，他一点消息都未曾收到；华芊山之围骤起，他持长刀应战，终被围杀身死，首级被李通崖携去丢在万天仇面前，汲家就此覆灭。",
+     "cultivationAt": "练气中期",
+     "visual": "华芊山上踏空而起的持刀身影，独面围杀，一去不回。",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "chengjiuwen",
@@ -13254,10 +14439,63 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "南方魔修，黑衣男子，面色忐忑、似喜似忧，一张老脸、腆脸善谄",
-   "persona": null,
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "persona": {
+    "appearance": "黑衣老者，衣物上生满眼睛般的纹样，一张老脸笑盈盈，动情时立刻摆出绝望神色。",
+    "personality": [
+     "热情过人，见面便自来熟讨好",
+     "惜命惜财，见势不妙跑得极快",
+     "厚脸皮，拙劣借口张口就来",
+     "积年财迷，眼睛离不开灵资宝物"
+    ],
+    "motivation": "乱世中保命保财两头兼顾，失了基业后只求从李家讨些照拂，换一身清白手段往海外逍遥度日。",
+    "arc": "从南疆衣上生睛、家底丰厚的积年老魔，到国灭财散、仅以身免的流离之人，再到临阵远遁又赔笑归来的失势者，最终宝鼎毁、魔衣损，谋着一身清白往海外逍遥去。"
+   },
+   "relationships": [
+    {
+     "name": "李曦明",
+     "id": "liximing",
+     "relation": "称其为昭景道友，败后赖以讨要照拂",
+     "relationType": "ally"
+    },
+    {
+     "name": "陈胤",
+     "id": "chenyin",
+     "relation": "南疆事务中相与周旋的真人",
+     "relationType": "ally"
+    },
+    {
+     "name": "奎祈",
+     "id": "kuiqi",
+     "relation": "以推算破其金光手段的对头",
+     "relationType": "foe"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 862,
+     "event": "与陈胤、奎祈相见周旋，金光被推算破去，显出八梁法轮原形"
+    },
+    {
+     "chapter": 948,
+     "event": "南疆重逢李曦明，打量灵胚灵资，心思尽在财货上"
+    },
+    {
+     "chapter": 1343,
+     "event": "骠人国倾覆、邻近诸国同灭，他因在外访友仅以身免，数百年积蓄尽毁"
+    },
+    {
+     "chapter": 1394,
+     "event": "大漠大战临阵远遁，战后赔笑凑上李曦明，宝鼎毁于玄雷、魔衣伤根"
+    }
+   ],
+   "evidence": [
+    "这罗真人才把脸转向李曦明，浑身的眼睛般的衣物抖动（第862章）",
+    "罗真人这等积年的老魔，哪里会吃这种亏（第862章）",
+    "罗臧木闾在外访友，仅以身免，数百年积蓄毁于一旦（第1343章）",
+    "就是那个修集木的罗道人罢（第1343章）",
+    "乃是南方的魔修——罗真人罗臧木闾（第1394章）",
+    "我那好端端的一个魔衣…竟然也给他伤了根本（第1394章）"
+   ],
    "mentions": 101,
    "chapterCount": 30,
    "firstChapter": 862,
@@ -13270,7 +14508,39 @@
    ],
    "pinyin": "luozangmul,luozhenren,luomou",
    "oneLinerSafe": "南方魔修，黑衣男子，面色忐忑、似喜似忧，一张老脸、腆脸善谄",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#a2482e\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#f2d9c9\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#f2d9c9\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">罗</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#f2d9c9\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">明阳</text>\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#a2482e\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#f2d9c9\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#f2d9c9\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">罗</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#f2d9c9\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">明阳</text>\n</svg>",
+   "stages": [
+    {
+     "id": "luozangmulv-s1",
+     "title": "南疆积年老魔",
+     "chapterStart": 862,
+     "chapterEnd": 948,
+     "situation": "南疆魔道真人，衣物上生满眼睛，热情笑面周旋于陈胤、奎祈之间，金光被推算破去后显出八梁法轮原形；重逢李曦明时满眼灵资财货，一副积年财迷老魔的心性。",
+     "cultivationAt": "魔道真人，积年老魔，惯于遁走保身",
+     "visual": "浑身生着眼睛般的衣物的老者，笑盈盈地打量他人财货，危急时化作灰风卷起遁走。",
+     "spoiler": false
+    },
+    {
+     "id": "luozangmulv-s2",
+     "title": "国灭财散，仅以身免",
+     "chapterStart": 1343,
+     "chapterEnd": 1343,
+     "situation": "海内南方最大巫国骠人国倾覆，国主陨落，邻近诸国一同覆灭；他因在外访友仅以身免，数百年积蓄毁于一旦，连几个弟子都没能救出，被人称作修集木的罗道人。",
+     "cultivationAt": "魔道真人",
+     "visual": "流离失所的老魔，数百年家业一夜散尽。",
+     "spoiler": true
+    },
+    {
+     "id": "luozangmulv-s3",
+     "title": "临阵远遁，赔笑归来",
+     "chapterStart": 1394,
+     "chapterEnd": 1449,
+     "situation": "大漠大战见西蜀大真人现身便远遁逃避，见明阳得势又驾风追回，摸不准魏王脾气便一直观望；凑到李曦明跟前赔笑讨要补偿，宝鼎毁于玄雷、千眼魔衣伤了根本，自陈流离失所，谋换清白手段往海外逍遥。",
+     "cultivationAt": "魔道真人，器损财尽",
+     "visual": "满天白花中赔笑迎人的黑衣老魔，袖中推出焦烟袅袅的破衣碎片。",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "muyalu",
@@ -13284,7 +14554,17 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "李渊蛟临终幻象中'母亲木芽鹿微笑地与他坐在桌前'——其母（名字似妖修/异名，全文仅此一处）",
-   "persona": null,
+   "persona": {
+    "appearance": "年轻时一头乌黑柔顺的长发，眸子狡黠明亮；儿子李渊蛟的黑发与她如出一辙；暮年衰老，却因地位保养得宜。",
+    "personality": [
+     "狡黠机灵，学生人礼仪时肯下苦功",
+     "温声软语，待人柔顺",
+     "隐忍识趣，在妾室的位置上周旋",
+     "对儿子一片慈爱，眼中只有笑"
+    ],
+    "motivation": "以山越孤女之身在仙族家宅中立足，把儿子平安拉扯成人，护住自己这一方小院。",
+    "arc": "从洗去花纹、学遍生人礼仪嫁入李家的山越少女，到深院中抚育李渊蛟、周旋于主母窦氏阴影下的妾室母亲，再到年近七十笑迎儿子归来的白发慈母，身后化作儿子临终记忆里桌前微笑的模样。"
+   },
    "relationships": [
     {
      "name": "李渊蛟",
@@ -13293,8 +14573,40 @@
      "relationType": "child"
     }
    ],
-   "timeline": [],
-   "evidence": [],
+   "timeline": [
+    {
+     "chapter": 109,
+     "event": "携兽皮粮货随李谢文入李家，洗去花纹学遍生人礼仪，验明身无修为后见到李玄宣"
+    },
+    {
+     "chapter": 127,
+     "event": "产子后于院中与李玄宣相视，柔声相谈"
+    },
+    {
+     "chapter": 158,
+     "event": "嘱咐李渊蛟时常拜访李景恬，从其处取书"
+    },
+    {
+     "chapter": 222,
+     "event": "李渊蛟回小院探望，她谈及主母窦氏，闻讯手脚发慌"
+    },
+    {
+     "chapter": 397,
+     "event": "年近七十，拉着重归家门的李渊蛟的手只顾着笑"
+    },
+    {
+     "chapter": 470,
+     "event": "李渊蛟临终幻觉中浮现母亲木芽鹿桌前微笑的模样"
+    }
+   ],
+   "evidence": [
+    "木芽鹿带着身后的一大车兽皮和粮货（第109章）",
+    "洗掉了身上的花纹，将生人的礼仪通通学了一遍（第109章）",
+    "确保她身无修为，这才放行到李玄宣跟前（第109章）",
+    "李渊蛟的黑发同母亲木芽鹿如出一辙（第222章）",
+    "乃是李玄宣的妾室，当年从山越嫁过来（第397章）",
+    "她虽然是个凡人，却因为地位高保养得很好（第397章）"
+   ],
    "mentions": 100,
    "chapterCount": 14,
    "firstChapter": 109,
@@ -13315,7 +14627,49 @@
    ],
    "pinyin": "muyalu",
    "oneLinerSafe": "李渊蛟临终幻象中'母亲木芽鹿微笑地与他坐在桌前'——其母（名字似妖修/异名，全文仅此一处）",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#3d4a5c\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">木</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#c9d4e0\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">李家</text>\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#3d4a5c\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">木</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#c9d4e0\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">李家</text>\n</svg>",
+   "stages": [
+    {
+     "id": "muyalu-s1",
+     "title": "山越嫁女，初入李家",
+     "chapterStart": 109,
+     "chapterEnd": 130,
+     "situation": "山越女子木芽鹿带着一大车兽皮和粮货随李谢文入李家，离家前下功夫洗去身上花纹、学遍生人礼仪，挨了好几顿骂才学会细声细气说话；族兵收缴武器、验明身无修为后方才放行到李玄宣跟前。",
+     "cultivationAt": "凡人，身无修为",
+     "visual": "小心翼翼推车前行的山越少女，洗净花纹、举止拘谨，眸子里藏着狡黠。",
+     "spoiler": false
+    },
+    {
+     "id": "muyalu-s2",
+     "title": "深院抚孤",
+     "chapterStart": 127,
+     "chapterEnd": 173,
+     "situation": "在李家产下李渊蛟，与李玄宣在院中相视而笑；身为妾室的她嘱咐儿子时常去拜访李景恬、从其处取书，独自在冷清的院落里把孩子拉扯长大。",
+     "cultivationAt": "凡人",
+     "visual": "发丝湿润盘起的年轻母亲，怜爱地望着小床上的孩子，扭头轻声吩咐。",
+     "spoiler": false
+    },
+    {
+     "id": "muyalu-s3",
+     "title": "主母阴影下的岁月",
+     "chapterStart": 222,
+     "chapterEnd": 397,
+     "situation": "儿子回小院探望，母子谈及主母窦氏，她眼中闪过怜悯又闻讯手脚发慌；年近七十的她依旧只是凡人，凭地位保养得宜，比寻常人多活了十来年。",
+     "cultivationAt": "凡人，年近七十",
+     "visual": "小院木门前的白发妇人，笑盈盈地迎回乌发披散的儿子。",
+     "spoiler": false
+    },
+    {
+     "id": "muyalu-s4",
+     "title": "暮年与身后",
+     "chapterStart": 397,
+     "chapterEnd": 470,
+     "situation": "重归家门的李渊蛟跪在她面前，她只拉着手一个劲地笑；此后她先行离世，多年后儿子临终之际，幻觉里浮现的还是母亲坐在桌前微笑的模样。",
+     "cultivationAt": "凡人，寿终",
+     "visual": "桌前微笑的母亲身影，成为儿子生命尽头最后一抹暖色。",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "ruyu",
@@ -13329,10 +14683,77 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "已故旧人。当年黎夏屠郡时与（屠龙蹇/李家人）一同追去、义杀司徒家之人。另有今人被评'处处胜如誉一筹'（屠龙蹇语：'当年你…",
-   "persona": null,
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "persona": {
+    "appearance": "青衫斯文的萧家子弟模样，待客谦和；晚年久历风霜，已是坊市中的老坊主。",
+    "personality": [
+     "客气周到，待人不摆架子",
+     "心系凡人，见难不忍、悲愤难抑",
+     "沉稳坚毅，独撑坊市局面",
+     "受过挫折后愈发恭谨低调"
+    ],
+    "motivation": "以萧家子弟之身守护坊市与凡俗子弟，在家族隐忍大计与本心道义之间守住自己能守的那一份。",
+    "arc": "从望月湖畔迎客结交的萧家少年，到黎夏屠郡时悲愤请战而不得的晚辈，再到独撑坊市的干练坊主，最终因旧过被雪藏几十年，以如誉坊主之名恭谨送走一位位李家真人。"
+   },
+   "relationships": [
+    {
+     "name": "萧雍灵",
+     "id": "xiaoyongling",
+     "relation": "族中长辈，屠郡之难时按兵不动",
+     "relationType": "sibling"
+    },
+    {
+     "name": "李玄锋",
+     "id": "lixuanfeng",
+     "relation": "多年交好的李家友人",
+     "relationType": "ally"
+    },
+    {
+     "name": "李通崖",
+     "id": "litongya",
+     "relation": "两家交好之谊中的李家人物",
+     "relationType": "ally"
+    },
+    {
+     "name": "李曦明",
+     "id": "liximing",
+     "relation": "晚年引其入山的李家紫府真人",
+     "relationType": "ally"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 117,
+     "event": "自称萧家萧如誉迎客，引李玄锋叩门入小院"
+    },
+    {
+     "chapter": 154,
+     "event": "黎夏郡遭难，恳请族叔萧雍灵出手救凡人未果，悲愤咬牙"
+    },
+    {
+     "chapter": 292,
+     "event": "受命坐镇坊市，以练气八层之身接待各方"
+    },
+    {
+     "chapter": 341,
+     "event": "萧雍灵被调走后，坊市只余练气的他独自支撑"
+    },
+    {
+     "chapter": 471,
+     "event": "旧事重提：当年屠郡之难中他随人追去、义杀司徒家之人"
+    },
+    {
+     "chapter": 706,
+     "event": "以如誉坊主之身引李曦明入山，途中提及东羽山都卫道统"
+    }
+   ],
+   "evidence": [
+    "可是望月湖边上的李家？在下萧家萧如誉（第117章）",
+    "黎夏郡中有整整几十万的凡人，还有我萧家数千的凡俗子弟（第154章）",
+    "我离去后由如誉坐镇坊市（第292章）",
+    "萧如誉看起来成熟许多，眼神越发坚毅（第292章）",
+    "只余下练气的萧如誉…兴许萧如誉早就不在山上了（第341章）",
+    "萧如誉当年也是萧家数一数二的人物，后来似乎犯过什么错（第706章）"
+   ],
    "mentions": 100,
    "chapterCount": 19,
    "firstChapter": 117,
@@ -13345,7 +14766,49 @@
    ],
    "pinyin": "ruyu",
    "oneLinerSafe": "已故旧人。当年黎夏屠郡时与（屠龙蹇/李家人）一同追去、义杀司徒家之人。另有今人被评'处处胜如誉一筹'（屠龙蹇语：'当年你…",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#3d4a5c\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">如</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#c9d4e0\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">李家</text>\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#3d4a5c\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">如</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#c9d4e0\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">李家</text>\n</svg>",
+   "stages": [
+    {
+     "id": "ruyu-s1",
+     "title": "萧家少年，迎客结交",
+     "chapterStart": 117,
+     "chapterEnd": 165,
+     "situation": "以萧家子弟身份在望月湖左近迎客引路，与李玄锋等李家青年结下交情，为人客气周到，门前种梅的小院一派清雅。",
+     "cultivationAt": "练气修士",
+     "visual": "叩门迎客的青衫少年，院前两盆梅花，笑语谦和。",
+     "spoiler": false
+    },
+    {
+     "id": "ruyu-s2",
+     "title": "黎夏屠郡之痛",
+     "chapterStart": 154,
+     "chapterEnd": 196,
+     "situation": "黎夏郡遭难，郡中数十万凡人与萧家数千凡俗子弟危在旦夕，他恳请族叔萧雍灵速速出手，却被萧家三百年的隐忍大计按住；悲愤之下咬得牙齿作响，此后随众人追讨司徒家之人，成全一段义举。",
+     "cultivationAt": "练气修士",
+     "visual": "阵法之后俯望劫难的山头少年，紧咬牙关，眼含悲愤。",
+     "spoiler": true
+    },
+    {
+     "id": "ruyu-s3",
+     "title": "坐镇坊市",
+     "chapterStart": 292,
+     "chapterEnd": 345,
+     "situation": "受命坐镇坊市，接待各方修士，为人成熟坚毅，言语沉稳；萧雍灵被调走后，只余练气修为的他独撑坊市局面。",
+     "cultivationAt": "练气八层",
+     "visual": "坊市之中从容迎客的萧家坊主，眼神坚毅，言语沉稳。",
+     "spoiler": false
+    },
+    {
+     "id": "ruyu-s4",
+     "title": "雪藏半生，如誉坊主",
+     "chapterStart": 706,
+     "chapterEnd": 715,
+     "situation": "当年萧家数一数二的人物，因犯过之错被雪藏几十年，只镇守坊市，与李氏关系转淡；引紫府的李曦明入山，途中提及萧雍灵的东羽山『都卫』道统。",
+     "cultivationAt": "练气后期，久镇坊市",
+     "visual": "引路入山的坊主，恭声答问，鬓边已见风霜。",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "chifubo",
@@ -13362,10 +14825,82 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "青池宗迟家实权人物，迟顼骁的小叔",
-   "persona": null,
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "persona": {
+    "appearance": "迟家仲脉出身的青池修士，周旋于宗门诸脉之间，未见具体形貌描写。",
+    "personality": [
+     "务实干练，得势便广纳人才",
+     "赏赐大方，不以旧怨待人",
+     "身处诸脉倾轧，步步依附强援自保"
+    ],
+    "motivation": "借迟顼骁与李渊钦之势执掌青池宗权柄，重振仲脉一系，在宗门内争中站稳脚跟。",
+    "arc": "从迟家仲脉中亲附李渊钦的一员，到迟顼骁掌局后权势如日中天的宗门实权人物，再到宗门倾轧与迟家破灭的漩涡中身死族灭、尸骨无存，身后只余密室旧物的余波。"
+   },
+   "relationships": [
+    {
+     "name": "李渊钦",
+     "id": "liyuanqin",
+     "relation": "仲脉一系所亲附的李家人物",
+     "relationType": "ally"
+    },
+    {
+     "name": "迟顼骁",
+     "id": "chixuxiao",
+     "relation": "全面重用其一系人马的上位者",
+     "relationType": "master"
+    },
+    {
+     "name": "李泉涛",
+     "id": "liquantao",
+     "relation": "被他重新启用的宗内人才，主持其赏赐诸事",
+     "relationType": "ally"
+    },
+    {
+     "name": "宁和靖",
+     "id": "ninghejing",
+     "relation": "合谋共事者，最终一同身死",
+     "relationType": "ally"
+    },
+    {
+     "name": "司元礼",
+     "id": "siyuanli",
+     "relation": "宗内失势的司家一派首领，与其一系相争",
+     "relationType": "foe"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 569,
+     "event": "随众赴山阁之会，举杯相询阁上是否来过此山"
+    },
+    {
+     "chapter": 619,
+     "event": "迟家八房格局之下，他以仲脉之身亲附李渊钦一方"
+    },
+    {
+     "chapter": 658,
+     "event": "迟顼骁重用其一系，宗内如日中天，启用李泉涛等冷落人才并赏赐宝药"
+    },
+    {
+     "chapter": 681,
+     "event": "人手出宗门办事；了空谋划挑动他与司家人翻脸相斗"
+    },
+    {
+     "chapter": 724,
+     "event": "迟家破灭，他与宁和靖一同身死，尸骨无存"
+    },
+    {
+     "chapter": 934,
+     "event": "身后余波：他生前疑心密室藏物下落，旧物多年后终于露马脚被寻获"
+    }
+   ],
+   "evidence": [
+    "迟顼骁全面重用迟符泊一系人马，在宗内如日中天（第658章）",
+    "迟符泊还算大方，这两枚宝药都是难得的好东西（第658章）",
+    "迟符泊的人已经出了宗门…（第681章）",
+    "宁和靖要迟符泊与司家人翻脸斗起来，一拍即合（第681章）",
+    "迟家破灭，迟符泊、宁和靖亦死，尸骨无存（第724章）",
+    "迟符泊也没想过这小娃能做出这种事情（第934章）"
+   ],
    "mentions": 100,
    "chapterCount": 21,
    "firstChapter": 569,
@@ -13378,7 +14913,39 @@
    ],
    "pinyin": "chifubo,fuboxiong,xiaoshu",
    "oneLinerSafe": "青池宗迟家实权人物，迟顼骁的小叔",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d52\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#cfe8df\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#cfe8df\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">迟</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#cfe8df\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">青池</text>\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d52\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#cfe8df\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#cfe8df\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">迟</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#cfe8df\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">青池</text>\n</svg>",
+   "stages": [
+    {
+     "id": "chifubo-s1",
+     "title": "青池宗迟家仲脉",
+     "chapterStart": 569,
+     "chapterEnd": 634,
+     "situation": "迟家共分八房，他出身仲脉一系，亲附李渊钦，与宗主备选的小脉迟炙烟、迟炙云兄弟各有算计；宗门内外风起云涌时随众奔走其间。",
+     "cultivationAt": "青池宗迟家仲脉修士",
+     "visual": "山阁之上举杯相询的迟家修士，身在青池诸脉的周旋之中。",
+     "spoiler": false
+    },
+    {
+     "id": "chifubo-s2",
+     "title": "执掌宗柄，如日中天",
+     "chapterStart": 647,
+     "chapterEnd": 662,
+     "situation": "迟顼骁全面重用迟符泊一系人马，司元礼闭门不出、司家一派溃不成军；他借机重用宗内冷落人才，连得罪过迟尉的李泉涛也加以擢用，赏赐宝药亦算大方。",
+     "cultivationAt": "青池宗实权人物",
+     "visual": "宗内权柄在握的迟家干才，开盒赏赐宝药，座前人才济济。",
+     "spoiler": false
+    },
+    {
+     "id": "chifubo-s3",
+     "title": "宗门倾轧，身死族灭",
+     "chapterStart": 681,
+     "chapterEnd": 724,
+     "situation": "他的人手出入宗门办事，了空与宁和靖合谋挑动他与司家人相斗；迟家破灭之际，他与宁和靖一同身死，尸骨无存。",
+     "cultivationAt": "青池宗实权人物",
+     "visual": "宗门倾覆之时的迟家中人，身与名俱灭。",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "liqueyi",
@@ -13469,10 +15036,70 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "黑衣和尚，两手并指放在身前、另一只手恭敬端在胸口捧一点金光闪闪的舍利（古修之物），神情肃穆",
-   "persona": null,
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "persona": {
+    "appearance": "黑衣僧人，朱唇皓齿，双目明亮，眉宇沉静，双手常合十而立。",
+    "personality": [
+     "慷慨无私，一堂道论令人肃穆忘忧",
+     "言语简淡，一句便足以点醒他人心障",
+     "临强敌而不动声色，以一敌多从容不迫"
+    ],
+    "motivation": "以法界之道行世度人，周旋于大欲道与南北大势之间，替法界与释道正统谋一线生机。",
+    "arc": "从大慕法界中道行最高、令后辈摩诃叹服的师叔祖，到动身赴争、独抗二道合围的一代释道第一人，最终被卷入南世尊身份之谜，成为各方推演天下棋局时绕不开的名字。"
+   },
+   "relationships": [
+    {
+     "name": "法常",
+     "id": "fachang",
+     "relation": "大慕法界后辈摩诃，尊其为师叔祖",
+     "relationType": "sibling"
+    },
+    {
+     "name": "天琅骘",
+     "id": "tianlangzhi",
+     "relation": "大欲道摩诃量力，金地之争中被其所伤",
+     "relationType": "foe"
+    },
+    {
+     "name": "卫悬因",
+     "id": "weixuanyin",
+     "relation": "曾亲赴治玄与之会面的落霞真人",
+     "relationType": "ally"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 1089,
+     "event": "在大慕法界升座论道，一言震折满殿释修，与法常论及大欲道内斗"
+    },
+    {
+     "chapter": 1123,
+     "event": "以法界道行最高弟子之身亲赴治玄，与卫悬因会面"
+    },
+    {
+     "chapter": 1308,
+     "event": "将动身赴争的消息传出，戒律道亦为之现身"
+    },
+    {
+     "chapter": 1347,
+     "event": "金地之争独对大欲、慈悲二道合围，以一敌多不落下风"
+    },
+    {
+     "chapter": 1434,
+     "event": "旧事被提：大师兄把机缘让给他，旁人无从抢夺"
+    },
+    {
+     "chapter": 1474,
+     "event": "被各方列为南世尊可能的身份之一，与空衡并称不同路子"
+    }
+   ],
+   "evidence": [
+    "空枢师叔祖…真是…学究天人了！真是慷慨无私（第1089章）",
+    "这黑衣僧人赫然是法界道行最高，神通最广的弟子空枢（第1123章）",
+    "大慕法界独一无二的【拜坛未接量力】空枢要动身（第1308章）",
+    "眼看那空枢大德实力惊人，以一敌多，丝毫不落下风（第1347章）",
+    "空枢算得上是这一代释道的第一人（第1498章）",
+    "空衡也好，空枢也罢，是不同的路子，不同的手段（第1474章）"
+   ],
    "mentions": 99,
    "chapterCount": 25,
    "firstChapter": 1089,
@@ -13489,7 +15116,39 @@
    ],
    "pinyin": "kongshu",
    "oneLinerSafe": "黑衣和尚，两手并指放在身前、另一只手恭敬端在胸口捧一点金光闪闪的舍利（古修之物），神情肃穆",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">空</text>\n\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">空</text>\n\n</svg>",
+   "stages": [
+    {
+     "id": "kongshu-s1",
+     "title": "大慕法界黑衣师叔祖",
+     "chapterStart": 1089,
+     "chapterEnd": 1124,
+     "situation": "身为大慕法界道行最高、神通最广的黑衣僧人，是摩诃法常的师叔祖；一堂道论令满殿释修折服，与法常纵论大欲道内斗与南北局势，又亲赴治玄与卫悬因会面。",
+     "cultivationAt": "释道第一人级别的神通高僧",
+     "visual": "黑衣僧人朱唇皓齿、双目明亮，双手合十间自有一派从容气象。",
+     "spoiler": false
+    },
+    {
+     "id": "kongshu-s2",
+     "title": "动身赴争，以一敌多",
+     "chapterStart": 1308,
+     "chapterEnd": 1352,
+     "situation": "以大慕法界独一无二的【拜坛未接量力】身份动身，消息一出连多年未见的戒律道都现身；金地之争中独对大欲、慈悲二道合围而丝毫不落下风，一方摩诃被他打伤。",
+     "cultivationAt": "神通惊人，以一敌多",
+     "visual": "金地之上独面合围而不落下风的黑衣大德，袈裟不动声色。",
+     "spoiler": true
+    },
+    {
+     "id": "kongshu-s3",
+     "title": "南世尊之谜",
+     "chapterStart": 1434,
+     "chapterEnd": 1505,
+     "situation": "各方推寻那位南世尊可能的身份，空衡也好、空枢也罢，被视作不同的路子与手段；而当年把机缘让与他的旧事也被提起，无人能从他手中抢得过。",
+     "cultivationAt": "释道第一人，然已显不如白麒麟",
+     "visual": "身份成谜的高僧身影，被各方在推演中反复揣度。",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "baiyinzi",
@@ -13503,10 +15162,74 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "大漠谷烟庙庙主，亲自相送陈冬河夫妇，眼中含泪连道节哀",
-   "persona": null,
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "persona": {
+    "appearance": "气息虚浮的老道士，满面苦涩之色，遇事满脸是汗、双唇哆嗦，护身法宝是一只土黄色龟盾。",
+    "personality": [
+     "胆小惜命，被厉声一吓便魂飞魄散",
+     "见闻驳杂，谈起异闻头头是道",
+     "惜才，见了良材美质便舍不得放手",
+     "命途多舛，屡以侥幸之心搏一条生路"
+    ],
+    "motivation": "以微末修为在乱世中保全性命，见了可造之才便想护一手；寿元将尽时抱着搏一搏的心思托身于玄怡。",
+    "arc": "从胆小惜命的谷烟庙主，到游方路上惜才救人的筑基老道，再到沾了命数、寿尽坐化后魂寄净隅功德瓶的瓶中之灵，生前身后皆是他人棋盘上的一子。"
+   },
+   "relationships": [
+    {
+     "name": "李渊蛟",
+     "id": "liyuanjiao",
+     "relation": "早年打过交道、将其一喝吓破胆的李家之人",
+     "relationType": "ally"
+    },
+    {
+     "name": "李曦明",
+     "id": "liximing",
+     "relation": "当年争夺中毁其法躯的李家真人",
+     "relationType": "foe"
+    },
+    {
+     "name": "玄怡",
+     "relation": "坐化后收其魂光于净隅功德瓶的主人",
+     "relationType": "master"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 362,
+     "event": "自称贫道谷烟白寅子拜会李家众人，被厉声一吓掏出龟盾法器"
+    },
+    {
+     "chapter": 400,
+     "event": "以谷烟庙主身份亲自相送，眼中含泪"
+    },
+    {
+     "chapter": 570,
+     "event": "舟中高谈东海蛇族生育之异，与众攀谈"
+    },
+    {
+     "chapter": 852,
+     "event": "遇见被视为璞玉的少年被追杀，出手捞起少年驾风避走"
+    },
+    {
+     "chapter": 986,
+     "event": "坐化后被玄怡以净隅功德瓶收容，乌光唤出显化相见"
+    },
+    {
+     "chapter": 1120,
+     "event": "躯体由玄怡神通维持，无寿数限制，可传承几代"
+    },
+    {
+     "chapter": 1277,
+     "event": "旧事被提起：当年与女咲争夺白寅子，法躯毁于李曦明之手，因祸得福活了下来"
+    }
+   ],
+   "evidence": [
+    "见过道友，贫道谷烟白寅子（第362章）",
+    "谷烟庙主白寅子亲自相送，眼中也含着泪水（第400章）",
+    "在下白寅子！难得见了这样的天才，还请道友收一收手（第852章）",
+    "白寅子本就是侥幸成了筑基（第852章）",
+    "道友可记得白寅子？前些年他坐化了（第986章）",
+    "躯体由我的神通维持，并无寿数限制（第1120章）"
+   ],
    "mentions": 98,
    "chapterCount": 25,
    "firstChapter": 362,
@@ -13519,7 +15242,39 @@
    ],
    "pinyin": "baiyinzi",
    "oneLinerSafe": "大漠谷烟庙庙主，亲自相送陈冬河夫妇，眼中含泪连道节哀",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#3d4a5c\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">白</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#c9d4e0\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">李家</text>\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#3d4a5c\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">白</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#c9d4e0\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">李家</text>\n</svg>",
+   "stages": [
+    {
+     "id": "baiyinzi-s1",
+     "title": "谷烟庙主，胆小惜命",
+     "chapterStart": 362,
+     "chapterEnd": 401,
+     "situation": "以谷烟庙主身份自称贫道谷烟白寅子，与人打交道时满脸是汗、双唇哆嗦，被李家之人厉声一吓便魂飞魄散地掏出龟盾法器护身，事后又含泪亲自相送。",
+     "cultivationAt": "侥幸成就的筑基，气息虚浮",
+     "visual": "满面汗水、神色惶惶的老道士，危急时唤出土黄色的龟盾法器护身。",
+     "spoiler": false
+    },
+    {
+     "id": "baiyinzi-s2",
+     "title": "游方惜才，搭救璞玉",
+     "chapterStart": 570,
+     "chapterEnd": 948,
+     "situation": "游走各方，舟中高谈东海蛇族生育之异，见闻驳杂；途中撞见天赋出众的少年被追杀，明知实力不及仍硬着头皮出手，驾风带少年避走。",
+     "cultivationAt": "筑基，实力平平",
+     "visual": "驾风而行的老道士，一边回望追兵一边捞起地上少年，头皮发麻地奔逃。",
+     "spoiler": false
+    },
+    {
+     "id": "baiyinzi-s3",
+     "title": "坐化之后，魂寄宝瓶",
+     "chapterStart": 986,
+     "chapterEnd": 1277,
+     "situation": "真君离去、江北动乱之际沾了命数，寿元无多而坐化，落入玄怡的净隅功德瓶中；躯体由玄怡神通维持，无寿数限制，可传承数代，其魂光可随时唤出显化办事。",
+     "cultivationAt": "坐化后仅存魂光，寄身净隅功德瓶",
+     "visual": "自黑云银雀之瓶中跃出的乌光，显化为白寅子模样，供瓶主人差遣。",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "yuanfuyao",
@@ -13533,7 +15288,16 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "",
-   "persona": null,
+   "persona": {
+    "appearance": "年轻时相貌在修仙者中也是一等一，仪表堂堂；晚年满头白发，形容畏缩。",
+    "personality": [
+     "随和圆滑，惯于点头附和",
+     "顺势苟安，哪里安稳便往哪里去",
+     "隐忍沉默，落魄之后愈发自卑畏缩"
+    ],
+    "motivation": "只想依托家族与婚约过安稳富贵的日子，世事翻覆后只求在他人屋檐下存身。",
+    "arc": "俊美的袁家公子，父亲以毕生家产为他定下李家婚约；婚约被长辈毁弃，入宋府度过十年快意光阴，南北之争起而梦碎；归投李家无果，又遭家族变故折辱，最终满头白发寄人篱下，成了望月湖畔人尽皆知的落魄旧公子。"
+   },
    "relationships": [
     {
      "name": "袁成盾",
@@ -13542,15 +15306,89 @@
      "relationType": "parent"
     }
    ],
-   "timeline": [],
-   "evidence": [],
+   "timeline": [
+    {
+     "chapter": 485,
+     "event": "随袁护远赴李家议亲，与李月湘相见"
+    },
+    {
+     "chapter": 494,
+     "event": "袁家内斗落幕，二长老袁护独掌局；婚约被毁，他携家产娶宋家小姐"
+    },
+    {
+     "chapter": 709,
+     "event": "以袁成盾之子的身份重临李家，当年婚约旧事摆上眼前"
+    },
+    {
+     "chapter": 743,
+     "event": "其下场被人引为前车之鉴，提醒孔孤皙理清局面"
+    },
+    {
+     "chapter": 815,
+     "event": "袁护独暴毙、袁自滨持家，他被囚吊山顶备受折辱"
+    },
+    {
+     "chapter": 962,
+     "event": "满头白发被视作累赘，孤家寡人畏缩立在人前"
+    }
+   ],
+   "evidence": [
+    "袁成盾的相貌本就不差，袁甫尧自然不会差到哪去（第485章）",
+    "袁护远、袁护独两人为讨好迟家，悔了约定（第709章）",
+    "袁甫尧后来过上了娇妻美眷、逍遥快意的生活（第709章）",
+    "袁家家主袁护独旧伤复发暴毙（第815章）",
+    "早已经如同累赘一般抛在一边，孤家寡人（第962章）",
+    "袁甫尧的那点事…怕是人尽皆知（第962章）"
+   ],
    "mentions": 98,
    "chapterCount": 15,
    "firstChapter": 485,
    "lastChapter": 1245,
    "pinyin": "yuanfuyao",
    "oneLinerSafe": "",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#5a5a5a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#e2e2e2\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#e2e2e2\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">袁</text>\n\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#5a5a5a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#e2e2e2\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#e2e2e2\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">袁</text>\n\n</svg>",
+   "stages": [
+    {
+     "id": "yuanfuyao-s1",
+     "title": "议亲李家的袁家公子",
+     "chapterStart": 485,
+     "chapterEnd": 500,
+     "situation": "袁成盾出海前以毕生家产为儿子定下李家婚约，袁甫尧随袁护远赴李家与李月湘相见，相貌出众，谈吐随和，却被家族内部的风向悄然左右。",
+     "cultivationAt": "修仙者，自有洞府仆从",
+     "visual": "立于殿中相貌一等一的袁家公子，被长辈热络引荐，与李月湘相对无言。",
+     "spoiler": false
+    },
+    {
+     "id": "yuanfuyao-s2",
+     "title": "宋府十年梦碎",
+     "chapterStart": 709,
+     "chapterEnd": 743,
+     "situation": "婚约被袁护远、袁护独为讨好迟家而毁弃，他携家产娶了宋家小姐，过了十年娇妻美眷、修道谈琴的日子；南北之争起后好景不再，以故人之子的身份重临李家，旧事摆在眼前，难以言语。",
+     "cultivationAt": "修仙者，修为未再有进境之机",
+     "visual": "再临李家的落魄公子，故人面前神色复杂，欲言又止。",
+     "spoiler": false
+    },
+    {
+     "id": "yuanfuyao-s3",
+     "title": "家族变故，备受折辱",
+     "chapterStart": 815,
+     "chapterEnd": 896,
+     "situation": "袁家大变：家主袁护独旧伤复发暴毙，袁自滨把持家业、囚禁长辈，袁甫尧与几位叔辈被囚吊山顶备受折辱，家族彻底败落。",
+     "cultivationAt": "修仙者，任人摆布",
+     "visual": "被囚吊于山顶的袁家叔侄，昏死复醒，形销骨立。",
+     "spoiler": true
+    },
+    {
+     "id": "yuanfuyao-s4",
+     "title": "白发累赘，寄人篱下",
+     "chapterStart": 962,
+     "chapterEnd": 1245,
+     "situation": "满头白发的袁甫尧依附他人门下过活，旧日殷勤待他的仆从早把他当累赘抛在一边，孤家寡人畏缩立在人前；他当年与李家的旧事，在望月湖左近早已人尽皆知。",
+     "cultivationAt": "修仙者，境况潦倒",
+     "visual": "满头白发的老人被扯到人群身后，畏缩地立着，无人多看一眼。",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "liubai",
@@ -13564,10 +15402,84 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "咸湖一役自裁（李周巍了解阴司/杨氏局势的节点人物之一）",
-   "persona": null,
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "persona": {
+    "appearance": "抱剑而来的将领气度，静默沉稳，身后人提及皆称刘白真人。",
+    "personality": [
+     "默然无言、抱剑而行，寡言而稳重",
+     "受命即行，远镇交趾而无怨",
+     "临阵担当，被敌我双方皆视为可战之将"
+    ],
+    "motivation": "以紫府之身持楚国兵符，为新朝镇守南疆与江淮战局，以将领之责自任。",
+    "arc": "由新朝封拜的静海都护，到过江进兵、鏖战镗刀山的持玄神通之将，最终陨落山中，留下难以填补的空缺与一桩死后纷争。"
+   },
+   "relationships": [
+    {
+     "name": "杨锐仪",
+     "id": "yangruiyi",
+     "relation": "同阵过江的主将，并肩进兵",
+     "relationType": "ally"
+    },
+    {
+     "name": "司徒霍",
+     "id": "situhuo",
+     "relation": "镗刀山一线共同苦战的神通将领",
+     "relationType": "ally"
+    },
+    {
+     "name": "宁婉",
+     "id": "ningwan",
+     "relation": "战事中同阵营的部众人物",
+     "relationType": "ally"
+    },
+    {
+     "name": "衔蝉",
+     "relation": "与之交好的友伴",
+     "relationType": "ally"
+    },
+    {
+     "name": "杨浞",
+     "relation": "封其为静海都护的新朝之主",
+     "relationType": "master"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 1032,
+     "event": "杨浞以楚国兵符封其为紫府都护，出镇交趾静海都护府"
+    },
+    {
+     "chapter": 1068,
+     "event": "为将随杨锐仪过江进兵，与明阳子等同阵"
+    },
+    {
+     "chapter": 1092,
+     "event": "被敌方谋算：若困住杨锐仪与司徒霍，江对面能打的不过是个刘白"
+    },
+    {
+     "chapter": 1173,
+     "event": "自镗刀山一线退到南边，江边有人接应"
+    },
+    {
+     "chapter": 1219,
+     "event": "死于山中，在场之人由此看清阴司嘴脸"
+    },
+    {
+     "chapter": 1232,
+     "event": "其陨落与献珧陨落、魏王重伤留下空缺，江淮布防吃紧"
+    },
+    {
+     "chapter": 1444,
+     "event": "身后其友衔蝉受参渌馥之苦，由众妖王抵挡"
+    }
+   ],
+   "evidence": [
+    "刘白既然是紫府，又有楚国兵符（第1032章）",
+    "杨锐仪过江了！刘白为将（第1068章）",
+    "能打的不过是个刘白（第1092章）",
+    "司徒霍、刘白这些成神通才持玄的人物（第1193章）",
+    "刘白死时，他就在山中（第1219章）",
+    "这是刘白真人的好友衔蝉（第1444章）"
+   ],
    "mentions": 97,
    "chapterCount": 33,
    "firstChapter": 1032,
@@ -13584,7 +15496,49 @@
    ],
    "pinyin": "liubai",
    "oneLinerSafe": "咸湖一役自裁（李周巍了解阴司/杨氏局势的节点人物之一）",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">刘</text>\n\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">刘</text>\n\n</svg>",
+   "stages": [
+    {
+     "id": "liubai-s1",
+     "title": "受封静海都护",
+     "chapterStart": 1032,
+     "chapterEnd": 1082,
+     "situation": "新朝初立，杨浞以其身负楚国兵符且为紫府修士，任命他出任交趾静海都护府都护，镇守南疆一海。",
+     "cultivationAt": "紫府修士",
+     "visual": "奉诏镇守交趾的紫府都护，坐俯石塘、统领南疆兵符。",
+     "spoiler": false
+    },
+    {
+     "id": "liubai-s2",
+     "title": "过江为将",
+     "chapterStart": 1068,
+     "chapterEnd": 1110,
+     "situation": "随杨锐仪过江进兵，与明阳子等真人同阵；集会之时抱剑而来，与众真观李周巍手段，被敌方视作战场上的可虑之将。",
+     "cultivationAt": "紫府修士，渐向神通逼近",
+     "visual": "抱剑而来的将领，立于群真之间静观战局。",
+     "spoiler": false
+    },
+    {
+     "id": "liubai-s3",
+     "title": "镗刀山鏖战",
+     "chapterStart": 1157,
+     "chapterEnd": 1193,
+     "situation": "在镗刀山一线与司徒霍等神通并力苦战，其后自镗刀山南撤；此时已是成就神通才持玄的人物。",
+     "cultivationAt": "神通境界，持玄在手",
+     "visual": "鏖战后南撤的持玄神通将领，甲不离身。",
+     "spoiler": false
+    },
+    {
+     "id": "liubai-s4",
+     "title": "陨落山中",
+     "chapterStart": 1219,
+     "chapterEnd": 1232,
+     "situation": "死于山中一场变故，在场者尽览阴司嘴脸；其死与献珧陨落、魏王重伤一并留下难以填补的空缺，江淮布防为之吃紧，死后罪责归属亦成争议。",
+     "cultivationAt": "神通境界",
+     "visual": "山中陨落的持玄将领，身后只余难以填补的空缺与纷争。",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "yaoguanyi",
@@ -13600,10 +15554,70 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "前世姚贯夷前来望月湖之时，素韫真人（李阙宛）不得不接战、提前传讯请昶离真人（李绛迁）回援，最后失约未见",
-   "persona": null,
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "persona": {
+    "appearance": "中年道士模样，剑眉星目，宽脸厚肩，一身黄白参差的道袍，静立时自有一股浓厚压力。",
+    "personality": [
+     "话语简练沉凝，声音沉重有磁性",
+     "对贵族态度强硬，不为世家姿态所动",
+     "善斡旋大局，两害相权取其轻",
+     "高位之上不动声色，必要时有意沉默"
+    ],
+    "motivation": "为落霞与大局谋势，调停南北战局，在果位之变与各方倾轧中保住同门与自家立场。",
+    "arc": "从闭关不出、为同门所倚重的落霞大修，到出关后纵横南北战局的斡旋者，再到广塬天真君座前听讲的顶层人物，最终在天下鏖战中化作有意沉默的高位旁观者。"
+   },
+   "relationships": [
+    {
+     "name": "卫悬因",
+     "id": "weixuanyin",
+     "relation": "落霞同门长辈，称其为小师侄，处处提点约束",
+     "relationType": "sibling"
+    },
+    {
+     "name": "拓跋岐野",
+     "id": "tuobaqiye",
+     "relation": "战局布防上与之协调往来的各方人物",
+     "relationType": "ally"
+    },
+    {
+     "name": "真璀玄君",
+     "relation": "落霞所尊的真君，他在其座前听讲",
+     "relationType": "master"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 1114,
+     "event": "闭关未出，卫悬因自请缨出使，言及其对贵族的态度而众人忌惮"
+    },
+    {
+     "chapter": 1124,
+     "event": "因他迟迟未出关，同门的卫悬因被差遣得窘迫不堪"
+    },
+    {
+     "chapter": 1230,
+     "event": "亲赴卫悬因处商谈南北之事，希望其出手速退蜀军，并斡旋果位之变"
+    },
+    {
+     "chapter": 1397,
+     "event": "被李遂宁评为调动时局之能连自己也要甘拜下风的人物"
+    },
+    {
+     "chapter": 1474,
+     "event": "在广塬天真君座前听讲，身份尊崇令世家真人不及"
+    },
+    {
+     "chapter": 1499,
+     "event": "各方鏖战无援之际，于广塬天中有意沉默"
+    }
+   ],
+   "evidence": [
+    "此人中年模样，剑眉星目，宽脸厚肩，一身黄白参差的道袍（第1230章）",
+    "此人赫然是落霞山修士，姚贯夷（第1230章）",
+    "以他对贵族的态度，岐野道友也不用解释什么了（第1114章）",
+    "早些时候姚贯夷没有出关，你看看他被差遣成什么样子（第1124章）",
+    "小师侄如果再这样口无遮拦，到时候还要牵连你（第1230章）",
+    "据姚贯夷所说，这位真璀玄君与虞氏的缘分很深（第1500章）"
+   ],
    "mentions": 96,
    "chapterCount": 23,
    "firstChapter": 938,
@@ -13620,7 +15634,49 @@
    ],
    "pinyin": "yaoguanyi,yaodaren",
    "oneLinerSafe": "前世姚贯夷前来望月湖之时，素韫真人（李阙宛）不得不接战、提前传讯请昶离真人（李绛迁）回援，最后失约未见",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">姚</text>\n\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">姚</text>\n\n</svg>",
+   "stages": [
+    {
+     "id": "yaoguanyi-s1",
+     "title": "落霞山闭关大修",
+     "chapterStart": 1114,
+     "chapterEnd": 1128,
+     "situation": "长年闭关未出，同门的卫悬因因他不在而被差遣得捉襟见肘；各方提及他对贵族的态度颇为忌惮，其出关与否牵动大局。",
+     "cultivationAt": "神通圆满级别的大真人",
+     "visual": "尚未露面的关中修士，只余各方言语中的忌惮与等待。",
+     "spoiler": false
+    },
+    {
+     "id": "yaoguanyi-s2",
+     "title": "出关斡旋南北战局",
+     "chapterStart": 1160,
+     "chapterEnd": 1261,
+     "situation": "出关后成为南北战局中的关键斡旋者，亲赴卫悬因处陈说利害，调停拓跋岐野、烛魁等人的布防，欲速退西蜀之兵而防明阳。",
+     "cultivationAt": "神通圆满，言语间自带浓厚威压",
+     "visual": "剑眉星目、宽脸厚肩的中年道士，黄白参差道袍，亲自斟茶而气度沉凝。",
+     "spoiler": false
+    },
+    {
+     "id": "yaoguanyi-s3",
+     "title": "广塬天听讲真君",
+     "chapterStart": 1334,
+     "chapterEnd": 1475,
+     "situation": "跻身落霞顶层，能在广塬天真璀玄君座前听讲，身份尊贵远胜一般世家真人，所言足以左右他人对玄君缘分的认知。",
+     "cultivationAt": "神通圆满而近道果之变，于真君座前听讲",
+     "visual": "坐于广塬天中静听的道士身影，为一众真人所仰望。",
+     "spoiler": true
+    },
+    {
+     "id": "yaoguanyi-s4",
+     "title": "鏖战岁月的沉默",
+     "chapterStart": 1485,
+     "chapterEnd": 1511,
+     "situation": "各地鏖战、援手难至之际，他在广塬天中有意保持沉默，冷了下方苦等援兵的真人们的心，成了高位上不动声色的旁观者。",
+     "cultivationAt": "神通圆满级别的大真人",
+     "visual": "广塬天深处沉默不语的道袍身影，任下方鏖战不休。",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "xiaoguitu",
@@ -13671,10 +15727,77 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "都仙道客卿，披蓑衣的刀客（蓑衣为练气级别自家炼制），散修出身（草根散修能达到的巅峰，寻常族修筑基非其对手）…",
-   "persona": null,
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "persona": {
+    "appearance": "常年戴斗笠的男子，腰悬长刀，刀出时庚金之光凛然；晚年风尘仆仆、年岁渐老，神态愈发恭谨。",
+    "personality": [
+     "沉稳冷静，极少失态",
+     "深知客卿分寸，说话尽量客气",
+     "敏于察势，能嗅到门内异样气息",
+     "识时务，败后安然归降侍奉新主"
+    ],
+    "motivation": "散修出身、无道统底蕴，只求在客卿之位立足护身；暮年问道无望，转而为后裔谋出路。",
+    "arc": "从都仙道的客卿护法，到战场上落败归降李家，再成为得罪人多、只能谨守本分的孤臣老仆，锋芒尽敛，把余生的希望寄托在子孙身上。"
+   },
+   "relationships": [
+    {
+     "name": "李周巍",
+     "id": "lizhouwei",
+     "relation": "先为战场敌手，后为其收用的降臣",
+     "relationType": "foe"
+    },
+    {
+     "name": "管龚霄",
+     "id": "guangongxiao",
+     "relation": "都仙道嫡系上官，曾随其征战",
+     "relationType": "master"
+    },
+    {
+     "name": "李绛迁",
+     "id": "lijiangqian",
+     "relation": "归降后侍奉的李家真人，为其出使传讯",
+     "relationType": "master"
+    },
+    {
+     "name": "宋云白",
+     "id": "songyunbai",
+     "relation": "都仙道同门使者",
+     "relationType": "ally"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 717,
+     "event": "以客卿护法身份随都仙道众人赴李家，就密云、浮云之争与李明宫、李承炀交涉"
+    },
+    {
+     "chapter": 729,
+     "event": "随管龚霄出战李家，以刀法对阵李周巍，落入下风"
+    },
+    {
+     "chapter": 854,
+     "event": "奉都仙道之命赴李家澄清二伯被杀一事，管龚霄为此写信辩解"
+    },
+    {
+     "chapter": 1111,
+     "event": "都仙道嫡系闭关、客卿上位之际奉命启阵迎敌，再见威压诸修的李周巍，心中暗沉"
+    },
+    {
+     "chapter": 1113,
+     "event": "被召至邺桧真人洞府之外候命，惶恐不敢抬头"
+    },
+    {
+     "chapter": 1218,
+     "event": "由江淮返回李家山间，向李绛迁回禀司徒霍闭关之讯"
+    }
+   ],
+   "evidence": [
+    "在下都仙道公孙柏范，见过三位仙族贵裔（第717章）",
+    "这公孙柏范无疑是客卿护法一类的身份（第717章）",
+    "公孙柏范虽然刀法精湛，可他一介散修出身（第729章）",
+    "公孙柏范素来沉稳冷静，极少有失态之时（第1111章）",
+    "他进步神速，从筑基中期爬到了筑基巅峰（第1111章）",
+    "他又是李周巍收来的降臣，算是个孤臣（第1218章）"
+   ],
    "mentions": 95,
    "chapterCount": 23,
    "firstChapter": 717,
@@ -13687,7 +15810,49 @@
    ],
    "pinyin": "gongsunbaifan",
    "oneLinerSafe": "都仙道客卿，披蓑衣的刀客（蓑衣为练气级别自家炼制），散修出身（草根散修能达到的巅峰，寻常族修筑基非其对手）…",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">公</text>\n\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">公</text>\n\n</svg>",
+   "stages": [
+    {
+     "id": "gongsunbaifan-s1",
+     "title": "都仙道客卿护法",
+     "chapterStart": 717,
+     "chapterEnd": 743,
+     "situation": "以都仙道客卿护法身份随嫡系赴李家紫府之贺，就密云、浮云两家与李家的冲突出面交涉，言辞客气却立场受限，随后卷入双方对峙与战事。",
+     "cultivationAt": "筑基修士，擅庚金刀法，散修出身",
+     "visual": "戴斗笠的男子，腰间悬长刀，出手时亮出一片庚金之光，雷霆真火随之而动。",
+     "spoiler": false
+    },
+    {
+     "id": "gongsunbaifan-s2",
+     "title": "随军征战与奔走周旋",
+     "chapterStart": 766,
+     "chapterEnd": 884,
+     "situation": "随管龚霄等人都仙道一系与李家对阵，以刀法迎战李周巍等人落于下风；后又奉命赴李家澄清都仙道与二伯被杀一事的干系，奔走两方之间。",
+     "cultivationAt": "筑基中期",
+     "visual": "战场上长刀连架长戟，周身乌焰与术法交错的乱军之中独自撑持。",
+     "spoiler": false
+    },
+    {
+     "id": "gongsunbaifan-s3",
+     "title": "都仙道式微，阵前识势",
+     "chapterStart": 1111,
+     "chapterEnd": 1113,
+     "situation": "管氏嫡系闭关不出，客卿渐掌门内权力，他嗅到异样气息却无可奈何；敌军压境时奉命启阵，再见已功成威压诸修的李周巍，深知大势已去。",
+     "cultivationAt": "筑基巅峰，进无可进",
+     "visual": "黑衣男子跪伏大殿最低一阶，头顶血云蔽日，阵法光影渐透出天际威容。",
+     "spoiler": true
+    },
+    {
+     "id": "gongsunbaifan-s4",
+     "title": "李家孤臣，暮年托后",
+     "chapterStart": 1181,
+     "chapterEnd": 1231,
+     "situation": "归降后成为李周巍门下降臣，因旧日与南边交手得罪人多而自居孤臣，年岁渐长、问道无望，收心为李绛迁奔走江淮，把心思落在后裔身上。",
+     "cultivationAt": "筑基巅峰，未得问道神通之机",
+     "visual": "风尘仆仆的老客卿，在山间低头恭声回禀，眉发间尽是仆仆旅色。",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "sunbaifan",
@@ -13872,10 +16037,89 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "女真人，一身白色道服、清丽可人、翩翩婷婷",
-   "persona": null,
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "persona": {
+    "appearance": "声音清冷的道姑，身后常浮一颗宝珠，动牝水之光与清晖。",
+    "personality": [
+     "性子极好，对妖对仙一视同仁",
+     "乐善好施，肯亲自为人施符诊救",
+     "不擅斗法而不失底蕴，临阵不乱",
+     "议事单刀直入，待人却有拒人千里之势"
+    ],
+    "motivation": "以牝水道统济物利人，借龙属之谊稳立足东海，早备丹药志在参紫。",
+    "arc": "由备海长流山的乐善好施道姑，到与白麒麟并肩斗法的紫府中期真人，再到被称夫人的海上聚议要角。"
+   },
+   "relationships": [
+    {
+     "name": "备海龙王",
+     "id": "beihailongwang",
+     "relation": "交谊深厚被讥作备海夫人，东方嗣云嫉恨其抢先，封于备海",
+     "relationType": "spouse"
+    },
+    {
+     "name": "李周巍",
+     "id": "lizhouwei",
+     "relation": "并肩对敌的人间白麒麟",
+     "relationType": "ally"
+    },
+    {
+     "name": "李曦明",
+     "id": "liximing",
+     "relation": "赠丹论事的道友，共赴海上之约",
+     "relationType": "ally"
+    },
+    {
+     "name": "常昀",
+     "id": "changyun",
+     "relation": "曾与之斗法的二神通真人",
+     "relationType": "foe"
+    },
+    {
+     "name": "善柏",
+     "id": "shanbai",
+     "relation": "一同为老人诊脉施救的道友",
+     "relationType": "ally"
+    },
+    {
+     "name": "刘长迭",
+     "id": "liuchangdie",
+     "relation": "施救现场同在的真人",
+     "relationType": "ally"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 706,
+     "event": "被人举荐为东海备海长流山上乐善好施的牝水道姑"
+    },
+    {
+     "chapter": 816,
+     "event": "长流山坊市为备海妖物提供交易之地，其好性情传扬"
+    },
+    {
+     "chapter": 978,
+     "event": "空中现身撒牝水之光，与常昀一方对峙，遭备海夫人之讥"
+    },
+    {
+     "chapter": 1127,
+     "event": "以牝水符光平复老人心境，收下天一吐萃丹"
+    },
+    {
+     "chapter": 1206,
+     "event": "以天一淳元、无丈水火炼丹，为参紫早做准备"
+    },
+    {
+     "chapter": 1465,
+     "event": "现身海上聚议，与众真人候候浅紫光辉三月"
+    }
+   ],
+   "evidence": [
+    "山上的湘淳道姑修行牝水，是个乐善好施的（第706章）",
+    "听闻叫湘淳真人，她性子极好，对妖对仙都一视同仁（第816章）",
+    "湘淳道姑往着空中一站，身后浮现宝珠（第978章）",
+    "湘淳真人则调配牝水，符纸摇曳（第1127章）",
+    "夫人便是牝水（第1220章）",
+    "湘淳先是向他点头，这才单刀直入、轻描淡写的道（第1465章）"
+   ],
    "mentions": 107,
    "chapterCount": 20,
    "firstChapter": 706,
@@ -13888,7 +16132,49 @@
    ],
    "pinyin": "xiangchun,xiangchundaogu,xiangchunzhenren",
    "oneLinerSafe": "女真人，一身白色道服、清丽可人、翩翩婷婷",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">湘</text>\n\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"66\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">湘</text>\n\n</svg>",
+   "stages": [
+    {
+     "id": "xiangchun-s1",
+     "title": "长流山牝水道姑",
+     "chapterStart": 706,
+     "chapterEnd": 818,
+     "situation": "修行牝水的紫府真人，山门在东海备海附近的长流山，山下开有坊市，对妖对仙一视同仁，乐善好施，与备海龙王交好。",
+     "cultivationAt": "紫府中期，牝水道统",
+     "visual": "立于空中、身后浮现宝珠的道姑，撒下牝水之光，声音清冷。",
+     "spoiler": false
+    },
+    {
+     "id": "xiangchun-s2",
+     "title": "与白麒麟并肩斗法",
+     "chapterStart": 978,
+     "chapterEnd": 982,
+     "situation": "因龙属渊源介入争夺，与李周巍一同面对常昀真人与宗嫦，遭『备海夫人』讥讽而尴尬，以宝珠清晖扫去迷障。",
+     "cultivationAt": "紫府中期",
+     "visual": "身后宝珠旋转放出清晖之光的道姑，道统不擅斗法而底蕴深厚。",
+     "spoiler": false
+    },
+    {
+     "id": "xiangchun-s3",
+     "title": "济世施符，谋参紫",
+     "chapterStart": 1127,
+     "chapterEnd": 1220,
+     "situation": "以牝水配符平复老人心境，得赠天一吐萃丹；早早以天一淳元、无丈水火炼丹，为参紫筹备，志在必得；行迹被东方嗣云盯上。",
+     "cultivationAt": "紫府中期",
+     "visual": "袖中取符、调配牝水的温和道姑，低眉细语、委婉持重。",
+     "spoiler": false
+    },
+    {
+     "id": "xiangchun-s4",
+     "title": "海上聚议的湘淳夫人",
+     "chapterStart": 1465,
+     "chapterEnd": 1465,
+     "situation": "以夫人之身现身海上，遣走道渑，单刀直入议事，与众人候于海上三月，静待浅紫色光辉浮现。",
+     "cultivationAt": "紫府中期",
+     "visual": "拒人于千里之外的神色，轻描淡写便令告罪退下的夫人。",
+     "spoiler": false
+    }
+   ]
   },
   {
    "id": "zipei",
@@ -14455,10 +16741,86 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "在南疆当场镇压碧馥一系会引来其出手",
-   "persona": null,
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "persona": {
+    "appearance": "常作少年之相，衣物如鳞片泛光彩，眉心碧色，碧色竖瞳；现形时为巨大蛟躯。",
+    "personality": [
+     "老而狡，底牌层出不穷",
+     "眼中轻蔑，视来犯者为不长眼之辈",
+     "广交道友，擅长以丹药结纳南疆妖物",
+     "临大难则惶，预感灾气便掐指自查"
+    ],
+    "motivation": "坐拥南疆山水与六道血池，以炼丹与渌水神通延续老蛟气数，称霸一方。",
+    "arc": "从作威作福数百年的紫府巅峰妖王，到被李氏两百年仇怨锁定，终于碧馥山一战中宝物齐下、法力倾泄而亡。"
+   },
+   "relationships": [
+    {
+     "name": "李周巍",
+     "id": "lizhouwei",
+     "relation": "立誓诛杀他的李家魏王，最终亲手了结此仇",
+     "relationType": "foe"
+    },
+    {
+     "name": "李曦明",
+     "id": "liximing",
+     "relation": "李氏主事真人之一，蓄谋除妖多年",
+     "relationType": "foe"
+    },
+    {
+     "name": "李玄宣",
+     "id": "lixuanxuan",
+     "relation": "李家老大人，对其恨意深重",
+     "relationType": "foe"
+    },
+    {
+     "name": "李尺泾",
+     "id": "lichijing",
+     "relation": "曾受其毒手的李家子弟，李氏非杀不可之由",
+     "relationType": "foe"
+    },
+    {
+     "name": "掾趸",
+     "relation": "拉拢数家妖王与其抗衡的掾趸山主，死后接掌南疆",
+     "relationType": "foe"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 669,
+     "event": "身份揭晓：真螭九子后裔，祖辈尸身犹塞朱渌海底，遂不敢往东海"
+    },
+    {
+     "chapter": 921,
+     "event": "以擅炼丹闻名，南疆妖物纷纷往投"
+    },
+    {
+     "chapter": 993,
+     "event": "降下渌海，与李家仇怨再添一笔"
+    },
+    {
+     "chapter": 1031,
+     "event": "李周巍立誓必杀参渌馥"
+    },
+    {
+     "chapter": 1243,
+     "event": "其与大真人旧事被曲巳一脉道出，李氏必杀之心益坚"
+    },
+    {
+     "chapter": 1444,
+     "event": "李周巍携衔蝉等打上碧馥山，令其下山受死"
+    },
+    {
+     "chapter": 1449,
+     "event": "被诛杀，数百年血业随声息断绝而了结"
+    }
+   ],
+   "evidence": [
+    "南疆妖王，紫府巅峰的碧馥山主，参渌馥。（第669章）",
+    "碧馥山主，极为厉害，名叫参渌馥，又擅长炼丹（第921章）",
+    "参渌馥是实打实神通圆满的大妖（第1442章）",
+    "参渌馥之仇，李氏已记了近两百年（第1442章）",
+    "到山上去，让参渌馥滚下来。（第1444章）",
+    "参渌馥没了声息（第1449章）"
+   ],
    "mentions": 107,
    "chapterCount": 26,
    "firstChapter": 435,
@@ -14475,7 +16837,39 @@
    ],
    "pinyin": "canlufu,bifushanzhu",
    "oneLinerSafe": "在南疆当场镇压碧馥一系会引来其出手",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#3d4a5c\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">参</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#c9d4e0\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">李家</text>\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#3d4a5c\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#c9d4e0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">参</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#c9d4e0\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">李家</text>\n</svg>",
+   "stages": [
+    {
+     "id": "canlufu-s1",
+     "title": "南疆碧馥山主",
+     "chapterStart": 669,
+     "chapterEnd": 993,
+     "situation": "八公子后裔的老蛟，窝居南疆碧馥山作威作福，紫府巅峰、擅长炼丹，广交妖管道友；与李氏结下数百年仇隙，曾降下渌海。",
+     "cultivationAt": "紫府巅峰，神通圆满，渌水一道",
+     "visual": "衣物如鳞片泛光、眉心碧色闪亮的少年之相，碧色竖瞳，山中置深青塘与五人合抱的巨大丹炉。",
+     "spoiler": false
+    },
+    {
+     "id": "canlufu-s2",
+     "title": "李氏必杀名录",
+     "chapterStart": 1031,
+     "chapterEnd": 1243,
+     "situation": "李氏代代相传的仇隙所在，李周巍立誓杀之；李家势大后几番折腾这老妖，各方势力皆知此妖底牌层出不穷。",
+     "cultivationAt": "紫府巅峰，擅疗愈与逃脱之能",
+     "visual": "老而弥妖的碧蛟，手段与道行俱高，被多家真人列于心底必杀名录。",
+     "spoiler": false
+    },
+    {
+     "id": "canlufu-s3",
+     "title": "碧馥山覆灭",
+     "chapterStart": 1444,
+     "chapterEnd": 1449,
+     "situation": "李周巍率众打上山去，六道血池之秘被揭，众宝齐下、银针泄其法力，往生泉亦难挽回，声息断绝；按南疆规矩李周巍接掌南疆。",
+     "cultivationAt": "紫府巅峰（殒落）",
+     "visual": "巨大蛟躯疲于奔命，三根银针扎在蛟躯上迸出赤黑火焰，蛟首被天门死死卡住。",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "lijiman",
@@ -20652,10 +23046,80 @@
    "cultivation": "",
    "status": "",
    "oneLiner": "李周巍最早面见过的人物（『从最早的面见杨天衙，到后来咸湖一役与刘白自裁』，由此渐有了解阴司局势）",
-   "persona": null,
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "persona": {
+    "appearance": "眼睛幽幽妖异、可化作漆黑竖瞳与深邃墨色的黑衣男子，隐现于黑暗之中。",
+    "personality": [
+     "看戏一般旁观，引而不发",
+     "见机极快，认定可图便毫不犹豫倒戈",
+     "言辞简淡，一句不劳插手尽显强势",
+     "算路连环，惯于借势布局"
+    ],
+    "motivation": "为阴司与杨家谋取真炁之位，并于水德轮变中押注牝水，抢占先手。",
+    "arc": "由江南传闻中的浙南司主杨判，到现身拦下龙使的阴司判官，再到倒戈牝水搅动北方洞天的幕后推手。"
+   },
+   "relationships": [
+    {
+     "name": "萧初庭",
+     "id": "xiaochuting",
+     "relation": "牝水证道关键人物，杨判倒戈所支持的对象",
+     "relationType": "ally"
+    },
+    {
+     "name": "东方合云",
+     "id": "dongfangheyun",
+     "relation": "龙君使者，于大陵川被其拦下，扬言他一人拦不住",
+     "relationType": "foe"
+    },
+    {
+     "name": "杨家",
+     "relation": "出身的世家，得其阴司支持而志在真炁之位",
+     "relationType": "ally"
+    },
+    {
+     "name": "张贵",
+     "relation": "奉命出使李家的五方使者，被视为其人手",
+     "relationType": "ally"
+    },
+    {
+     "name": "王隆",
+     "relation": "奉命出使李家的五方使者，被视为其人手",
+     "relationType": "ally"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 503,
+     "event": "早年访友玄兜，相谈甚欢，来客因他研得瞳法并记于册"
+    },
+    {
+     "chapter": 988,
+     "event": "杨家得阴司支持，其人只差一场东风便可图真炁之位"
+    },
+    {
+     "chapter": 1009,
+     "event": "遣张贵王隆两位五方使者到李家，透露杨家有紫府"
+    },
+    {
+     "chapter": 1326,
+     "event": "大陵川事起，倒戈支持牝水，拦下东方合云"
+    },
+    {
+     "chapter": 1405,
+     "event": "北方越序之举被视为阳谋报复，落霞真君侧目"
+    },
+    {
+     "chapter": 1484,
+     "event": "被指利用来客搅动北方洞天，并引入滁仪天"
+    }
+   ],
+   "evidence": [
+    "见幽阴司判杨金新，相谈甚欢（第503章）",
+    "杨判就是浙南司的主人（第1009章）",
+    "杨天衙——或者说杨判。（第1325章）",
+    "此间之事与螭裔无干（第1326章）",
+    "杨金新亦毫不犹豫地倒戈（第1326章）",
+    "杨金新先是利用我搅动了北方的洞天（第1484章）"
+   ],
    "mentions": 106,
    "chapterCount": 28,
    "firstChapter": 44,
@@ -20676,7 +23140,39 @@
    ],
    "pinyin": "yangtianya,yangjinxin,yangpan,naweiyangpan",
    "oneLinerSafe": "李周巍最早面见过的人物（『从最早的面见杨天衙，到后来咸湖一役与刘白自裁』，由此渐有了解阴司局势）",
-   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">杨</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#d6e4f0\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">杨家</text>\n</svg>"
+   "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#2f5d8a\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d6e4f0\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">杨</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#d6e4f0\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">杨家</text>\n</svg>",
+   "stages": [
+    {
+     "id": "yangtianya-s1",
+     "title": "幽阴司判，浙南之主",
+     "chapterStart": 503,
+     "chapterEnd": 1009,
+     "situation": "以幽阴司判官身份行走江南，传闻为浙南司主人，主管紫府身陨异象与金性；遣五方使者张贵王隆向李家示好，助杨家图谋真炁之位。",
+     "cultivationAt": "阴司判官，神通诡异",
+     "visual": "眼睛幽幽、瞳法多变的黑衣身影，隐于黑暗中凝视来客。",
+     "spoiler": false
+    },
+    {
+     "id": "yangtianya-s2",
+     "title": "杨天衙现真容",
+     "chapterStart": 1313,
+     "chapterEnd": 1327,
+     "situation": "以杨天衙之名现身，实为杨判杨金新；于大陵川一事中倒向牝水，以墨色深瞳与神妙勾连拦下龙使东方合云。",
+     "cultivationAt": "阴司判官",
+     "visual": "竖瞳化作深邃墨色，掐玄印而立，面容被白色光芒破开的阴司鬼神之相。",
+     "spoiler": true
+    },
+    {
+     "id": "yangtianya-s3",
+     "title": "倒戈牝水，落霞侧目",
+     "chapterStart": 1405,
+     "chapterEnd": 1484,
+     "situation": "在北方见机行事、越过本该有的次序果断支持牝水，被视为指向他的阳谋报复；又借人搅动北方洞天、引入滁仪天。",
+     "cultivationAt": "阴司判官",
+     "visual": "算路深远的幕后执棋人，一言不发地布下连环引线。",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "ninghemian",
