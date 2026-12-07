@@ -496,7 +496,6 @@
    "yuntianxiao": "云天啸",
    "yuzitong": "余子童",
    "zhangkui": "张奎",
-   "zhangtie": "张铁",
    "zhangxiuer": "张袖儿",
    "zhiyangshangren": "至阳上人",
    "zhonglingdao": "钟灵道",
@@ -518,7 +517,6 @@
    "aidemengdun": "埃德蒙顿",
    "aidesakeaogusidou": "埃德萨克·奥古斯都",
    "aidewennaaidehuazi": "艾德雯娜·爱德华兹",
-   "aierlan": "艾尔兰",
    "aierlankage": "艾尔兰·卡格",
    "ailaiketelazhujiao": "埃莱克特拉主教",
    "ailunkeruisi": "艾伦·克瑞斯",
@@ -558,7 +556,6 @@
    "baobo": "鲍勃",
    "baolideerlao": "鲍利·德尔劳",
    "beiernadaigusitafu": "贝尔纳黛·古斯塔夫",
-   "beifuzhishen": "被缚之神",
    "beilakesi": "贝拉科斯",
    "biertebailandu": "比尔特·白兰度",
    "bodemasitan": "伯德·马斯坦",
@@ -590,7 +587,6 @@
    "enzuo": "恩佐",
    "fabuti": "法布提",
    "feier": "菲尔",
-   "fengbaozhizhu": "风暴之主",
    "foersiwoer": "佛尔思·沃尔",
    "fulai": "弗莱",
    "fulaiteken": "福莱特·肯",
@@ -637,7 +633,6 @@
    "katelinnapeilai": "卡特琳娜·佩莱",
    "kaweituwa": "卡维图瓦",
    "kaximiaodela": "卡西米·奥德拉",
-   "keenli": "科恩黎",
    "keenlihuaite": "科恩黎·怀特",
    "kelaienmoleidi": "克莱恩·莫雷蒂",
    "keleisitaisaixima": "克雷斯泰·塞西玛",
@@ -681,7 +676,6 @@
    "luoshan": "罗珊",
    "luoweiya": "洛薇雅",
    "luoyaolaiting": "洛耀·莱汀",
-   "luoyi": "罗伊",
    "luoyijin": "罗伊·金",
    "luoyiweilingdun": "罗伊·威灵顿",
    "lusibatuoli": "鲁斯·巴托里",
@@ -747,7 +741,6 @@
    "situyate": "斯图亚特",
    "sumingzhihuan": "宿命之环",
    "suniyasuoliemu": "苏尼亚索列姆",
-   "suolun": "索伦",
    "suolunaiyinhuoenmeidiqi": "索伦·艾因霍恩·梅迪奇",
    "suoluomen": "所罗门",
    "suosite": "索斯特",
@@ -807,8 +800,6 @@
    "yinnixianzhe": "隐匿贤者",
    "yinsizangeweier": "因斯·赞格威尔",
    "yisilanteaoxisilaika": "伊思兰特·奥西斯莱卡",
-   "yonghenglieyang": "永恒烈阳",
-   "yougesisidiyanuo": "尤格斯·斯蒂亚诺",
    "youlisian": "尤里斯安",
    "yuanchujie": "原初饥饿",
    "yuanchushangdi": "原初上帝",
@@ -993,9 +984,7 @@
    "beihailongwang": "备海龙王",
    "beijia": "北嘉",
    "beiyaoniangniang": "北曜娘娘",
-   "bifushanzhu": "碧馥山主",
    "biyuzhuang": "毕钰妆",
-   "buzizhenren": "步梓真人",
    "canlufu": "参渌馥",
    "caotingwen": "曹廷文",
    "caoyangxuan": "曹阳暄",
@@ -1005,9 +994,6 @@
    "changtangxianjun": "长塘仙君",
    "changxi": "长奚",
    "changxiao": "长霄",
-   "changxiaozhenren": "长霄真人",
-   "changxiaozi": "长霄子",
-   "changxizhenren": "长奚真人",
    "changyun": "常昀",
    "chenchui": "陈垂",
    "chendonghe": "陈冬河",
@@ -1023,7 +1009,6 @@
    "chengyan": "成言",
    "chengyun": "称昀",
    "chengzhe": "承折",
-   "chengzhenren": "程真人",
    "chenlaozhenren": "陈老真人",
    "chenmufeng": "陈睦峰",
    "chenqiushui": "陈求水",
@@ -1036,7 +1021,6 @@
    "chenxuanyu": "陈铉豫",
    "chenyang": "陈鸯",
    "chenyin": "陈胤",
-   "chenzhenren": "陈真人",
    "chibuzi": "迟步梓",
    "chichuilianmin": "持锤怜愍",
    "chifubo": "迟符泊",
@@ -1104,7 +1088,6 @@
    "dongfangyou": "东方游",
    "dongfangyuezhu": "东方月诸",
    "donghua": "洞骅",
-   "donghuazhenren": "洞骅真人",
    "donglizhenren": "东离真人",
    "doufuren": "窦夫人",
    "doulaoye": "窦老爷",
@@ -1219,14 +1202,11 @@
    "jinguang": "噤光",
    "jingzhan": "净盏",
    "jinlian": "堇莲",
-   "jinlianmohe": "堇莲摩诃",
    "jinxi": "噤犀",
    "jinyinanzi": "金衣男子",
    "jinyuzongzifuxiushi": "金羽宗紫府修士",
-   "junjianzhenren": "钧蹇真人",
    "kangchengzhi": "康承芝",
    "kanxilaohan": "看戏老汉",
-   "kanxuyu": "阚絮雨",
    "kanziyan": "阚紫烟",
    "kongguli": "孔孤离",
    "konggumo": "孔孤漠",
@@ -1244,7 +1224,6 @@
    "kuanghong": "况泓",
    "kuanghongzhenren": "况泓真人",
    "kuangyu": "况雨",
-   "kuangyuzhenren": "况雨真人",
    "kuiqi": "奎祈",
    "langyao": "狼妖",
    "laodao": "老道",
@@ -1271,9 +1250,6 @@
    "ligenshui": "李根水",
    "lijiagunai": "李家姑奶",
    "lijiangao": "李绛遨",
-   "lijiangchun": "李绛淳",
-   "lijiangliang": "李绛梁",
-   "lijianglong": "李绛垄",
    "lijiangnian": "李绛年",
    "lijiangqian": "李绛迁",
    "lijiangqun": "李江群",
@@ -1282,7 +1258,6 @@
    "lijiangzong": "李绛宗",
    "lijiataishugong": "李家太叔公",
    "lijiman": "李寄蛮",
-   "lijingtian": "李景恬",
    "limei": "李袂",
    "liminggong": "李明宫",
    "liminghuang": "李明煌",
@@ -1309,7 +1284,6 @@
    "liqingduo": "李青铎",
    "liqinggong": "李青功",
    "liqinghong": "李清虹",
-   "liqingxiao": "李清晓",
    "liqiuyang": "李秋阳",
    "liquantao": "李泉涛",
    "liquewan": "李阙宛",
@@ -1328,9 +1302,7 @@
    "liuduhu": "刘都护",
    "liulinfeng": "柳林峰",
    "liulinyun": "柳林云",
-   "liuqianbei": "刘前辈",
    "liurouxuan": "柳柔绚",
-   "liushi": "柳氏",
    "liwen": "李汶",
    "liwushao": "李乌梢",
    "lixiangping": "李项平",
@@ -1377,8 +1349,6 @@
    "luozangmulv": "罗臧木闾",
    "lupingyuan": "卢平远",
    "lushui": "渌水",
-   "lushuidaren": "渌水大人",
-   "lushuizhenjun": "渌水真君",
    "lusisi": "卢思嗣",
    "luwanrong": "卢婉容",
    "luxi": "陆赥",
@@ -1396,14 +1366,12 @@
    "miaoshui": "妙水",
    "miaoye": "苗邺",
    "miaoyetang": "苗邺镗",
-   "minghuang": "明煌",
    "minghui": "明慧",
    "mingyangjin": "明阳金",
    "mochen": "莫沉",
    "modou": "摩都",
    "moyinanzi": "墨衣男子",
    "mudenvxiu": "木德女修",
-   "mujiaoman": "木焦蛮",
    "murongdechang": "慕容得常",
    "murongweidian": "慕容尾殿",
    "murongxia": "慕容夏",
@@ -1438,19 +1406,16 @@
    "qimulianmin": "七目怜愍",
    "qingchizonglaozu": "青池宗老祖",
    "qingdu": "青杜",
-   "qinghuzhenren": "青忽真人",
    "qingjifang": "庆济方",
    "qingxiao": "清晓",
    "qingxuan": "青宣",
    "qingyan": "青衍",
-   "qingyanyaowang": "青衍妖王",
    "qingyinvzi": "青衣女子",
    "qingyuqian": "青谕遣",
    "qingzhuo": "庆濯",
    "qiue": "裘峨",
    "qiuji": "裘籍",
    "qiushui": "秋水",
-   "qiushuizhenren": "秋水真人",
    "qiwang": "戚望",
    "qiyan": "戚延",
    "quanwushanhuyao": "泉屋山虎妖",
@@ -1459,7 +1424,6 @@
    "qubushi": "曲不识",
    "queliyu": "雀鲤鱼",
    "queliyudaren": "雀鲤鱼大人",
-   "queyi": "阙宜",
    "qutan": "瞿滩",
    "quwo": "屈斡",
    "renpingan": "任平安",
@@ -1471,7 +1435,6 @@
    "shamoli": "唦摩里",
    "shamoli2": "沙摩里",
    "shanbai": "善柏",
-   "shanbaizhenren": "善柏真人",
    "shangdong": "上鸫",
    "shangduizhushiren": "商队主事人",
    "shangguanshidezhenren": "上官氏的真人",
@@ -1493,9 +1456,6 @@
    "shouchangguicha": "瘦长鬼差",
    "shubiaowan": "舒彪纨",
    "shudi": "蜀帝",
-   "shuifuxianguan": "水府仙官",
-   "siboxiu": "司伯休",
-   "simaboxiu": "司马伯休",
    "simaxun": "司马勋",
    "simayuanli": "司马元礼",
    "situbiao": "司徒表",
@@ -1509,12 +1469,10 @@
    "siyuanbai": "司元白",
    "siyuanlan": "司原岚",
    "siyuanli": "司元礼",
-   "songdi": "宋帝",
    "songxindechihu": "送信的赤狐",
    "songyatangdefuren": "送鸭汤的妇人",
    "songyunbai": "宋云白",
    "suiguan": "隋观",
-   "suiguanzhenren": "隋观真人",
    "sujun": "苏钧",
    "sumian": "素免",
    "sunbai": "孙柏",
@@ -1522,8 +1480,6 @@
    "sunlaozhenren": "孙老真人",
    "suyan": "苏晏",
    "suyinvzi": "素衣女子",
-   "suyunzhenren": "素韫真人",
-   "suzhenren": "苏真人",
    "taixu": "太栩",
    "taixuzhenjun": "太栩真君",
    "taiyuan": "太元",
@@ -1531,20 +1487,16 @@
    "taiyue": "太越",
    "taizhu": "太祝",
    "tangjing": "唐经",
-   "tangshedou": "唐摄都",
    "tangshejun": "唐摄郡",
    "tangshengjun": "唐生钧",
-   "tangyuanwu": "唐元乌",
    "taojiexing": "陶介杏",
    "taoping": "陶萍",
    "taoshitao": "陶识焘",
    "tianhuo": "天霍",
-   "tianhuozhenren": "天霍真人",
    "tianjue": "天觉",
    "tianlangzhi": "天琅骘",
    "tianling": "田陵",
    "tianque": "天炔",
-   "tianquezhenren": "天炔真人",
    "tianrong": "田荣",
    "tianshoushui": "田守水",
    "tianwan": "天宛",
@@ -1556,7 +1508,6 @@
    "tianzhidayao": "天雉大妖",
    "tianzhongqing": "田仲青",
    "tinglan": "汀兰",
-   "tinglanzhenren": "汀兰真人",
    "tingyun": "婷云",
    "tongxinlizhuren": "同心樆主人",
    "tongxuanzhuren": "通玄主人",
@@ -1585,7 +1536,6 @@
    "wanyuankai": "万元凯",
    "wanyujianmendezhongniannanzi": "万昱剑门的中年男子",
    "weidanying": "卫丹莺",
-   "weidi": "魏帝",
    "weigongdi": "魏恭帝",
    "weiguanyan": "卫观筵",
    "weimingqian": "魏明乾",
@@ -1600,8 +1550,6 @@
    "xialaosizhu": "夏老寺主",
    "xianfuchuanren": "仙府传人",
    "xiangchun": "湘淳",
-   "xiangchunzhenren": "湘淳真人",
-   "xianjian": "仙鉴",
    "xianyao": "献珧",
    "xianyaozhenren": "献珧真人",
    "xiaochuchou": "萧初筹",
@@ -1613,7 +1561,6 @@
    "xiaojinzhenjun": "逍金真君",
    "xiaojiuqing": "萧久庆",
    "xiaoruyu": "萧如誉",
-   "xiaowangjianxian": "小王剑仙",
    "xiaoxian": "萧宪",
    "xiaoxianyou": "萧衔忧",
    "xiaoyongling": "萧雍灵",
@@ -1653,10 +1600,7 @@
    "yanchuan": "燕川",
    "yandushui": "燕渡水",
    "yangchi": "阳瞝",
-   "yangjiangjun": "杨将军",
-   "yangjinxin": "杨金新",
    "yangjiong": "杨炯",
-   "yangpan": "杨判",
    "yangruiyi": "杨锐仪",
    "yangruizao": "杨锐藻",
    "yangtianya": "杨天衙",
@@ -1665,7 +1609,6 @@
    "yangya": "阳崖",
    "yangzhuo": "杨浞",
    "yanhu": "燕虎",
-   "yanjianxiao": "颜见霄",
    "yaoguanyi": "姚贯夷",
    "yechengfu": "叶承福",
    "yegui": "邺桧",
@@ -1673,10 +1616,8 @@
    "yinghebai": "应河白",
    "yingkedeyaolu": "迎客的妖鹿",
    "yingyuanzhenren": "颍原真人",
-   "yingze": "盈昃",
    "yinjuexi": "尹觉戏",
    "yinxinsanren": "阴枔散人",
-   "yuanbianzhenren": "远变真人",
    "yuanchengdun": "袁成盾",
    "yuanchengzhao": "袁成照",
    "yuandaozhenren": "元道真人",
@@ -1689,11 +1630,9 @@
    "yuanlicheng": "袁立成",
    "yuanshang": "元商",
    "yuansu": "元素",
-   "yuansuzhenren": "元素真人",
    "yuantuan": "袁湍",
    "yuanwuzhenren": "元乌真人",
    "yuanxiu": "元修",
-   "yuanyun": "渊云",
    "yudazhenren": "虞大真人",
    "yuer": "玉儿",
    "yufuyu": "于富宇",
@@ -1722,8 +1661,6 @@
    "zhanggui": "张贵",
    "zhanghuaide": "张怀德",
    "zhanglingshu": "张灵舒",
-   "zhangqiushui": "张秋水",
-   "zhangyun": "张允",
    "zhaotinggui": "赵停归",
    "zhaozhaowuhuangdi": "赵昭武皇帝",
    "zheli": "柘离",
@@ -1743,7 +1680,6 @@
    "zimudazhenren": "紫霂大真人",
    "zimuzhenren": "紫霂真人",
    "zipei": "紫霈",
-   "zipeizhenren": "紫霈真人",
    "zixuan": "觜玄",
    "ziyan2": "紫烟",
    "zongchang": "宗嫦",
@@ -1945,6 +1881,330 @@
    "doushi": {
     "into": "doufuren",
     "name": "窦氏",
+    "at": "2026-12-07"
+   },
+   "tinglanzhenren": {
+    "into": "tinglan",
+    "name": "汀兰真人",
+    "at": "2026-12-07"
+   },
+   "changxizhenren": {
+    "into": "changxi",
+    "name": "长奚真人",
+    "at": "2026-12-07"
+   },
+   "minghuang": {
+    "into": "lizhouwei",
+    "name": "明煌",
+    "at": "2026-12-07"
+   },
+   "lijiangliang": {
+    "into": "jiangliang",
+    "name": "李绛梁",
+    "at": "2026-12-07"
+   },
+   "donghuazhenren": {
+    "into": "lijiangqun",
+    "name": "洞骅真人",
+    "at": "2026-12-07"
+   },
+   "buzizhenren": {
+    "into": "chibuzi",
+    "name": "步梓真人",
+    "at": "2026-12-07"
+   },
+   "qinghuzhenren": {
+    "into": "simayuanli",
+    "name": "青忽真人",
+    "at": "2026-12-07"
+   },
+   "zipeizhenren": {
+    "into": "zipei",
+    "name": "紫霈真人",
+    "at": "2026-12-07"
+   },
+   "kanxuyu": {
+    "into": "zipei",
+    "name": "阚絮雨",
+    "at": "2026-12-07"
+   },
+   "yangjinxin": {
+    "into": "yangtianya",
+    "name": "杨金新",
+    "at": "2026-12-07"
+   },
+   "yangpan": {
+    "into": "yangtianya",
+    "name": "杨判",
+    "at": "2026-12-07"
+   },
+   "liushi": {
+    "into": "liulinyun",
+    "name": "柳氏",
+    "at": "2026-12-07"
+   },
+   "liuqianbei": {
+    "into": "liuchangdie",
+    "name": "刘前辈",
+    "at": "2026-12-07"
+   },
+   "yuanbianzhenren": {
+    "into": "liuchangdie",
+    "name": "远变真人",
+    "at": "2026-12-07"
+   },
+   "qingyanyaowang": {
+    "into": "qingyan",
+    "name": "青衍妖王",
+    "at": "2026-12-07"
+   },
+   "tangshedou": {
+    "into": "tangshejun",
+    "name": "唐摄都",
+    "at": "2026-12-07"
+   },
+   "tangyuanwu": {
+    "into": "tangshejun",
+    "name": "唐元乌",
+    "at": "2026-12-07"
+   },
+   "kuangyuzhenren": {
+    "into": "kuangyu",
+    "name": "况雨真人",
+    "at": "2026-12-07"
+   },
+   "suiguanzhenren": {
+    "into": "suiguan",
+    "name": "隋观真人",
+    "at": "2026-12-07"
+   },
+   "liqingxiao": {
+    "into": "qingxiao",
+    "name": "李清晓",
+    "at": "2026-12-07"
+   },
+   "zhangyun": {
+    "into": "changyun",
+    "name": "张允",
+    "at": "2026-12-07"
+   },
+   "weidi": {
+    "into": "liqianyuan",
+    "name": "魏帝",
+    "at": "2026-12-07"
+   },
+   "mujiaoman": {
+    "into": "shamoli",
+    "name": "木焦蛮",
+    "at": "2026-12-07"
+   },
+   "qiushuizhenren": {
+    "into": "qiushui",
+    "name": "秋水真人",
+    "at": "2026-12-07"
+   },
+   "zhangqiushui": {
+    "into": "qiushui",
+    "name": "张秋水",
+    "at": "2026-12-07"
+   },
+   "yuansuzhenren": {
+    "into": "yuansu",
+    "name": "元素真人",
+    "at": "2026-12-07"
+   },
+   "xiangchunzhenren": {
+    "into": "xiangchun",
+    "name": "湘淳真人",
+    "at": "2026-12-07"
+   },
+   "xianjian": {
+    "into": "lujiangxian",
+    "name": "仙鉴",
+    "at": "2026-12-07"
+   },
+   "yingze": {
+    "into": "lujiangxian",
+    "name": "盈昃",
+    "at": "2026-12-07"
+   },
+   "lijingtian": {
+    "into": "jingtian",
+    "name": "李景恬",
+    "at": "2026-12-07"
+   },
+   "lijiangchun": {
+    "into": "jiangchun",
+    "name": "李绛淳",
+    "at": "2026-12-07"
+   },
+   "lijianglong": {
+    "into": "jianglong",
+    "name": "李绛垄",
+    "at": "2026-12-07"
+   },
+   "queyi": {
+    "into": "liqueyi",
+    "name": "阙宜",
+    "at": "2026-12-07"
+   },
+   "yuanyun": {
+    "into": "liyuanyun",
+    "name": "渊云",
+    "at": "2026-12-07"
+   },
+   "siboxiu": {
+    "into": "yuanxiu",
+    "name": "司伯休",
+    "at": "2026-12-07"
+   },
+   "simaboxiu": {
+    "into": "yuanxiu",
+    "name": "司马伯休",
+    "at": "2026-12-07"
+   },
+   "jinlianmohe": {
+    "into": "jinlian",
+    "name": "堇莲摩诃",
+    "at": "2026-12-07"
+   },
+   "shanbaizhenren": {
+    "into": "shanbai",
+    "name": "善柏真人",
+    "at": "2026-12-07"
+   },
+   "tianquezhenren": {
+    "into": "tianque",
+    "name": "天炔真人",
+    "at": "2026-12-07"
+   },
+   "tianhuozhenren": {
+    "into": "tianhuo",
+    "name": "天霍真人",
+    "at": "2026-12-07"
+   },
+   "lushuizhenjun": {
+    "into": "duqing",
+    "name": "渌水真君",
+    "at": "2026-12-07"
+   },
+   "lushuidaren": {
+    "into": "duqing",
+    "name": "渌水大人",
+    "at": "2026-12-07"
+   },
+   "yangjiangjun": {
+    "into": "yangruiyi",
+    "name": "杨将军",
+    "at": "2026-12-07"
+   },
+   "suyunzhenren": {
+    "into": "liquewan",
+    "name": "素韫真人",
+    "at": "2026-12-07"
+   },
+   "bifushanzhu": {
+    "into": "canlufu",
+    "name": "碧馥山主",
+    "at": "2026-12-07"
+   },
+   "chenzhenren": {
+    "into": "chenlaozhenren",
+    "name": "陈真人",
+    "at": "2026-12-07"
+   },
+   "junjianzhenren": {
+    "into": "tulongjian",
+    "name": "钧蹇真人",
+    "at": "2026-12-07"
+   },
+   "shuifuxianguan": {
+    "into": "dangjiang",
+    "name": "水府仙官",
+    "at": "2026-12-07"
+   },
+   "xiaowangjianxian": {
+    "into": "wangxun",
+    "name": "小王剑仙",
+    "at": "2026-12-07"
+   },
+   "suzhenren": {
+    "into": "suyan",
+    "name": "苏真人",
+    "at": "2026-12-07"
+   },
+   "chengzhenren": {
+    "into": "chenggao",
+    "name": "程真人",
+    "at": "2026-12-07"
+   },
+   "changxiaozi": {
+    "into": "changxiao",
+    "name": "长霄子",
+    "at": "2026-12-07"
+   },
+   "yanjianxiao": {
+    "into": "changxiao",
+    "name": "颜见霄",
+    "at": "2026-12-07"
+   },
+   "changxiaozhenren": {
+    "into": "changxiao",
+    "name": "长霄真人",
+    "at": "2026-12-07"
+   },
+   "songdi": {
+    "into": "yangzhuo",
+    "name": "宋帝",
+    "at": "2026-12-07"
+   }
+  },
+  "fanrenxiuxianzhuan": {
+   "zhangtie": {
+    "into": "quhun",
+    "name": "张铁",
+    "at": "2026-12-07"
+   }
+  },
+  "guimizhizhu": {
+   "yougesisidiyanuo": {
+    "into": "zhengqiyujixiezhishen",
+    "name": "尤格斯·斯蒂亚诺",
+    "at": "2026-12-07"
+   },
+   "suolun": {
+    "into": "suolunaiyinhuoenmeidiqi",
+    "name": "索伦",
+    "at": "2026-12-07"
+   },
+   "luoyi": {
+    "into": "luoyijin",
+    "name": "罗伊",
+    "at": "2026-12-07"
+   },
+   "yonghenglieyang": {
+    "into": "aosaikusi",
+    "name": "永恒烈阳",
+    "at": "2026-12-07"
+   },
+   "beifuzhishen": {
+    "into": "tuoerzina",
+    "name": "被缚之神",
+    "at": "2026-12-07"
+   },
+   "fengbaozhizhu": {
+    "into": "lieaodeluo",
+    "name": "风暴之主",
+    "at": "2026-12-07"
+   },
+   "keenli": {
+    "into": "keenlihuaite",
+    "name": "科恩黎",
+    "at": "2026-12-07"
+   },
+   "aierlan": {
+    "into": "aierlankage",
+    "name": "艾尔兰",
     "at": "2026-12-07"
    }
   }

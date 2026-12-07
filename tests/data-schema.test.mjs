@@ -105,9 +105,9 @@ assertCommonSchema(gm, '诡秘之主');
 assertCommonSchema(fr, '凡人修仙传');
 
 // ---- 玄鉴专属守护 ----
-test('[玄鉴] 回归守护：790 人 / tier 24-369-397 / 13 势力卡 / 24 张 v2 卡字段', () => {
-  assert.equal(xj.characters.length, 790, '2026-12-07 并掉任氏、窦氏两条重复条目（node analysis/merge-dup-characters.mjs）');
-  assert.deepEqual(xj.stats.tiers, { 1: 24, 2: 369, 3: 397 }, '分层计数要与人物表对得上（三格相加等于人数）');
+test('[玄鉴] 回归守护：735 人 / tier 24-331-380 / 13 势力卡 / 24 张 v2 卡字段', () => {
+  assert.equal(xj.characters.length, 735, '2026-12-07 并掉任氏、窦氏与 64 位同人异名条目（node analysis/merge-dup-characters.mjs）');
+  assert.deepEqual(xj.stats.tiers, { 1: 24, 2: 331, 3: 380 }, '分层计数要与人物表对得上（三格相加等于人数）');
   assert.equal(xj.factionEntities.length, 13, '势力实体卡丢失（build-data 后漏跑 merge-v2）');
   const t1 = xj.characters.filter(c => c.tier === 1);
   assert.equal(t1.length, 24);
@@ -122,9 +122,9 @@ test('[玄鉴] 字辈世代齐全', () => {
 });
 
 // ---- 诡秘专属守护 ----
-test('[诡秘] 回归守护：310 人 / tier 28-65-217 / 22 途径', () => {
-  assert.equal(gm.characters.length, 310);
-  assert.deepEqual(gm.stats.tiers, { 1: 28, 2: 65, 3: 217 });
+test('[诡秘] 回归守护：302 人 / tier 28-64-210 / 22 途径', () => {
+  assert.equal(gm.characters.length, 302, '2026-12-07 并掉永恒烈阳等 8 条 wiki 重定向重复条目');
+  assert.deepEqual(gm.stats.tiers, { 1: 28, 2: 64, 3: 210 });
   assert.equal(gm.generations.length, 22);
   assert.equal(gm.systemPage.codex.entries.length, 22);
   assert.equal(gm.systemPage.ladder.realms.length, 5);
@@ -158,8 +158,8 @@ test('[诡秘] 塔罗会代号可搜（别名含代号）', () => {
   }
 });
 
-test('[凡人] 回归守护：233 人 / 三界阶梯 / 韩立在库', () => {
-  assert.equal(fr.characters.length, 233);
+test('[凡人] 回归守护：232 人 / 三界阶梯 / 韩立在库', () => {
+  assert.equal(fr.characters.length, 232, '2026-12-07 曲魂并掉张铁（同一人的两个名）');
   assert.equal(fr.generations.length, 10);
   assert.equal(fr.theme, 'fanren');
   assert.ok(fr.characters.some(c => c.name === '韩立' && c.tier === 1));

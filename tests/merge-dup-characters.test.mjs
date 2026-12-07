@@ -4,7 +4,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { MERGES, mergeCharacters, listCandidates, recountTiers } from '../analysis/merge-dup-characters.mjs';
+import { MERGES, mergeCharacters, listCandidates, recountTiers, renameKeep, stripSelfRefs } from '../analysis/merge-dup-characters.mjs';
 import { verifyIds } from '../analysis/verify-ids.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -52,6 +52,32 @@ test('listCandidates：列出「名字正好是别的条目别名」的条目，
   assert.deepEqual(rows.sort(), ['小甲(b)←→甲(a)', '甲氏(a2)←→甲(a)'].sort());
 });
 
+test('renameKeep：显名后旧名收作别名，别人卡上指到它且写着旧名的条目跟着改口', () => {
+  const book = { characters: [
+    { id: 'a', name: '短名', aliases: ['别甲'], relationships: [{ name: '乙', relation: '友', id: 'b' }] },
+    { id: 'b', name: '乙', relationships: [{ name: '短名', relation: '友', id: 'a' }, { name: '短名', relation: '弟子', id: 'a' }, { name: '丙', relation: '父', id: 'c' }] },
+    { id: 'c', name: '丙', relationships: [] },
+  ] };
+  assert.equal(renameKeep(book, 'a', '全名'), '短名');
+  const a = book.characters.find(c => c.id === 'a');
+  assert.equal(a.name, '全名');
+  assert.deepEqual(a.aliases, ['别甲', '短名']);
+  const b = book.characters.find(c => c.id === 'b');
+  assert.deepEqual(b.relationships.map(r => r.name), ['全名', '全名', '丙'], '写着旧名的改口，别的条目不动');
+  assert.equal(renameKeep(book, 'a', '全名'), null, '同名不再改');
+});
+
+test('stripSelfRefs：并出来指向自己的关系条目清掉，别人的不动', () => {
+  const book = { characters: [
+    { id: 'a', name: '甲', relationships: [{ name: '甲氏', relation: '师父', id: 'a' }, { name: '乙', relation: '友', id: 'b' }] },
+    { id: 'b', name: '乙', relationships: [{ name: '丙', relation: '子', id: 'c' }] },
+    { id: 'c', name: '丙', relationships: [] },
+  ] };
+  assert.equal(stripSelfRefs(book), 1);
+  assert.deepEqual(book.characters[0].relationships.map(r => r.name), ['乙']);
+  assert.equal(stripSelfRefs(book), 0);
+});
+
 test('recountTiers：分层计数按人物表现状重算，不按格减（存量多记的也一并纠正）；没变不报', () => {
   const book = { stats: { tiers: { 1: 1, 2: 3, 3: 2 } }, characters: [{ tier: 1 }, { tier: 2 }, { tier: 2 }, { tier: 3 }, { tier: 3 }, {}] };
   assert.equal(recountTiers(book), '2层 3→2');
@@ -81,6 +107,8 @@ test('真库：两对已并干净——旧 id 不在书里、没人再指它，�
   assert.ok(dou.aliases.includes('窦氏') && dou.aliases.includes('主母'), '窦夫人：别名并进来');
   assert.deepEqual(dou.rosterNotes.map(n => n.chunk), [3, 4, 5, 6]);
   assert.equal(dou.mentions, 89, '两边各数各的，提及数相加');
-  assert.deepEqual(xj.stats.tiers, { 1: 24, 2: 369, 3: 397 }, '分层计数与人物表一致');
+  assert.deepEqual(xj.stats.tiers, { 1: 24, 2: 331, 3: 380 }, '分层计数与人物表一致');
+  const pt = JSON.parse(fs.readFileSync(new URL('../plugin/data/books/xuanjianxianzu/portraits.json', import.meta.url), 'utf8'));
+  for (const id of Object.keys(pt)) assert.ok(xj.characters.some(c => c.id === id), `立绘索引里挂着书里没有的人：${id}`);
   assert.deepEqual(verifyIds().errors, []);
 });
