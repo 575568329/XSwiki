@@ -1108,7 +1108,6 @@
    "donglizhenren": "东离真人",
    "doufuren": "窦夫人",
    "doulaoye": "窦老爷",
-   "doushi": "窦氏",
    "douyi": "窦邑",
    "duanmukui": "端木奎",
    "duijinjianxian": "兑金剑仙",
@@ -1465,7 +1464,6 @@
    "quwo": "屈斡",
    "renpingan": "任平安",
    "renpinger": "任屏儿",
-   "renshi": "任氏",
    "renshijia": "仁势珈",
    "ruandaren": "阮大人",
    "ruyu": "如誉",
@@ -1935,6 +1933,20 @@
    "zhangbairen": "张百忍",
    "zhangqingyang": "张清扬",
    "zhangwuye": "张五爷"
+  }
+ },
+ "merged": {
+  "xuanjianxianzu": {
+   "renshi": {
+    "into": "renpinger",
+    "name": "任氏",
+    "at": "2026-12-07"
+   },
+   "doushi": {
+    "into": "doufuren",
+    "name": "窦氏",
+    "at": "2026-12-07"
+   }
   }
  }
 }

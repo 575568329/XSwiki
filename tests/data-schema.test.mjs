@@ -105,8 +105,9 @@ assertCommonSchema(gm, '诡秘之主');
 assertCommonSchema(fr, '凡人修仙传');
 
 // ---- 玄鉴专属守护 ----
-test('[玄鉴] 回归守护：792 人 / 13 势力卡 / 24 张 v2 卡字段', () => {
-  assert.equal(xj.characters.length, 792);
+test('[玄鉴] 回归守护：790 人 / tier 24-369-397 / 13 势力卡 / 24 张 v2 卡字段', () => {
+  assert.equal(xj.characters.length, 790, '2026-12-07 并掉任氏、窦氏两条重复条目（node analysis/merge-dup-characters.mjs）');
+  assert.deepEqual(xj.stats.tiers, { 1: 24, 2: 369, 3: 397 }, '分层计数要与人物表对得上（三格相加等于人数）');
   assert.equal(xj.factionEntities.length, 13, '势力实体卡丢失（build-data 后漏跑 merge-v2）');
   const t1 = xj.characters.filter(c => c.tier === 1);
   assert.equal(t1.length, 24);

@@ -34,7 +34,8 @@ test('书架只读书目目录：书目数、立绘数与 books.json 一致', ()
   assert.deepEqual(books.map(b => b.id), cat.books.map(b => b.id), '书架顺序应与目录一致');
   assert.equal(books.reduce((n, b) => n + b.portraits, 0), totalPortraits);
   const xj = books.find(b => b.id === 'xuanjianxianzu');
-  assert.equal(xj.stats.total, 792);
+  assert.equal(xj.stats.total, 790, '2026-12-07 并掉两条重复条目后是 790');
+  assert.equal(Object.values(xj.stats.tiers).reduce((a, b) => a + b, 0), 790, '书架上的分层计数相加应等于人数');
   assert.equal(xj.portraits, xjCatPortraits);
   assert.ok(xj.portraits >= 226);
   assert.ok(Array.isArray(xj.factions) && xj.factions.length > 0 && Array.isArray(xj.generations));

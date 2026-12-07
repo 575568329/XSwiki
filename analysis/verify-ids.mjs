@@ -7,6 +7,8 @@
 //   人物 id 一书内唯一（主约束）；跨书唯一（次级守卫，平铺场景不产生歧义）
 //   书内 relationships[].id 必须指向本书人物
 //   注册表 analysis/id-lock.json 冻结每个 (书, 人物 id) → 姓名：id 一经分配不得消失、不得换人（error）；姓名变化需人工确认（warn）
+//   同一人拆成两条目、认定后并掉一条的，记在注册表的 merged（书 id → 旧 id → { into, name }）：这是唯一允许冻结 id 消失的方式；
+//   并进的目标必须还在、并掉的 id 不得再出现（都是 error）。并并走 node analysis/merge-dup-characters.mjs，别手删
 // 用法：
 //   node analysis/verify-ids.mjs            校验（有问题时退出码 1）
 //   node analysis/verify-ids.mjs --lock     把新出现的书 / 人物写进注册表（只增不改），然后校验
@@ -83,18 +85,28 @@ export function verifyIds({ dataDir = DATA_DIR, lockFile = LOCK_FILE } = {}) {
   // 注册表冻结一致性
   let lock = { version: 1, books: {}, chars: {} };
   if (fs.existsSync(lockFile)) { try { lock = readJSON(lockFile); } catch (e) { bad(`注册表解析失败：${e.message}`); } }
-  lock.books = lock.books || {}; lock.chars = lock.chars || {};
+  lock.books = lock.books || {}; lock.chars = lock.chars || {}; lock.merged = lock.merged || {};
   for (const [bid, rec] of Object.entries(lock.books)) {
     if (!byBook.has(bid)) { bad(`注册表里的书已不存在：${bid}（${rec.title || ''}）`); continue; }
     const cur = byBook.get(bid);
     for (const [cid, name] of Object.entries(lock.chars[bid] || {})) {
-      if (!cur.has(cid)) bad(`冻结的人物 id 已消失：${bid}/${cid}（原 ${name}）——重建数据时不得删改已冻结 id`);
+      if (!cur.has(cid)) bad(`冻结的人物 id 已消失：${bid}/${cid}（原 ${name}）——重建数据时不得删改已冻结 id；认定是同一人要并掉的走 node analysis/merge-dup-characters.mjs`);
       else if (cur.get(cid) !== name) warnings.push(`冻结人物的姓名变化：${bid}/${cid} ${name} → ${cur.get(cid)}（人工确认是否同一人）`);
     }
   }
-  // 构建下一版注册表（只增不改）
+  // 归并账：并进别人的 id 不再要求存在，但目标必须在、这个 id 自己不得再回来
+  for (const [bid, m] of Object.entries(lock.merged)) {
+    const cur = byBook.get(bid);
+    if (!cur) continue;                                     // 书没了，上面已经报过
+    for (const [cid, rec] of Object.entries(m || {})) {
+      const into = typeof rec === 'string' ? rec : rec && rec.into;
+      if (!cur.has(into)) bad(`归并的目标已不存在：${bid}/${cid} → ${into}`);
+      else if (cur.has(cid)) bad(`已并入 ${into} 的 id 又出现了：${bid}/${cid}（${cur.get(cid)}）`);
+    }
+  }
+  // 构建下一版注册表（只增不改；归并账原样带上）
   const today = new Date().toISOString().slice(0, 10);
-  const next = { version: 1, books: {}, chars: {} };
+  const next = { version: 1, books: {}, chars: {}, merged: lock.merged };
   for (const bid of [...byBook.keys()].sort()) {
     next.books[bid] = lock.books[bid] || { title: books.find(b => b.book.id === bid).book.title || bid, lockedAt: today };
     const chars = {};

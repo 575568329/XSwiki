@@ -51,3 +51,26 @@ test('id 校验器：脏 id / 书内重复 / 跨书撞车 / 悬空引用 / 冻�
   assert.equal(r.nextLock.chars.booka.yi, '乙');
   fs.rmSync(dir, { recursive: true, force: true });
 });
+
+// 归并账：同一人拆成两条目、认定后并掉一条，旧 id 记在 lock.merged——这是唯一允许冻结 id 消失的方式
+test('id 校验器：认归并账（merged）；目标没了、或并掉的 id 又回来，都要报', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'novel-wiki-ids-'));
+  const lockFile = path.join(dir, 'id-lock.json');
+  const write = chars => {
+    fs.mkdirSync(path.join(dir, 'books', 'booka'), { recursive: true });
+    fs.writeFileSync(path.join(dir, 'books', 'booka', 'book.json'), JSON.stringify({ id: 'booka', title: 'booka', characters: chars.map(([id, name]) => ({ id, name })) }));
+  };
+  const merged = { booka: { old: { into: 'jia', name: '老', at: '2026-12-07' } } };
+  fs.writeFileSync(lockFile, JSON.stringify({ version: 1, books: { booka: { title: 'booka' } }, chars: { booka: { jia: '甲', yi: '乙' } }, merged }));
+  write([['jia', '甲'], ['yi', '乙']]);
+  let r = verifyIds({ dataDir: dir, lockFile });
+  assert.deepEqual(r.errors, [], '账记得对就不该有 error');
+  assert.deepEqual(r.nextLock.merged, merged, '下一版注册表要把归并账原样带上');
+  write([['jia', '甲'], ['yi', '乙'], ['old', '老']]);
+  r = verifyIds({ dataDir: dir, lockFile });
+  assert.match(r.errors.join('\n'), /已并入 jia 的 id 又出现了：booka\/old/);
+  write([['yi', '乙']]);
+  r = verifyIds({ dataDir: dir, lockFile });
+  assert.match(r.errors.join('\n'), /归并的目标已不存在：booka\/old → jia/);
+  fs.rmSync(dir, { recursive: true, force: true });
+});
