@@ -9806,7 +9806,6 @@
     {
      "name": "李家",
      "relation": "交往甚密的盟好，灵资互通",
-     "id": "lijia",
      "relationType": "ally"
     },
     {
@@ -9941,7 +9940,6 @@
     {
      "name": "金羽宗",
      "relation": "所属道统，出关持金羽之事",
-     "id": "jinyuzong",
      "relationType": "ally"
     },
     {
