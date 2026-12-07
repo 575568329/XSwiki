@@ -4085,14 +4085,85 @@
    "status": "陨落（本体被镇压，残余势力延续作乱）",
    "oneLiner": "“堕落造物主”，远古太阳神疯狂面的聚合，极光会所崇拜的对象",
    "persona": {
-    "appearance": "",
-    "personality": [],
-    "motivation": "",
-    "arc": ""
+    "appearance": "以“阴影帷幕后的眼睛”的形象流传于世，终末显现时为亚当身后浓郁的、长着五个脑袋的阴影",
+    "personality": [
+     "充满仇恨与怨毒，执掌堕落",
+     "以恩赐、疯狂呓语与注视诱使生灵堕入信奉",
+     "执着于降临现实世界",
+     "惯于借神子、神使与信徒之手行事"
+    ],
+    "motivation": "以远古太阳神残留的堕落之身降临现实，回收造物主的遗产，最终与亚当融合冲击旧日之位",
+    "arc": "远古太阳神陨落后自其神尸诞生的堕落一面，被诸隐秘教派奉为造物主残留的核心；第五纪以来借极光会等势力多次图谋降临，接连受挫；身份揭晓后与造物主长子亚当开始融合，以半个旧日之姿重返世界舞台"
    },
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "relationships": [
+    {
+     "name": "远古太阳神",
+     "relation": "祂陨落后自其神尸诞生的堕落一面，继承部分特性与记忆",
+     "relationType": "parent"
+    },
+    {
+     "name": "亚当",
+     "relation": "造物主长子，终末与其开始融合、共谋支柱之位",
+     "relationType": "ally"
+    },
+    {
+     "name": "极光会",
+     "relation": "主要信奉者，多次举行仪式图谋其降临",
+     "relationType": "ally"
+    },
+    {
+     "name": "兰尔乌斯",
+     "relation": "受其恩赐神性的恶灵，谋划助祂降临廷根",
+     "relationType": "ally"
+    },
+    {
+     "name": "暗天使萨斯利尔",
+     "relation": "遗留精神称其为“另一个我”",
+     "relationType": "sibling"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 92,
+     "event": "极光会的倾听者寻找祂的痕迹“圣所”；多教派信奉造物主残留的核心"
+    },
+    {
+     "chapter": 292,
+     "event": "兰尔乌斯借其恩赐神性谋划降临，邪神降临般的气息最终消散"
+    },
+    {
+     "chapter": 498,
+     "event": "贝克兰德大雾霾事件中，极光会仪式欲使祂降临，被隔断在现实之外"
+    },
+    {
+     "chapter": 562,
+     "event": "克莱恩意识到“阴影帷幕后的眼睛”正是祂的形象之一"
+    },
+    {
+     "chapter": 1152,
+     "event": "洛薇雅诵念其尊名招致注视，白银城探索小队被盯上"
+    },
+    {
+     "chapter": 1303,
+     "event": "萨斯利尔的遗留精神称“祂是另一个我”，其堕落本质揭晓"
+    },
+    {
+     "chapter": 1421,
+     "event": "祂化作亚当身后的五首阴影随之走出十字架，开始融合"
+    },
+    {
+     "chapter": 1426,
+     "event": "融合刚开始还未结束，成为半个旧日的尝试勉强而冒险"
+    }
+   ],
+   "evidence": [
+    "他们认为造物主并没有彻底死去，祂残留的核心就是真实造物主（第92章）",
+    "又一次将试图借此降临的‘真实造物主’隔断在现实世界之外（第498章）",
+    "“真实造物主”有个形象就是“阴影帷幕后的眼睛”（第562章）",
+    "创造一切的主；阴影帷幕后的主宰；所有生灵的堕落自性（第1152章）",
+    "“真实造物主”真的是远古太阳神另外一面，从神尸上诞生的那一面（第1303章）",
+    "祂和“真实造物主”的融合只是刚刚开始，还未结束（第1426章）"
+   ],
    "mentions": 1204,
    "chapterCount": 0,
    "firstChapter": 0,
@@ -4100,7 +4171,49 @@
    "gender": "男",
    "oneLinerSafe": "“堕落造物主”，远古太阳神疯狂面的聚合，极光会所崇拜的对象",
    "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#3a3a52\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d5d5e8\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d5d5e8\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">真</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#d5d5e8\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">神祇</text>\n</svg>",
-   "pinyin": "zhenshizaowuzhu,duoluozaowuzhu,duoluoshangdi"
+   "pinyin": "zhenshizaowuzhu,duoluozaowuzhu,duoluoshangdi",
+   "stages": [
+    {
+     "id": "zhenshizaowuzhu-s1",
+     "title": "多教派信奉的古老存在",
+     "chapterStart": 60,
+     "chapterEnd": 92,
+     "situation": "与原初魔女、隐匿贤者并列的邪神之一，被不少神秘组织和隐秘教派共同信奉；极光会认为造物主并未彻底死去，祂残留的核心就是真实造物主，其“倾听者”一直在寻找祂的痕迹“圣所”。",
+     "cultivationAt": "序列0真神（旧日层次邪神）",
+     "visual": "以“阴影帷幕后的眼睛”形象流传的不可直视者",
+     "spoiler": false
+    },
+    {
+     "id": "zhenshizaowuzhu-s2",
+     "title": "接连受挫的降临图谋",
+     "chapterStart": 292,
+     "chapterEnd": 498,
+     "situation": "廷根的兰尔乌斯受其恩赐的神性，谋划借邪恶仪式迎来邪神降临般的气息，最终随值夜者的反击而失败；其后贝克兰德大雾霾事件中，极光会的仪式再度试图让祂降临，被及时隔断在现实世界之外。",
+     "cultivationAt": "序列0真神（旧日层次邪神）",
+     "visual": "仪式现场不可名状的降临气息与被切断的注视",
+     "spoiler": true
+    },
+    {
+     "id": "zhenshizaowuzhu-s3",
+     "title": "身份的揭晓",
+     "chapterStart": 1152,
+     "chapterEnd": 1303,
+     "situation": "其三段尊名“创造一切的主；阴影帷幕后的主宰；所有生灵的堕落自性”被诵念后，白银城探索小队遭到祂的注视。克莱恩结合多年与祂的神子、神使、降临凭依、信徒遗物和疯狂呓语的交集，推断祂是自远古太阳神残躯诞生、继承部分特性与记忆的堕落体；白银城阴影中萨斯利尔的遗留精神亦称“祂是另一个我”。",
+     "cultivationAt": "序列0真神（旧日层次邪神）",
+     "visual": "自遥远虚空投来的注视与帘幕上的眼睛",
+     "spoiler": true
+    },
+    {
+     "id": "zhenshizaowuzhu-s4",
+     "title": "与亚当的融合",
+     "chapterStart": 1421,
+     "chapterEnd": 1426,
+     "situation": "终末之年，祂化作亚当身后那道浓郁的、长着五个脑袋的阴影，与之部分交融。二者以自身和混沌海为支柱空想出三个唯一性，尝试成为半个旧日；融合虽刚开始而未结束，却已是勉强而冒险的一步。",
+     "cultivationAt": "与亚当融合中的旧日之影",
+     "visual": "紧贴于亚当身后的浓郁五首阴影",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "oumibeila",
@@ -4251,10 +4364,15 @@
    "status": "陨落（廷根事件）",
    "oneLiner": "叛逃的前值夜者，封印物“0-08”的持有者，廷根事件的元凶",
    "persona": {
-    "appearance": "穿着双排扣的纯黑神职人员长袍，头戴一顶软帽，发色呈暗金，瞳孔蓝到形同深黑，他鼻梁高挺，嘴唇紧抿，五官像是古典雕塑，没丝毫皱纹，最引人瞩目的标志是瞎了一只眼睛。",
-    "personality": [],
-    "motivation": "",
-    "arc": ""
+    "appearance": "书中多以通缉令照片、容貌描述与执笔身影出现，正面相貌着墨不多",
+    "personality": [
+     "身居大主教高位仍叛逃，对晋升与力量执念极深",
+     "以0—08书写“故事”操纵现实，擅长制造巧合",
+     "行事隐秘谨慎，善于规避与反侦察",
+     "心理状态并不稳定，曾疑似被高层次恶灵附身"
+    ],
+    "motivation": "借助0—08书写现实、制造巧合，完成晋升半神的仪式并摆脱教会的追捕",
+    "arc": "从黑夜女神教会大主教沦为携0—08叛逃的通缉者，在廷根以“故事”执笔灾祸并亲手杀死克莱恩，后在贝克兰德与红手套小队及克莱恩决战，被换命的雷霆风暴吞没，残灵遭教会审讯，0—08自此易主"
    },
    "relationships": [
     {
@@ -4263,8 +4381,44 @@
      "id": "dengenshimisi"
     }
    ],
-   "timeline": [],
-   "evidence": [],
+   "timeline": [
+    {
+     "chapter": 19,
+     "event": "值夜者档案中高度保密的叛逃者：携0—08潜逃的前教会大主教，晋升失败的看门人"
+    },
+    {
+     "chapter": 214,
+     "event": "复活的克莱恩从梦境与通缉令确认，廷根之夜杀死自己的凶手正是因斯·赞格威尔"
+    },
+    {
+     "chapter": 217,
+     "event": "复盘揭示他以0—08执笔廷根灾祸的故事，将死神后裔特性植入梅高欧丝体内"
+    },
+    {
+     "chapter": 966,
+     "event": "克莱恩推演发现线索指向因斯疑被高层次恶灵附身"
+    },
+    {
+     "chapter": 973,
+     "event": "红手套小队防备0—08“你知道了它，它也就知道了你”的特性，佯动迷惑因斯"
+    },
+    {
+     "chapter": 978,
+     "event": "决战中伦纳德以窃运者符咒换命，因斯承接闪电风暴被雷霆吞没"
+    },
+    {
+     "chapter": 984,
+     "event": "教会从其残留之灵中获知重要情报，0—08易主，案件善后"
+    }
+   ],
+   "evidence": [
+    "带着封印物“0—08”叛逃的前黑夜女神教会大主教，晋升失败的“看门人”（第214章）",
+    "看起来很普通的羽毛笔？书写不需要墨水？（第19章）",
+    "他将搜集到的死神后裔特性分出一半，提前一定的时间植入了梅高欧丝的身体内（第217章）",
+    "‘0—08’有‘你知道了它，它也就知道了你’这种特性（第973章）",
+    "他承接了伦纳德.米切尔被“闪电风暴”吞没的命运！（第978章）",
+    "伊丽娅女士从因斯.赞格威尔残留的灵中知晓了许多重要情况（第984章）"
+   ],
    "mentions": 1029,
    "chapterCount": 0,
    "firstChapter": 0,
@@ -4272,7 +4426,49 @@
    "gender": "男",
    "oneLinerSafe": "叛逃的前值夜者，封印物“0-08”的持有者，廷根事件的元凶",
    "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#6e3a2f\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#eed5c9\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#eed5c9\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">因</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#eed5c9\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">死神</text>\n</svg>",
-   "pinyin": "yinsizangeweier,yinsi"
+   "pinyin": "yinsizangeweier,yinsi",
+   "stages": [
+    {
+     "id": "yinsizangeweier-s1",
+     "title": "叛逃的看门人",
+     "chapterStart": 19,
+     "chapterEnd": 19,
+     "situation": "曾是黑夜女神教会的著名大主教，携封印物0—08潜逃叛逃，成为教会高度保密的通缉对象；0—08是一支看似普通、书写无需墨水的羽毛笔，晋升序列4失败的“看门人”。",
+     "cultivationAt": "死神途径序列5 看门人",
+     "visual": "通缉令上的照片与容貌描述，以及一支无需墨水的普通羽毛笔",
+     "spoiler": false
+    },
+    {
+     "id": "yinsizangeweier-s2",
+     "title": "廷根故事的执笔人",
+     "chapterStart": 214,
+     "chapterEnd": 217,
+     "situation": "复盘揭示：廷根灾祸的故事正是他以0—08书写而成。他暗中“帮助”兰尔乌斯，将搜集到的死神后裔特性分出一半提前植入梅高欧丝体内，推动邪恶仪式按“符合逻辑的发展”进行；混乱之夜他拾取圣赛琳娜骨灰盒，并亲手杀死了克莱恩。",
+     "cultivationAt": "死神途径序列5 看门人",
+     "visual": "执笔书写故事、于混乱中拎起骨灰盒的通缉犯身影",
+     "spoiler": true
+    },
+    {
+     "id": "yinsizangeweier-s3",
+     "title": "贝克兰德的决战",
+     "chapterStart": 961,
+     "chapterEnd": 978,
+     "situation": "潜入贝克兰德后与追查灵教团的“红手套”小队及克莱恩交锋，线索显示他疑遭高层次恶灵附身；决战中他依托0—08“你知道了它，它也就知道了你”的特性制造巧合规避，最终被伦纳德的“窃运者”符咒换走命运，承下本属于伦纳德的闪电风暴，被雷霆吞没。",
+     "cultivationAt": "死神途径序列5 看门人",
+     "visual": "身处浓郁黑暗与银白雷暴交织的风暴中心，凄厉惨叫",
+     "spoiler": true
+    },
+    {
+     "id": "yinsizangeweier-s4",
+     "title": "残灵与身后",
+     "chapterStart": 984,
+     "chapterEnd": 984,
+     "situation": "身死后残留之灵被女神教会审讯，伊丽娅女士从中获知诸多重要情况；封印物0—08自此易主，其叛逃案进入善后阶段，教会高层再度齐聚贝克兰德。",
+     "cultivationAt": "序列5 看门人（亡故）",
+     "visual": "被审讯的残留之灵",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "paliesisuoluoyaside",
@@ -5298,14 +5494,90 @@
    "status": "",
    "oneLiner": "该角色本体由混沌海源质与五途径唯一性构成，具备准支柱旧日位格，曾终结古神统治并为旧文明幸存者（与主角克莱恩等人的\"魂穿\"形式不同）。",
    "persona": {
-    "appearance": "穿越前为金发蓝眼，穿越后受混沌海及特性影响，发色变黑，瞳色变金，仅发根部分保留淡金。身高约1.9米（比梅迪奇略高）。",
-    "personality": [],
-    "motivation": "",
-    "arc": ""
+    "appearance": "以雄伟神灵的形象出现于画卷与壁画，被背生羽翼的天使之王簇拥；被白银城信徒视为太阳象征的至高造物主",
+    "personality": [
+     "自混沌海走出、收回古神权柄的至高存在",
+     "自称创造一切的主，全知全能，仁慈与威权并施",
+     "晚年窥见禁忌秘密，陨落前以第二块亵渎石板留存所学",
+     "身后仍有意志、面貌与遗物在世间延续"
+    ],
+    "motivation": "创造并统御世界，建立圣山与天国秩序；窥见末日与支柱的秘密后为身后布局",
+    "arc": "第二纪末自混沌海走出，收回古神权柄、创造诸族，体内诞下亚当与阿蒙，以八大天使之王辅佐天国；后被救赎蔷薇刺杀分食，大灾变降临，第二块亵渎石板随其陨落而生；其堕落一面化作真实造物主，长子亚当最终融合再现“远古太阳神”，冲击支柱之位"
    },
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "relationships": [
+    {
+     "name": "亚当",
+     "relation": "造物主长子，空想天使，最终融合真实造物主再现其形貌",
+     "relationType": "child"
+    },
+    {
+     "name": "阿蒙",
+     "relation": "造物主幼子，“渎神者”",
+     "relationType": "child"
+    },
+    {
+     "name": "暗天使萨斯利尔",
+     "relation": "天使之王首领、天国副君，最得祂信任，遗留精神存于白银城阴影",
+     "relationType": "ally"
+    },
+    {
+     "name": "永恒烈阳",
+     "relation": "昔为纯白天使，天使之王之一，背叛并参与刺杀分食",
+     "relationType": "foe"
+    },
+    {
+     "name": "风暴之主",
+     "relation": "昔为祂身边的天使之王，背叛并参与刺杀分食",
+     "relationType": "foe"
+    },
+    {
+     "name": "知识与智慧之神",
+     "relation": "昔为祂身边的天使之王，背叛并参与刺杀分食",
+     "relationType": "foe"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 461,
+     "event": "壁画与推演显示：造物主刚苏醒便收回古神权柄、高坐圣山，体内诞下双子"
+    },
+    {
+     "chapter": 836,
+     "event": "神话画卷揭示被分食的神灵正是远古太阳神，旁有三道邪异身影"
+    },
+    {
+     "chapter": 1070,
+     "event": "“门”先生几乎肯定：远古太阳神陨，第二块亵渎石板生"
+    },
+    {
+     "chapter": 1101,
+     "event": "神国画卷与典籍口径：八位天使之王簇拥，暗天使萨斯利尔为天国副君"
+    },
+    {
+     "chapter": 1172,
+     "event": "“光与暗一体、以暗与肋骨造暗天使”的神话流传于世"
+    },
+    {
+     "chapter": 1303,
+     "event": "克莱恩点破救赎蔷薇刺杀远古太阳神的往事，真实造物主被确认为其堕落一面"
+    },
+    {
+     "chapter": 1414,
+     "event": "祂走出混沌海时拥有或放牧了偷盗者途径的唯一性，即第一纪上帝的遗泽"
+    },
+    {
+     "chapter": 1425,
+     "event": "亚当与真实造物主融合再现“远古太阳神”，仿佛变回搏杀古神的那位"
+    }
+   ],
+   "evidence": [
+    "那位造物主刚苏醒没多久，收回了古神们的权柄，正高坐圣山（第461章）",
+    "代表着远古太阳神，代表着白银城信奉的创造一切的主，全知全能的神！（第836章）",
+    "远古太阳神陨，‘亵渎石板’生。（第1070章）",
+    "“暗天使”萨斯利尔确实是天使之王的首领，最得远古太阳神信任，被称为天国的副君（第1101章）",
+    "你们为什么要组建‘救赎蔷薇’，刺杀远古太阳神？（第1303章）",
+    "远古太阳神走出‘混沌海’时，拥有或放牧了‘偷盗者’途径的唯一性（第1414章）"
+   ],
    "mentions": 2185,
    "chapterCount": 0,
    "firstChapter": 0,
@@ -5313,7 +5585,49 @@
    "gender": "",
    "oneLinerSafe": "该角色本体由混沌海源质与五途径唯一性构成，具备准支柱旧日位格，曾终结古神统治并为旧文明幸存者（与主角克莱恩等人的\"魂穿\"形式不同）。",
    "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#3a3a52\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d5d5e8\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d5d5e8\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">远</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#d5d5e8\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">神祇</text>\n</svg>",
-   "pinyin": "yuangutaiyangshen,yuangutaiyangshen,baiyinchengzaowuzhu"
+   "pinyin": "yuangutaiyangshen,yuangutaiyangshen,baiyinchengzaowuzhu",
+   "stages": [
+    {
+     "id": "yuangutaiyangshen-s1",
+     "title": "苏醒与创世",
+     "chapterStart": 461,
+     "chapterEnd": 634,
+     "situation": "于第二纪末自混沌海走出，苏醒后不久便收回古神们的权柄，高坐圣山，被白银城尊为“创造一切的主，全知全能的神”；创造灵界诸多种族之时，体内诞生了两个婴儿——亚当与阿蒙。",
+     "cultivationAt": "真神·远古太阳神（曾放牧偷盗者途径唯一性）",
+     "visual": "圣山之上被众天使簇拥赞颂的雄伟神灵",
+     "spoiler": false
+    },
+    {
+     "id": "yuangutaiyangshen-s2",
+     "title": "天国与天使之王",
+     "chapterStart": 1101,
+     "chapterEnd": 1172,
+     "situation": "神国画卷中，八位背生十二对羽翼的天使之王簇拥于祂身旁；“暗天使”萨斯利尔是天使之王的首领，最得信任，被称为天国的副君；世间流传着祂光与暗一体、以暗与肋骨造出第一位天使的神话。",
+     "cultivationAt": "真神·远古太阳神",
+     "visual": "立于亿万光辉之上、周围环绕天使之王的壁画景象",
+     "spoiler": false
+    },
+    {
+     "id": "yuangutaiyangshen-s3",
+     "title": "救赎蔷薇与大灾变",
+     "chapterStart": 836,
+     "chapterEnd": 1304,
+     "situation": "神话画卷揭示：被分食的神灵正是远古太阳神——天使之王们组建“救赎蔷薇”刺杀了祂，永恒烈阳（原纯白天使）、风暴之主、知识与智慧之神皆在其列。祂陨落之际第二块亵渎石板随之而生，大灾变开启第四纪众神纪元；祂从神尸上诞生的堕落一面，即是后来的真实造物主。",
+     "cultivationAt": "真神·陨落",
+     "visual": "画卷上被围困吞噬的神影与三道邪异身影",
+     "spoiler": true
+    },
+    {
+     "id": "yuangutaiyangshen-s4",
+     "title": "遗泽与重现",
+     "chapterStart": 1387,
+     "chapterEnd": 1426,
+     "situation": "祂的遗泽散落诸纪元：走出混沌海时放牧的偷盗者唯一性、无暗十字等遗物先后左右局势。最终亚当与真实造物主融合，化作膨胀的巨大光影，仿佛变回了搏杀一个又一个古神的那位远古太阳神，冲击支柱之位。",
+     "cultivationAt": "半个旧日形态的“远古太阳神”（由融合再现）",
+     "visual": "膨胀成巨大光影后又崩裂缩减、背负浓郁阴影的身影",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "beiernadaigusitafu",
@@ -9064,14 +9378,66 @@
    "status": "",
    "oneLiner": "",
    "persona": {
-    "appearance": "",
-    "personality": [],
-    "motivation": "",
-    "arc": ""
+    "appearance": "文本未描绘其具体形貌，仅有混沌海中的尸骸、第一块亵渎石板与阴影帷幕等遗存意象",
+    "personality": [
+     "以“原初”之名存在的第一纪支柱",
+     "创造万物而自身分裂，意志不灭，可在后继者体内苏醒",
+     "陨落之后仍以权柄与遗泽影响整个纪元"
+    ],
+    "motivation": "作为旧日顶端的支柱维系纪元秩序，其残留意志寻求苏醒与回归",
+    "arc": "第一纪早期的支柱“上帝”，与诡秘之主激战后双双陨落，尸骸化作混沌海中的第一块亵渎石板；其唯一性与意志先后被远古太阳神继承与苏醒，太阳神一脉乃至亚当都谋夺或自称“上帝”之位，成为贯穿诸纪元的旧日悬念"
    },
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "relationships": [
+    {
+     "name": "诡秘之主",
+     "relation": "同为三支柱，第一纪中期与其激战、双双陨落",
+     "relationType": "foe"
+    },
+    {
+     "name": "远古太阳神",
+     "relation": "走出混沌海时继承了祂的偷盗者唯一性，体内苏醒了祂的意志",
+     "relationType": "child"
+    },
+    {
+     "name": "外神",
+     "relation": "支柱在位则外神的威胁被压制在最低",
+     "relationType": "foe"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 1303,
+     "event": "黄铜之眸的存在自述太阳神只是最初尊名，要求以“上帝”“全知全能的神”相称"
+    },
+    {
+     "chapter": 1315,
+     "event": "克莱恩推断远古太阳神体内苏醒的“原初”正是七光描述的那位上帝"
+    },
+    {
+     "chapter": 1387,
+     "event": "上帝之位的配方被解读：混沌海加空想家、太阳、暴君、白塔、倒吊人等唯一性"
+    },
+    {
+     "chapter": 1392,
+     "event": "亚当讲述三支柱：上帝、诡秘之主、堕落母神并列于所有旧日顶端"
+    },
+    {
+     "chapter": 1414,
+     "event": "黑夜女神投影推断第一纪中期上帝与诡秘之主双双陨落，尸骸化作第一块亵渎石板"
+    },
+    {
+     "chapter": 1425,
+     "event": "远古太阳神当年避免晋升支柱以防“上帝”复苏夺走自我，亚当以空想家为基石冲击此位"
+    }
+   ],
+   "evidence": [
+    "第一纪早期的那位‘上帝’，也可以称呼祂‘原初’（第1392章）",
+    "位于所有旧日顶端的是‘三支柱’，一位是‘上帝’、‘全知全能者’（第1392章）",
+    "祂是和古老年代里那位‘上帝’一起陨落的（第1414章）",
+    "那位‘上帝’的尸骸在‘混沌海’中形成了第一块‘亵渎石板’（第1414章）",
+    "太阳神只是我最初的尊名，你现在应该称呼我创造一切的主（第1303章）",
+    "那会不可避免地导致‘上帝’复苏，让祂的自我失去（第1425章）"
+   ],
    "mentions": 962,
    "chapterCount": 0,
    "firstChapter": 0,
@@ -9079,7 +9445,39 @@
    "gender": "",
    "oneLinerSafe": "",
    "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#3a3a52\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d5d5e8\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d5d5e8\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">原</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#d5d5e8\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">神祇</text>\n</svg>",
-   "pinyin": "yuanchushangdi"
+   "pinyin": "yuanchushangdi",
+   "stages": [
+    {
+     "id": "yuanchushangdi-s1",
+     "title": "第一纪早期的支柱",
+     "chapterStart": 1392,
+     "chapterEnd": 1392,
+     "situation": "最初那位造物主分裂之后，所有旧日顶端是“三支柱”，“上帝”“全知全能者”位列其一；这位第一纪早期的上帝也被称呼为“原初”，拥有创造者、造物主、星界之主等尊名。",
+     "cultivationAt": "旧日支柱·上帝（全知全能者）",
+     "visual": "无固定形貌的古老支柱，仅以尊名与象征被后世提及",
+     "spoiler": false
+    },
+    {
+     "id": "yuanchushangdi-s2",
+     "title": "与诡秘之主的双陨",
+     "chapterStart": 1414,
+     "chapterEnd": 1414,
+     "situation": "据黑夜女神的梦境投影推断：第一纪中期，“诡秘之主”与这位上帝爆发了一场异常激烈却动静不大的战斗，最终双双陨落；祂的尸骸在混沌海中形成了第一块亵渎石板，石板旁就是从诡秘之主身上撕扯下的偷盗者途径唯一性。",
+     "cultivationAt": "旧日支柱·已陨落",
+     "visual": "混沌海深处由尸骸凝成的第一块亵渎石板",
+     "spoiler": true
+    },
+    {
+     "id": "yuanchushangdi-s3",
+     "title": "意志的苏醒与谋位者",
+     "chapterStart": 1303,
+     "chapterEnd": 1425,
+     "situation": "祂的意志在远古太阳神体内苏醒，后者自述“太阳神只是我最初的尊名”，要求被尊称“上帝”；克莱恩亦推断远古太阳神体内苏醒的正是“原初”。上帝之位的配方随后被解读：混沌海加空想家、太阳、暴君、白塔、倒吊人等唯一性；亚当最终以空想家为基石收集材料，冲击这一支柱之位。",
+     "cultivationAt": "旧日支柱·意志寄宿于继承者",
+     "visual": "黄铜色的眼睛、阴影帷幕与混沌海的光影意象",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "sitefudezijue",
@@ -9826,14 +10224,79 @@
    "status": "",
    "oneLiner": "",
    "persona": {
-    "appearance": "",
-    "personality": [],
-    "motivation": "",
-    "arc": ""
+    "appearance": "文本未描绘其形貌，仅以犀牛角式坠饰、气息与祝福等媒介显形于世",
+    "personality": [
+     "以欲望与繁衍为媒介行使污染的外神",
+     "对侵蚀现实、污染灵界最为在意和主动",
+     "力量难以直接降临，惯以启示、化身与眷者间接行事"
+    ],
+    "motivation": "侵蚀现实、污染生灵，借信徒与眷者扩展自身的存在",
+    "arc": "自“最初”孕育而生的外神，丢失部分源质与特性后成为最热衷侵蚀现实的旧日之一；以天体教派的繁衍仪式与玫瑰学派的“被缚之神”为中介传播污染，力量难以直接降临现实；终末之年成为塔罗会围剿与防范的对象"
    },
-   "relationships": [],
-   "timeline": [],
-   "evidence": [],
+   "relationships": [
+    {
+     "name": "最初",
+     "relation": "直接孕育和创造祂的旧日本源",
+     "relationType": "parent"
+    },
+    {
+     "name": "被缚之神",
+     "relation": "玫瑰学派供奉的对象，被疑为欲望母树的化身（或相反）",
+     "relationType": "ally"
+    },
+    {
+     "name": "天体教派",
+     "relation": "崇拜祂的隐秘教派，借繁衍仪式传播污染",
+     "relationType": "ally"
+    },
+    {
+     "name": "玫瑰学派",
+     "relation": "供奉被缚之神、散播其祝福与物品的组织",
+     "relationType": "ally"
+    }
+   ],
+   "timeline": [
+    {
+     "chapter": 643,
+     "event": "辛西娅紧握犀牛角式坠饰，向欲望母树祈祷更动人的魅力与子嗣"
+    },
+    {
+     "chapter": 647,
+     "event": "仪式异变后辛西娅道出天体教派与欲望母树，克莱恩下令彻查岛上邪神崇拜"
+    },
+    {
+     "chapter": 651,
+     "event": "福莱特·肯道出计划原委：服食坠饰粉末并诵念尊名即可污染孕育者"
+    },
+    {
+     "chapter": 712,
+     "event": "瑞乔德议员称欲望母树是玫瑰学派被缚之神的化身，或恰恰相反"
+    },
+    {
+     "chapter": 908,
+     "event": "阿罗德斯的血色问答触及被缚之神与欲望母树的关系"
+    },
+    {
+     "chapter": 1274,
+     "event": "神孽斯厄阿向被缚之神祈祷得回应；欲望母树难以向现实渗透力量"
+    },
+    {
+     "chapter": 1314,
+     "event": "七光道出欲望母树是“最初”直接孕育的外神，对侵蚀现实最为主动"
+    },
+    {
+     "chapter": 1442,
+     "event": "塔罗会围剿玫瑰学派时搜集欲望母树给予的祝福、气息和物品"
+    }
+   ],
+   "evidence": [
+    "伟大的欲望母树，请让我变得更加动人（第643章）",
+    "是，是欲望母树，是天体教派（第647章）",
+    "‘欲望母树’是玫瑰学派‘被缚之神’的化身，不过我怀疑，事实可能正好相反（第712章）",
+    "“欲望母树”还无法将太多的力量渗透入现实（第1274章）",
+    "本身是‘最初’直接孕育和创造出来的那些，比如‘堕落母神’、‘混沌之子’和‘欲望母树’（第1314章）",
+    "搜集‘欲望母树’给予的祝福、气息和物品（第1442章）"
+   ],
    "mentions": 914,
    "chapterCount": 0,
    "firstChapter": 0,
@@ -9841,7 +10304,49 @@
    "gender": "",
    "oneLinerSafe": "",
    "seal": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n<rect width=\"100\" height=\"100\" rx=\"14\" fill=\"#3a3a52\"/>\n<rect x=\"5.5\" y=\"5.5\" width=\"89\" height=\"89\" rx=\"10\" fill=\"none\" stroke=\"#d5d5e8\" stroke-width=\"1.6\" opacity=\"0.55\"/>\n<rect x=\"9\" y=\"9\" width=\"82\" height=\"82\" rx=\"8\" fill=\"none\" stroke=\"#d5d5e8\" stroke-width=\"0.8\" opacity=\"0.3\"/>\n<text x=\"50\" y=\"60\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,'Noto Serif SC',serif\" font-weight=\"700\">欲</text>\n<text x=\"50\" y=\"82\" font-size=\"13\" fill=\"#d5d5e8\" text-anchor=\"middle\" font-family=\"KaiTi,STKaiti,serif\" opacity=\"0.9\">神祇</text>\n</svg>",
-   "pinyin": "yuwangmushu"
+   "pinyin": "yuwangmushu",
+   "stages": [
+    {
+     "id": "yuwangmushu-s1",
+     "title": "奥拉维岛的暗手",
+     "chapterStart": 643,
+     "chapterEnd": 651,
+     "situation": "崇拜祂的天体教派在奥拉维岛设局：以祂气息凝成的犀牛角式坠饰为媒介，让辛西娅服食粉末并虔诵尊名，凡与她孕育成功者即遭污染、沦为祂的信徒与眷者；祂借梦境向福莱特·肯降下启示推动整个计划，目标直指艾弥留斯上将乃至初登岛的格尔曼·斯帕罗。",
+     "cultivationAt": "外神·邪神",
+     "visual": "指节大小的黑色犀牛角式坠饰与梦境中的启示",
+     "spoiler": false
+    },
+    {
+     "id": "yuwangmushu-s2",
+     "title": "玫瑰学派的背后",
+     "chapterStart": 712,
+     "chapterEnd": 908,
+     "situation": "生命学派的瑞乔德议员称“欲望母树”是玫瑰学派所奉“被缚之神”的化身，又疑心事实恰好相反；魔镜阿罗德斯的血色问答亦触及“被缚之神”与祂的关系，牵出第五纪死神陨落后的隐秘格局。",
+     "cultivationAt": "外神·邪神",
+     "visual": "镜面上以鲜血凝成的问句",
+     "spoiler": false
+    },
+    {
+     "id": "yuwangmushu-s3",
+     "title": "难以降临的外神",
+     "chapterStart": 1274,
+     "chapterEnd": 1274,
+     "situation": "祂的力量难以向现实渗透太多，想获得天使层面的反馈必须依托大型祭礼；“神孽”斯厄阿以古赫密斯语向“被缚之神”祈祷得到回应，间接显出祂借化身注视现实的手段。",
+     "cultivationAt": "外神·旧日",
+     "visual": "大型祭礼之上得到的遥遥回应",
+     "spoiler": false
+    },
+    {
+     "id": "yuwangmushu-s4",
+     "title": "最初的子嗣与终末围剿",
+     "chapterStart": 1314,
+     "chapterEnd": 1442,
+     "situation": "白银城七光道出：祂与堕落母神、混沌之子同属“最初”直接孕育创造的外神，是丢失了部分源质和特性、对侵蚀现实最为在意和主动的旧日。终末之年，塔罗会受命在围剿玫瑰学派时搜集祂给予的祝福、气息和物品，防范其污染。",
+     "cultivationAt": "外神·旧日（“最初”直接孕育）",
+     "visual": "潜伏于祝福与物品气息中的外神影响",
+     "spoiler": true
+    }
+   ]
   },
   {
    "id": "jiesenbeiliya",
