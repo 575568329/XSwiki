@@ -1,14 +1,13 @@
 <script setup>
-// 体系页 · 通用渲染器：结构完全由书目数据 systemPage v2 驱动（analysis/gen-system.mjs 生成），
-// 每本书一套 theme 类（.theme-xianzu / .theme-guimi…）接各书强调色，换书零组件改动。
-//   ladder       主阶梯（realms 低→高）
-//   extraLadders 独立体系（玄鉴释修六阶等，各自成节）
-//   codex        图鉴（仙基/途径；entries 预解析 seqs 徽章）
-// v1 旧数据（顶层 realms/xianji）走适配器兜底，热更新旧包不至于白屏。
+// 体系页：结构完全由书目数据 systemPage v2 驱动（analysis/gen-system.mjs 生成）
+//   ladder 主阶梯（低→高）、extraLadders 独立体系（玄鉴释修六阶等，各自成节）、codex 图鉴
+// v1 旧数据（顶层 realms/xianji）走适配器兜底，热更新旧包不至于白屏
 import { computed } from 'vue';
-import Icon from './Icon.vue';
-import { store } from '../store';
+import { store, openBook, openChar } from '../store';
 import { svc } from '../api';
+import { fmt } from '../helpers';
+
+const b = computed(() => store.books.find(x => x.id === store.bookId) || null);
 
 // v1 兼容：desc 含 → 时拆为小徽章流（v2 数据已在生成侧预解析）
 function parseSeq(desc) {
@@ -22,6 +21,7 @@ function parseSeq(desc) {
 }
 
 const sp = computed(() => {
+  void store.dataSeq;
   const raw = svc.get().getMeta(store.bookId).systemPage;
   if (!raw) return null;
   if (raw.version === 2) return raw;
@@ -35,10 +35,7 @@ const sp = computed(() => {
     version: 1,
     theme: isXj ? 'xianzu' : 'guimi',
     ladder: { title: '境界阶梯', sub: '由低到高 · 数字为已收录人数 · 点击人名查看档案', realms },
-    extraLadders: shixiu.length ? [{
-      key: 'shixiu', title: '释修阶位', name: '释修（僧侣→世尊）',
-      sub: '与仙修不对称的独立体系 · 同为由低到高', stages: shixiu,
-    }] : [],
+    extraLadders: shixiu.length ? [{ key: 'shixiu', title: '释修阶位', name: '释修（僧侣→世尊）', sub: '与仙修不对称的独立体系 · 同为由低到高', stages: shixiu }] : [],
     codex: {
       title: isXj ? '仙基图鉴' : '途径图鉴',
       sub: isXj ? '已证实的仙基种类与首位证得者' : '非凡途径 · 序列 9 → 0 完整阶梯',
@@ -50,68 +47,61 @@ const sp = computed(() => {
 // 每节阶梯统一为 { key, title, sub, stages }
 const ladders = computed(() => {
   if (!sp.value) return [];
-  const out = [{ key: 'main', title: sp.value.ladder.title, sub: sp.value.ladder.sub, stages: sp.value.ladder.realms }];
-  for (const xl of sp.value.extraLadders || []) {
-    out.push({ key: xl.key, title: xl.title || xl.name, sub: xl.sub || '', stages: xl.stages });
-  }
+  const out = [{ key: 'main', title: sp.value.ladder.title, sub: sp.value.ladder.sub, stages: sp.value.ladder.realms || [] }];
+  for (const xl of sp.value.extraLadders || []) out.push({ key: xl.key, title: xl.title || xl.name, sub: xl.sub || '', stages: xl.stages || xl.realms || [] });
   return out;
 });
 
-// 点击人名：名字→id 直开档案；未收录者退回搜索列表
+// 点人名：去掉尾部的括注，按名字对上人物就开档案，对不上去人物列表搜这个名字
 const idByName = computed(() => {
+  void store.dataSeq;
   const m = new Map();
-  for (const c of svc.get().allCharacters(store.bookId)) m.set(c.name, c.id);
+  for (const c of svc.get().allCharacters(store.bookId)) if (c.name && !m.has(c.name)) m.set(c.name, c.id);
   return m;
 });
-function openPerson(raw) {
-  const name = String(raw || '').replace(/\([^)]*\)$/, '').trim();
-  const id = idByName.value.get(name);
-  if (id) { store.detailId = id; return; }
-  store.kw = name;
-  store.tab = 'list';
-}
+const clean = raw => String(raw || '').replace(/[（(][^（）()]*[）)]$/, '').trim();
+const idOf = raw => idByName.value.get(clean(raw));
+const openPerson = raw => { const n = clean(raw); const id = idOf(raw); if (id) openChar(store.bookId, id); else openBook(store.bookId, 'list', { kw: n }); };
+// 阶梯名里的括注另起一行（「超凡者（骑士·法师）」）
+const splitName = n => { const parts = String(n).split('（'); return { head: parts.shift(), rest: parts.join('（') }; };
+const descOf = d => String(d || '').replace(/^[，。、；：」』》)\s]+/, '');
 </script>
 
 <template>
-  <div v-if="!sp" class="loading"><div class="spin"></div>加载体系数据…</div>
-  <div v-else class="sys-wrap" :class="'theme-' + (sp.theme || 'xianzu')">
-    <section v-for="lad in ladders" :key="lad.key">
-      <div class="sys-block-head">
-        <h3>{{ lad.title }}</h3>
-        <span class="sd">{{ lad.sub }}</span>
-      </div>
-      <div class="ladder-h">
-        <div v-for="r in lad.stages" :key="r.key" class="rung2" :class="{ empty: !r.count }" :style="{ '--rc': `var(${r.key})` }">
-          <span class="r2-arrow"><Icon name="chevron-right" :size="12"/></span>
-          <div class="r2-name"><span class="r2-dot"></span>{{ r.name }}</div>
-          <div class="r2-count">{{ r.count }}<small>人</small></div>
-          <div class="r2-reps">
-            <span v-for="p in r.reps.slice(0, 3)" :key="p" class="rep-chip" @click="openPerson(p)">{{ p }}</span>
-            <span v-if="!r.reps.length" style="font-size:11px;color:var(--faint)">暂无代表</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="sys-block-head">
-        <h3>{{ sp.codex.title }}</h3>
-        <span class="sd">{{ sp.codex.sub }}</span>
-      </div>
-      <div class="xj-grid2">
-        <div v-for="x in sp.codex.entries" :key="x.name" class="xj-card">
-          <div class="xj-hd">
-            <span class="xj-name">{{ x.name }}</span>
-            <span v-if="x.member" class="xj-member" :title="x.member" @click="openPerson(x.member)">{{ x.member }}</span>
-          </div>
-          <div v-if="x.seqs" class="seq-chips">
-            <span v-for="(s, i) in x.seqs" :key="i" class="seq-chip" :class="{ top: s.n === '0' }">
-              <b v-if="s.n">{{ s.n }}</b>{{ s.name }}
+  <main class="main">
+    <div v-if="sp" class="sys">
+      <section v-for="lad in ladders" :key="lad.key">
+        <div class="lad-h"><h2>{{ lad.title }}</h2><span>{{ lad.sub }}</span></div>
+        <div class="rungs">
+          <div v-for="r in lad.stages" :key="r.key" class="rung" :class="{ zero: !r.count }" :style="{ '--rc': `var(${r.key},var(--sub))` }">
+            <span class="rung-n"><i class="dot" aria-hidden="true"></i>{{ splitName(r.name).head }}</span>
+            <span v-if="splitName(r.name).rest" class="rung-a">（{{ splitName(r.name).rest }}</span>
+            <span class="rung-c num">{{ r.count ? fmt(r.count) + ' 人' : '暂无收录' }}</span>
+            <span class="rung-r">
+              <template v-for="(p, i) in r.reps || []" :key="i">
+                <a v-if="idOf(p)" class="rep" href="#" @click.prevent="openPerson(p)">{{ clean(p) }}</a>
+                <span v-else class="rep">{{ clean(p) }}</span>
+              </template>
             </span>
           </div>
-          <div v-else class="xj-desc">{{ x.desc }}</div>
         </div>
-      </div>
-    </section>
-  </div>
+      </section>
+      <section v-if="sp.codex">
+        <div class="lad-h"><h2>{{ sp.codex.title }}</h2><span>{{ sp.codex.sub }}</span></div>
+        <div class="codex">
+          <div v-for="e in sp.codex.entries" :key="e.name" class="cx">
+            <b>{{ e.name }}</b>
+            <a v-if="e.member && idOf(e.member)" class="rep" href="#" @click.prevent="openPerson(e.member)">{{ clean(e.member) }}</a>
+            <p v-if="e.desc">{{ descOf(e.desc) }}</p>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div v-else class="empty">
+      <span class="empty-seal" aria-hidden="true">{{ b.sigil }}</span>
+      <h2>这本书的体系还没有整理</h2>
+      <p>体系页陈列力量分级与设定词条。</p>
+      <button type="button" class="btn btn-pri" @click="openBook(store.bookId, 'list')">去人物列表</button>
+    </div>
+  </main>
 </template>

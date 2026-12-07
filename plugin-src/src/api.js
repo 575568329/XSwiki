@@ -68,26 +68,37 @@ async function makeFallback() {
     // 纵表/势力页直接读全书（浏览器侧一次性拿全量更省事）
     allCharacters: (id) => { const bk = findBook(id); return bk ? bk.characters : []; },
     getMeta: (id) => { const bk = findBook(id); return { factions: (bk && bk.factionEntities) || [], systemPage: (bk && bk.systemPage) || null }; },
-    // 浏览器降级热更新（Cache API，同 preload 协议）
-    async checkUpdates(manual) {
+    // 浏览器降级热更新（Cache API，同 preload 协议）。opts.dry：只比对不下载，返回 { pending:[书名], latest }
+    async checkUpdates(manual, opts) {
       const SERVER = 'http://127.0.0.1:8300';
+      const dry = !!(opts && opts.dry);
       const st = JSON.parse(localStorage.getItem('updState') || '{}');
-      if (!manual && st.lastCheck && Date.now() - st.lastCheck < 30 * 60000) return { updated: false, skipped: 'ttl' };
+      if (!manual && !dry && st.lastCheck && Date.now() - st.lastCheck < 30 * 60000) return { updated: false, skipped: 'ttl' };
       const cc = await caches.open('novel-chars');
       let m;
       try {
         const h = st.etag ? { 'If-None-Match': st.etag } : {};
         const res = await fetch(SERVER + '/manifest.json', { headers: h, cache: 'no-store' });
-        if (res.status === 304) { st.lastCheck = Date.now(); localStorage.setItem('updState', JSON.stringify(st)); return { updated: false, skipped: 'etag' }; }
-        if (!res.ok) return { updated: false, skipped: 'net-' + res.status };
-        m = await res.json(); st.etag = res.headers.get('etag') || undefined;
-      } catch (e) { st.lastCheck = Date.now(); localStorage.setItem('updState', JSON.stringify(st)); return { updated: false, skipped: 'offline' }; }
-      st.lastCheck = Date.now(); st.files = st.files || {};
+        if (res.status === 304) {
+          if (!dry) { st.lastCheck = Date.now(); localStorage.setItem('updState', JSON.stringify(st)); }
+          return dry ? { pending: [], latest: true } : { updated: false, skipped: 'etag' };
+        }
+        if (!res.ok) return { updated: false, skipped: 'net-' + res.status, pending: [] };
+        m = await res.json(); if (!dry) st.etag = res.headers.get('etag') || undefined;
+      } catch (e) {
+        if (!dry) { st.lastCheck = Date.now(); localStorage.setItem('updState', JSON.stringify(st)); }
+        return { updated: false, skipped: 'offline', pending: [] };
+      }
+      const todo = (m.books || []).filter(bk => {               // 以书 id 记账（清单 v2 的 file 是 books/<书id>/book.json；旧版清单也按返回 JSON 的 id 归位）
+        if (!bk.id) return false;
+        const rec = st.files[bk.id];
+        return !(rec && rec.size === bk.size && rec.sha === bk.sha256);
+      });
+      if (dry) return { pending: todo.map(bk => bk.title || bk.id), latest: !todo.length, version: m.version };
+      st.lastCheck = Date.now();
+      st.files = st.files || {};
       const added = [], changed = [];
-      for (const bk of m.books || []) {
-        if (!bk.id) continue;
-        const rec = st.files[bk.id];                 // 以书 id 记账（清单 v2 的 file 是 books/<书id>/book.json；旧版清单也按返回 JSON 的 id 归位）
-        if (rec && rec.size === bk.size && rec.sha === bk.sha256) continue;
+      for (const bk of todo) {
         try {
           const res = await fetch(SERVER + '/' + bk.file + '?v=' + bk.version + '-' + bk.sha256.slice(0, 10));
           if (!res.ok) continue;
@@ -142,7 +153,7 @@ export const svc = {
         getCharacter: base.getCharacter,
         // preload 无全量接口时退化为按势力聚合（后续在 preload 补 allCharacters）
         getMeta: base.getMeta || (() => ({ factions: [], systemPage: null })),
-        checkUpdates: base.checkUpdates ? (m) => base.checkUpdates(m) : async () => ({ updated: false, skipped: 'no-server' }),
+        checkUpdates: base.checkUpdates ? (m, o) => base.checkUpdates(m, o) : async () => ({ updated: false, skipped: 'no-server' }),
         allCharacters: base.allCharacters || ((bookId) => {
           const out = [];
           for (const f of (base.getBooks().find(b => b.id === bookId)?.factions || [])) out.push(...base.listByFaction(bookId, f));
@@ -187,7 +198,9 @@ export function myUid() {
   return u;
 }
 export function myShares() { try { return JSON.parse(kvGet('shares.mine') || '[]'); } catch { return []; } }
-export function addMyShare(id) { kvSet('shares.mine', JSON.stringify([{ id, ts: Date.now() }, ...myShares()].slice(0, 50))); }
+// 本机记下分享 id，连同是哪本书的哪个人物——社区服务的「我的分享」接口只回 id 与审核状态，不回这两个
+export function addMyShare(id, bid, cid) { kvSet('shares.mine', JSON.stringify([{ id, bid, cid, ts: Date.now() }, ...myShares().filter(x => x.id !== id)].slice(0, 50))); }
+export function removeMyShare(id) { kvSet('shares.mine', JSON.stringify(myShares().filter(x => x.id !== id))); }
 export async function initComm() {
   if (COMM_BASE) return COMM_BASE;
   const fromPreload = window.services?.getCommunityServer?.();
@@ -209,7 +222,8 @@ export const comm = {
   like: (id, on) => comm._call(`/api/v1/artworks/${id}/like`, { method: on ? 'POST' : 'DELETE', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ uid: myUid() }) }),
   react: (id, code, on) => comm._call(`/api/v1/artworks/${id}/react`, { method: on ? 'POST' : 'DELETE', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ uid: myUid(), code }) }),
   report: (artworkId, code) => comm._call('/api/v1/reports', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ artworkId, uid: myUid(), code }) }),
-  upload: (bookId, cid, imgDataUrl, meta) => comm._call('/api/v1/artworks', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ imgDataUrl, meta: { uid: myUid(), ...meta } }) }),
+  // 社区服务按 meta.bookId / meta.cid 把作品归到人物名下，少传一个就是 422「参数缺失」
+  upload: (bookId, cid, imgDataUrl, meta) => comm._call('/api/v1/artworks', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ imgDataUrl, meta: { uid: myUid(), bookId, cid, ...meta } }) }),
   mine: (ids) => comm._call(`/api/v1/mine?ids=${ids.join(',')}`).then(j => j.ok ? j.data.items : []),
   remove: (id) => comm._call(`/api/v1/artworks/${id}`, { method: 'DELETE', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ uid: myUid() }) }),
   // 下载 display 图为 dataUrl（存本地立绘库用；preload/浏览器双环境同一实现）

@@ -1,159 +1,124 @@
 <script setup>
-// 生成弹窗（docs/立绘中心与社区方案.md §6.5，交互蓝本=docs/用户自生成立绘方案.md §三·b）
-// 风格/比例/张数 chips + 通道行 + 预填可编辑提示词 + 候选格 + 保存/以此重生成
-// 保存 = saveLocalPortrait(src=generated) + 选中记忆；关闭弹窗由 CharacterCard watch 刷新本地库
-import { ref, computed, watch, onMounted } from 'vue';
-import { store } from '../store';
+// 生成立绘：风格／比例／张数／通道 ＋ 按人物档案预填的提示词 → 候选格 → 存为我的立绘／以这张重生成
+// 选项名与提示词拼法沿用改版前的弹窗；张与张之间由 preload 的串行队列隔开
+import { ref, computed, onMounted, onUnmounted } from 'vue';
+import { store, closeOverlay, toast, setSect, openOverlay } from '../store';
 import { svc } from '../api';
+import { STYLES, CHANNELS, prefill, hasAppearance } from '../helpers';
+import Dialog from './Dialog.vue';
 import Icon from './Icon.vue';
 
-const STYLES = {
-  guofeng: { label: '国风厚涂', prefix: '国风厚涂插画，半写实厚涂画风，油画式笔触，无描线，体积光影厚重，国风游戏CG质感' },
-  shuimo: { label: '水墨', prefix: '水墨古风插画，水墨晕染，留白意境，宣纸质感，写意笔法' },
-  dongman: { label: '动漫', prefix: '日系动漫插画，赛璐璐上色，清晰描线，明亮通透色彩' },
-  juzhao: { label: '剧照', prefix: '电影感写实插画，影视剧照构图，自然光，细腻胶片质感' },
-};
-const CHANNELS = [
-  { v: 'auto', label: '自动' },
-  { v: 'pollinations', label: '免费直连' },
-  { v: 'ark', label: '豆包·Seedream' },
-  { v: 'doubao2api', label: '本地服务' },
-];
+const o = store.overlay;                                   // { k:'gen', bid, cid, prompt?, style?, n? }
+const c = ref(svc.get().getCharacter(o.bid, o.cid));
+const nameOf = (arr, v) => (arr.find(x => String(x[0]) === String(v)) || arr[0])[1];
+const openSet = () => openOverlay({ k: 'set', tab: 'chan' }, null);   // 去配置通道；回来要重新打开这个弹窗
 
-const styleKey = ref('guofeng');
-const ratio = ref('2:3');
-const count = ref(1);
-const channel = ref('auto');
-const prompt = ref('');
-const edited = ref(false);
+const style = ref(o.style || 'guofeng'), ratio = ref('2:3'), n = ref(o.n || 1), chan = ref('auto');
+const step = ref('form');                                  // form 表单 | run 生成中 | done 出结果 | fail 全部失败
+const text = ref(o.prompt != null ? o.prompt : prefill(c.value, o.style || 'guofeng'));
+const results = ref([]), picked = ref(-1), wait = ref(0), err = ref(''), running = ref(false);
 const channels = ref(null);
-const running = ref(false);
-const waitSec = ref(0);
-let waitTimer = null;
-const results = ref([]); // {dataUrl,seed,model} | {error,channel}
-const picked = ref(-1);
-const char = ref(null);
+const edited = computed(() => text.value.trim() !== prefill(c.value, style.value).trim());
+// 通道选了方舟或本地服务却还没配置：提示去设置，生成按钮先不可用
+const needCfg = computed(() => chan.value !== 'auto' && chan.value !== 'pollinations' && !!channels.value && !channels.value[chan.value]);
+const canGo = computed(() => !running.value && !!text.value.trim() && !needCfg.value);
+let timer = null, alive = true;
 
-const basePrompt = computed(() => {
-  if (!char.value) return '';
-  const st = char.value.stages || [];
-  const adult = st.length ? st[st.length - 1] : null;
-  // 回退链：visualLine（t1 精修）→ 阶段 visual → persona.appearance（深提取档案，剥"名字："前缀）
-  // 展示设计 §9.1：无原文依据不编造——全空时 onlyFill 提示用户自填人物描述
-  const persona = char.value.persona;
-  const dossier = persona && persona.appearance ? persona.appearance.replace(/^[^：:]{1,12}[：:]\s*/, '') : '';
-  const vis = (adult && adult.visual) || char.value.visualLine || dossier;
-  return `${STYLES[styleKey.value].prefix}，全身立绘：${vis || '（此处填写人物外貌描述）'}。超高细节，发丝级细节`;
-});
-const noDossier = computed(() => {
-  if (!char.value) return false;
-  const st = char.value.stages || [];
-  const adult = st.length ? st[st.length - 1] : null;
-  const persona = char.value.persona;
-  return !((adult && adult.visual) || char.value.visualLine || (persona && persona.appearance));
-});
-watch([basePrompt, styleKey], () => { if (!edited.value) prompt.value = basePrompt.value; });
+onMounted(async () => { try { channels.value = await svc.get().checkGenChannels(); } catch { channels.value = { doubao2api: false, ark: false, pollinations: true }; } });
+onUnmounted(() => { alive = false; clearInterval(timer); });
 
-onMounted(async () => {
-  const t = store.genTarget;
-  if (!t) return;
-  char.value = svc.get().getCharacter(t.bookId, t.cid);
-  prompt.value = basePrompt.value;
-  if (t.presetPrompt) { prompt.value = t.presetPrompt; edited.value = true; } // 复用参数回填（查看器入口）
-  try { channels.value = await svc.get().checkGenChannels(); }
-  catch { channels.value = { doubao2api: false, ark: false, pollinations: true }; }
-});
+const setStyle = v => { const was = edited.value; style.value = v; if (!was) text.value = prefill(c.value, v); };
+const opts = computed(() => [
+  { name: '风格', arr: STYLES, cur: style.value, set: setStyle },
+  { name: '比例', arr: [['2:3', '2:3'], ['1:1', '1:1']], cur: ratio.value, set: v => { ratio.value = v; } },
+  { name: '张数', arr: [[1, '1 张'], [2, '2 张'], [4, '4 张']], cur: n.value, set: v => { n.value = +v; } },
+  { name: '通道', arr: CHANNELS, cur: chan.value, set: v => { chan.value = v; } },
+]);
+const niceErr = e => {
+  const s = String(e || '');
+  if (/402|429|limit|too many|rate/i.test(s)) return '请求被限流，稍后再试，或者换一个通道';
+  if (/HTTP 5\d\d|timeout|abort|fetch failed|网络|不可达/i.test(s)) return '生成服务暂时连不上，稍后再试，或者换一个通道';
+  return s || '生成失败';
+};
 
-function close() { store.genTarget = null; }
-function restore() { edited.value = false; prompt.value = basePrompt.value; }
-function pickChannel(v) {
-  if (v === 'ark' && channels.value && !channels.value.ark) { window.__toast?.('未配置火山方舟 Key：右上角 ⚙ 设置 → 生成通道 填写'); return; }
-  channel.value = v;
-}
-async function generate(seedLock) {
-  if (running.value || !prompt.value.trim()) return;
-  running.value = true;
-  waitSec.value = 0;
-  waitTimer = setInterval(() => waitSec.value++, 1000);
-  const n = seedLock != null ? 1 : count.value;
-  results.value = Array.from({ length: n }, () => ({}));
-  picked.value = -1;
-  const t = store.genTarget;
-  const impl = svc.get();
-  for (let i = 0; i < n; i++) {
-    const r = await impl.generatePortrait({
-      bookId: t.bookId, cid: t.cid, prompt: prompt.value, ratio: ratio.value,
-      channel: channel.value, seed: seedLock != null ? seedLock : undefined,
-    });
-    results.value[i] = r.ok ? { dataUrl: r.dataUrl, seed: r.seed, model: r.model } : { error: r.error, channel: r.channel };
-    impl.track?.('gen_result', { channel: r.channel || channel.value, ok: !!r.dataUrl, bookId: t.bookId }); // 通道健康度观测
+// 「以这张重生成」：只出一张；那张带 seed 的沿用 seed（各通道对 seed 的支持不一，带不动的就只沿用提示词）
+async function runGen(seedLock, one) {
+  if (running.value) return;
+  running.value = true; step.value = 'run'; err.value = ''; picked.value = -1; wait.value = 0;
+  const count = one ? 1 : n.value;
+  results.value = Array.from({ length: count }, () => ({}));
+  timer = setInterval(() => { wait.value++; }, 1000);
+  const impl = svc.get(), bid = o.bid, cid = o.cid;
+  for (let i = 0; i < count; i++) {
+    if (!alive) break;
+    const r = await impl.generatePortrait({ bookId: bid, cid, prompt: text.value, ratio: ratio.value, channel: chan.value, seed: seedLock != null ? seedLock : undefined });
+    results.value[i] = r && r.ok ? { dataUrl: r.dataUrl, seed: r.seed, model: r.model } : { error: niceErr(r && r.error) };
+    impl.track?.('gen_result', { channel: (r && r.channel) || chan.value, ok: !!(r && r.ok), bookId: bid });
   }
-  clearInterval(waitTimer);
+  clearInterval(timer);
   running.value = false;
+  if (!alive) return;
+  if (!results.value.some(r => r.dataUrl)) { step.value = 'fail'; err.value = (results.value[0] && results.value[0].error) || '生成失败'; return; }
+  step.value = 'done';
+  picked.value = results.value.findIndex(r => r.dataUrl);
 }
+
 async function save() {
   const it = results.value[picked.value];
   if (!it || !it.dataUrl) return;
-  const t = store.genTarget;
-  const r = svc.get().saveLocalPortrait(t.bookId, t.cid, it.dataUrl, {
-    seed: it.seed, prompt: prompt.value, model: it.model,
-    channel: channel.value === 'auto' ? '' : channel.value, src: 'generated',
-  });
-  if (!r.ok) { window.__toast?.(r.error === 'web' ? '本地立绘库仅 uTools 环境可用（浏览器预览不可保存）' : '保存失败：' + (r.error || '')); return; }
-  svc.get().setPortraitSelection(t.bookId, t.cid, r.file); // 保存即选中，卡片立即可见
-  window.__toast?.(r.evicted && r.evicted.length ? `已保存（本机达 20 张上限，淘汰最旧 ${r.evicted.length} 张）` : '已保存到本机立绘库');
-  close();
+  const r = await svc.get().saveLocalPortrait(o.bid, o.cid, it.dataUrl, { seed: it.seed, prompt: text.value, model: it.model, channel: chan.value === 'auto' ? '' : chan.value, src: 'generated' });
+  if (!r || !r.ok) { toast(r && r.error === 'web' ? '本地立绘库仅 uTools 环境可用（浏览器预览不可保存）' : '保存失败：' + ((r && r.error) || '')); return; }
+  store.portraitsDirty = Date.now();
+  store.ps = 'mine'; store.pi = 0;
+  setSect('art');
+  closeOverlay();
+  toast(r.evicted && r.evicted.length ? `已存到我的立绘（本机达 20 张上限，淘汰最旧 ${r.evicted.length} 张）` : '已存到我的立绘');
 }
 </script>
 
 <template>
-  <div id="genModal" @click.self="close">
-    <div class="gd-box">
-      <div class="gd-hd">✦ 生成立绘<span class="gd-name">{{ store.genTarget?.name }}</span>
-        <span class="gd-x" title="关闭" @click="close"><Icon name="x" :size="13"/></span></div>
-
-      <div class="gd-chips">
-        <span class="gd-cap">风格</span>
-        <button v-for="(s, k) in STYLES" :key="k" :class="{ on: styleKey === k }" @click="styleKey = k">{{ s.label }}</button>
-        <span class="gd-cap">比例</span>
-        <button v-for="r in ['2:3', '1:1']" :key="r" :class="{ on: ratio === r }" @click="ratio = r">{{ r }}</button>
-        <span class="gd-cap">张数</span>
-        <button v-for="n in [1, 2, 4]" :key="n" :class="{ on: count === n }" @click="count = n">{{ n }}</button>
-      </div>
-      <div class="gd-chips">
-        <span class="gd-cap">通道</span>
-        <button v-for="c in CHANNELS" :key="c.v" :class="{ on: channel === c.v, dim: c.v !== 'auto' && c.v !== 'pollinations' && channels && !channels[c.v === 'ark' ? 'ark' : 'doubao2api'] }"
-          @click="pickChannel(c.v)">{{ c.label }}</button>
-      </div>
-
-      <textarea class="gd-prompt" v-model="prompt" rows="4" placeholder="提示词（自动预填，可编辑）" @input="edited = true"></textarea>
-      <div class="gd-promptbar">
-        <span v-if="noDossier" class="gd-nodossier">该角色暂无外貌档案（visualLine 批次未覆盖），请把"（此处填写人物外貌描述）"替换为原文外貌后再生成</span>
-        <span v-else-if="edited" class="gd-edited">已修改 <a @click.prevent="restore">还原⟲</a></span>
-        <span v-else class="gd-hint">按人物卡片自动预填 · 成年阶段形象</span>
-      </div>
-
-      <div class="gd-actions">
-        <button class="gd-go" :disabled="running || !prompt.trim()" @click="generate()">
-          <Icon name="sparkles" :size="13"/> {{ running ? '生成中…' : '生成' }}</button>
-        <button class="gd-cancel" @click="close">取消</button>
-      </div>
-      <div v-if="running" class="gd-wait">已等待 {{ waitSec }} 秒{{ waitSec > 45 ? ' · 免费通道偶发排队，可继续等或取消后换通道' : '' }}</div>
-
-      <div v-if="results.length" class="gd-results">
-        <template v-for="(r, i) in results" :key="i">
-          <div class="gd-cell" :class="{ on: picked === i }" @click="r.dataUrl && (picked = i)">
-            <div v-if="running && !r.dataUrl && !r.error" class="gd-skel"></div>
-            <img v-else-if="r.dataUrl" :src="r.dataUrl" alt="">
-            <div v-else class="gd-err" :title="r.error">失败<br>{{ (r.error || '').slice(0, 40) }}</div>
+  <Dialog id="dlg-gen" title="生成立绘" :who="c ? c.name : ''" @close="closeOverlay">
+    <template v-if="step === 'form'">
+      <div class="opt-rows">
+        <div v-for="op in opts" :key="op.name" class="opt-row">
+          <span>{{ op.name }}</span>
+          <div class="set" role="group" :aria-label="op.name">
+            <button v-for="[v, t] in op.arr" :key="v" type="button" class="chip" :aria-pressed="String(op.cur) === String(v)" @click="op.set(v)">{{ t }}</button>
           </div>
-        </template>
-        <div class="gd-ops">
-          <button :disabled="picked < 0" @click="save">保存为立绘</button>
-          <button :disabled="picked < 0 || !results[picked]?.dataUrl" title="同提示词重出一张（免费通道可锁定 seed）"
-            @click="generate(results[picked].seed)">以此重生成</button>
         </div>
       </div>
+      <div v-if="needCfg" class="notice"><Icon name="alert"/><span>这个通道还没有配置，暂时用不了。<button type="button" class="btn btn-ghost" @click="openSet">去设置</button></span></div>
+      <div v-if="c && !hasAppearance(c)" class="notice"><Icon name="alert"/><span>原著里还没有整理出{{ c.name }}的外貌。提示词里的「（此处填写人物外貌描述）」需要你先换成原文描写，不然画出来的人不对。</span></div>
+      <div class="field">
+        <label for="gprompt">提示词</label>
+        <textarea class="in" id="gprompt" rows="4" v-model="text"></textarea>
+        <span class="hint">按人物档案自动预填，可以改。<button v-if="edited" type="button" class="btn btn-ghost" @click="text = prefill(c, style)">还原预填</button></span>
+      </div>
+    </template>
+    <div v-else class="gen-sum">
+      <span>{{ nameOf(STYLES, style) }}</span><span>{{ ratio }}</span><span>{{ results.length || n }} 张</span><span>{{ nameOf(CHANNELS, chan) }}</span>
+      <button type="button" class="btn btn-ghost" @click="step = 'form'">改参数</button>
     </div>
-  </div>
+    <div v-if="step === 'run'" class="wait" role="status"><Icon name="refresh"/>已等待 {{ wait }} 秒{{ wait > 45 ? ' · 免费通道偶尔排队，可以继续等，或者取消后换通道' : '' }}</div>
+    <div v-if="step === 'fail'" class="err" role="alert"><Icon name="alert"/><span>{{ err }}<button type="button" class="btn btn-ghost" @click="runGen()">重试</button></span></div>
+    <div v-if="results.length" class="results" role="group" aria-label="生成结果">
+      <template v-for="(r, i) in results" :key="i">
+        <button v-if="r.dataUrl" type="button" class="res" :aria-pressed="picked === i" :aria-label="`第 ${i + 1} 张，点选后保存`" @click="picked = i"><img :src="r.dataUrl" alt=""></button>
+        <div v-else-if="r.error" class="res"><div class="res-err"><Icon name="alert"/><span>{{ r.error }}</span></div></div>
+        <div v-else class="res"><div class="skel"></div></div>
+      </template>
+    </div>
+    <template #foot>
+      <template v-if="step === 'done'">
+        <button type="button" class="btn" @click="closeOverlay">关闭</button>
+        <button type="button" class="btn" :disabled="picked < 0" @click="runGen(results[picked] && results[picked].seed, true)">以这张重生成</button>
+        <button type="button" class="btn btn-pri" :disabled="picked < 0" @click="save">存为我的立绘</button>
+      </template>
+      <template v-else>
+        <button type="button" class="btn" @click="closeOverlay">取消</button>
+        <span class="sp"></span>
+        <button type="button" class="btn btn-pri" :disabled="!canGo" @click="runGen()"><Icon name="spark"/>{{ step === 'run' ? '生成中…' : '生成立绘' }}</button>
+      </template>
+    </template>
+  </Dialog>
 </template>

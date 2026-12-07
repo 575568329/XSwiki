@@ -1,16 +1,10 @@
 <template>
-  <svg class="ic" :width="size" :height="size" viewBox="0 0 24 24" fill="none"
-    stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
-    aria-hidden="true" v-html="ICONS[name]"></svg>
+  <svg class="ic" viewBox="0 0 24 24" aria-hidden="true" v-html="ICONS[name]"></svg>
 </template>
 
 <script setup>
-// Tabler Icons 展示壳：path 数据来自 lib/icons.js（构建期内嵌，离线可用），
-// 线条粗细/颜色走 CSS（.ic），不写死 stroke-width 属性，便于主题统一定笔。
+// 图标壳：线宽、颜色、尺寸都交给 CSS（.ic 及各处的覆盖），这里只负责选图形
 import { ICONS } from '../lib/icons.js';
 
-defineProps({
-  name: { type: String, required: true },
-  size: { type: [Number, String], default: 15 },
-});
+defineProps({ name: { type: String, required: true } });
 </script>

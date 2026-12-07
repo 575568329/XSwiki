@@ -1,132 +1,85 @@
 <script setup>
-import { ref, computed, watch, onMounted, onUnmounted } from 'vue';
-import { store, book } from '../store';
+// 人物列表：先分组再分行，翻页条贴在筛选行右端；筛选菜单是从筛选片下面弹出的浮层
+import { computed } from 'vue';
+import { store, openChar, openBook } from '../store';
 import { svc } from '../api';
-import { roleOf, realmCls, elemAccent, fmtNum } from '../helpers';
+import { realmList, realmColor, realmText, dimName, dimOf, dimShort, pageList, TIER, fmt } from '../helpers';
 import Icon from './Icon.vue';
 
-const pageSize = ref(+(localStorage.getItem('cq.pageSize') || 10));
-const filter = ref(null); // {t:'gen'|'fac', v}
-const page = ref(1);
-const FOLD = 9; // 每个维度默认展示的 chip 数，超出折叠
-
-const all = computed(() => {
-  if (!book.value) return [];
-  const k = store.kw.trim().toLowerCase();
-  if (!k) return svc.get().allCharacters(store.bookId);
-  return svc.get().search(store.bookId, store.kw.trim());
+const b = computed(() => store.books.find(x => x.id === store.bookId) || null);
+const all = computed(() => { void store.dataSeq; return (b.value && svc.get().allCharacters(store.bookId)) || []; });
+const dims = computed(() => (b.value && b.value.generations || []).map(dimShort));
+const counts = computed(() => {
+  const g = {}, f = {};
+  all.value.forEach(c => { const d = dimOf(c); g[d] = (g[d] || 0) + 1; if (c.faction) f[c.faction] = (f[c.faction] || 0) + 1; });
+  return { g, f };
 });
-const filtered = computed(() => {
-  if (!filter.value) return all.value;
-  const f = filter.value;
-  return all.value.filter(c => f.t === 'fac' ? c.faction === f.v : c.generation === f.v);
+const facs = computed(() => Object.keys(counts.value.f).sort((p, q) => p.localeCompare(q, 'zh')));
+const realms = computed(() => { void store.dataSeq; return realmList(svc.get().getMeta(store.bookId).systemPage); });
+const list = computed(() => {
+  void store.dataSeq;
+  const k = store.kw.trim();
+  const l = k ? (svc.get().search(store.bookId, k) || []) : all.value;
+  return l
+    .filter(c => (!store.gen || dimOf(c) === store.gen) && (!store.fac || c.faction === store.fac))
+    .sort((p, q) => (p.tier || 9) - (q.tier || 9) || (q.mentions || 0) - (p.mentions || 0));
 });
-const pages = computed(() => Math.max(1, Math.ceil(filtered.value.length / pageSize.value)));
-watch(() => [store.kw, filter.value, pageSize.value], () => { page.value = 1; });
-watch(page, () => { const m = document.getElementById('main'); if (m) m.scrollTop = 0; });
-const rows = computed(() => filtered.value.slice((page.value - 1) * pageSize.value, page.value * pageSize.value));
-
-const isXj = computed(() => store.bookId === 'xuanjianxianzu');
-const dimLabel = computed(() => isXj.value ? '世代' : '途径');
-// chips 数据驱动：世代/途径维 + 势力维（势力名单取自势力实体卡，保证有卡可看）
-const genChips = computed(() => (book.value?.generations || []).map(g =>
-  isXj.value ? g.replace('李家', '').replace('（', '·').replace('）', '') : g));
-const facChips = computed(() => ((book.value && svc.get().getMeta(store.bookId).factions) || [])
-  .map(f => f.name).filter(n => n && n !== '神祇'));
-const genFold = ref(true), facFold = ref(true);
-const genShown = computed(() => genFold.value ? genChips.value.slice(0, FOLD) : genChips.value);
-const facShown = computed(() => facFold.value ? facChips.value.slice(0, FOLD) : facChips.value);
-watch(() => store.bookId, () => { filter.value = null; genFold.value = facFold.value = true; });
-
-function clickChip(t, v) {
-  if (!t) filter.value = null;
-  else filter.value = (filter.value && filter.value.v === v) ? null : { t, v };
-}
-
-// ===== 分页器：页码省略（Ant 风格）+ 自定义条数下拉（自绘，替代原生 select）=====
-const sizeOpen = ref(false);
-const SIZES = [10, 30, 50, 100];
-function setPageSize(n) {
-  pageSize.value = n;
-  localStorage.setItem('cq.pageSize', String(n));
-  sizeOpen.value = false;
-}
-function onDocClick(e) {
-  if (!e.target.closest('.pg-size')) sizeOpen.value = false;
-}
-onMounted(() => document.addEventListener('click', onDocClick));
-onUnmounted(() => document.removeEventListener('click', onDocClick));
-
-// 页码序列：首尾常驻 + 当前页邻域，间隔打省略号
-const pageList = computed(() => {
-  const total = pages.value, cur = page.value;
-  if (total <= 7) return Array.from({ length: total }, (_, i) => ({ n: i + 1, t: String(i + 1), on: i + 1 === cur }));
-  const set = [...new Set([1, 2, cur - 1, cur, cur + 1, total - 1, total])]
-    .filter(n => n >= 1 && n <= total).sort((a, b) => a - b);
-  const out = [];
-  let prev = 0;
-  for (const n of set) {
-    if (n - prev > 1) out.push({ n: -prev, t: '…', gap: true });
-    out.push({ n, t: String(n), on: n === cur });
-    prev = n;
-  }
-  return out;
+const pages = computed(() => Math.max(1, Math.ceil(list.value.length / (store.per || 10))));
+const cur = computed(() => Math.min(Math.max(1, store.page || 1), pages.value));
+const rows = computed(() => {
+  const s = list.value.slice((cur.value - 1) * store.per, cur.value * store.per);
+  return s.map((c, i) => ({ c, head: !i || s[i - 1].tier !== c.tier }));
 });
-function go(n) {
-  if (n < 1 || n > pages.value || n === page.value) return;
-  page.value = n;
-}
+const go = n => { if (n >= 1 && n <= pages.value) store.page = n; };
+const toggleMenu = dim => { store.fmenu = store.fmenu === dim ? null : dim; };
+const pick = v => {
+  const dim = store.fmenu;
+  openBook(store.bookId, 'list', dim === 'fac' ? { fac: v } : { gen: v });
+};
+const clear = () => openBook(store.bookId, 'list', { kw: '', gen: '', fac: '' });
+const menuVals = computed(() => (store.fmenu === 'fac' ? facs.value : dims.value));
+const menuCur = computed(() => (store.fmenu === 'fac' ? store.fac : store.gen));
+const menuN = v => (store.fmenu === 'fac' ? counts.value.f[v] : counts.value.g[v]) || 0;
 </script>
 
 <template>
-  <div v-if="!book" class="loading"><div class="spin"></div>加载数据…</div>
-  <template v-else>
+  <main class="main">
+    <h2 class="sr">人物列表</h2>
     <div class="filters">
-      <span class="f-dim">{{ dimLabel }}</span>
-      <span class="chip" :class="{ on: !filter }" @click="clickChip(null)">全部 {{ all.length }}</span>
-      <span v-for="g in genShown" :key="g" class="chip"
-        :class="{ on: filter && filter.t === 'gen' && filter.v === g }"
-        @click="clickChip('gen', g)">{{ g }}</span>
-      <span v-if="genChips.length > FOLD" class="chip fold" @click="genFold = !genFold">{{ genFold ? `展开 +${genChips.length - FOLD}` : '收起' }}</span>
-    </div>
-    <div class="filters" style="margin-top:-6px">
-      <span class="f-dim">势力</span>
-      <template v-if="facChips.length">
-        <span v-for="f in facShown" :key="f" class="chip"
-          :class="{ on: filter && filter.t === 'fac' && filter.v === f }"
-          @click="clickChip('fac', f)">{{ f }}</span>
-        <span v-if="facChips.length > FOLD" class="chip fold" @click="facFold = !facFold">{{ facFold ? `展开 +${facChips.length - FOLD}` : '收起' }}</span>
-      </template>
-      <span v-else class="f-dim" style="opacity:.6">（本卷暂无势力筛选）</span>
-    </div>
-    <div class="list">
-      <div v-for="c in rows" :key="c.id" class="item" :style="{ '--acc': elemAccent(c).c }" @click="store.detailId = c.id">
-        <span class="rvdot" :class="realmCls(c)" :title="c.cultivation || '序列未知'"></span>
-        <span class="nm">{{ c.name }}</span>
-        <span v-if="c.aliases && c.aliases[0]" class="al">{{ c.aliases[0] }}</span>
-        <span class="bdg" :class="'role-' + roleOf(c)[0]">{{ roleOf(c)[1] }}</span>
-        <span class="ol">{{ c.oneLinerSafe || c.oneLiner }}</span>
-        <span class="num">{{ c.firstChapter ? '首现' + c.firstChapter + '章 · ' : '' }}{{ fmtNum(c.mentions) }}{{ c.firstChapter ? '次' : ' 资料分' }}</span>
-      </div>
-      <div v-if="!rows.length" class="loading">没有匹配的人物</div>
-    </div>
-
-    <div class="pager">
-      <span class="pg-total">共 <b>{{ filtered.length }}</b> 人</span>
-      <div class="pg-pages">
-        <button class="pg-btn nav" :disabled="page <= 1" title="上一页" @click="go(page - 1)"><Icon name="chevron-left" :size="14"/></button>
-        <template v-for="p in pageList" :key="p.n">
-          <span v-if="p.gap" class="pg-gap">…</span>
-          <button v-else class="pg-btn" :class="{ on: p.on }" @click="go(p.n)">{{ p.t }}</button>
+      <button type="button" class="chip" data-fmenu aria-haspopup="dialog" :aria-expanded="store.fmenu === 'gen'" @click="toggleMenu('gen')">{{ dimName(b) }}：{{ store.gen || '全部' }}<Icon name="chev"/></button>
+      <button v-if="facs.length" type="button" class="chip" data-fmenu aria-haspopup="dialog" :aria-expanded="store.fmenu === 'fac'" @click="toggleMenu('fac')">势力：{{ store.fac || '全部' }}<Icon name="chev"/></button>
+      <span class="sp"></span>
+      <span class="cnt num">{{ fmt(list.length) }} 人</span>
+      <nav v-if="pages > 1" class="ptop" aria-label="翻页">
+        <button type="button" class="pg" :disabled="cur <= 1" aria-label="上一页" @click="go(cur - 1)"><Icon name="prev"/></button>
+        <template v-for="(n, i) in pageList(pages, cur)" :key="i">
+          <span v-if="n === '…'" class="pg" aria-hidden="true">…</span>
+          <button v-else type="button" class="pg" :aria-current="n === cur ? 'page' : undefined" @click="go(n)">{{ n }}</button>
         </template>
-        <button class="pg-btn nav" :disabled="page >= pages" title="下一页" @click="go(page + 1)"><Icon name="chevron-right" :size="14"/></button>
-      </div>
-      <div class="pg-size">
-        <button class="pg-btn size-btn" @click.stop="sizeOpen = !sizeOpen">{{ pageSize }} 条/页 <span class="caret"><Icon name="chevron-down" :size="10"/></span></button>
-        <div v-if="sizeOpen" class="pg-pop">
-          <div v-for="n in SIZES" :key="n" class="pg-opt" :class="{ on: n === pageSize }" @click="setPageSize(n)">{{ n }} 条 / 页</div>
+        <button type="button" class="pg" :disabled="cur >= pages" aria-label="下一页" @click="go(cur + 1)"><Icon name="next"/></button>
+      </nav>
+      <div v-if="store.fmenu" class="pop fmenu" role="dialog" :aria-label="store.fmenu === 'gen' ? `按${dimName(b)}筛选` : '按势力筛选'">
+        <div class="menu">
+          <a href="#" :aria-current="menuCur ? undefined : 'true'" @click.prevent="pick('')">全部</a>
+          <a v-for="v in menuVals" :key="v" href="#" :aria-current="menuCur === v ? 'true' : undefined" @click.prevent="pick(v)">{{ v }}<span class="sp"></span><span class="cap muted num">{{ menuN(v) }}</span></a>
         </div>
       </div>
     </div>
-  </template>
+    <ul v-if="rows.length" class="listwrap">
+      <template v-for="r in rows" :key="r.c.id">
+        <li v-if="r.head" class="grp">{{ TIER[r.c.tier] || '人物' }}</li>
+        <li><a class="row" :class="{ 'row-lead': r.c.tier === 1 }" href="#" @click.prevent="openChar(store.bookId, r.c.id)">
+          <span class="row-n"><span class="dot" :style="{ '--c': realmColor(realms, r.c) }" aria-hidden="true"></span><span class="row-name">{{ r.c.name }}</span><span v-if="r.c.aliases && r.c.aliases[0]" class="row-al" :title="r.c.aliases[0]">{{ r.c.aliases[0] }}</span></span>
+          <span class="row-i" :class="{ muted: !r.c.identity }" :title="r.c.identity">{{ r.c.identity || '身份还没有整理' }}</span>
+          <span class="row-r num"><span v-if="r.c.cultivation && r.c.cultivation !== '-'" class="row-rv">{{ realmText(r.c) }}</span><span>{{ r.c.firstChapter ? `第 ${fmt(r.c.firstChapter)} 章首现` : `提及 ${fmt(r.c.mentions)} 次` }}</span></span>
+        </a></li>
+      </template>
+    </ul>
+    <div v-else class="empty">
+      <span class="empty-seal" aria-hidden="true">{{ b.sigil }}</span>
+      <h2>{{ store.kw ? `没有找到「${store.kw}」` : '这个筛选下没有人物' }}</h2>
+      <p>{{ store.kw ? '换个写法、别名或拼音再试，或者清除筛选条件。' : '换一个筛选条件，或者清除筛选。' }}</p>
+      <button type="button" class="btn" @click="clear">清除搜索与筛选</button>
+    </div>
+  </main>
 </template>

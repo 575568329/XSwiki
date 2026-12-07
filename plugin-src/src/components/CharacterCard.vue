@@ -1,217 +1,219 @@
 <script setup>
-import { ref, computed, watch, onUnmounted } from 'vue';
-import { store, isSp } from '../store';
-import { svc } from '../api';
-import { roleOf, realmCls, elemAccent, facHue, relType, fmtNum } from '../helpers';
-import { buildLocalGraph } from '../lib/familyGraph';
-
+// 人物页：左立绘栏常驻（官方／我的／社区三个来源），右速答区＋分区子导航（发展脉络／关系／经历／侧写／原文／立绘）
+import { ref, computed, watch, nextTick } from 'vue';
+import { store, openChar, openOverlay, setSect, isSp, progressOf, toast } from '../store';
+import { svc, comm, initComm } from '../api';
+import { realmList, realmColor, relType, REL_ORDER, hasAppearance, localLabel, fmt } from '../helpers';
 import StageBand from './StageBand.vue';
+import Veil from './Veil.vue';
 import Icon from './Icon.vue';
-import PortraitSwitcher from './PortraitSwitcher.vue';
-import ArtworkGrid from './ArtworkGrid.vue';
+import CommImg from './CommImg.vue';
 
-const c = ref(null);
-const openSect = ref({ stg: true, rel: true, aw: false, persona: false, tl: false, ev: false });
-// 本地立绘库（多立绘）：列表 + 选中记忆（方案 §3.2 展示优先级 官方>generated>community>印章）
-const localList = ref([]);
-const selFile = ref(null);
-const canGen = ref(false); // 浏览器降级环境（无 preload fs）隐藏本地库/生成交互
-watch(() => store.detailId, async id => {
-  c.value = id ? svc.get().getCharacter(store.bookId, id) : null;
-  if (c.value) openSect.value = { stg: true, rel: true, aw: false, persona: false, tl: false, ev: false };
-  document.body.classList.toggle('overlay-open', !!id); // 滚动锁：overlay 打开时背景不滚
-  refreshPortraits();
-}, { immediate: true });
-onUnmounted(() => document.body.classList.remove('overlay-open'));
-// 生成弹窗关闭（保存/取消）后刷新本地立绘库
-watch(() => store.genTarget, v => { if (!v && c.value) refreshPortraits(); });
-// 查看器下载保存后（portraitsDirty 信号）刷新本地立绘库
-watch(() => store.portraitsDirty, () => { if (c.value) refreshPortraits(); });
+const SRC = [['official', '官方'], ['mine', '我的'], ['comm', '社区']];
+const b = computed(() => store.books.find(x => x.id === store.bookId) || null);
+const c = computed(() => { void store.dataSeq; return store.detailId ? svc.get().getCharacter(store.bookId, store.detailId) : null; });
+const realms = computed(() => { void store.dataSeq; return realmList(svc.get().getMeta(store.bookId).systemPage); });
+const p = computed(() => progressOf(store.bookId));
 
-function refreshPortraits() {
+/* ---------- 立绘：本机库与社区列表（换人物、热更新后两样都重取；本机库变了只重取本机的，换排序只重取社区的） ---------- */
+const mine = ref([]), commList = ref([]), commErr = ref(false), commLoading = ref(false);
+let loadSeq = 0;
+async function loadArt(what = 'all') {
+  const seq = ++loadSeq, id = store.detailId, bid = store.bookId;
+  if (!id) { mine.value = []; commList.value = []; commErr.value = false; commLoading.value = false; return; }
   const impl = svc.get();
-  if (!c.value || !impl) { localList.value = []; selFile.value = null; return; }
-  canGen.value = typeof impl.saveLocalPortrait === 'function';
-  if (!canGen.value) { localList.value = []; selFile.value = null; return; } // web 降级
-  localList.value = impl.listLocalPortraits(store.bookId, c.value.id);
-  selFile.value = impl.getPortraitSelection(store.bookId, c.value.id);
-}
-// 当前展示：选中记忆 > 默认优先级链（官方 > 最新 generated > 最新 community）
-const curPortrait = computed(() => {
-  if (!c.value) return null;
-  if (selFile.value === 'official' && c.value.portrait) return { type: 'official', src: c.value.portrait };
-  const sel = selFile.value && localList.value.find(x => x.f === selFile.value);
-  if (sel) return { type: 'local', item: sel, src: sel.dataUrl };
-  if (selFile.value === 'official') { /* 官方被热更移除，落到本地 */ }
-  else if (selFile.value) { /* 选中文件已删，落到默认链 */ }
-  if (c.value.portrait) return { type: 'official', src: c.value.portrait };
-  const gen = localList.value.find(x => x.src === 'generated');
-  if (gen) return { type: 'local', item: gen, src: gen.dataUrl };
-  const cm = localList.value.find(x => x.src === 'community');
-  if (cm) return { type: 'local', item: cm, src: cm.dataUrl };
-  return null;
-});
-function pickPortrait(v) {
-  selFile.value = v;
-  if (c.value) svc.get().setPortraitSelection?.(store.bookId, c.value.id, v);
-}
-function removePortrait(f) {
-  if (!c.value) return;
-  svc.get().deleteLocalPortrait(store.bookId, c.value.id, f);
-  if (selFile.value === f) selFile.value = null;
-  refreshPortraits();
-}
-
-const ea = computed(() => c.value ? elemAccent(c.value) : { c: '', g: '' });
-const fc = computed(() => c.value ? facHue(c.value) : '');
-const stages = computed(() => (c.value && c.value.stages) || []);
-const role = computed(() => c.value ? roleOf(c.value) : ['', '']);
-const rels = computed(() => (c.value && c.value.relationships || []).slice(0, 12));
-const relGraph = computed(() => (c.value && rels.value.length ? buildLocalGraph(c.value) : null));
-
-function edgePath(pts) {
-  if (!pts || pts.length < 2) return '';
-  const a = pts[0], b = pts[pts.length - 1];
-  if (pts.length === 2 && Math.abs(a.y - b.y) < 2) return `M${a.x},${a.y} L${b.x},${b.y}`;
-  let d = `M${a.x},${a.y}`;
-  for (let i = 1; i < pts.length; i++) {
-    const p0 = pts[i - 1], p1 = pts[i], my = (p0.y + p1.y) / 2;
-    d += ` C${p0.x},${my} ${p1.x},${my} ${p1.x},${p1.y}`;
+  if (what !== 'comm') {
+    try { mine.value = (await impl.listLocalPortraits(bid, id)) || []; } catch { mine.value = []; }
+    if (seq !== loadSeq) return;
   }
-  return d;
+  if (what === 'mine') return;
+  commList.value = []; commErr.value = false; commLoading.value = true;
+  try {
+    await initComm();
+    const d = await comm.list(bid, id, store.artSort, 1);
+    if (seq !== loadSeq) return;
+    commList.value = (d && d.items) || [];
+  } catch { if (seq === loadSeq) commErr.value = true; }
+  finally { if (seq === loadSeq) commLoading.value = false; }
+}
+watch(() => [store.detailId, store.portraitsDirty, store.artSort, store.dataSeq], (n, o) => {
+  if (!o || n[0] !== o[0] || n[3] !== o[3]) return loadArt('all');
+  if (n[1] !== o[1]) return loadArt('mine');
+  if (n[2] !== o[2]) return loadArt('comm');
+}, { immediate: true });
+
+const cur = computed(() => {
+  const l = store.ps === 'mine' ? mine.value : store.ps === 'comm' ? commList.value : null;
+  return l && l.length ? l[Math.min(store.pi, l.length - 1)] : null;
+});
+const has = computed(() => ({ official: !!(c.value && c.value.portrait), mine: mine.value.length, comm: commList.value.length }));
+const canGen = computed(() => !!c.value && hasAppearance(c.value) && store.showPortrait);
+const genTip = computed(() => (c.value && hasAppearance(c.value) ? '按人物档案预填提示词' : '原著没有外貌描写，暂时不能生成'));
+// 左栏显示什么：立绘已隐藏 / 有图 / 占位（写明为什么没有）
+const pt = computed(() => {
+  if (!c.value) return { kind: 'hidden', text: '' };
+  if (!store.showPortrait) return { kind: 'hidden', text: '立绘已隐藏' };
+  if (store.ps === 'official') return c.value.portrait ? { kind: 'img', url: c.value.portrait } : { kind: 'empty', text: '还没有官方立绘' };
+  if (cur.value) return store.ps === 'mine' ? { kind: 'img', url: cur.value.dataUrl } : { kind: 'comm', path: cur.value.thumbUrl };
+  return { kind: 'empty', text: store.ps === 'mine' ? '你还没有生成过' : commErr.value ? '社区服务连不上' : '还没有人分享' };
+});
+const setPs = k => { store.ps = k; store.pi = 0; };
+const openGen = (e, preset) => openOverlay({ k: 'gen', bid: store.bookId, cid: store.detailId, ...(preset || {}) }, e.currentTarget);
+const openShare = e => openOverlay({ k: 'share', bid: store.bookId, cid: store.detailId }, e.currentTarget);
+const openArchive = e => openOverlay({ k: 'archive', bid: store.bookId, cid: store.detailId, tab: 'prompt' }, e.currentTarget);
+const openView = (v, i, e) => openOverlay({ k: 'view', v, bid: store.bookId, cid: store.detailId, i }, e.currentTarget);
+function delMine(m) {
+  svc.get().deleteLocalPortrait(store.bookId, store.detailId, m.f);
+  store.pi = 0;
+  store.portraitsDirty = Date.now();
+  toast('已删除这张立绘');
 }
 
-function toggle(k) { openSect.value[k] = !openSect.value[k]; }
-function openRel(id) { if (id) store.detailId = id; }
+/* ---------- 速答区 ---------- */
+const statusSp = computed(() => !!c.value && store.spoiler && (c.value.lastChapter ? c.value.lastChapter > p.value : true));
+const lastSp = computed(() => !!c.value && store.spoiler && c.value.lastChapter > p.value);
+const stages = computed(() => (c.value && c.value.stages) || []);
+const relGroups = computed(() => {
+  const g = {};
+  for (const rr of (c.value && c.value.relationships) || []) { const t = relType(rr.relation || ''); (g[t] = g[t] || []).push(rr); }
+  return REL_ORDER.filter(t => g[t]).map(t => ({ t, list: g[t] }));
+});
+const nameId = computed(() => {
+  void store.dataSeq;
+  const m = new Map();
+  for (const x of svc.get().allCharacters(store.bookId)) if (x.name && !m.has(x.name)) m.set(x.name, x.id);
+  return m;
+});
+const pers = computed(() => {
+  const P = (c.value && c.value.persona) || {};
+  return [['外貌', P.appearance], ['性格', (P.personality || []).join(' · ')], ['动机', P.motivation], ['轨迹', P.arc]].filter(([, v]) => v);
+});
+const quotes = computed(() => ((c.value && c.value.evidence) || []).map(e => { const m = String(e).match(/^【(.+?)】\s*(.*)$/); return m ? { by: m[1], text: m[2] } : { by: '', text: String(e) }; }));
+const timeline = computed(() => (c.value && c.value.timeline) || []);
+const firstHid = computed(() => timeline.value.findIndex(t => isSp(t.chapter)));
+const secs = computed(() => {
+  const x = c.value || {};
+  return [
+    ['stg', '发展脉络', stages.value.length], ['rel', '关系', (x.relationships || []).length], ['tl', '经历', timeline.value.length],
+    ['pers', '侧写', null], ['qt', '原文', quotes.value.length], ['art', '立绘', mine.value.length + commList.value.length || null],
+  ];
+});
+
+/* ---------- 分区滚动位置：换分区再回来还在原处 ---------- */
+const secEl = ref(null);
+const memo = new Map();
+watch(() => [store.detailId, store.sect], async () => { await nextTick(); if (secEl.value) secEl.value.scrollTop = memo.get(store.detailId + '/' + store.sect) || 0; });
+const onScroll = () => { if (secEl.value) memo.set(store.detailId + '/' + store.sect, secEl.value.scrollTop); };
 </script>
 
 <template>
-  <div v-if="c" id="detailWrap" @click.self="store.detailId = null">
-    <div class="detail" :style="{ '--elem-c': ea.c, '--fac-c': fc }">
-      <span class="dclose" @click="store.detailId = null"><Icon name="x" :size="14"/></span>
-      <div class="detail-top">
-        <div v-if="store.showPortrait" class="portrait-frame">
-          <span class="pc pc1"></span><span class="pc pc2"></span>
-          <template v-if="curPortrait">
-            <img class="portrait" :src="curPortrait.src" @click="curPortrait.type === 'official'
-              ? (store.viewerArt = { kind: 'official', bookId: store.bookId, cid: c.id, name: c.name, src: curPortrait.src })
-              : (store.lightboxSrc = curPortrait.src)">
-          </template>
-          <div v-else-if="canGen && (c.visualLine || (c.persona && c.persona.appearance))" class="portrait-empty gen" title="用 AI 生成一张立绘" @click="store.genTarget = { bookId: store.bookId, cid: c.id, name: c.name }">✦ 生成立绘</div>
-          <div v-else class="portrait-empty">{{ c.visualLine ? '立绘 · 基调待定' : '无外貌依据' }}</div>
-          <PortraitSwitcher :has-official="!!c.portrait" :local-list="localList" :cur="curPortrait ? (curPortrait.type === 'official' ? 'official' : curPortrait.item.f) : null"
-            :can-gen="canGen" @select="pickPortrait" @remove="removePortrait"
-            @generate="store.genTarget = { bookId: store.bookId, cid: c.id, name: c.name }">
-            <button v-if="curPortrait && curPortrait.type === 'official' && (c.promptText || c.archiveText)" class="psarc" title="立绘档案 · 生成提示词与着装档案" @click="store.promptView = { name: c.name, prompt: c.promptText, archive: c.archiveText }">档</button>
-            <button v-else-if="curPortrait && curPortrait.item && curPortrait.item.prompt" class="psarc" :title="curPortrait.item.prompt" @click="store.promptView = { name: c.name, prompt: curPortrait.item.prompt, archive: null }">参</button>
-          </PortraitSwitcher>
+  <main v-if="c" class="main flush">
+    <div class="ch">
+      <div class="ch-l">
+        <figure v-if="pt.kind === 'img'" class="pt"><img :src="pt.url" alt=""></figure>
+        <figure v-else-if="pt.kind === 'comm'" class="pt"><CommImg :path="pt.path" alt=""></CommImg></figure>
+        <div v-else class="pt-empty"><b aria-hidden="true">{{ pt.kind === 'hidden' ? b.sigil : c.name[0] }}</b><span>{{ pt.text }}</span></div>
+        <div class="ch-tools">
+          <div class="seg" role="tablist" aria-label="立绘来源">
+            <button v-for="[k, t] in SRC" :key="k" type="button" role="tab" :aria-selected="store.ps === k" @click="setPs(k)">{{ t }}<span v-if="k !== 'official' && has[k]" class="num">{{ has[k] }}</span></button>
+          </div>
+          <div class="pt-acts">
+            <button type="button" class="btn btn-pri" :disabled="!canGen" :title="genTip" @click="openGen($event)"><Icon name="spark"/>生成立绘</button>
+            <button v-if="(store.ps === 'official' && c.portrait) || cur" type="button" class="btn" aria-label="查看大图" title="查看大图" @click="openView(store.ps, store.pi, $event)"><Icon name="expand"/></button>
+            <button v-if="store.ps === 'official' && c.portrait && (c.promptText || c.archiveText)" type="button" class="btn" title="立绘档案：生成提示词与着装档案" @click="openArchive($event)"><Icon name="doc"/>档案</button>
+          </div>
         </div>
-        <div style="flex:1;min-width:0">
-          <h1 class="dname">
-            {{ c.name }}
-            <span v-if="c.aliases && c.aliases.length" class="al">{{ c.aliases.slice(0, 4).join(' · ') }}</span>
-            <span class="bdg" :class="'role-' + role[0]">{{ role[1] }}</span>
-            <template v-if="c.status">
-              <span class="bdg status" :class="{ sp: store.spoiler }" @click.stop="$event.target.classList.toggle('reveal')">{{ c.status }}</span>
-              <span class="sp-hint">点击确认</span>
+      </div>
+      <div class="ch-r">
+        <div class="ch-hd">
+          <h1 class="ch-name">{{ c.name }}<span v-if="c.aliases && c.aliases.length" class="ch-alias">{{ c.aliases.slice(0, 3).join(' · ') }}</span></h1>
+          <p class="ch-meta">
+            <span v-if="c.cultivation && c.cultivation !== '-'"><span class="dot" :style="{ '--c': realmColor(realms, c) }" aria-hidden="true"></span>{{ c.cultivation }}</span>
+            <span v-if="c.faction">{{ c.faction }}</span>
+            <span v-if="c.gender">{{ c.gender }}</span>
+          </p>
+          <p class="ch-id">{{ c.identity || c.oneLiner || '身份还没有整理' }}</p>
+          <p v-if="c.toProtagonist" class="ch-tp"><b>与主线</b>{{ c.toProtagonist }}</p>
+          <p v-if="c.status" class="ch-st"><span>现状</span><Veil v-if="statusSp" k="status" :ch="c.lastChapter || p + 1" label="">{{ c.status }}</Veil><span v-else>{{ c.status }}</span></p>
+          <p class="ch-num num">
+            <template v-if="c.firstChapter"><span>首现第 {{ fmt(c.firstChapter) }} 章</span><span>最近出场第 <Veil v-if="lastSp" k="last" :ch="c.lastChapter" label="">{{ fmt(c.lastChapter) }}</Veil><template v-else>{{ fmt(c.lastChapter) }}</template> 章</span></template>
+            <span>原著提及 {{ fmt(c.mentions) }} 次</span>
+          </p>
+        </div>
+        <nav class="subnav" aria-label="人物档案分区">
+          <a v-for="[k, t, n] in secs" :key="k" class="tab" href="#" :aria-selected="store.sect === k" :aria-current="store.sect === k ? 'page' : undefined" @click.prevent="setSect(k)">{{ t }}<span v-if="n" class="n num">{{ n }}</span></a>
+        </nav>
+        <div ref="secEl" class="ch-sec" tabindex="0" @scroll.passive="onScroll">
+          <!-- 发展脉络 -->
+          <template v-if="store.sect === 'stg'"><StageBand :c="c"/></template>
+
+          <!-- 关系：按类型分组 -->
+          <div v-else-if="store.sect === 'rel' && relGroups.length" class="relwrap">
+            <section v-for="g in relGroups" :key="g.t" class="relg">
+              <h2>{{ g.t }}<span class="n num">{{ g.list.length }}</span></h2>              <template v-for="rr in g.list" :key="rr.name + rr.relation">
+                <a v-if="nameId.get(rr.name)" class="rel" href="#" @click.prevent="openChar(store.bookId, nameId.get(rr.name))"><span class="rel-n">{{ rr.name }}</span><span class="rel-r">{{ rr.relation }}</span></a>
+                <div v-else class="rel"><span class="rel-n">{{ rr.name }}</span><span class="rel-r">{{ rr.relation }}</span></div>
+              </template>
+            </section>
+          </div>
+          <div v-else-if="store.sect === 'rel'" class="empty"><span class="empty-seal" aria-hidden="true">{{ b.sigil }}</span><h2>还没有整理出关系</h2><p>关系取自原著，证据不足时留空。</p></div>
+
+          <!-- 经历：章回时间线，游标之后逐条遮起 -->
+          <ol v-else-if="store.sect === 'tl' && timeline.length" class="tl">
+            <template v-for="(t, i) in timeline" :key="t.chapter + ':' + i">
+              <li v-if="i === firstHid" class="ev-cur" aria-hidden="true"><span>{{ p ? `读到第 ${fmt(p)} 章` : '还没开始读，下面都遮着' }}</span></li>
+              <li class="ev"><span class="ev-c">第 {{ fmt(t.chapter) }} 章</span><span class="ev-t"><Veil v-if="isSp(t.chapter)" :k="'tl' + t.chapter" :ch="t.chapter">{{ t.event }}</Veil><template v-else>{{ t.event }}</template></span></li>
             </template>
-          </h1>
-          <div class="chain">
-            <span v-if="c.generation" class="bdg gen">{{ c.generation }}</span>
-            <span v-if="c.faction" class="bdg fac">{{ c.faction }}</span>
-            <span v-if="c.cultivation" class="bdg rv">{{ c.cultivation.slice(0, 18) }}</span>
-          </div>
-          <div class="quick" :data-glyph="ea.g">
-            <div class="q1">{{ c.oneLiner || '（速答句待 W1/W3 批次改写）' }}</div>
-            <div v-if="c.toProtagonist" class="q2"><b>与主线：</b>{{ c.toProtagonist }}</div>
-            <div class="q3">
-              <template v-if="c.firstChapter">
-                <span>首现 第{{ c.firstChapter }}章</span>
-                <span :class="{ sp: isSp(c.lastChapter) }" @click.stop="store.spoiler && $event.target.classList.toggle('reveal')">最近 第{{ c.lastChapter || '?' }}章</span>
-                <span>提及 {{ fmtNum(c.mentions) }}次 / {{ c.chapterCount }}章</span>
-              </template>
-              <template v-else>
-                <span>资料丰富度 {{ fmtNum(c.mentions) }}</span>
-              </template>
-            </div>
-          </div>
-          <div class="kv">
-            <span v-if="c.gender"><b>性别</b>{{ c.gender }}</span>
-            <span v-if="c.identity"><b>身份</b>{{ c.identity }}</span>
-            <span v-if="c.faction"><b>势力</b>{{ c.faction }}</span>
-          </div>
-        </div>
-      </div>
+          </ol>
+          <div v-else-if="store.sect === 'tl'" class="empty"><span class="empty-seal" aria-hidden="true">{{ b.sigil }}</span><h2>还没有整理出经历</h2><p>经历按章回排列，证据不足时留空。</p></div>
 
-      <div class="sect" :class="{ open: openSect.stg }">
-        <div class="hd" @click="toggle('stg')"><span class="arr"><Icon name="chevron-right" :size="11"/></span>发展脉络
-          <span class="cnt">{{ stages.length }} 阶段</span></div>
-        <div class="bd">
-          <StageBand v-if="stages.length" :character="c" :stages="stages" />
-          <div v-else style="color:var(--sub);font-size:var(--fs-cap)">暂无阶段数据（证据不足）</div>
-        </div>
-      </div>
+          <!-- 侧写 -->
+          <dl v-else-if="store.sect === 'pers' && pers.length" class="pers"><template v-for="[k, v] in pers" :key="k"><dt>{{ k }}</dt><dd>{{ v }}</dd></template></dl>
+          <div v-else-if="store.sect === 'pers'" class="empty"><span class="empty-seal" aria-hidden="true">{{ b.sigil }}</span><h2>侧写还没有整理</h2><p>外貌、性格、动机与轨迹取自原著，证据不足时留空。</p></div>
 
-      <div class="sect" :class="{ open: openSect.rel }">
-        <div class="hd" @click="toggle('rel')"><span class="arr"><Icon name="chevron-right" :size="11"/></span>关系网 <span class="cnt">{{ rels.length }}</span></div>
-        <div class="bd">
-          <div class="relwrap">
-            <div class="relgraph">
-              <svg v-if="relGraph" class="ft-svg" :viewBox="`0 0 ${relGraph.w} ${relGraph.h}`" preserveAspectRatio="xMidYMid meet">
-                <path v-for="e in relGraph.edges" :key="e.id" class="redge" :class="'re-' + (e.type || 'other')" :d="edgePath(e.points)"/>
-                <g v-for="n in relGraph.nodes" :key="n.id" class="fnode"
-                  :class="{ me: n.kind === 'me', click: n.kind === 'rel' && n.rel.id }"
-                  :transform="`translate(${n.x - n.w / 2},${n.y - n.h / 2})`"
-                  @click="n.kind === 'rel' && openRel(n.rel.id)">
-                  <rect :width="n.w" :height="n.h" rx="13"/>
-                  <text :x="n.w / 2" :y="n.h / 2 + 4.5" text-anchor="middle">{{ n.name }}</text>
-                </g>
-              </svg>
-              <div v-else class="rel-hint">暂无关系数据（t2 关系抽取批次产出后填充）</div>
+          <!-- 原文摘录 -->
+          <template v-else-if="store.sect === 'qt' && quotes.length"><blockquote v-for="(q, i) in quotes" :key="i" class="qt"><b v-if="q.by">{{ q.by }}</b>{{ q.text }}</blockquote></template>
+          <div v-else-if="store.sect === 'qt'" class="empty"><span class="empty-seal" aria-hidden="true">{{ b.sigil }}</span><h2>还没有摘录原文</h2><p>原文摘录按章号标注，证据不足时留空。</p></div>
+
+          <!-- 立绘：我的（可删）＋社区（热门／最新，可分享） -->
+          <template v-else-if="store.sect === 'art'">
+            <div class="sect-h">
+              <h2>我的立绘<span v-if="mine.length" class="n num">{{ mine.length }} 张</span></h2>
+              <button type="button" class="btn" :class="{ 'btn-pri': !mine.length }" :disabled="!canGen" :title="genTip" @click="openGen($event)"><Icon name="spark"/>生成立绘</button>
             </div>
-            <div class="rel-list">
-              <div v-for="r in rels" :key="r.name" class="relrow">
-                <span class="reltype" :class="'rt-' + relType(r.relation || '')[0]">{{ relType(r.relation || '')[1] }}</span>
-                <a @click="openRel(r.id)">{{ r.name }}</a> <span class="rt">{{ r.relation }}</span>
+            <div v-if="mine.length" class="ag">
+              <figure v-for="(m, i) in mine" :key="m.f" class="agc">
+                <button type="button" class="agc-v" :aria-label="`我保存的立绘，${localLabel(m)}`" @click="openView('mine', i, $event)"><img :src="m.dataUrl" alt="" loading="lazy"></button>
+                <figcaption class="agc-l" :title="localLabel(m) + (m.src === 'community' ? ' · 社区收藏' : '')">{{ localLabel(m) }}{{ m.src === 'community' ? ' · 社区' : '' }}</figcaption>
+                <button type="button" class="agc-del" aria-label="删除这张立绘" title="删除" @click="delMine(m)"><Icon name="close"/></button>
+              </figure>
+            </div>
+            <p v-else class="hint art-none">还没有为{{ c.name }}保存过立绘。</p>
+            <div class="sect-h">
+              <h2>社区立绘<span v-if="commList.length" class="n num">{{ commList.length }} 张</span></h2>
+              <div class="seg" role="group" aria-label="社区立绘排序">
+                <button type="button" :aria-pressed="store.artSort !== 'new'" @click="store.artSort = 'hot'">热门</button>
+                <button type="button" :aria-pressed="store.artSort === 'new'" @click="store.artSort = 'new'">最新</button>
               </div>
-              <div v-if="!rels.length" style="color:var(--sub);font-size:var(--fs-cap)">暂无关系数据（t2 关系抽取批次产出后填充）</div>
+              <button type="button" class="btn" :class="{ 'btn-pri': mine.length }" :disabled="!mine.length" :title="mine.length ? '' : '先生成一张立绘，再回来分享'" @click="openShare($event)"><Icon name="share"/>分享我的立绘</button>
             </div>
-          </div>
-        </div>
-      </div>
-
-      <ArtworkGrid :book-id="store.bookId" :cid="c.id" :name="c.name" />
-
-      <div class="sect" :class="{ open: openSect.persona }">
-        <div class="hd" @click="toggle('persona')"><span class="arr"><Icon name="chevron-right" :size="11"/></span>人物侧写</div>
-        <div class="bd">
-          <template v-if="c.persona && (c.persona.appearance || c.persona.arc)">
-            <p v-if="c.persona.appearance"><b>外貌</b>　{{ c.persona.appearance }}</p>
-            <p v-if="c.persona.personality && c.persona.personality.length"><b>性格</b>　{{ c.persona.personality.join(' · ') }}</p>
-            <p v-if="c.persona.motivation"><b>动机</b>　{{ c.persona.motivation }}</p>
-            <p v-if="c.persona.arc"><b>轨迹</b>　{{ c.persona.arc }}</p>
+            <div v-if="commErr" class="err" role="alert"><Icon name="alert"/><span>社区服务连不上。可能是离线，或者服务器正在维护；本机的立绘与档案不受影响。<button type="button" class="btn btn-ghost" @click="loadArt('comm')">重试</button></span></div>
+            <div v-else-if="commList.length" class="ag">
+              <figure v-for="(m, i) in commList" :key="m.id" class="agc">
+                <button type="button" class="agc-v" :aria-label="`${m.nickname} 分享的立绘，${m.likes} 人喜欢`" @click="openView('comm', i, $event)"><CommImg :path="m.thumbUrl" loading="lazy"/></button>
+                <figcaption class="agc-l" :title="m.title || m.nickname">{{ m.nickname }}</figcaption>
+              </figure>
+            </div>
+            <div v-else-if="!commLoading" class="empty">
+              <span class="empty-seal" aria-hidden="true">{{ b.sigil }}</span>
+              <h2>还没有人分享{{ c.name }}的立绘</h2>
+              <p>{{ mine.length ? '把你的立绘分享出去，让后来查这个人物的书友第一眼看到他。' : '生成一张满意的立绘后，可以分享到这里。' }}</p>
+              <button v-if="mine.length" type="button" class="btn btn-pri" @click="openShare($event)"><Icon name="share"/>分享我的立绘</button>
+              <button v-else type="button" class="btn btn-pri" :disabled="!canGen" :title="genTip" @click="openGen($event)"><Icon name="spark"/>生成立绘</button>
+            </div>
           </template>
-          <span v-else style="color:var(--sub)">暂无</span>
         </div>
-      </div>
-
-      <div class="sect" :class="{ open: openSect.tl }">
-        <div class="hd" @click="toggle('tl')"><span class="arr"><Icon name="chevron-right" :size="11"/></span>剧情线
-          <span class="cnt">{{ (c.timeline || []).length }} 条 · 超出进度的已打码</span></div>
-        <div class="bd">
-          <div class="tl">
-            <div v-for="t in c.timeline" :key="t.chapter + t.event" class="ev">
-              <span class="ch">第{{ t.chapter }}章</span>
-              <div class="tx" :class="{ sp: isSp(t.chapter) }" @click.stop="store.spoiler && $event.target.classList.toggle('reveal')">{{ t.event }}</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="sect" :class="{ open: openSect.ev }">
-        <div class="hd" @click="toggle('ev')"><span class="arr"><Icon name="chevron-right" :size="11"/></span>原文摘录 <span class="cnt">{{ (c.evidence || []).length }}</span></div>
-        <div class="bd"><blockquote v-for="(e, i) in c.evidence" :key="i">{{ e }}</blockquote></div>
       </div>
     </div>
-  </div>
+  </main>
 </template>

@@ -1,108 +1,84 @@
 <script setup>
-import { computed, ref } from 'vue';
-import { store, book } from '../store';
+// 世家分区：玄鉴是「字辈纵表／族谱图谱」，别的书是品第、途径、境界的人物分组卡
+import { computed } from 'vue';
+import { store, openChar, openBook } from '../store';
 import { svc } from '../api';
-import { realmCls } from '../helpers';
-import FamilyTree from './FamilyTree.vue';
-import { hasKinData } from '../lib/familyGraph';
+import { realmList, realmColor, genNum, CN, fmt } from '../helpers';
+import KinTree from './KinTree.vue';
 
-// 双形态：玄鉴=世代行式纵表（从 generation 动态分组，字辈同行同世）；其他书=途径卡片分组
-const XUANJIAN = 'xuanjianxianzu';
-const HEADS = ['李木田', '李项平', '李玄宣', '李渊蛟', '李曦城', '李周巍'];
-const isXj = computed(() => store.bookId === XUANJIAN);
+const b = computed(() => store.books.find(x => x.id === store.bookId) || null);
+const isXj = computed(() => !!b.value && b.value.familyLabel === '世家');
+const all = computed(() => { void store.dataSeq; return (b.value && svc.get().allCharacters(store.bookId)) || []; });
+const realms = computed(() => { void store.dataSeq; return realmList(svc.get().getMeta(store.bookId).systemPage); });
+const byTier = (p, q) => (p.tier || 9) - (q.tier || 9) || (q.mentions || 0) - (p.mentions || 0);
+const open = c => openChar(store.bookId, c.id);
+const tree = v => openBook(store.bookId, 'fam', { famView: v });
 
-// P3：族谱图谱视图（有直系/配偶结构边时才出现切换）
-const view = ref('table');
-const all = computed(() => book.value ? svc.get().allCharacters(store.bookId) : []);
-const kin = computed(() => hasKinData(all.value));
-const heads = computed(() => isXj.value ? HEADS : []);
+/* ---------- 玄鉴：字辈纵表 ---------- */
+const rows = computed(() => ((b.value && b.value.generations) || []).map(g => ({ g, n: genNum(g), m: /^李家(\d+)世（(.+)）$/.exec(g), mem: all.value.filter(c => c.generation === g).sort(byTier) }))
+  .sort((p, q) => (p.n || 0) - (q.n || 0) || (p.g < q.g ? -1 : 1)));
+const span = computed(() => { const ns = rows.value.map(r => r.n).filter(Boolean); return ns.length ? `第${Math.min(...ns)}–${Math.max(...ns)}世` : ''; });
 
-const rows = computed(() => {
-  if (!book.value) return [];
-  const all = svc.get().allCharacters(store.bookId);
-  if (isXj.value) {
-    // 按 generation「李家N世（X字辈）」动态分组——字辈≠世代（长/项/通/尺同为9世），
-    // 硬编码表会漏字辈且世数错位（百科核对结论：全谱系 7-18 世）
-    const groups = new Map();
-    for (const c of all) {
-      const m = /李家(\d+)世（?(.)?字辈）?/.exec(c.generation || '');
-      if (!m) continue;
-      const key = m[1] + '|' + (m[2] || '');
-      if (!groups.has(key)) groups.set(key, { gen: +m[1], zb: m[2] || '', mem: [] });
-      groups.get(key).mem.push(c);
-    }
-    return [...groups.values()]
-      .sort((a, b) => a.gen - b.gen || (a.zb < b.zb ? -1 : 1))
-      .map(r => {
-        r.mem.sort((a, b) => a.tier - b.tier || (b.mentions || 0) - (a.mentions || 0));
-        return { key: r.gen + r.zb, label: r.zb, sub: '李家' + r.gen + '世',
-          mem: r.mem.slice(0, 14), total: r.mem.length,
-          main: r.mem.some(c => HEADS.includes(c.name)) };
-      });
-  }
-  return (book.value.generations || []).map(g => {
-    const mem = all.filter(c => c.generation === g);
-    mem.sort((a, b) => a.tier - b.tier || (b.mentions || 0) - (a.mentions || 0));
-    return { key: g, label: g, sub: g, mem, total: mem.length, main: false };
-  });
-});
-const headTitle = computed(() => {
-  if (isXj.value) return '世家族谱 · 人物分组';
-  return (book.value?.familyLabel || '途径') + ' · 人物分组';
-  const gens = rows.value.map(r => +(execGen(r.sub)?.[1] || 0)).filter(Boolean);
-  return gens.length ? `李家 · ${Math.min(...gens)}-${Math.max(...gens)}世` : '李家族谱';
-});
-const execGen = s => /(\d+)世/.exec(s || '');
-const headNote = computed(() => isXj.value
-  ? '✦ 家主 · 圆点色 = 境界（金 = 紫府及以上）· 左缘竖线 = 家主世系'
-  : '按' + (book.value?.familyLabel || '途径') + '归组 · 圆点色 = 层次 · 核心成员排前 · 点击人名查看档案');
+/* ---------- 别的书：按品第／途径／境界分组 ---------- */
+const gens = computed(() => (b.value && b.value.generations) || []);
+const withMem = computed(() => gens.value.map(g => ({ g, mem: all.value.filter(c => c.generation === g).sort(byTier) })).filter(x => x.mem.length));
+const blank = computed(() => gens.value.filter(g => !all.value.some(c => c.generation === g)));
+const other = computed(() => all.value.filter(c => !c.generation || !gens.value.includes(c.generation)).sort(byTier));
+const countOf = g => { const r = realms.value.find(x => x.name === g || x.name.startsWith(g) || g.startsWith(x.name)); return r ? r.count : 0; };
+const more = n => (n > 16 ? `其余 ${fmt(n - 16)} 人` : '');
 </script>
 
 <template>
-  <div v-if="!book" class="loading"><div class="spin"></div>加载…</div>
-  <template v-else>
-    <div class="family-head">
-      <h2>{{ headTitle }}</h2>
-      <span class="cnt">{{ headNote }}</span>
-      <span v-if="kin" class="ft-tabs">
-        <span :class="{ on: view === 'table' }" @click="view = 'table'">字辈纵表</span>
-        <span :class="{ on: view === 'tree' }" @click="view = 'tree'">族谱图谱</span>
-      </span>
-    </div>
-
-    <!-- 族谱图谱（P3）：世代定层 + 夫妻三元组排布，正交连线 -->
-    <FamilyTree v-if="view === 'tree' && kin" :key="store.bookId"
-      :characters="all" :heads="heads" :initial-focus="isXj ? '李木田' : ''" />
-
-    <!-- 玄鉴：字辈行式 -->
-    <template v-if="isXj && view === 'table'">
-      <div v-for="r in rows" :key="r.key" class="gen-row" :class="{ 'main-line': r.main }">
-        <div class="gen-label"><div class="g1">{{ r.label }}</div><div class="g2">{{ r.sub }}</div></div>
-        <div class="gen-members">
-          <span v-for="c in r.mem" :key="c.id" class="gm" :class="{ faded: c.tier === 3 }" @click="store.detailId = c.id">
-            <span class="rvdot" :class="realmCls(c)"></span>{{ c.name }}<span v-if="HEADS.includes(c.name)" class="star">✦</span>
-          </span>
-          <span v-if="r.total > r.mem.length" class="gm more">+{{ r.total - r.mem.length }} 人</span>
-          <span v-if="!r.total" style="color:var(--faint);font-size:var(--fs-cap)">（本代成员待字辈推断补全）</span>
+  <main class="main">
+    <!-- 玄鉴：字辈纵表／族谱图谱 -->
+    <template v-if="isXj">
+      <div class="fam-hd">
+        <div class="seg" role="tablist" aria-label="世家视图">
+          <button type="button" role="tab" :aria-selected="store.famView !== 'tree'" @click="tree('table')">字辈纵表</button>
+          <button type="button" role="tab" :aria-selected="store.famView === 'tree'" @click="tree('tree')">族谱图谱</button>
         </div>
+        <span v-if="store.famView === 'tree'" class="leg"><i></i><span class="cap muted">亲子关系</span><i class="dash"></i><span class="cap muted">条目写法与世代对不上</span><i class="wed"></i><span class="cap muted">配偶</span></span>
+        <span v-else class="cap muted num">李家 · {{ span }}</span>
       </div>
+      <KinTree v-if="store.famView === 'tree'" :characters="all" :kin="store.kin" />
+      <template v-else>
+        <div v-for="r in rows" :key="r.g" class="gen-row">
+          <div class="gen-l"><b>{{ r.m ? `第${CN[+r.m[1]]}世` : r.g }}</b><span>{{ r.m ? r.m[2] : '' }}{{ r.mem.length ? ` · ${fmt(r.mem.length)} 人` : '' }}</span></div>
+          <div class="gen-m">
+            <a v-for="c in r.mem" :key="c.id" class="gm" :class="{ dim: c.tier === 3 }" href="#" @click.prevent="open(c)"><span class="dot" :style="{ '--c': realmColor(realms, c) }" aria-hidden="true"></span>{{ c.name }}</a>
+            <span v-if="!r.mem.length" class="gm more">还没有收录</span>
+          </div>
+        </div>
+      </template>
     </template>
 
-    <!-- 其他书：途径卡片分组 -->
-    <div v-else-if="view === 'table'" class="path-grid">
-      <div v-for="r in rows" :key="r.key" class="path-card">
-        <div class="pc-hd">
-          <span class="pc-name">{{ r.label }}</span>
-          <span class="pc-cnt">{{ r.total }} 人</span>
+    <!-- 别的书：品第／途径／境界分组 -->
+    <div v-else-if="withMem.length || other.length" class="paths">
+      <p v-if="!withMem.length" class="paths-note">这本书的数据里还没有按{{ b.familyLabel }}归类，人物先列在下面。</p>
+      <section v-for="x in withMem" :key="x.g" class="path">
+        <div class="path-h"><h2 class="path-t">{{ x.g }}</h2><span class="num">{{ countOf(x.g) ? fmt(countOf(x.g)) + ' 人' : '' }}</span></div>
+        <div class="gen-m">
+          <a v-for="c in x.mem.slice(0, 16)" :key="c.id" class="gm" :class="{ dim: c.tier === 3 }" href="#" @click.prevent="open(c)"><span class="dot" :style="{ '--c': realmColor(realms, c) }" aria-hidden="true"></span>{{ c.name }}</a>
+          <span v-if="more(x.mem.length)" class="gm more">{{ more(x.mem.length) }}</span>
         </div>
-        <div class="pc-members">
-          <span v-for="c in r.mem.slice(0, 12)" :key="c.id" class="gm" :class="{ faded: c.tier === 3 }" :title="c.cultivation || ''" @click="store.detailId = c.id">
-            <span class="rvdot" :class="realmCls(c)"></span>{{ c.name }}
-          </span>
-          <span v-if="r.total > 12" class="gm more">+{{ r.total - 12 }} 人</span>
-          <span v-if="!r.total" class="pc-empty">暂无已确认成员</span>
+      </section>
+      <section v-if="other.length" class="path">
+        <div class="path-h"><h2 class="path-t">{{ b.familyLabel }}未明</h2><span class="num">{{ fmt(other.length) }} 人</span></div>
+        <div class="gen-m">
+          <a v-for="c in other.slice(0, 16)" :key="c.id" class="gm" :class="{ dim: c.tier === 3 }" href="#" @click.prevent="open(c)"><span class="dot" :style="{ '--c': realmColor(realms, c) }" aria-hidden="true"></span>{{ c.name }}</a>
+          <span v-if="more(other.length)" class="gm more">{{ more(other.length) }}</span>
         </div>
-      </div>
+      </section>
+      <section v-if="blank.length" class="path">
+        <div class="path-h"><h2 class="path-t">其余 {{ blank.length }} 个{{ b.familyLabel }}</h2><span></span></div>
+        <div class="gen-m"><span class="gm more">{{ blank.slice(0, 6).join('、') }}{{ blank.length > 6 ? ' 等' : '' }} · 暂未收录人物</span></div>
+      </section>
     </div>
-  </template>
+    <div v-else class="empty">
+      <span class="empty-seal" aria-hidden="true">{{ b.sigil }}</span>
+      <h2>这本书没有按{{ b.familyLabel }}分组</h2>
+      <p>书里没有统一的力量分级，人物请直接从人物列表查找。</p>
+      <button type="button" class="btn btn-pri" @click="openBook(store.bookId, 'list')">去人物列表</button>
+    </div>
+  </main>
 </template>

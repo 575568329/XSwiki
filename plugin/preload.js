@@ -228,37 +228,40 @@ async function genViaPollinations({ prompt, ratio, seed }) {
 
 // 热更新检查: manifest(ETag) -> 逐书 sha256 比对 -> 增量下载(原子写)
 // manual=true 跳过 TTL。返回 {updated, added:[title], version, skipped?}
-async function checkUpdates(manual) {
-  if (!CFG.dataServer) return { updated: false, skipped: 'no-server' };
+// opts.dry=true 只比对不下载、不记账，返回 { pending:[书名], latest, version, skipped? }（设置里「检查更新 → 立即同步」两步用）
+async function checkUpdates(manual, opts) {
+  const dry = !!(opts && opts.dry);
+  if (!CFG.dataServer) return { skipped: 'no-server', ...(dry ? { pending: [], latest: false } : { updated: false }) };
   const st = readState();
   const now = Date.now();
-  if (!manual && st.lastCheck && now - st.lastCheck < (CFG.checkTtlMin || 30) * 60000) {
+  if (!manual && !dry && st.lastCheck && now - st.lastCheck < (CFG.checkTtlMin || 30) * 60000) {
     return { updated: false, skipped: 'ttl' };
   }
   let m;
   try {
     const r = await fetchBuf(CFG.dataServer + '/manifest.json', st.etag ? { 'If-None-Match': st.etag } : {});
-    if (r.status === 304) { st.lastCheck = now; writeState(st); return { updated: false, skipped: 'etag' }; }
-    if (r.status !== 200 || !r.buf) { st.lastCheck = now; writeState(st); return { updated: false, skipped: 'net-' + r.status }; }
+    if (r.status === 304) { if (!dry) { st.lastCheck = now; writeState(st); } return dry ? { pending: [], latest: true } : { updated: false, skipped: 'etag' }; }
+    if (r.status !== 200 || !r.buf) { if (!dry) { st.lastCheck = now; writeState(st); } return dry ? { pending: [], latest: false, skipped: 'net-' + r.status } : { updated: false, skipped: 'net-' + r.status }; }
     m = JSON.parse(r.buf.toString('utf8'));
-    st.etag = r.etag || undefined;
-    st.lastCheck = now;
-  } catch (e) { st.lastCheck = now; writeState(st); return { updated: false, skipped: 'offline' }; }
+    if (!dry) { st.etag = r.etag || undefined; st.lastCheck = now; }
+  } catch (e) { if (!dry) { st.lastCheck = now; writeState(st); } return dry ? { pending: [], latest: false, skipped: 'offline' } : { updated: false, skipped: 'offline' }; }
 
   // 逐书比对: state.files 以书 id 记账 {<书id>:{size,sha}}；内置快照同尺寸则免下载
   const cat = new Map(loadCatalog().map(c => [c.id, c]));
   st.files = st.files || {};
-  const added = [], changed = [];
+  const added = [], changed = [], pending = [];
   for (const bk of m.books || []) {
     if (!bk.id) continue;
     const rec = st.files[bk.id];
     if (rec && rec.size === bk.size && rec.sha === bk.sha256) continue;         // 已记账未变
     const cur = cat.get(bk.id);
     const dest = path.join(CACHE_DIR, 'books', bk.id, 'book.json');
-    if (!fs.existsSync(dest) && cur && cur.size === bk.size) {                   // 内置即最新，仅记账
-      st.files[bk.id] = { size: bk.size, sha: bk.sha256 };
+    // 内置即最新，仅记账：大小与哈希都对上才算（只比大小的话，等长的改动会被当成没变）
+    if (!fs.existsSync(dest) && cur && cur.size === bk.size && cur.sha256 === bk.sha256) {
+      if (!dry) st.files[bk.id] = { size: bk.size, sha: bk.sha256 };
       continue;
     }
+    if (dry) { pending.push(bk.title || (cur && cur.title) || bk.id); continue; }
     try {
       // bk.file 兼容两种清单：v2 的 books/<书id>/book.json 与旧版的 <书id>.json；落盘位置只按返回 JSON 的 id 归位
       const r = await fetchBuf(`${CFG.dataServer}/${bk.file}?v=${bk.version}-${String(bk.sha256).slice(0, 10)}`);
@@ -282,6 +285,7 @@ async function checkUpdates(manual) {
       (cur ? changed : added).push(j.title || bk.id);
     } catch (e) { /* 单本失败不影响其他 */ }
   }
+  if (dry) return { pending, latest: !pending.length, version: m.version };
   if (added.length || changed.length) { reload(); st.version = m.version; }
   writeState(st);
   return { updated: !!(added.length || changed.length), added, changed, version: m.version };
@@ -513,5 +517,6 @@ function project(c) {
     firstChapter: c.firstChapter, lastChapter: c.lastChapter, status: c.status,
     // 立绘排期/主角线（玄鉴仙族专用字段，世代表/纵表徽标用）
     toProtagonist: c.toProtagonist, visualLine: c.visualLine, role: c.role, stages: c.stages,
+    relationships: c.relationships,   // 族谱图谱要从全书画人物的关系条目里找亲子对
   };
 }

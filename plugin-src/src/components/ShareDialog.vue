@@ -1,82 +1,82 @@
 <script setup>
-// 分享弹窗（方案 §6.6）：选本机一张生成图 + 标题 + 署名二选一（匿名/utools 昵称）+ 合规勾选 → 上传走人工审核
+// 分享到社区：选一张本机保存的立绘＋标题＋署名＋合规勾选，提交后人工审核
 import { ref, computed, onMounted } from 'vue';
-import { store } from '../store';
+import { store, closeOverlay, openOverlay, toast } from '../store';
 import { svc, comm, addMyShare } from '../api';
+import { localLabel } from '../helpers';
+import Dialog from './Dialog.vue';
 import Icon from './Icon.vue';
 
-const t = computed(() => store.shareTarget || {});
-const locals = ref([]);      // 本机 generated 图
-const pick = ref(null);      // 选中的文件名
-const title = ref('');
-const nickType = ref('anonymous');
-const agreed = ref(false);
-const sending = ref(false);
-const utoolsNick = ref('');
-
-const picked = computed(() => locals.value.find(x => x.f === pick.value));
+const o = store.overlay;                                   // { k:'share', bid, cid }
+const c = ref(svc.get().getCharacter(o.bid, o.cid));
+const mine = ref([]), pick = ref(null), title = ref(''), nick = ref('anonymous'), nickName = ref('');
+const agreed = ref(false), sending = ref(false), step = ref('form'), err = ref('');
 
 onMounted(() => {
-  const list = svc.get().listLocalPortraits(t.value.bookId, t.value.cid) || [];
-  locals.value = list.filter(x => x.src === 'generated' || x.src === 'community'); // 本机任何自有图均可分享
-  if (locals.value.length) pick.value = locals.value[0].f;
+  const list = svc.get().listLocalPortraits(o.bid, o.cid) || [];   // 本机保存的图（自己生成的、从社区存的）都能分享
+  mine.value = list.filter(x => x.src === 'generated' || x.src === 'community');
+  if (mine.value.length) pick.value = 0;
   try {
-    if (typeof utools !== 'undefined' && utools.getUser) {
-      const u = utools.getUser();
-      if (u && u.nickname) { utoolsNick.value = u.nickname; }
-    }
+    const u = typeof utools !== 'undefined' && utools.getUser ? utools.getUser() : null;
+    if (u && u.nickname) nickName.value = u.nickname;
   } catch {}
 });
+const picked = computed(() => mine.value[pick.value]);
+const canSend = computed(() => !!picked.value && agreed.value && !sending.value);
+const goGen = () => openOverlay({ k: 'gen', bid: o.bid, cid: o.cid }, null);
 
-function close() { store.shareTarget = null; }
 async function submit() {
-  if (!picked.value || !agreed.value || sending.value) return;
+  if (!canSend.value) return;
   sending.value = true;
-  const r = await comm.upload(t.value.bookId, t.value.cid, picked.value.dataUrl, {
-    nicknameType: nickType.value,
-    nickname: nickType.value === 'utools' ? utoolsNick.value : '',
-    title: title.value, prompt: picked.value.prompt || '', model: picked.value.model || '', ratio: '2:3',
-  });
+  let r;
+  try {
+    r = await comm.upload(o.bid, o.cid, picked.value.dataUrl, {
+      nicknameType: nick.value, nickname: nick.value === 'utools' ? nickName.value : '',
+      title: title.value, prompt: picked.value.prompt || '', model: picked.value.model || '', ratio: '2:3',
+    });
+  } catch { r = { ok: false, error: { msg: '网络异常' } }; }
   sending.value = false;
-  if (!r.ok) {
-    window.__toast?.((r.error && r.error.code === 429) ? '分享太频繁，明天再试' : '提交失败：' + ((r.error && r.error.msg) || '网络异常'));
-    return;
-  }
-  addMyShare(r.data.id);
-  svc.get().track?.('share_submit', { bookId: t.value.bookId, cid: t.value.cid });
-  window.__toast?.('已提交，等待人工审核（一般 24 小时内）');
-  close();
+  if (!r || !r.ok) { step.value = 'fail'; err.value = r && r.error && r.error.code === 429 ? '分享太频繁，明天再试' : '提交失败：' + ((r && r.error && r.error.msg) || '网络异常'); return; }
+  addMyShare(r.data.id, o.bid, o.cid);
+  svc.get().track?.('share_submit', { bookId: o.bid, cid: o.cid });
+  step.value = 'done';
 }
 </script>
 
 <template>
-  <div id="shareModal" @click.self="close">
-    <div class="sd-box">
-      <div class="sd-hd">分享到社区<span class="sd-name">{{ t.name }}</span>
-        <span class="sd-x" @click="close"><Icon name="x" :size="13"/></span></div>
-      <div class="sd-body">
-        <img v-if="picked" class="sd-thumb" :src="picked.dataUrl" alt="">
-        <div class="sd-form">
-          <div v-if="!locals.length" class="sd-empty">本机还没有立绘——先在卡片页生成一张，再回来分享</div>
-          <template v-else>
-            <select v-model="pick">
-              <option v-for="x in locals" :key="x.f" :value="x.f">{{ x.src === 'community' ? '（社区收藏）' : '本机生成' }} · {{ new Date(x.ts).toLocaleDateString() }}</option>
-            </select>
-            <input v-model="title" maxlength="50" placeholder="标题（选填，≤50 字）">
-            <div class="sd-nick">
-              <span>署名</span>
-              <label><input type="radio" value="anonymous" v-model="nickType">匿名 · 书友</label>
-              <label v-if="utoolsNick"><input type="radio" value="utools" v-model="nickType">{{ utoolsNick }}</label>
-            </div>
-          </template>
+  <Dialog id="dlg-share" title="分享到社区" :who="c ? c.name : ''" @close="closeOverlay">
+    <!-- 已提交 -->
+    <div v-if="step === 'done'" class="empty empty-in"><span class="empty-seal" aria-hidden="true"><Icon name="check"/></span><h2>已提交，等待人工审核</h2><p>一般 24 小时内出结果。通过后会出现在{{ c ? c.name : '这位人物' }}的「社区立绘」里。</p></div>
+    <!-- 本机还没有图 -->
+    <div v-else-if="!mine.length" class="empty empty-in"><span class="empty-seal" aria-hidden="true">{{ c ? c.name[0] : '立' }}</span><h2>本机还没有立绘</h2><p>先在人物页生成一张，再回来分享。</p><button type="button" class="btn btn-pri" @click="goGen">去生成</button></div>
+    <!-- 表单 -->
+    <template v-else>
+      <div v-if="step === 'fail'" class="err" role="alert"><Icon name="alert"/><span>{{ err }}<button type="button" class="btn btn-ghost" @click="submit">重试</button></span></div>
+      <fieldset class="fs">
+        <legend class="lab">选一张本机立绘</legend>
+        <div class="picklist">
+          <label v-for="(m, i) in mine" :key="m.f" class="pick" :class="{ on: pick === i }">
+            <input type="radio" name="spick" :value="i" :checked="pick === i" @change="pick = i">
+            <img :src="m.dataUrl" alt="">
+            <span :title="`本机保存 · ${localLabel(m)}`">{{ localLabel(m) }}{{ m.src === 'community' ? ' · 社区' : '' }}</span>
+          </label>
         </div>
-      </div>
-      <label class="sd-agree"><input type="checkbox" v-model="agreed">我确认内容合规；AI 生成图将保留 AI 标识</label>
-      <div class="sd-ft">
-        <span class="sd-hint">提交后人工审核，一般 24 小时内出结果</span>
-        <button class="sd-cancel" @click="close">取消</button>
-        <button class="sd-go" :disabled="!picked || !agreed || sending" @click="submit">{{ sending ? '提交中…' : '提交分享' }}</button>
-      </div>
-    </div>
-  </div>
+      </fieldset>
+      <div class="field"><label for="stitle">标题<span class="hint">　选填，不超过 50 字</span></label><input class="in" id="stitle" maxlength="50" v-model="title" placeholder="给这张立绘起个名字"></div>
+      <fieldset class="fs">
+        <legend class="lab">署名</legend>
+        <label class="radio"><input type="radio" name="snick" value="anonymous" v-model="nick">匿名 · 书友</label>
+        <label v-if="nickName" class="radio"><input type="radio" name="snick" value="utools" v-model="nick">用我的 uTools 昵称（{{ nickName }}）</label>
+      </fieldset>
+      <label class="switch"><input type="checkbox" v-model="agreed">我确认内容合规；AI 生成图将保留 AI 标识</label>
+    </template>
+    <template #foot>
+      <template v-if="step === 'done'"><button type="button" class="btn btn-pri" @click="closeOverlay">完成</button></template>
+      <template v-else-if="mine.length">
+        <button type="button" class="btn" @click="closeOverlay">取消</button>
+        <span class="hint">提交后人工审核，一般 24 小时内出结果</span>
+        <button type="button" class="btn btn-pri" :disabled="!canSend" @click="submit">{{ sending ? '提交中…' : '提交分享' }}</button>
+      </template>
+    </template>
+  </Dialog>
 </template>

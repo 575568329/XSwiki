@@ -1,140 +1,124 @@
 <script setup>
-// 社区/官方大图查看器（方案 §6.3 + r4：官方立绘也可点赞落印，统一走本组件）
-// 落印=单字印章闲章（§6.10：圆框朱砂/阴阳文映射/盖章动效）；操作条按 kind 裁剪
+// 大图查看：官方／我的／社区三来源。官方与社区的可以喜欢、盖章（妙绝贴泪燃笑）；社区的还能存到我的立绘、举报
+// （社区列表接口不回生成参数，「复用参数」没有东西可复用，2026-12-07 去掉了）
+// 翻页只在同一来源有多张时出现；社区图走 preload 磁盘缓存
 import { ref, computed, onMounted } from 'vue';
-import { store } from '../store';
-import { svc, comm } from '../api';
+import { store, closeOverlay, openOverlay, toast } from '../store';
+import { svc, comm, initComm } from '../api';
+import { STAMPS, REPORTS, localLabel } from '../helpers';
 import Icon from './Icon.vue';
 import CommImg from './CommImg.vue';
 
-const STAMPS = [
-  { code: '妙', full: '传神' }, { code: '绝', full: '绝美' }, { code: '贴', full: '贴脸 · 符合原著想象' },
-  { code: '泪', full: '泪目' }, { code: '燃', full: '热血' }, { code: '笑', full: '有趣' },
-];
-const REPORTS = [
-  { code: 'porn', label: '色情低俗' }, { code: 'violence', label: '暴力血腥' },
-  { code: 'illegal', label: '内容不合规' }, { code: 'impersonation', label: '冒充或盗用' }, { code: 'other', label: '其他' },
-];
-const REJECT_TEXT = { content: '内容不合规', offchar: '与角色形象明显不符', quality: '画质过差', rights: '疑似侵权或真人肖像', other: '其他' };
+const o = store.overlay;                                   // { k:'view', v:'official'|'mine'|'comm', bid, cid, i }
+const v = o.v;
+const c = ref(svc.get().getCharacter(o.bid, o.cid));
+const list = ref([]), idx = ref(o.i || 0);
+const likes = ref(0), liked = ref(false), reactions = ref({}), myStamps = ref([]);
+const reactOn = ref(false);                                // 官方图：社区服务答了才给喜欢与盖章
+const saved = ref(false), reportOpen = ref(false), reportCode = ref('porn');
 
-const v = computed(() => store.viewerArt || {});
-const isOfficial = computed(() => v.value.kind === 'official');
-const likes = ref(0);
-const liked = ref(false);
-const reactions = ref({});
-const myReacts = ref([]);
-const stampPanel = ref(false);
-const reportOpen = ref(false);
-const reportCode = ref('porn');
-const saved = ref(false); // 已在我的立绘
-const justStamped = ref('');
-const officialChar = ref(null); // 官方图取 promptText 用
+const item = computed(() => (v === 'official' ? null : list.value[Math.min(idx.value, Math.max(0, list.value.length - 1))] || null));
+const many = computed(() => v !== 'official' && list.value.length > 1);
+const meta = computed(() => (v === 'official' ? '官方立绘' : v === 'comm' && item.value ? `${item.value.nickname || '书友'} · ${item.value.ratio || '2:3'} · 社区立绘` : `本机保存 · ${item.value ? localLabel(item.value) : ''}`));
+const alt = computed(() => `${c.value ? c.value.name : ''}的立绘`);
 
-const reactionList = computed(() => Object.entries(reactions.value).sort((a, b) => b[1] - a[1]));
-const displaySrc = computed(() => isOfficial.value ? v.value.src : ''); // 社区图走 CommImg（磁盘缓存），官方图本机已有 src
-
+function takeComm(it) {                                   // 社区图的喜欢与盖章状态
+  if (!it) return;
+  likes.value = it.likes || 0; liked.value = !!it.liked; reactions.value = it.reactions || {};
+  myStamps.value = it.myStamp ? [it.myStamp] : (it.myReacts || []);
+  saved.value = (svc.get().listLocalPortraits(o.bid, o.cid) || []).some(x => x.from === it.id);
+}
 onMounted(async () => {
-  if (isOfficial.value) {
-    officialChar.value = svc.get().getCharacter(v.value.bookId, v.value.cid);
-    const d = await comm.official(v.value.bookId, v.value.cid);
-    if (d) { likes.value = d.likes; liked.value = d.liked; reactions.value = d.reactions; myReacts.value = d.myReacts; }
+  if (v === 'mine') list.value = svc.get().listLocalPortraits(o.bid, o.cid) || [];
+  else if (v === 'comm') {
+    try { await initComm(); list.value = ((await comm.list(o.bid, o.cid, 'hot', 1)).items) || []; } catch { list.value = []; }
+    reactOn.value = true;
+    takeComm(item.value);
   } else {
-    likes.value = v.value.item.likes;
-    liked.value = v.value.item.liked;
-    reactions.value = v.value.item.reactions || {};
-    myReacts.value = v.value.item.myStamp ? [v.value.item.myStamp] : [];
-    const list = svc.get().listLocalPortraits?.(v.value.bookId, v.value.cid) || [];
-    saved.value = list.some(x => x.from === v.value.item.id);
+    try { await initComm(); const d = await comm.official(o.bid, o.cid); if (d) { likes.value = d.likes || 0; liked.value = !!d.liked; reactions.value = d.reactions || {}; myStamps.value = d.myReacts || []; reactOn.value = true; } } catch {}
   }
 });
+const step = d => { idx.value = (idx.value + d + list.value.length) % list.value.length; reportOpen.value = false; if (v === 'comm') takeComm(item.value); };
+const artId = () => (v === 'official' ? `off-${o.bid}-${o.cid}` : item.value.id);
+const oops = () => toast('操作失败，稍后再试');
 
-function close() { store.viewerArt = null; }
 async function toggleLike() {
   const on = !liked.value;
-  liked.value = on; likes.value += on ? 1 : -1; // 乐观更新，失败回滚
-  const r = await comm.like(artId(), on);
-  if (r.ok) { likes.value = r.data.likes; liked.value = r.data.liked; }
-  else { liked.value = !on; likes.value -= on ? 1 : -1; window.__toast?.('操作失败，稍后再试'); }
-}
-function artId() { return isOfficial.value ? `off-${v.value.bookId}-${v.value.cid}` : v.value.item.id; }
-async function stamp(code) {
-  const has = myReacts.value.includes(code);
-  const next = has ? myReacts.value.filter(x => x !== code) : [...myReacts.value, code];
-  myReacts.value = next;
-  if (!has) { justStamped.value = code; setTimeout(() => justStamped.value = '', 300); }
-  const r = await comm.react(artId(), code, !has);
-  if (r.ok) { reactions.value = r.data.reactions; myReacts.value = r.data.myReacts; }
-}
-async function download() {
-  if (saved.value) return;
+  liked.value = on; likes.value += on ? 1 : -1;             // 乐观更新，失败回滚
   try {
-    const dataUrl = await comm.fetchDisplay(v.value.item.displayUrl);
-    const r = svc.get().saveLocalPortrait(v.value.bookId, v.value.cid, dataUrl, {
-      src: 'community', from: v.value.item.id, fromAuthor: v.value.item.nickname,
-      prompt: v.value.item.prompt || '', model: v.value.item.model || '',
-    });
-    if (!r.ok) { window.__toast?.(r.error === 'web' ? '本地立绘库仅 uTools 环境可用' : '保存失败'); return; }
+    const r = await comm.like(artId(), on);
+    if (r && r.ok) { likes.value = r.data.likes; liked.value = r.data.liked; }
+    else { liked.value = !on; likes.value -= on ? 1 : -1; oops(); }
+  } catch { liked.value = !on; likes.value -= on ? 1 : -1; oops(); }
+}
+async function stamp(code) {
+  const has = myStamps.value.includes(code);
+  myStamps.value = has ? myStamps.value.filter(x => x !== code) : [...myStamps.value, code];
+  reactions.value = { ...reactions.value, [code]: Math.max(0, (reactions.value[code] || 0) + (has ? -1 : 1)) };
+  try {
+    const r = await comm.react(artId(), code, !has);
+    if (r && r.ok) { reactions.value = r.data.reactions || {}; myStamps.value = r.data.myReacts || []; }
+    else oops();
+  } catch { oops(); }
+}
+async function saveMine() {
+  if (saved.value || !item.value) return;
+  try {
+    const dataUrl = await comm.fetchDisplay(item.value.displayUrl);
+    const r = await svc.get().saveLocalPortrait(o.bid, o.cid, dataUrl, { src: 'community', from: item.value.id, fromAuthor: item.value.nickname, prompt: item.value.prompt || '', model: item.value.model || '' });
+    if (!r || !r.ok) { toast(r && r.error === 'web' ? '本地立绘库仅 uTools 环境可用' : '保存失败'); return; }
     saved.value = true;
-    store.portraitsDirty = Date.now(); // CharacterCard watch 刷新本地库
-    svc.get().track?.('download', { from: v.value.item.id });
-    window.__toast?.('已存入本机立绘库');
-  } catch { window.__toast?.('下载失败，请重试'); }
+    store.portraitsDirty = Date.now();
+    svc.get().track?.('download', { from: item.value.id });
+    toast('已存到我的立绘');
+  } catch { toast('下载失败，请重试'); }
 }
-function reusePrompt() {
-  close();
-  store.genTarget = { bookId: v.value.bookId, cid: v.value.cid, name: v.value.name, presetPrompt: v.value.item.prompt || '' };
-}
-async function submitReport() {
-  const r = await comm.report(v.value.item.id, reportCode.value);
-  window.__toast?.(r.ok ? '已收到，人工核实' : '提交失败');
+const openArchive = () => openOverlay({ k: 'archive', bid: o.bid, cid: o.cid, tab: 'prompt', local: v === 'mine' ? item.value : null }, null);
+async function sendReport() {
+  let r = null;
+  try { r = await comm.report(item.value.id, reportCode.value); } catch {}
   reportOpen.value = false;
-}
-function openArchive() {
-  if (officialChar.value && (officialChar.value.promptText || officialChar.value.archiveText)) {
-    store.promptView = { name: v.value.name, prompt: officialChar.value.promptText, archive: officialChar.value.archiveText };
-  }
+  toast(r && r.ok ? '举报已提交，我们会尽快处理' : '提交失败，稍后再试');
 }
 </script>
 
 <template>
-  <div id="artViewer" @click.self="close">
-    <div class="av-box">
-      <span class="av-close" @click="close"><Icon name="x" :size="15"/></span>
-      <img v-if="displaySrc" class="av-img" :src="displaySrc" alt="" @click="close">
-      <CommImg v-else class="av-img" :path="v.item.displayUrl" @click="close" />
-      <span class="av-ai">AI 绘</span>
-      <div class="av-info">
-        <div class="av-line1">
-          <span class="av-title">{{ isOfficial ? '官方立绘' : (v.item.title || '（无题）') }}</span>
-          <button class="av-like" :class="{ on: liked }" @click="toggleLike">
-            <Icon name="heart" :size="13"/>{{ likes }}</button>
-        </div>
-        <div v-if="!isOfficial" class="av-author">{{ v.item.nickname }} · {{ v.item.ratio }}</div>
-        <div class="av-stamps">
-          <span v-for="[code, n] in reactionList.slice(0, 4)" :key="code" class="stamp s20"
-            :class="{ on: myReacts.includes(code) }" :title="code + ' × ' + n" @click="stamp(code)">{{ code }}<i>{{ n }}</i></span>
-          <button class="av-stampbtn" @click="stampPanel = !stampPanel">盖章＋</button>
-        </div>
-        <div v-if="stampPanel" class="av-stamppanel">
-          <button v-for="s in STAMPS" :key="s.code" class="stamp s36"
-            :class="{ on: myReacts.includes(s.code), drop: justStamped === s.code }"
-            :title="s.full" @click="stamp(s.code)">{{ s.code }}</button>
-        </div>
-        <div class="av-ops">
-          <template v-if="isOfficial">
-            <button v-if="officialChar && (officialChar.promptText || officialChar.archiveText)" @click="openArchive">立绘档案</button>
-          </template>
-          <template v-else>
-            <button @click="download">{{ saved ? '已在我的立绘' : '存到我的立绘' }}</button>
-            <button @click="reusePrompt">复用参数</button>
-            <button @click="reportOpen = !reportOpen">举报</button>
-          </template>
-        </div>
-        <div v-if="reportOpen" class="av-report">
-          <label v-for="r in REPORTS" :key="r.code"><input type="radio" :value="r.code" v-model="reportCode">{{ r.label }}</label>
-          <button @click="submitReport">提交</button>
-        </div>
+  <div class="viewer" role="dialog" aria-modal="true" aria-label="查看大图">
+    <figure>
+      <button v-if="many" type="button" class="ibtn vnav" aria-label="上一张" @click="step(-1)"><Icon name="prev"/></button>
+      <img v-if="v === 'official' && c" :src="c.portrait" :alt="alt">
+      <img v-else-if="v === 'mine' && item" :src="item.dataUrl" :alt="alt">
+      <CommImg v-else-if="item" :path="item.displayUrl" :alt="alt"></CommImg>
+      <button v-if="many" type="button" class="ibtn vnav next" aria-label="下一张" @click="step(1)"><Icon name="next"/></button>
+    </figure>
+    <aside>
+      <button type="button" class="ibtn vclose" aria-label="关闭" @click="closeOverlay"><Icon name="close"/></button>
+      <div class="sp">
+        <h2>{{ c ? c.name : '' }}</h2>
+        <p>{{ meta }}</p>
+        <template v-if="v === 'comm' || reactOn">
+          <button type="button" class="like" :class="{ on: liked }" :aria-pressed="liked" @click="toggleLike"><Icon name="heart"/><span class="num">{{ likes }}</span></button>
+          <div class="stamps" role="group" aria-label="盖章">
+            <button v-for="[code, full] in STAMPS" :key="code" type="button" class="stamp" :aria-pressed="myStamps.includes(code)" :title="full" @click="stamp(code)">{{ code }}<i v-if="reactions[code]" class="num">{{ reactions[code] }}</i></button>
+          </div>
+        </template>
+        <span class="bdg">AI 绘</span>
+        <fieldset v-if="reportOpen" class="fs">
+          <legend class="lab">举报原因</legend>
+          <label v-for="[val, t] in REPORTS" :key="val" class="radio"><input type="radio" name="sreport" :value="val" v-model="reportCode">{{ t }}</label>
+          <button type="button" class="btn" @click="sendReport">提交举报</button>
+        </fieldset>
       </div>
-    </div>
+      <div class="vops">
+        <template v-if="v === 'official'">
+          <button v-if="c && (c.promptText || c.archiveText)" type="button" class="btn" @click="openArchive"><Icon name="doc"/>立绘档案</button>
+        </template>
+        <template v-else-if="v === 'comm'">
+          <button type="button" class="btn btn-pri" :disabled="saved" @click="saveMine">{{ saved ? '已在我的立绘' : '存到我的立绘' }}</button>
+          <button type="button" class="btn btn-ghost" :aria-expanded="reportOpen" @click="reportOpen = !reportOpen">举报</button>
+        </template>
+        <template v-else><button type="button" class="btn" @click="openArchive"><Icon name="doc"/>查看参数</button></template>
+      </div>
+    </aside>
   </div>
 </template>
