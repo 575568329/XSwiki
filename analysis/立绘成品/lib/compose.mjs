@@ -186,8 +186,11 @@ export function composeDrafts(bank, res, opts = {}) {
   for (const slot of ATTIRE_SLOTS) for (const x of entry(slot)) attireParts.push(sentence(zhOf(x)));
   const zeroSlots = (idn.zeroScope || []).filter(s => ['fabric', 'motif'].includes(s) && !entry(s).length);
   const p3 = attireParts.filter(Boolean).join('').replace(/；$/, '。') + (zeroSlots.length ? PLACEHOLDER(freeDesignGuide(ctx, zeroSlots)) : '');
+  // 兵器段的两个来源：rc.weapon（积木件，带 carryText/形制句）；档案文字固定句（kind:'text'，无 id——
+  // 2026-12-07 查出：type 固定句只进配方显示，提示词与清单都不渲染，徐公明的「连鞘长剑悬于左腰侧」整句被丢
+  const weaponFixTexts = entry('weapon').filter(x => x.kind === 'text').map(x => zhOf(x)).filter(Boolean);
   const weaponText = rc.weapon ? clean(rc.weapon.carryText || it(rc.weapon.id)?.attrs?.gripText || it(rc.weapon.id)?.zh || '') : '';
-  const propBits = [weaponText, rc.propContract?.structureZh && clean(rc.propContract.structureZh), ...entry('fx').map(x => sentence(zhOf(x)).replace(/[；。]$/, ''))].filter(Boolean);
+  const propBits = [weaponFixTexts.join('；'), weaponText, rc.propContract?.structureZh && clean(rc.propContract.structureZh), ...entry('fx').map(x => sentence(zhOf(x)).replace(/[；。]$/, ''))].filter(Boolean);
   if (rc.weapon && handSentence && poseItem) propBits.push(handSentence);          // 道具与手位写在同一句（SKILL §4.2）；固定姿势的手位已跟在姿势句后
   const sceneLine = [scene.name ? `场景为${scene.name}` : '', scene.place].filter(Boolean).join('，');
   const sceneSent = sceneLine ? `${sceneLine}${scene.action ? `：${scene.action}` : ''}。` : '';
@@ -245,6 +248,12 @@ export function composeDrafts(bank, res, opts = {}) {
     const w = it(rc.weapon.id);
     const checks = keepChecks((w?.check || []).filter(c => !rc.weapon.carryText || !/握|持|执|手/.test(c)), `兵器·${w?.name || rc.weapon.id}`);
     if (checks.length) clause.push(`${clause.length + 1}. [硬] 兵器·${w.name || rc.weapon.id}（${rc.weapon.id}）：${checks.join('；')}；任一条不符即 fail。`);
+  }
+  for (const x of entry('weapon').filter(x => x.kind === 'text')) {
+    const zh = zhOf(x);
+    if (!zh) continue;
+    const stated = x.confidence === 'stated';
+    clause.push(`${clause.length + 1}. ${stated ? '[硬]' : '[软]'} 兵器（档案固定句）：${zh}${stated ? '；画面与这句不符即 fail' : '；协调即可'}。`);
   }
   for (const slot of CLAUSE_SLOTS) for (const x of entry(slot)) {
     const checks = checksOf(x);

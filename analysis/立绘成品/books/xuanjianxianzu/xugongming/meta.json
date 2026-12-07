@@ -3,5 +3,153 @@
  "name": "徐公明",
  "ingested": false,
  "scene": "厅堂肃立",
- "updated": "2026-11-21T15:17:22"
+ "updated": "2026-12-07T07:36:16",
+ "recipeIds": [
+  {
+   "imageId": "xugongming-r4",
+   "strategy": "rotation",
+   "items": [
+    {
+     "id": "fa_hem_24",
+     "rev": 2
+    },
+    {
+     "id": "ma_bod_03",
+     "rev": 1
+    },
+    {
+     "id": "ha_wai_05",
+     "rev": 1
+    },
+    {
+     "id": "fb_zhu_ramie",
+     "rev": 2
+    },
+    {
+     "id": "mo_thunder_leiwen",
+     "rev": 1
+    },
+    {
+     "id": "cs_30",
+     "rev": 1
+    },
+    {
+     "id": "ca_rise_reveal_heroic",
+     "rev": 1
+    },
+    {
+     "id": "ls_dusk_rim_hair",
+     "rev": 1
+    }
+   ]
+  },
+  {
+   "imageId": "xugongming-r4b",
+   "strategy": "rotation",
+   "items": [
+    {
+     "id": "ma_bod_03",
+     "rev": 1
+    },
+    {
+     "id": "ha_wai_03",
+     "rev": 1
+    },
+    {
+     "id": "fb_fine_hemp",
+     "rev": 2
+    },
+    {
+     "id": "cs_37",
+     "rev": 1
+    },
+    {
+     "id": "ca_frontal_centered",
+     "rev": 1
+    },
+    {
+     "id": "ls_dusk_rim_hair",
+     "rev": 1
+    }
+   ]
+  },
+  {
+   "imageId": "xugongming-r4c",
+   "strategy": "rotation",
+   "items": [
+    {
+     "id": "ma_bod_03",
+     "rev": 1
+    },
+    {
+     "id": "ha_wai_05",
+     "rev": 1
+    },
+    {
+     "id": "fb_zhu_ramie",
+     "rev": 2
+    },
+    {
+     "id": "ca_rise_reveal_heroic",
+     "rev": 1
+    },
+    {
+     "id": "ls_dusk_rim_hair",
+     "rev": 1
+    }
+   ]
+  },
+  {
+   "imageId": "xugongming-r4d",
+   "strategy": "rotation",
+   "items": [
+    {
+     "id": "ma_bod_03",
+     "rev": 1
+    },
+    {
+     "id": "ha_wai_03",
+     "rev": 1
+    },
+    {
+     "id": "fb_fine_hemp",
+     "rev": 2
+    },
+    {
+     "id": "ca_rise_reveal_heroic",
+     "rev": 1
+    },
+    {
+     "id": "ls_dusk_rim_hair",
+     "rev": 1
+    }
+   ]
+  },
+  {
+   "imageId": "xugongming-r4e",
+   "strategy": "rotation",
+   "items": [
+    {
+     "id": "ma_bod_03",
+     "rev": 1
+    },
+    {
+     "id": "ha_wai_05",
+     "rev": 1
+    },
+    {
+     "id": "fb_zhu_ramie",
+     "rev": 2
+    },
+    {
+     "id": "ca_wide_arena_scale",
+     "rev": 1
+    },
+    {
+     "id": "ls_dusk_rim_hair",
+     "rev": 1
+    }
+   ]
+  }
+ ]
 }

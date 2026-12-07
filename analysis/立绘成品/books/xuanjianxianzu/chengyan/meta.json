@@ -3,5 +3,135 @@
  "name": "成言",
  "ingested": false,
  "scene": "剑门赔罪",
- "updated": "2026-11-05T09:38:03"
+ "updated": "2026-12-07T07:35:35",
+ "recipeIds": [
+  {
+   "imageId": "chengyan-r4",
+   "strategy": "rotation",
+   "items": [
+    {
+     "id": "ma_bod_03",
+     "rev": 1
+    },
+    {
+     "id": "ha_wai_25",
+     "rev": 1
+    },
+    {
+     "id": "ha_mal_02",
+     "rev": 1
+    },
+    {
+     "id": "mo_thunder_leiwen",
+     "rev": 1
+    },
+    {
+     "id": "cs_35",
+     "rev": 1
+    },
+    {
+     "id": "ca_side_profile_still",
+     "rev": 1
+    },
+    {
+     "id": "ls_dusk_soft_diffuse",
+     "rev": 1
+    }
+   ]
+  },
+  {
+   "imageId": "chengyan-r4b",
+   "strategy": "rotation",
+   "items": [
+    {
+     "id": "ma_bod_03",
+     "rev": 1
+    },
+    {
+     "id": "ha_mal_02",
+     "rev": 1
+    },
+    {
+     "id": "mo_ink_black_clouds",
+     "rev": 1
+    },
+    {
+     "id": "cs_32",
+     "rev": 1
+    },
+    {
+     "id": "ca_side_profile_still",
+     "rev": 1
+    },
+    {
+     "id": "ls_dusk_soft_diffuse",
+     "rev": 1
+    }
+   ]
+  },
+  {
+   "imageId": "chengyan-r4c",
+   "strategy": "rotation",
+   "items": [
+    {
+     "id": "ma_bod_03",
+     "rev": 1
+    },
+    {
+     "id": "ha_mal_02",
+     "rev": 1
+    },
+    {
+     "id": "ca_side_profile_still",
+     "rev": 1
+    },
+    {
+     "id": "ls_dusk_soft_diffuse",
+     "rev": 1
+    }
+   ]
+  },
+  {
+   "imageId": "chengyan-r4d",
+   "strategy": "rotation",
+   "items": [
+    {
+     "id": "ca_frontal_centered",
+     "rev": 1
+    },
+    {
+     "id": "ls_dusk_soft_diffuse",
+     "rev": 1
+    }
+   ]
+  },
+  {
+   "imageId": "chengyan-r4e",
+   "strategy": "rotation",
+   "items": [
+    {
+     "id": "ca_side_profile_still",
+     "rev": 1
+    },
+    {
+     "id": "ls_dusk_soft_diffuse",
+     "rev": 1
+    }
+   ]
+  },
+  {
+   "imageId": "chengyan-r4f",
+   "strategy": "rotation",
+   "items": [
+    {
+     "id": "ca_frontal_centered",
+     "rev": 1
+    },
+    {
+     "id": "ls_dusk_soft_diffuse",
+     "rev": 1
+    }
+   ]
+  }
+ ]
 }

@@ -1,0 +1,89 @@
+{
+  "id": "chengyan",
+  "book": "xuanjianxianzu",
+  "gender": "male",
+  "ageStage": "middle_aged",
+  "vibes": ["端庄"],
+  "appearance": {
+    "hair": { "color": "grey", "length": "short" },
+    "skin": "fair",
+    "build": "average",
+    "face": "相貌敦厚平实、面带宽和，四十上下",
+    "makeup": "素面无妆"
+  },
+  "identity": {
+    "tier": "merchant",
+    "realm": { "system": "xuanjianxianzu", "value": "紫府" },
+    "faction": "长霄门",
+    "rank": "紫府真人",
+    "role": "长霄门紫府真人（戊土道统，撞小运成真人）",
+    "signatureItems": []
+  },
+  "attireFixed": [
+    {
+      "slot": "garment",
+      "type": "棕褐色宽袖长袍，质地细密垂坠的丝料，衣缘一道同色深缘边、通身素净",
+      "confidence": "stated",
+      "evidence": "#774-775",
+      "basis": "棕衣直证（同段点名互证＝成言）；料质与缘边按修士贵格推定——2026-12-07 用户指出「好歹是个真人，穿得跟平民一样不合适」，修士身份档按境界换算，素净守恭谨人设"
+    },
+    {
+      "slot": "sleeve",
+      "type": "宽袖",
+      "confidence": "stated",
+      "evidence": "#774-775 棕衣直证＋过审口径"
+    },
+    {
+      "slot": "waist",
+      "type": "深褐丝绦",
+      "confidence": "inferred",
+      "basis": "原推定深褐布带（无明文）；2026-12-07 随修士贵格档升级为丝绦——真人束腰不用布带"
+    },
+    {
+      "slot": "headwear",
+      "type": "木簪松束发髻",
+      "confidence": "inferred",
+      "basis": "过审口径：花白头发以木簪松束，无冠冕珠串"
+    },
+    {
+      "slot": "hair",
+      "type": "花白掺半的头发松束成髻，髻上只插一支素面木簪",
+      "confidence": "inferred",
+      "basis": "过审口径：花白头发木簪松束；发式槽不轮换道冠类件（旧合同排除冠冕，正向写法防否定句反噬）"
+    },
+    {
+      "slot": "body",
+      "type": "敦厚平实的中年身量",
+      "confidence": "inferred",
+      "basis": "档案体态：相貌敦厚平实（#774-775），不配儒雅公子类身形件"
+    },
+    {
+      "slot": "footwear",
+      "blockId": "ha_wai_09",
+      "confidence": "inferred",
+      "basis": "鞋履原文无明文，按玄鉴书制专属锚「白绒鹿皮靴」推测（宗门真人靴履）"
+    }
+  ],
+  "sceneFixed": [
+    {
+      "name": "剑门山门赔罪受训",
+      "sceneKey": "sect_quiet",
+      "place": "剑门山门前的石阶与瘦松一带，石阶瘦松以淡墨皴出",
+      "action": "低眉顺眼躬身恭立，向斥责他的前辈赔罪听训",
+      "climate": "temperate",
+      "confidence": "stated",
+      "evidence": "#774-775 直证链（成言心中发苦、赔罪、低眉顺眼地站定）"
+    }
+  ],
+  "postureFixed": {
+    "facing": "斜侧身而立，躯干朝画面右侧、观者视角四分之三侧，身体微微前倾躬身",
+    "legs": "双脚与袍摆下缘完整入画，重心略低站定",
+    "hands": "双手隐入袖中，两只袖口在腹前轻轻靠拢垂静、不见手形，袖口垂坠轮廓清晰",
+    "gaze": "双眼睁开、低眉顺目、目光下垂，嘴角一抹发苦的赔罪浅笑、不露齿",
+    "held": "",
+    "confidence": "stated",
+    "evidence": "#774-775",
+    "basis": "#774-775 直证（躬身恭立、低眉顺眼、赔罪讪苦）＋过审 prompt 定稿姿势"
+  },
+  "notes": "2026-12-07 挂起重出：三轮挂起败在「瞳孔虹膜可见」硬款（低眉垂视下出图端眼睛细节先验），重出新配方不再单列该款，神态按 gaze 原文口径写。零器物（无剑无法器无拂尘念珠），土黄微光是旧推测口径、原文无据，本轮不写、特效交给引擎轮换。vs 凌袂（锋利剑修挺拔，斥责者不入画）与袁护独（垂手阴鸷）三重错开。批内唯一躬身袖手恭立。"
+}

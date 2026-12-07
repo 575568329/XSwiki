@@ -312,3 +312,21 @@ test('拼草稿里自相矛盾的地方（2026-12-05 统一自测，照遮天叶
   assert.ok(lights.length, '总得抽到光影');
   for (const id of lights) assert.ok(!/剪影/.test(bank.byId.get(id).zh), `面容是事实，不配剪影光影：${id}`);
 });
+
+test('兵器文字固定句进提示词与清单（徐公明案：type 固定句无 id，此前整句被丢）', () => {
+  const sheet = JSON.parse(JSON.stringify(baiyueSheet));
+  sheet.gender = 'male';
+  sheet.attireFixed = [
+    { slot: 'garment', type: '一身洗旧素白麻衣交领长袍，通体无纹无饰', confidence: 'inferred', basis: '测试' },
+    { slot: 'weapon', type: '连鞘长剑悬于左腰侧，乌漆鞘体素净、鞘口半掩于腰带之下，剑穗垂静', confidence: 'stated', evidence: 'ch178' },
+  ];
+  sheet.postureFixed = { facing: '身形笔直肃立，观者视角四分之三侧', legs: '双脚平立完整入画', hands: '双手自然垂立体侧，十指舒展朝下', gaze: '视线低垂', held: '', confidence: 'inferred', basis: '测试姿势' };
+  const made = make(sheet, { recipe: { count: 1, pinEmpty: ['motif', 'crowd'] } });
+  assert.equal(made.res.ok, true, made.res.errors.join(' | '));
+  const d = draftOf(made, { compose: { name: '徐公明' } });
+  assert.equal(d.error, undefined, d.error);
+  assert.ok(d.prompt.includes('连鞘长剑悬于左腰侧'), `兵器固定句要进提示词：${d.prompt.slice(0, 400)}`);
+  assert.ok(!d.checklist.includes('undefined'), '清单不出现 undefined 占位');
+  assert.ok(/\[硬\] 兵器（档案固定句）：连鞘长剑/.test(d.checklist), `清单要出兵器固定句条款：
+${d.checklist}`);
+});

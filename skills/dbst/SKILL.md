@@ -39,9 +39,12 @@ curl http://127.0.0.1:9090/auth/status   # logged_in:true 且 is_ready_flag:true
 ### Step 1｜排程与 ID 校验
 1. 新增书目或批量开画前先跑：`node analysis/verify-ids.mjs`（id 冻结在 `analysis/id-lock.json`，纯 ASCII 小写，全局唯一）。
 2. 排程 roster 做好**全批姿势粗类分配表**、手位词避让登记、一图双用候选（`POSES.md §四.13 / §六`）与异形/零描写证伪标记。
+3. **批内固定项查重**：`node analysis/立绘成品/check-batch-dup.mjs <书id/人物id> …`——轮换槽自带批内避让，但档案固定句绕过所有查重：同一积木／同一固定句／同一本书专属锚词被同批两人钉死即撞款（2026-12-07 白绒鹿皮靴同钉两人案），发现即改回各自原文事实或换不同锚件；确需同款（同门制式、双生、一图双用）用 `--allow <词>` 登记豁免。每出一批 sheet 跑一遍，全绿才进 Step 2 后半。
 
 ### Step 2｜建档与蒸馏三件套（落 `analysis/立绘成品/books/<书id>/<id>/`）
 每张卡必须产出三件套：`archive.md`（分年龄着装档案）、`prompt.txt`（生图提示词）、`checklist.md`（~10 项可判定盲审清单）。
+
+0. **整卡前置（2026-12-07 用户定：先建卡，再画立绘，以后都是这样）**：出任何配方与图之前，这个人物的插件卡片五区必须齐——发展脉络 `stages`（条目 {id,title,chapterStart,chapterEnd,situation,cultivationAt,visual,spoiler}）、关系 `relationships`（{name,relation,id?,relationType∈ally|child|foe|master|parent|sibling|spouse}）、经历 `timeline`（{chapter,event}）、侧写 `persona`（{appearance,personality,motivation,arc}）、原文摘录 `evidence`（字符串数组，摘句带章号）、再加着装档案 `archive.md`。**数据源头＝`plugin/data/books/<书id>/book.json`**（sync-data 以它为源），补卡由代理写补丁文件（`_tmp/work/card-backfill/<书id>/<人物id>.json`，只含这五区）、主会话用合并脚本单点写入，补完跑 sync-data→build→npm test→audit。缺口（2026-12-07 审计）：玄鉴 246、诡秘 83、凡人 43 需补，其余六书已满；挂起的 51 人立绘一律先补卡再重出。**1301 铁律（用户 2026-12-07，当天触发了两次）**：建卡代理读原文、**用英文思考**、只把蒸馏后的中文结论写进文件；主会话只看计数与 ASCII id，原文与卡片值一个字都不进上下文。
 
 1. **开工必读设计语言**：通读 [`BOOKS.md`](BOOKS.md) 与该书条目 `skills/dbst/books/<书id>.md`；跨书批次每换一本书重读一遍。
 2. **原文取景（能用战斗场面优先用战斗场面，不做千篇一律影棚定妆照）**：在 `analysis/<书目录>/text/chapters/<N>.txt`（凡人/诡秘在 `store.ndjson`）只用 grep 全面检索该角色所有出场章（**先核全量原文外貌/着装描写与斗法段落，防漏读**），不整文件读入。
